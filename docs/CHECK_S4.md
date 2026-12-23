@@ -98,3 +98,9 @@ kanıt sözleşmesi eski dosyayı yakalar. Kalıcı çözüm: düzeltilmiş önb
 bütün karar alanları aynı; yalnız gösterilen kutu ve replace `s_alt` gösterimi değişti), ardından `39 --live` geçti
 (4.076 kanıt sözleşmesi denetlendi). Kanıt `results/lcr4_witness_rewrite.json` ve `results/lcr4_contract.json`'da
 (birleştirmeden sonra `main`'e eklendi). `data-v2` release'i henüz yapılmadı.
+
+### 2026-12-23 — data-v1 tekrar üretim sorunu
+
+Zeynep'in Colab koşusunda önce yaklaşık 1e-6 skor farkı, sonra `train_0861 / sign` için gerçek verdict farkı görüldü. 20 Kasım'ın başarılı doğrulaması başka bir yerel artefakta aittir; bu, data-v1'in düzeldiğini ispatlamaz. Script 48 artık küçük mutlak (3e-5) score/weight farklarını ayrı sayar, **her kategorik karar, aday sıra/kimliği veya büyük sayısal fark için yazmayı reddeder** ve tüm blocker sayılarını `results/lcr4_witness_rewrite_attempt.json`'a kaydeder. Bu yalnız tanı ve taşınabilirlik değişikliğidir; S4 kalibrasyonu değişmez.
+
+Veri sahibinde: önce `python scripts/48_rewrite_lcr4_records.py`; blocker yoksa `--overwrite`; sonra `python scripts/39_verify_lcr.py --live`. Script 39 başarılı denetimin dosya SHA-256'sını kaydeder. 07 ve 52 yalnız birebir eşleşen yerel artefaktı doğrulanmış kabul eder. Başarılı makinedeki düzeltilmiş kayıt dosyası (20 Kasım arşivi) bulunursa, öncelik onu sha256 ile doğrulayıp küçük ayrı bir sürümlü patch olarak paylaşmaktır; bütün 9 GB'ı yeniden yayımlamak zorunlu değildir. Gerçek karar farkı varsa hiçbir `--force` yolu yoktur; önce kaynağı araştırılmalı. Data-v2 henüz yayımlanmadı.

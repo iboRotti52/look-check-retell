@@ -7,7 +7,7 @@ import argparse
 import _common  # noqa: F401
 import numpy as np
 
-from lcr import cache, config, evidence, pipeline, retell
+from lcr import cache, config, evidence, pipeline, retell, record_migration
 from lcr import region_evidence as re
 from lcr.vocab import CLASS_INDEX
 
@@ -27,7 +27,9 @@ def run(live=False, mode=None):
     mode = mode or default_mode()
     bundle_path, records, contract = MODES[mode]
     checker = re.RegionChecker.load(bundle_path)
-    rows = cache.load_json(config.CACHE / "pipeline" / records)
+    record_path = config.CACHE / "pipeline" / records
+    record_sha = record_migration.file_sha256(record_path)
+    rows = cache.load_json(record_path)
     owl = cache.OwlCache("train")
     split = "fit_ids" in checker.bundle
     if split:
@@ -90,6 +92,9 @@ def run(live=False, mode=None):
         if mode != default_mode():
             raise ValueError("live replay runs the pipeline, which uses the default bundle")
         result["live_fixed_draft_replay"] = live_replay(rows)
+    if record_migration.file_sha256(record_path) != record_sha:
+        raise RuntimeError("record artifact changed during verification")
+    result["records_sha256"] = record_sha
     result["mode"] = mode
     cache.save_json(result, config.RESULTS / contract)
     print(result)

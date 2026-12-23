@@ -34,7 +34,7 @@ import nltk
 import numpy as np
 
 import _common  # noqa: F401
-from lcr import cache, claims, config, data, pilot
+from lcr import cache, claims, config, data, pilot, record_migration
 from lcr import region_evidence as re_
 
 NOT_OBJECTS = set("front top air background side middle back end edge way lot bunch pair kind day night "
@@ -60,14 +60,23 @@ rng = np.random.default_rng(a.seed)
 focus, population = [], None
 
 if a.pilot:
+    pilot_dir = config.ROOT / "annotation" / a.name
+    if (pilot_dir / "annotate.html").exists() or (pilot_dir / "key.json").exists() or any(pilot_dir.glob("labels*.csv")):
+        ap.error("Existing pilot page, key or labels found. Preserve the original blinded sample; use a new name for a new pilot.")
     P = config.CACHE / "pipeline"
-    rewrite = config.RESULTS / "lcr4_witness_rewrite.json"
-    if not (rewrite.exists() and cache.load_json(rewrite).get("written")) and not a.allow_unrewritten_s4:
-        ap.error("A_B_lcr4.json has not been rewritten by scripts/48 (S4 evidence-box fix, docs/CHECK_S4.md); "
-                 "run it first or pass --allow-unrewritten-s4")
-    s4_rows, s2_rows = cache.load_json(P / "A_B_lcr4.json"), cache.load_json(P / "A_B_lcr2.json")
-    assert all(r["id"].startswith("train_") for r in s4_rows), "the pilot is on B only"
+    s4_path = P / "A_B_lcr4.json"
+    s4_sha = record_migration.file_sha256(s4_path)
     s4_bundle = cache.load_json(re_.BUNDLE_PATH)["id"]
+    contract_path = config.RESULTS / "lcr4_contract.json"
+    contract = cache.load_json(contract_path) if contract_path.exists() else {}
+    witness_verified = record_migration.verified_s4(contract, s4_sha, s4_bundle)
+    if not witness_verified and not a.allow_unrewritten_s4:
+        ap.error("Local S4 records lack matching verification. Run scripts/48 if needed, then scripts/39_verify_lcr.py. "
+                 "For a historical blind pilot only, use --allow-unrewritten-s4.")
+    s4_rows, s2_rows = cache.load_json(s4_path), cache.load_json(P / "A_B_lcr2.json")
+    if record_migration.file_sha256(s4_path) != s4_sha:
+        ap.error("S4 records changed while loading")
+    assert all(r["id"].startswith("train_") for r in s4_rows), "the pilot is on B only"
     assert all(r["bundle_id"] == s4_bundle for r in s4_rows), "A_B_lcr4.json is not from the current S4 bundle"
     focus, population = pilot.pilot_sample(pilot.pilot_pool(s4_rows, s2_rows), rng, n_random=a.n_random,
                                            n_s2_keep=a.n_s2_keep, n_elsewhere=a.n_elsewhere, n_keep=a.n_keep)
@@ -246,7 +255,8 @@ meta = dict(systems=a.systems, split=a.split, decoder=a.decoder, seed=a.seed,
             items=[dict(item=it["item"], image=it["image"], caption=it["caption"]) for it in items], system_captions=key)
 if a.pilot:
     meta.update(mode="lcr_pilot", protocol="docs/PILOT_PROTOKOL.md", records=dict(s4="A_B_lcr4.json", s2="A_B_lcr2.json"),
-                s4_bundle_id=s4_bundle, sizes=dict(n_random=a.n_random, n_s2_keep=a.n_s2_keep, n_elsewhere=a.n_elsewhere,
+                s4_bundle_id=s4_bundle, s4_records_sha256=s4_sha, s4_witness_verified=witness_verified,
+                sizes=dict(n_random=a.n_random, n_s2_keep=a.n_s2_keep, n_elsewhere=a.n_elsewhere,
                                                     n_keep=a.n_keep),
                 population={g: dict(in_group=n, sampled=k) for g, (n, k) in population.items()},
                 focus=focus_out, focus_unmatched=unmatched)

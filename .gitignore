@@ -32,3 +32,8 @@ report/figures/*.log
 # Flickr8k-derived images are not redistributed in the public repo (regenerate with the scripts)
 results/*.png
 annotation/pilot/annotate.html
+
+# Blind keys and image-bearing annotation cards must stay off public git.
+annotation/**/annotate.html
+annotation/**/key.json
+results/lcr4_witness_rewrite_attempt.json

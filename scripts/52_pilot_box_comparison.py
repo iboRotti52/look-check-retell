@@ -16,7 +16,7 @@ import argparse
 import numpy as np
 
 import _common  # noqa: F401
-from lcr import cache, config, metrics, pilot
+from lcr import cache, config, metrics, pilot, record_migration
 from lcr import region_evidence as re
 from lcr.vocab import CLASS_INDEX
 
@@ -138,9 +138,18 @@ def main():
     s4 = cache.load_json(re.BUNDLE_PATH)
     if key["s4_bundle_id"] != s4["id"]:
         raise ValueError("the pilot was sampled from another S4 bundle")
+    record_path = config.CACHE / "pipeline" / "A_B_lcr4.json"
+    record_sha = record_migration.file_sha256(record_path)
+    contract_path = config.RESULTS / "lcr4_contract.json"
+    contract = cache.load_json(contract_path) if contract_path.exists() else {}
+    if not record_migration.verified_s4(contract, record_sha, s4["id"]):
+        raise ValueError("P6 requires verified local S4 records; run script 39 after witness migration")
     rows = cache.load_json(config.RESULTS / f"pilot_referent_boxes_{a.name}.json")
+    rows = record_migration.refresh_pilot_witnesses(key, rows, cache.load_json(record_path))
+    if record_migration.file_sha256(record_path) != record_sha:
+        raise ValueError("S4 records changed while refreshing pilot witnesses")
     recs = evaluate(rows, s4, cache.OwlCache("train"), np.load(config.CACHE / "owl" / s4["query_file"]))
-    out = dict(name=a.name, s4_bundle_id=s4["id"], summary=summarise(recs), records=recs)
+    out = dict(name=a.name, s4_bundle_id=s4["id"], s4_records_sha256=record_sha, summary=summarise(recs), records=recs)
     cache.save_json(out, config.RESULTS / f"pilot_box_comparison_{a.name}.json")
     write_markdown(out["summary"], a.name, config.ROOT / "docs" / "generated" / f"PILOT_BOX_COMPARISON_{a.name}.md")
     print({k: v for k, v in out["summary"].items() if k.startswith("n_")})
