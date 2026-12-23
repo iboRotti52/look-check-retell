@@ -1,0 +1,166 @@
+{
+ "note": "partial pilot: one annotator, no adjudication, no Cohen's kappa; only labelled claims count",
+ "annotator": [
+  "Zeynep"
+ ],
+ "cards_labelled": 101,
+ "first_card": "pilot_b-0000",
+ "last_card": "pilot_b-0100",
+ "nouns_labelled": 348,
+ "strata": {
+  "random": {
+   "n_labelled": 37,
+   "n_uncertain": 0,
+   "n_not_object": 0,
+   "claim_wrong": {
+    "k": 3,
+    "n": 37,
+    "rate": 0.08108108108108109,
+    "ci95": [
+     0.02796057410044797,
+     0.21300679349288384
+    ]
+   },
+   "error_types": {
+    "misidentified": 1,
+    "invented": 2,
+    "uncertain": 0
+   },
+   "claim_wrong_by_kind": {
+    "thing": {
+     "k": 3,
+     "n": 19,
+     "rate": 0.15789473684210525,
+     "ci95": [
+      0.05520471638534141,
+      0.3756547527032907
+     ]
+    },
+    "stuff": {
+     "k": 0,
+     "n": 18,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.17587922364665756
+     ]
+    }
+   },
+   "s4_action_on_wrong": {
+    "keep": 2,
+    "skip": 1
+   }
+  },
+  "s4_replace": {
+   "n_labelled": 13,
+   "n_uncertain": 0,
+   "n_not_object": 0,
+   "claim_wrong": {
+    "k": 7,
+    "n": 13,
+    "rate": 0.5384615384615384,
+    "ci95": [
+     0.29143795714506004,
+     0.7679393219046169
+    ]
+   },
+   "error_types": {
+    "misidentified": 7,
+    "invented": 0,
+    "uncertain": 0
+   },
+   "claim_wrong_by_kind": {
+    "thing": {
+     "k": 7,
+     "n": 11,
+     "rate": 0.6363636363636364,
+     "ci95": [
+      0.35380117450784904,
+      0.8483352890463243
+     ]
+    },
+    "stuff": {
+     "k": 0,
+     "n": 2,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.6576197724933468
+     ]
+    }
+   },
+   "s4_action_on_wrong": {
+    "replace": 7
+   },
+   "substitute_right": {
+    "k": 7,
+    "n": 12,
+    "rate": 0.5833333333333334,
+    "ci95": [
+     0.3195113125495498,
+     0.8067396863412434
+    ]
+   },
+   "substitute_right_if_misidentified": {
+    "k": 6,
+    "n": 7,
+    "rate": 0.8571428571428571,
+    "ci95": [
+     0.48687217072568123,
+     0.9743203756552564
+    ]
+   }
+  },
+  "s4_remove": {
+   "n_labelled": 54,
+   "n_uncertain": 6,
+   "n_not_object": 0,
+   "claim_wrong": {
+    "k": 21,
+    "n": 48,
+    "rate": 0.4375,
+    "ci95": [
+     0.30701269040654244,
+     0.5772498258017222
+    ]
+   },
+   "error_types": {
+    "misidentified": 10,
+    "invented": 11,
+    "uncertain": 0
+   },
+   "claim_wrong_by_kind": {
+    "thing": {
+     "k": 21,
+     "n": 35,
+     "rate": 0.6,
+     "ci95": [
+      0.435727090128925,
+      0.7444927114061941
+     ]
+    },
+    "stuff": {
+     "k": 0,
+     "n": 13,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2280953723541983
+     ]
+    }
+   },
+   "s4_action_on_wrong": {
+    "remove": 21
+   },
+   "removal_harm": {
+    "k": 37,
+    "n": 48,
+    "rate": 0.7708333333333334,
+    "ci95": [
+     0.6346073590999656,
+     0.8669217373308876
+    ]
+   }
+  }
+ }
+}

@@ -32,3 +32,4 @@ report/figures/*.log
 # Flickr8k-derived images are not redistributed in the public repo (regenerate with the scripts)
 results/*.png
 annotation/pilot/annotate.html
+annotation/pilot_b/annotate.html

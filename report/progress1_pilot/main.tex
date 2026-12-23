@@ -1,0 +1,566 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{lcrblue}{HTML}{2A78D6}
+\definecolor{lcrorange}{HTML}{EB6834}
+\definecolor{lcrgray}{HTML}{E9E8E4}
+\newcommand{\ie}{i.e.,\ }
+\newcommand{\eg}{e.g.,\ }
+
+\begin{document}
+
+\title{Look--Check--Retell: Learning to Use Visual Verification Feedback for Faithful Image Captioning\\[3pt]
+\large CS415 Term Project --- Progress Report}
+
+\author{
+\IEEEauthorblockN{%
+\.{I}brahim G\"{o}zl\"{u}kaya (34528) \quad
+Metin Caner Ayd\i{}n (34541) \quad
+\.{I}brahim Billurcu (34264)\\
+Zeynep Bahar Deniz (34194) \quad
+Damla Kemal (34392)}
+\IEEEauthorblockA{Faculty of Engineering and Natural Sciences, Sabanc\i{} University, Istanbul, Turkey}
+}
+
+\maketitle
+
+\begin{abstract}
+Image captioning models sometimes name objects that are not in the image. We call this \emph{object hallucination}. Our project, Look--Check--Retell (LCR), tries to reduce it in three steps. A frozen BLIP captioner writes a draft caption. \emph{Look} uses the captioner's own cross-attention to find where in the image each object word comes from. \emph{Check} asks a separate frozen detector, OWLv2, whether that object is really there. \emph{Retell} feeds this evidence back to the captioner through a small trainable pathway. This report describes what we have done in the first half of the project on Flickr8k. Fine-tuning BLIP's decoder raised validation CIDEr from 0.669 to 0.979. We found that BLIP's raw attention is almost useless for finding objects (12.9\% region accuracy against human boxes), and that a simple ``attention sink'' correction plus head selection raises this to 80.4\%. When the caption uses a wrong object name, Look's region hits the real object in 81.7\% of cases, compared with 22.3\% for the detector's box for the wrong word. Our current Check (S4) lowers false alarms on correct object claims from 11.7\% to 3.0\% while catching more of the clean synthetic errors. A first Retell training run showed that the pathway ignored the evidence, which is why we fixed Look and Check first. A first, partial human check (one annotator, 101 images) estimates a draft error rate of 8.1\% and shows that S4's removals are often wrong on real drafts: 77\% of them delete an object that is present, and every judged removal of a background claim such as \emph{field} or \emph{water} was wrong. When S4 replaces a truly misidentified object, its substitute is right in 6 of 7 cases. Completing the human evaluation and the final Retell training are the next steps.
+\end{abstract}
+
+\begin{IEEEkeywords}
+image captioning, object hallucination, cross-attention, open-vocabulary detection, verification feedback
+\end{IEEEkeywords}
+
+%====================================================================
+\section{Problem and Motivation}
+\label{sec:intro}
+
+An image captioning model takes an image and writes one sentence about it. Modern captioners write fluent sentences, but fluent does not mean correct. A dog that holds a frisbee can be described as ``a dog playing with a ball'', or a park photo can gain a bench that is not there. Rohrbach \emph{et al.}~\cite{rohrbach2018object} called this \emph{object hallucination}. They showed that these mistakes often follow the word statistics of the training captions (dogs often appear with balls) more than the pixels, and that a model can get a better CIDEr score while hallucinating more.
+
+\textbf{Why it matters.} For a reader who cannot see the image, for example a screen-reader user, a wrong object is worse than a missing one. Nothing in a fluent sentence tells the reader that a word should be doubted.
+
+\textbf{Problem statement.} We work with \emph{object claims}. A claim is a concrete noun in a caption that belongs to a fixed vocabulary $V$ (for example \emph{dog}, \emph{ball}, \emph{bench}, \emph{water}). A claim is \emph{incorrect} if the object is not visible, or if a different object got its name. Given an image and a draft caption, we want a new caption with fewer incorrect claims, without losing the correct claims and without hurting general caption quality.
+
+\textbf{Main idea.} Look--Check--Retell (LCR) is a two-pass captioner (Fig.~\ref{fig:pipeline}). The captioner first writes a draft. For every object word in the draft, we look at the captioner's own cross-attention to find the image region it was ``looking at'' (\emph{Look}). A separate, frozen object detector then checks that region (\emph{Check}). Finally, the captioner writes the caption again while also reading the verification results (\emph{Retell}). The detector is not perfect either, so the system has to learn \emph{when} to trust the evidence.
+
+\textbf{Research question.} Can a captioner learn to use noisy, object-specific verification evidence to improve its captions, while ignoring misleading evidence, when the checked regions are chosen by its own attention?
+
+\textbf{Hypotheses.} The proposal turned this question into seven testable hypotheses (H1, H1b and H2--H6) with numerical success criteria. We restate them in Section~\ref{sec:hyp}, because the rest of the report refers to them.
+
+\textbf{Scope.} We only check object identity and presence. Actions, colours, counts, gender and age are out of scope. All person words (\emph{man}, \emph{girl}, \emph{people}, \dots) form a single class \emph{person} that is checked only for presence, because detector-based gender and age judgements are unreliable and raise fairness concerns~\cite{hendricks2018women}.
+
+\textbf{This report.} Section~\ref{sec:related} reviews related work. Section~\ref{sec:design} explains our design decisions and why we made them. Section~\ref{sec:experiments} presents the experiments and results so far. Section~\ref{sec:conclusion} summarises the progress and the plan. During implementation, we improved several parts of the proposal; we point these out where they happen.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=0.55cm,
+  box/.style={draw=black!60, rounded corners=2pt, fill=lcrgray, align=center, minimum height=1.45cm, text width=2.45cm, font=\footnotesize},
+  train/.style={box, fill=lcrorange!25, draw=lcrorange},
+  io/.style={align=center, font=\footnotesize, text width=2.0cm},
+  arr/.style={-{Stealth[length=2mm]}, thick, black!70}]
+\node[io] (img) {\textbf{Image}\\[2pt]\emph{(dog holding a frisbee)}};
+\node[box, right=of img] (draft) {\textbf{1. Draft}\\frozen BLIP\\[2pt]\emph{``a dog playing\\with a ball''}};
+\node[box, right=of draft] (look) {\textbf{2. Look}\\cross-attention of the word \emph{ball}\\$\rightarrow$ image region};
+\node[box, right=of look] (check) {\textbf{3. Check}\\frozen OWLv2 scores the region: \emph{ball} low, \emph{frisbee} high};
+\node[train, right=of check] (retell) {\textbf{4. Retell}\\trainable gated evidence pathway + frozen BLIP};
+\node[io, right=of retell] (out) {\textbf{New caption}\\[2pt]\emph{``a dog catches\\a frisbee''}};
+\draw[arr] (img) -- (draft);
+\draw[arr] (draft) -- (look);
+\draw[arr] (look) -- (check);
+\draw[arr] (check) -- (retell);
+\draw[arr] (retell) -- (out);
+\draw[arr] (img.south) -- ++(0,-0.55) -| (retell.south);
+\node[font=\scriptsize, black!70] at ($(img.south)!0.5!(retell.south)+(0,-0.72)$) {the image is also given to Retell};
+\end{tikzpicture}
+\caption{Look--Check--Retell. Grey blocks are frozen; only the orange evidence pathway is trained. The example is illustrative. Retell receives the image and the verification records. The detector can be wrong, so Retell must learn when to use the evidence.}
+\label{fig:pipeline}
+\end{figure*}
+
+%====================================================================
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Image Captioning Models}
+Early neural captioners used a CNN image encoder and an LSTM decoder. Show and Tell~\cite{vinyals2015show} and Karpathy and Fei-Fei~\cite{karpathy2015deep} are the classic examples. Show, Attend and Tell~\cite{xu2015show} added visual attention, so that the decoder looks at different image locations for different words; this is the idea Look builds on. Bottom-up and top-down attention~\cite{anderson2018bottom} replaced the grid with detector regions, and Neural Baby Talk~\cite{lu2018neural} filled caption ``slots'' with detected object names. After the Transformer~\cite{vaswani2017attention} and the Vision Transformer~\cite{dosovitskiy2021image}, captioning moved to large vision--language pre-training. CLIP~\cite{radford2021learning} learned a shared image--text space from web data. BLIP~\cite{li2022blip} pre-trains an image encoder and a text decoder with explicit cross-attention to image patches and is a strong, compact captioner. BLIP-2~\cite{li2023blip2} and LLaVA~\cite{liu2023visual} connect frozen image encoders to large language models. We use BLIP-base because it fits on one GPU and its cross-attention is easy to read.
+
+\subsection{Measuring Caption Quality and Hallucination}
+Standard caption metrics compare a caption with human reference captions: BLEU~\cite{papineni2002bleu}, METEOR~\cite{banerjee2005meteor}, CIDEr~\cite{vedantam2015cider} and SPICE~\cite{anderson2016spice}; CLIPScore~\cite{hessel2021clipscore} uses CLIP instead of references. None of them directly counts wrong objects. CHAIR~\cite{rohrbach2018object} counts generated objects that are missing from the image's COCO~\cite{lin2014microsoft} object annotations. POPE~\cite{li2023evaluating} asks a model yes/no questions about objects. ALOHa~\cite{petryk2024aloha} extends CHAIR to an open vocabulary with a language model. Dai \emph{et al.}~\cite{dai2023plausible} show that vision--language pre-training objectives affect hallucination. All these measures depend on the available object annotations. Flickr8k~\cite{hodosh2013framing} has only five captions per image, and they do not mention every visible object, so human judgement is our planned main measure.
+
+\subsection{Correcting Captions with Detectors}
+Several methods use an object detector to fix captions. The Cascaded Revision Network (CRN)~\cite{feng2020cascaded} predicts inaccurate words and learns to replace them with detected objects. ReFrame~\cite{adhikary2024reframe} applies rule-based detector corrections. Woodpecker~\cite{yin2024woodpecker} checks concepts with expert vision models and lets a large language model rewrite the answer. Visual Fact Checker~\cite{ge2024visual} lets a language model call detection and question-answering tools before writing a caption. HALC~\cite{chen2024halc} uses an open-vocabulary detector to change decoding without training. Open-vocabulary detectors can search for any class name given as text. OWL-ViT~\cite{minderer2022simple} and its successor OWLv2~\cite{minderer2023scaling} score image regions against text queries; GLIP~\cite{li2022grounded} and Grounding DINO~\cite{liu2024grounding} are related grounding detectors. We use OWLv2 because its region features can be cached once and scored against any later query.
+
+\subsection{Learned Editing, Feedback and Decoding}
+Show, Edit and Tell~\cite{sammani2020show} learns to edit an existing caption using the image. LURE~\cite{zhou2024analyzing} trains a revisor on synthetically corrupted descriptions, but it does not receive object-specific detector feedback at test time. VOLCANO~\cite{lee2024volcano} lets a model write feedback on its own answer and then revise it. HELPD~\cite{yuan2024helpd} uses object- and sentence-level feedback during training and an attention penalty during decoding. Biten \emph{et al.}~\cite{biten2022let} feed global object labels to the captioner to reduce co-occurrence bias, but the labels do not verify individual claims. Training-free decoding methods such as OPERA~\cite{huang2024opera} and visual contrastive decoding~\cite{leng2024mitigating} change how tokens are picked to reduce reliance on language priors.
+
+\subsection{Attention as a Localisation Signal}
+Attention weights are attractive because they come for free, but they are not automatically explanations~\cite{jain2019attention}. Gradient-based maps such as Grad-CAM~\cite{selvaraju2017grad} and relevance methods for Transformers~\cite{chefer2021generic} are common alternatives. Vision Transformers dump attention on a few uninformative background tokens; Darcet \emph{et al.}~\cite{darcet2024vision} call these artefacts and add register tokens, and Xiao \emph{et al.}~\cite{xiao2024efficient} describe the related ``attention sink'' in language models. We found the same problem in BLIP's cross-attention (Section~\ref{sec:exp-look}). Zhang \emph{et al.}~\cite{zhang2025mllms} show that large multimodal models often attend to the correct region even when their answer is wrong. Geigle \emph{et al.}~\cite{geigle2024does} warn that adding grounding objectives alone barely reduces hallucination. Human-drawn boxes from Flickr30k Entities~\cite{plummer2015flickr30k} let us measure localisation directly.
+
+\subsection{Adding New Inputs to a Frozen Model}
+Flamingo~\cite{alayrac2022flamingo} inserts new cross-attention layers into a frozen language model and scales their output by $\tanh$ gates that start at zero, so the model initially behaves exactly like the original. Adapters~\cite{houlsby2019parameter}, LoRA~\cite{hu2022lora} and LLaMA-Adapter~\cite{zhang2024llama} are other ways to train a few parameters on top of a frozen network. Retell follows the Flamingo design.
+
+\subsection{Research Gap}
+Table~\ref{tab:gap} compares the closest work. Caption editing, self-feedback and detector checks all exist. In the work we reviewed, we did not find a method that trains a captioner to use external, claim-specific evidence whose regions are selected by the captioner's own cross-attention. This does not prove that the combination is new; our contribution is to build it and test whether the captioner uses correct and incorrect evidence selectively.
+
+\begin{table}[t]
+\caption{Closest prior work. \emph{External}: claim-specific evidence from a separate model at test time. \emph{Own att.}: the captioner's attention selects the checked region.}
+\label{tab:gap}
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccl@{}}
+\toprule
+Method & Learned & External & Own att. & Output \\
+\midrule
+CRN~\cite{feng2020cascaded} & yes & yes & no & word swap \\
+ReFrame~\cite{adhikary2024reframe} & no & yes & no & rule fix \\
+Woodpecker~\cite{yin2024woodpecker}, VFC~\cite{ge2024visual} & no & yes & no & LLM rewrite \\
+HALC~\cite{chen2024halc} & no & yes & no & decoding \\
+Show-Edit-Tell~\cite{sammani2020show}, LURE~\cite{zhou2024analyzing} & yes & no & no & editing \\
+VOLCANO~\cite{lee2024volcano} & yes & no & no & self-feedback \\
+HELPD~\cite{yuan2024helpd} & yes & no & no & feedback \\
+Biten \emph{et al.}~\cite{biten2022let} & yes & no & no & label input \\
+\textbf{LCR (ours)} & \textbf{yes} & \textbf{yes} & \textbf{yes} & regeneration \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%====================================================================
+\section{Work So Far (a): Design Decisions and Justification}
+\label{sec:design}
+
+This section explains the main choices we made while turning the proposal into working code. For each one we say what we chose, what the alternative was, and why. Table~\ref{tab:decisions} gives a short summary.
+
+\begin{table*}[t]
+\caption{Summary of the main design decisions. ``Change'' marks decisions that refine or replace the original proposal.}
+\label{tab:decisions}
+\centering\footnotesize
+\begin{tabular}{@{}p{2.3cm}p{4.3cm}p{3.4cm}p{6.2cm}@{}}
+\toprule
+Part & Our choice & Alternative & Reason \\
+\midrule
+Data & Split Flickr8k train into halves A and B; captioner trained on A, Retell trained on B & Train both on all of train & The captioner makes realistic mistakes only on images it was not fine-tuned on. \\
+Captioner & Fine-tune only BLIP's text decoder; image encoder frozen and features cached (change) & Fine-tune all of BLIP & Every system sees identical image features; training takes minutes on one GPU. \\
+Vocabulary & 169 hand-curated classes, three kinds: person / thing / stuff (change) & Automatic WordNet groups & WordNet groups were unusable; a detector handles \emph{water} very differently from \emph{frisbee}. \\
+Look map & Subtract caption-wide average attention (``sink correction'') and use four selected heads (change) & Proposal: raw attention averaged over the last $k$ layers, $k\in\{1,4,12\}$ & Raw attention piles up on the same background patches for every word (Sec.~\ref{sec:exp-look}). \\
+Look region & Rank detector proposals by attention density; keep top three; no ``no region'' option (change) & Proposal: one box by excess attention mass, at least $2\times2$ patches, abstain below a threshold & Top three catches more true objects; abstention signals were close to chance (Sec.~\ref{sec:exp-l1}). \\
+Check scores & Cache OWLv2 region features \emph{and} its per-box scale/shift (change) & Cache only the features & Without scale and shift the detector's scores cannot be reproduced. \\
+Check rule & Rival-aware evidence, one threshold per class, five actions (change) & Shared threshold on normalised scores; three verdicts & The shared threshold contradicted 32\% of correct clothing claims; five actions separate ``not here'' from ``nowhere''. \\
+Retell & Zero-initialised $\tanh$-gated cross-attention in the upper six decoder layers & Fine-tune the whole decoder & Training starts exactly from the draft model, and gate values show how much evidence is used. \\
+Training data & Synthetic label swaps using the captioner's own next-best word (change) & Proposal: a frequently co-occurring wrong noun (e.g., \emph{frisbee} $\to$ \emph{ball}) & Real errors are rare; the runner-up word is the mistake this captioner was closest to making. \\
+Evaluation & Choose settings on B, report on validation, test only once; paired claim-level test & Tune on validation; unpaired test & Keeps validation honest; the paired test needs far fewer annotated claims (Table~\ref{tab:power}). \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Held-Out Drafts (A/B Split)}
+The 6{,}000 training images are split by a fixed random seed into halves A and B of 3{,}000 images each, with no overlap. BLIP is fine-tuned on A and then frozen. Its drafts on B are used to choose all Look and Check settings and to train Retell; validation is used only for reporting, and the test split has not been opened. As planned in the proposal, a second run will later swap the roles of A and B (the \emph{reversed split}) to check that the results do not depend on one particular split.
+
+\emph{Why:} a captioner describes its own training images unusually well. If Retell were trained on such drafts, the evidence would almost always agree with the caption, and Retell would never learn to fix anything. The A/B split makes the training drafts look like test-time drafts.
+
+\subsection{Frozen Captioner and Cached Features}
+We start from the public BLIP-base captioning checkpoint~\cite{li2022blip}. On Flickr8k, we fine-tune only its 12-layer text decoder and keep the ViT image encoder frozen.
+
+\emph{Why:} with a frozen encoder, the patch features of an image never change. We compute them once and store them. Every later stage (fine-tuning, drafting, attention, Retell and all baselines) reads the same stored features, so all compared systems see exactly the same visual input, and the attention grid used by Look has a fixed geometry. Fine-tuning then takes about five minutes on one GPU. The proposal did not say which parts to fine-tune; we chose the decoder only for control and speed.
+
+\subsection{Claim Vocabulary and Extraction}
+The vocabulary $V$ has 169 classes and 316 word forms, chosen by hand from nouns that appear at least 30 times in the training captions. Synonyms share a class (\emph{bicycle}/\emph{bike}). Each class has a \emph{kind}: \emph{person} (1 class), \emph{thing} (130 countable objects) or \emph{stuff} (38 regions such as \emph{water}, \emph{grass}, \emph{snow}). A caption word becomes a claim if a part-of-speech tagger marks it as a noun, it maps to a class, and it is not a modifier of another vocabulary noun (\emph{water bottle} is a claim about a bottle, not water). Fixed expressions such as ``looks at the camera'' and compounds such as ``hot dog'' are skipped.
+
+\emph{Why:} we first tried to build $V$ automatically from WordNet~\cite{miller1995wordnet}, but it filed \emph{table} and \emph{forest} under groups. A fixed list also enforces the fairness rule, since no person word can be ``corrected'' into another. The \emph{kind} label is our addition: a box detector cannot localise \emph{snow} the way it localises a frisbee, so we report the kinds separately.
+
+\subsection{Look: From Attention to a Region}
+\label{sec:design-look}
+After the draft is written, we feed it back into the decoder (teacher forcing) and read the cross-attention at the step that predicts the first word piece of each claim. This gives a $24\times24$ map over image patches.
+
+\textbf{Sink correction.} Raw BLIP attention puts most of its weight on the same few background patches for every word. We subtract the caption-wide average map, keep only positive values, and normalise. What remains is the part of the attention that is specific to this word. This idea is related to attention sinks and register tokens~\cite{darcet2024vision,xiao2024efficient}; the caption-average version is our own adaptation.
+
+\textbf{Head selection.} Instead of averaging all heads of all layers, we use four heads (two in layer 9 and two in layer 10) chosen on half B with a label-free criterion. For person claims, we refine the region with SAM~\cite{kirillov2023segment} masks, which follow people's outlines better than boxes.
+
+\textbf{Region ranking.} OWLv2 proposes up to 100 candidate boxes per image. For each box $b$ we compute the attention mass inside it, $m_A(b)$, and rank boxes by
+\begin{equation}
+r(b)=\frac{m_A(b)}{a(b)^{\alpha}}\;o(b)^{\gamma},
+\label{eq:look}
+\end{equation}
+where $a(b)$ is the box area (as a fraction of the image) and $o(b)$ is the detector's ``is this an object?'' score. With $\alpha=0.5$, a box is not rewarded just for being large, and not over-rewarded for being tiny. Look keeps the top three boxes. Importantly, the detector's score for the claimed word does \emph{not} enter this ranking, so Look's choice is independent of what the detector thinks the object is.
+
+\emph{Change from the proposal (improvement):} the proposal averaged raw attention over the last $k$ layers, ranked boxes by excess attention mass (attention inside the box minus the box's share of the image), required boxes of at least $2\times2$ patches, kept one box, and allowed a ``no suitable region'' answer. This proposal rule is our v1 in Section~\ref{sec:exp-look}. The sink correction and the ranking of Eq.~\eqref{eq:look} raised region accuracy from 12.9\% to 75.3\%. Keeping three boxes and removing the $2\times2$ minimum size raised small-object coverage from 4.9\% to 55.6\%. The proposal also planned gradient-weighted relevance~\cite{chefer2021generic} as an alternative map; on half B it scored 2.4 points below the sink-corrected map in cross-validation, so we did not adopt it. We measured the signals that could decide ``no suitable region'' and found them close to chance (Section~\ref{sec:exp-l1}), so we dropped this option rather than add a rule we cannot justify.
+
+\subsection{Check: Verifying the Region with OWLv2}
+\label{sec:design-check}
+OWLv2~\cite{minderer2023scaling} runs once per image. For each of its 100 proposals we cache the box, the objectness score, a 512-dimensional class embedding $\mathbf{z}_p$, and two numbers the detector predicts for that box: a shift $\beta_p$ and a scale $\gamma_p$. The detector's score for class $c$ with text embedding $\mathbf{q}_c$ is then
+\begin{equation}
+\ell_p(c)=\gamma_p\,(\mathbf{z}_p^{\top}\mathbf{q}_c+\beta_p),
+\label{eq:owl}
+\end{equation}
+and its probability is $\sigma(\ell_p(c))$. \emph{Why:} the proposal planned to cache only $\mathbf{z}_p$; reading the detector code showed that without $\beta_p$ and $\gamma_p$ the scores cannot be reproduced. With them, any new class name can be scored from the cache with one dot product, which makes experiments very cheap.
+
+\textbf{Rival-aware evidence.} A wrong word usually names something that \emph{looks similar} to the true object (dog vs.\ cat, shirt vs.\ jacket). So we compare the claim with its rivals on the same box. Each class belongs to at most one hand-made set $S(c)$ of mutually exclusive names, and
+\begin{equation}
+v_p(c)=\ell_p(c)-w\max\!\big(0,\ \max_{j\in S(c)}\ell_p(j)-\ell_p(c)\big),
+\label{eq:rival}
+\end{equation}
+with $w=2$. If the detector likes a rival name more than the claim on the same box, the claim's evidence is lowered.
+
+\textbf{Five actions.} Let $R_c$ be the best $v_p(c)$ over Look's three boxes and $X_c$ the best over all boxes in the image. With a per-class threshold $\tau_c$, each non-person claim gets one action:
+\begin{itemize}
+\item \textbf{keep}: $R_c\ge\tau_c$ (supported where the captioner looked);
+\item \textbf{keep\_elsewhere}: $R_c<\tau_c\le X_c$ (not in the attended region, but somewhere in the image; we do not punish it);
+\item \textbf{replace}: $X_c<\tau_c$ and a rival on Look's top box passes its own threshold and beats the claim; the rival becomes the suggested substitute;
+\item \textbf{remove}: $X_c<\tau_c$ and no good rival;
+\item \textbf{skip}: no threshold, no region, or a fixed expression.
+\end{itemize}
+
+\emph{Why:} the proposal used three verdicts (supported / contradicted / uncertain) and already said that ``not finding an object in one region does not mean it is absent''. The five actions apply this rule directly: a claim is contradicted only if it is weak \emph{everywhere} in the image. This also clarifies what Look is for. Deciding that an object is absent is an image-level question; Look's job is to say \emph{which object the word refers to}, so that a good substitute can be read from the right box.
+
+\textbf{Thresholds.} Our previous Check (S2) normalised the scores of each class and then applied one shared threshold. This still treated common and rare classes alike and contradicted about 32\% of correct clothing claims. S4 therefore picks a threshold per class,
+\begin{equation}
+\tau_c=\arg\max_{\tau}\;\big[F_u(\tau)-\lambda\,F_p(\tau)\big],
+\label{eq:tau}
+\end{equation}
+where $F_p$ and $F_u$ are the score distributions of images whose references mention class $c$ at least twice (likely present) or never (likely absent). One number, $\lambda$, controls the trade-off for all classes. We chose $\lambda=2.5$ as the setting that keeps false alarms on supported thing claims at or below 3\%. These labels come from the reference captions, so they are an \emph{interim} calibration. The first human labels show that it is too aggressive for stuff claims (Section~\ref{sec:exp-pilot}).
+
+\subsection{Retell: Gated Evidence Pathway}
+\label{sec:design-retell}
+Each checked region becomes one evidence token,
+\begin{equation*}
+\mathbf{t}=\mathrm{LN}\big(W_c\mathbf{w}_c+W_a\mathbf{w}_a+f([\mathbf{z}_r;\mathbf{g}])+\mathbf{e}_{\text{action}}\big),
+\end{equation*}
+where $\mathbf{w}_c$ and $\mathbf{w}_a$ are BLIP's own word embeddings of the claimed and the alternative label, $f$ is a small MLP over the region feature $\mathbf{z}_r$ and a few numbers $\mathbf{g}$ (scores, box geometry), and $\mathbf{e}$ is a learned embedding of Check's decision. A learned \emph{null token} is always added, so the model can attend to ``no evidence''. Before each of the upper six decoder layers, we insert a gated block (as in Flamingo~\cite{alayrac2022flamingo}):
+\begin{align*}
+\mathbf{h}&\leftarrow\mathbf{h}+\tanh(\alpha_1)\,\mathrm{CrossAttn}\big(\mathrm{LN}(\mathbf{h}),\,T\big),\\
+\mathbf{h}&\leftarrow\mathbf{h}+\tanh(\alpha_2)\,\mathrm{FF}\big(\mathrm{LN}(\mathbf{h})\big),
+\end{align*}
+where $T$ are the evidence tokens and $\alpha_1=\alpha_2=0$ at the start. The pathway has 23.5\,M trainable parameters; BLIP and OWLv2 stay frozen.
+
+\emph{Why:} because $\tanh(0)=0$, the system starts \emph{exactly} as the draft captioner. Training can move away from it only if that lowers the captioning loss, and the gate values show directly whether the evidence is being used. Using BLIP's own word embeddings for labels means ``the alternative is \emph{frisbee}'' is already in a language the decoder understands. Only the upper layers get the pathway because object words are decided late in the decoder, and this halves the parameter count for our 3{,}000 training images. Retell does not receive the draft sentence, only the records, so changing a record and watching the output is a clean test of whether the evidence is used.
+
+\textbf{Synthetic corruption.} Real draft errors are rare, so most records simply agree with the draft. With probability $\rho=0.15$, we replace a training claim with a wrong label, recompute its scores from the cache with Eq.~\eqref{eq:owl}, and keep the true label as an alternative, similar to LURE~\cite{zhou2024analyzing}. As the wrong label we use the captioner's own next-best word at that position. \emph{Improvement over the proposal:} the proposal used a frequently co-occurring noun; the runner-up word is exactly the mistake this captioner was closest to making.
+
+\textbf{Baselines and matched controls.} All comparison systems below are defined in the proposal. \textbf{B0} is the frozen draft captioner itself. \textbf{B1} is a fixed rule with no training: replace every contradicted noun with Check's strongest alternative. \textbf{B0+}, \textbf{B2} and \textbf{B3} are \emph{matched controls}: they use exactly the same Retell architecture, optimiser and number of updates as LCR and differ only in their input tokens. B2 receives up to six image-level detector tags (``this image contains dog, frisbee, grass'') instead of claim-specific records, inspired by Biten \emph{et al.}~\cite{biten2022let}; it tests whether claim-specific evidence is better than a global tag list. B3 receives the same kind of records as LCR, but for the box with the highest detector score for the claimed word instead of the box chosen by attention; it tests whether the captioner's own attention helps. B0+ receives only the null token, \ie no evidence at all. It is needed because Retell sees 3{,}000 extra images during training, so a caption can improve from the extra data alone. B0+ measures that effect, so any claim about evidence must be made against B0+, not only against the draft B0; H1 therefore compares Ours with both.
+
+\subsection{Evaluation Design}
+\label{sec:hyp}
+\textbf{Hypotheses (from the proposal).} The main measure is the \emph{human-verified incorrect claim rate} (HICR): the share of object claims that annotators label as incorrect. ``Ours'' is the full LCR system.
+\begin{itemize}
+\item \textbf{H1 (factuality):} Ours lowers HICR by at least 15\% (relative) compared with B0, and also lowers it compared with B0+, while keeping at most 5\% fewer correct claims per image than B0.
+\item \textbf{H1b (automatic factuality, secondary):} on the 5{,}000-image COCO Karpathy test split~\cite{lin2014microsoft,karpathy2015deep}, run without further training, Ours lowers CHAIR$_i$ (hallucinated object mentions / all object mentions)~\cite{rohrbach2018object} by at least 10\% (relative) compared with B0, and also compared with B0+. COCO has exhaustive object annotations for 80 classes, so CHAIR can be computed automatically on many more claims than humans can label.
+\item \textbf{H2 (regeneration vs.\ replacement):} Ours has a higher \emph{net repair rate} than B1, \ie (fixed draft errors $-$ broken correct draft claims) / all draft claims, and its \emph{break rate} (share of correct draft claims made wrong or removed) is at most 3 points above B1's.
+\item \textbf{H3 (evidence format):} claim-level records give a lower HICR than B2's image-level tags.
+\item \textbf{H4 (selective evidence use):} correct evidence raises the adoption of the correct label by at least 25 points compared with no evidence, and false evidence is adopted at least 25 points less often than correct evidence.
+\item \textbf{H5 (caption quality):} CIDEr stays within 3\% of B0 and SPICE drops by at most 1 point.
+\item \textbf{H6 (localisation, non-inferiority):} attention selects regions at least as accurately as detector scores: the lower end of the 95\% CI of (Ours $-$ B3) localisation accuracy must be above $-5$ points; superiority is claimed only if the whole CI is above 0.
+\end{itemize}
+All differences need 95\% confidence intervals that exclude zero, computed by paired bootstrap at the image level. Annotators label every concrete object noun, including nouns outside $V$, so a system cannot lower its error rate by introducing unchecked objects.
+
+\textbf{Proxies.} Before human labels exist, some measurements compare a claim with the five reference captions. We call a claim \emph{reference-supported} if a reference mentions its class. This is only a proxy, and we label it as such everywhere.
+
+\textbf{Sample size for the main hypothesis.} H1 asks for a 15\% relative reduction in the human-verified incorrect claim rate. Table~\ref{tab:power} shows that two independent samples would need 7{,}469 claims per system at an 8\% error rate, which is far too many to annotate. Because both systems caption the \emph{same} images and most claims do not change, a paired test on \emph{traced} claims (each draft claim is followed into the new caption and marked as fixed, broken or unchanged) is much more efficient: 2{,}000 claims give about 85\% power at an 8\% error rate. We will therefore use a paired, claim-level design. These numbers assume claims are independent, which is optimistic, and they depend on the real error rate, which the human pilot will measure; the first partial estimate is 8.1\% (Section~\ref{sec:exp-pilot}). The proposal fixes the number of test images $N$ between 200 and 400 after the pilot. With about 2.27 claims per image, $N=400$ gives roughly 900 traced draft claims, which is below the 1{,}000-claim column of Table~\ref{tab:power}. If the pilot confirms an error rate of 8\% or lower, H1 will therefore be hard to establish, and, as the proposal foresees, COCO CHAIR (H1b) becomes the main factuality evidence.
+
+\begin{table}[t]
+\caption{Power analysis for H1 (15\% relative reduction, $\alpha=0.05$). Left: claims per system for an unpaired two-proportion test at 80\% power. Right: simulated power of a paired sign test on traced draft claims (1\% of correct claims broken).}
+\label{tab:power}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}cc|ccc@{}}
+\toprule
+Draft error & Unpaired & \multicolumn{3}{c}{Paired power at $N$ claims} \\
+rate & claims & 1{,}000 & 2{,}000 & 4{,}000 \\
+\midrule
+8\% & 7{,}469 & 52\% & 85\% & -- \\
+5\% & -- & -- & 50\% & 82\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%====================================================================
+\section{Work So Far (b): Experiments and Results}
+\label{sec:experiments}
+
+\subsection{Setup}
+All experiments use Flickr8k~\cite{hodosh2013framing}: 8{,}000 images with five captions each and the standard 6{,}000/1{,}000/1{,}000 train/validation/test split. Settings are chosen on half B; results are reported on validation unless stated otherwise; the test split has not been read. GPU stages ran on a single Colab GPU and lighter analyses on a laptop CPU. Every number in this report is written by a script in our repository; none is typed by hand.
+
+\subsection{Data and Claims}
+Training captions are 10.8 words long on average and contain 2.10 vocabulary claims each. Persons make up 34.5\% of claims, things 44.8\% and stuff 20.7\%. The class distribution is very skewed (Fig.~\ref{fig:freq}): \emph{person} and \emph{dog} dominate, which is one reason a single detection threshold for all classes did not work.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/claim_freq.pdf}
+\caption{The 15 most frequent claim classes in the training captions (log scale). Grey: the single person class.}
+\label{fig:freq}
+\end{figure}
+
+\subsection{Drafting Captioner}
+\label{sec:exp-captioner}
+We fine-tuned BLIP's decoder on half A for three epochs (AdamW~\cite{loshchilov2019decoupled}, learning rate $2\times10^{-5}$, batch 32). Validation CIDEr was highest after the first epoch and then slowly dropped while training loss kept falling (Fig.~\ref{fig:ft}), a mild sign of overfitting, so we froze the epoch-1 model as our draft captioner B0. Table~\ref{tab:caption} shows that fine-tuning mainly adapts the caption style to Flickr8k: BLEU-4 and CIDEr rise strongly and drafts mention more objects (2.27 instead of 1.84 claims per image). However, the share of claims that no reference mentions (RUOR) does \emph{not} go down (14.0\% $\to$ 15.8\%). A better-scoring captioner is not automatically a more faithful one, which is exactly the motivation of this project~\cite{rohrbach2018object}. METEOR and SPICE require a Java toolkit that was not available in our run; they will be added.
+
+\begin{table}[t]
+\caption{Caption quality on validation (1{,}000 images). BLEU-4 $\times100$. RUOR: share of claims that no reference mentions (reference agreement, not a hallucination rate).}
+\label{tab:caption}
+\centering\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Captioner & BLEU-4 & CIDEr & RUOR (\%) \\
+\midrule
+BLIP zero-shot & 25.6 & 0.669 & 14.0 \\
+BLIP fine-tuned on A (B0) & \textbf{32.6} & \textbf{0.979} & 15.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/finetune.pdf}
+\caption{Decoder fine-tuning on half A. Left: training loss. Right: validation CIDEr after each epoch; the dashed line is the zero-shot model.}
+\label{fig:ft}
+\end{figure}
+
+\subsection{How Good Is the Reference Proxy?}
+B0 makes 2{,}272 claims on the validation images. 84.2\% of them are mentioned by at least one reference: 99.1\% of person claims, but only 75.2\% of thing and 79.7\% of stuff claims. The rest are not necessarily wrong: for 64.0\% of the 258 unmentioned thing claims, OWLv2 finds the class somewhere in the image with a high score. Many of these are probably real objects the five annotators did not mention. Two lessons follow. First, reference agreement cannot replace human judgement. Second, the detector separates mentioned and unmentioned claims well for persons (AUROC 0.86) and things (0.79) but poorly for stuff (0.64), which is why we report kinds separately.
+
+\subsection{Look: Is Cross-Attention Useful for Finding Objects?}
+\label{sec:exp-look}
+We measure Look against human-drawn boxes from Flickr30k Entities~\cite{plummer2015flickr30k}, which cover the Flickr8k images. Of the 2{,}272 validation claims, 1{,}795 (79.0\%) have a matching human box. A selected box counts as correct if its intersection-over-union (IoU) with a human box of the same class is at least 0.5. The human boxes are used only for measurement and for small choices on half B, never for training.
+
+\textbf{Raw attention fails.} With raw attention, the selected box was correct for only 12.9\% of claims, and the attention peak pointed inside the right object only 23.9\% of the time, which is below random pointing. Our first full pipeline run used this raw attention, and every later stage inherited the problem.
+
+\textbf{Step-by-step improvement.} We name the Look versions v1--v4. v1 is the rule written in the proposal: it picks the single box with the highest \emph{excess attention mass} (attention inside the box minus the box's share of the image area). v2 uses the ranking of Eq.~\eqref{eq:look}. E1 and E3 are the names of the two tuning rounds on half B that produced v3 and v4. Fig.~\ref{fig:look} shows how each change improved region accuracy. The sink correction alone raised pointing accuracy from 23.9\% to 88.3\% and region accuracy to 55.7\%. The better ranking rule (Eq.~\eqref{eq:look}) gave 75.3\%, tuned smoothing gave 76.1\% (v3), and head selection plus SAM for persons gave 80.4\% (v4). This is close to the detector's own best box for the class (82.7\%), even though Look never uses the detector's class score. Table~\ref{tab:lookkind} shows that v4 mostly helped person claims (+9.3 points); the overall gain over v3 is +4.3 points with a 95\% bootstrap confidence interval of [+2.5, +6.1]. Fig.~\ref{fig:lookex} shows what the sink correction changes on four examples.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/look_progress.pdf}
+\caption{Look region accuracy on validation against human boxes (1{,}795 claims). Each bar adds one change. Dashed: the detector's best box for the claimed class (uses the class score; Look does not). Dotted: the best of all 100 proposals (upper bound).}
+\label{fig:look}
+\end{figure}
+
+\begin{table}[t]
+\caption{Look region accuracy (\%) by claim kind on validation. $\Delta$: v4 $-$ v3 with paired image-bootstrap 95\% CI.}
+\label{tab:lookkind}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & All & Person & Thing & Stuff \\
+\midrule
+$n$ & 1{,}795 & 761 & 758 & 276 \\
+v3 & 76.1 & 67.1 & 83.8 & 79.7 \\
+v4 (current) & \textbf{80.4} & \textbf{76.5} & \textbf{85.1} & 78.3 \\
+$\Delta$ & +4.3 & +9.3 & +1.3 & $-$1.4 \\
+95\% CI & [2.5, 6.1] & [5.3, 13.1] & [$-$0.1, 2.9] & [$-$4.7, 1.7] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/look_examples.pdf}
+\caption{The same validation claims with raw (top) and sink-corrected (bottom) attention, using the first region rule. Cyan: box selected from the captioner's attention; white dashed: the detector's own best box for the class; the heat map is the attention. With raw attention, Look picks background regions (crowd, wall, water); after the sink correction it finds the shirt, the uniform and the surfboard.}
+\label{fig:lookex}
+\end{figure}
+
+\textbf{Does the attention map really matter?} One could worry that Look just picks ``object-like'' boxes. On half B, the same ranking rule with a uniform map (no attention) reaches only 39.6\%, and objectness alone 35.9\%, compared with 74.6\% with the real map. If we give each claim the attention map of a \emph{different} word in the same caption, accuracy drops from 74.7\% to 22.1\%. So the map carries word-specific information. We also masked the image features inside Look's box at a fixed caption prefix: the log-probability of the claimed word dropped by 1.69 on average, compared with 0.98 for a random mask of the same size (paired difference 0.70, 95\% CI [0.62, 0.79]). The captioner therefore depends more on the region Look selects than on random regions.
+
+\textbf{Small objects.} On half B, keeping the top three boxes covers the true object for 93.3\% of claims. Before we removed the minimum-size filter, only 4.9\% of the 162 claims about small objects had a box on the small object; afterwards 55.6\% did.
+
+\subsection{Look on Wrong Words}
+\label{sec:exp-l1}
+The measurements above use mostly correct claims. The real question is: when the caption names the wrong object, does Look still point at the object the word refers to? We created 300 misidentified claims on half B by swapping an object word with a wrong one and teacher-forcing the swapped caption. Fig.~\ref{fig:l1} shows the result. At the step that \emph{predicts} the word, Look's top box hits the true object in 81.7\% of cases (top three: 91.0\%). The detector's box for the wrong word (B3) hits it only 22.3\% of the time, because the detector searches for the wrong object. This is the clearest evidence so far for the central idea of the proposal: the captioner's own attention points to the right place, even when its word is wrong~\cite{zhang2025mllms}. It also explains why Check reads substitutes from Look's top box. Reading attention one step later, after the wrong word is already in the input, is much worse (36.3\%), so the timing matters.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/look_l1.pdf}
+\caption{Misidentified claims on half B ($n=300$ synthetic swaps): how often the selected box hits the real object (Flickr30k Entities box). Error bars: image-level bootstrap 95\% CI.}
+\label{fig:l1}
+\end{figure}
+
+We also tested invented objects that are not in the image at all (251 cases, compared with real objects added at the same position in the sentence). Here, attention statistics such as concentration or entropy were close to chance (AUROC 0.44--0.57). In other words, attention cannot tell whether an object exists. This is why we removed the ``no suitable region'' option from Look and let Check decide absence at the image level.
+
+\subsection{Check: Calibrated Verification}
+\label{sec:exp-check}
+\textbf{First attempt.} In our first run we used two fixed thresholds borrowed from detection practice ($\tau_s=0.2$, $\tau_c=0.05$) and raw-attention regions. Only 9.5\% of claims were supported and 30.3\% were contradicted, even though most claims are correct. A simple baseline that replaces every contradicted word with the detector's alternative (B1) changed 689 words: by the reference proxy, only 24 replacements fixed an unsupported claim, while 409 broke a supported one. These thresholds were clearly unusable.
+
+\textbf{Current Check (S4).} Because we have no human labels yet, we measure Check on half B with two automatic tests, using five-fold cross-validation over images. The \emph{false-alarm rate} is the share of reference-supported claims that Check contradicts. The \emph{swap test} replaces correct claims with wrong labels (2{,}401 swaps) and asks how many Check catches; 834 of these are ``clean'' swaps to a mutually exclusive name. Table~\ref{tab:check} and Fig.~\ref{fig:checkbars} compare S4 with two earlier versions of our own Check. S2 already used the five actions, but it normalised each class's scores and then applied one shared threshold. S3 (``positive-anchored'') set each class threshold from clean positive examples only and never contradicted classes with few examples; it met the false-alarm target but caught far fewer swaps, so we did not adopt it.
+
+\begin{table}[t]
+\caption{Check on half B (5-fold, out-of-fold). False alarms: share of reference-supported claims contradicted. Swaps: synthetic label swaps caught. Substitute: share of replaced swaps whose substitute is the true label. All are automatic proxies.}
+\label{tab:check}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{False alarms (\%) $\downarrow$} & \multicolumn{2}{c}{Swaps caught (\%) $\uparrow$} & Subst. (\%) \\
+System & thing & clothing & clean & all & $\uparrow$ \\
+\midrule
+S2 (previous) & 11.7 & 32.0 & 55.2 & 55.9 & 68.9 \\
+S3 (positive-anchored) & 3.8 & 4.6 & 24.2 & 26.1 & 85.2 \\
+\textbf{S4 (current)} & \textbf{3.0} & \textbf{4.1} & \textbf{80.8} & 55.5 & \textbf{91.2} \\
+\midrule
+S4 w/o rival term & 2.8 & 5.5 & 62.9 & 47.0 & 93.1 \\
+S4 w/o centred subst. & 3.0 & 4.1 & 80.8 & 55.5 & 85.9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/check_s2_s4.pdf}
+\caption{Check S4 vs.\ the previous S2 on half B. S4 contradicts far fewer correct claims and gives better substitutes.}
+\label{fig:checkbars}
+\end{figure}
+
+S4 cuts false alarms on correct thing claims from 11.7\% to 3.0\% and on clothing from 32.0\% to 4.1\%. At the same time, it catches more clean swaps (80.8\% vs.\ 55.2\%) and catches about the same share of all swaps (55.5\% vs.\ 55.9\%). When it suggests a replacement, the substitute is the true label 91.2\% of the time (S2: 68.9\%). The ablations show that both new parts help: without the rival term, clean detection falls to 62.9\%; without the centred substitute rule, substitute accuracy falls to 85.9\%. Fig.~\ref{fig:tradeoff} shows the full trade-off as $\lambda$ changes: S2, S3 and the no-rival version all lie below S4's curve, so S4 catches more swaps at the same false-alarm level. An exploratory analysis on the same folds gave a substitute accuracy of only about 71\% when the substitute was not read from Look's box, which again supports the role of Look.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/check_tradeoff.pdf}
+\caption{Trade-off between false alarms on correct thing claims and clean synthetic swaps caught, on half B. The orange curve sweeps $\lambda$ in Eq.~\eqref{eq:tau}; the star is the chosen $\lambda=2.5$.}
+\label{fig:tradeoff}
+\end{figure}
+
+S4 also has costs. Its false-alarm rate on stuff claims is higher than S2's (5.4\% vs.\ 1.6\%), and it catches fewer swaps between clothing names (48.4\% vs.\ 62.6\%), where the detector itself cannot separate \emph{shirt} from \emph{sweater} well. On all 4{,}594 non-person B claims, S4 keeps 4{,}024, keeps 287 elsewhere, skips 64, removes 167 and replaces 52. These are proxy and synthetic results: the components of S4 were designed on the same B folds. The first human labels (Section~\ref{sec:exp-pilot}) show that its real interventions are much less precise.
+
+\subsection{First Human Check of S4 (Partial Pilot)}
+\label{sec:exp-pilot}
+To see how S4 behaves on real drafts, we started the human pilot on half B. The annotation page shows each image with its B0 draft. The annotator labels every noun as correct, incorrect (\emph{misidentified}: the object is there but named wrong; or \emph{invented}: no such object), uncertain, or not an object. Only after that, two follow-up questions appear: whether S4's suggested name is right, and a box around the object the word refers to. The annotator does not see which nouns were sampled or what S4 decided. The sample has 100 random non-person claims (for natural error rates), all 51 S4 replacements and all 162 S4 removals, on 304 images in random order. So far one team member has labelled the first 101 images (348 nouns). Because the order is random, these images are a random subset of the whole sample. The counts are small, there is no second annotator yet (so no Cohen's $\kappa$), and the results are preliminary. Table~\ref{tab:pilot} summarises them.
+
+\begin{table}[t]
+\caption{First human labels (one annotator, first 101 of 304 pilot images, half B). ``Wrong'': the annotator labelled the claim incorrect. Wilson 95\% intervals.}
+\label{tab:pilot}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Group & Measure & Result & 95\% CI \\
+\midrule
+Random claims & draft claim wrong & 3/37 = 8.1\% & [2.8, 21.3] \\
+\midrule
+S4 replace & claim wrong & 7/13 = 53.8\% & [29.1, 76.8] \\
+ & substitute is right & 7/12 = 58.3\% & [32.0, 80.7] \\
+ & \quad if misidentified & 6/7 = 85.7\% & [48.7, 97.4] \\
+\midrule
+S4 remove & claim wrong & 21/48 = 43.8\% & [30.7, 57.7] \\
+ & object is present & 37/48 = 77.1\% & [63.5, 86.7] \\
+ & \quad thing: claim wrong & 21/35 = 60.0\% & [43.6, 74.4] \\
+ & \quad stuff: claim wrong & 0/13 = 0.0\% & [0.0, 22.8] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Natural error rate.} Of 37 random claims, 3 were wrong (8.1\%): one misidentified (a mask called a helmet) and two invented. This is close to the 8\% assumed in our power analysis, but the interval is wide. All three errors were thing claims (3 of 19); none of the 18 stuff claims was wrong. S4 kept two of the three errors and skipped the third.
+
+\textbf{S4 intervenes too often.} On real drafts, only about half of S4's replacements and 44\% of its removals target a wrong claim. In 77\% of removals the object is actually present, either named correctly or named wrong (in that case a replacement would have been the right action). The clearest failure is stuff: none of the 13 judged stuff removals (\emph{field}, \emph{water}, \emph{road}, \emph{beach}, \dots) was wrong. This agrees with the weak detector separation for stuff (AUROC 0.64) and with S4's higher false-alarm rate on stuff (5.4\%).
+
+\textbf{Substitutes are good when an error is real.} When S4 replaced a claim that really was misidentified, the suggested name was right in 6 of 7 cases (for example \emph{horses}$\to$\emph{dog}, \emph{scooter}$\to$\emph{unicycle}, \emph{fence}$\to$\emph{railing}). This matches the 91.2\% substitute accuracy on synthetic swaps and supports reading substitutes from Look's box (Section~\ref{sec:exp-l1}). The weak part of Check is deciding \emph{when} to intervene, not \emph{what} to suggest.
+
+\textbf{Consequences.} These results support a central design choice: Retell receives Check's evidence as input and must learn when to use it, rather than applying Check's decisions as fixed edits like B1. They also show that synthetic swaps overestimate S4's precision. Following the pilot protocol, we do not retune S4 on these labels; a change such as never removing stuff claims will be a separate, pre-registered decision checked on new labels.
+
+\subsection{Retell: First Training Run}
+\label{sec:exp-retell}
+We trained Retell and the matched controls once each in our first end-to-end run, before Look and Check were fixed (raw or sink-corrected attention, provisional thresholds). These runs test that the full pipeline trains end to end; they are not tests of our hypotheses.
+
+\textbf{Zero initialisation works.} Before training, all systems reproduced the B0 drafts exactly on 200 validation images, as expected from $\tanh(0)=0$.
+
+\textbf{But the evidence was ignored.} Table~\ref{tab:retell} shows that all trained systems, including B0+ without any evidence, reach almost the same scores (CIDEr 0.981--0.991). The small gain over B0 comes from the extra training images, not from the evidence. The intervention test is clearer. If we replace each suggested alternative with a wrong object that the detector does not see, the output of LCR does not change at all (0.0\% of captions change). When all evidence is masked, the adoption of alternatives stays the same (41.0\%), so even those adoptions were not caused by the evidence. Fig.~\ref{fig:gates} shows why: the evidence attention gates stay almost exactly at zero, while the feed-forward gates grow in the same way with and without evidence.
+
+\begin{table}[t]
+\caption{First Retell run on validation (historical; provisional thresholds). \emph{Alt.}: contradicted claims whose alternative appears in the output. \emph{False ev.}: captions that change when alternatives are replaced by wrong labels.}
+\label{tab:retell}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+System & BLEU-4 & CIDEr & Alt.\ (\%) & False ev.\ (\%) \\
+\midrule
+B0 (draft) & 32.6 & 0.979 & -- & -- \\
+B1 (word replacement) & 27.9 & 0.815 & -- & -- \\
+B0+ (no evidence) & 34.0 & 0.983 & -- & -- \\
+B2 (image tags) & 34.3 & 0.983 & -- & -- \\
+B3 (detector regions) & 34.1 & 0.981 & 26.5 & -- \\
+LCR, raw attention & 34.2 & 0.987 & 15.1 & -- \\
+LCR, sink attention & 34.3 & 0.991 & 41.0 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/retell_gates.pdf}
+\caption{Gate values during the first Retell run. Orange: evidence cross-attention gates (one per layer); blue: feed-forward gates. The evidence gates barely move, and the feed-forward gates behave the same without evidence (B0+).}
+\label{fig:gates}
+\end{figure}
+
+\textbf{Diagnosis.} We see two reasons. First, the evidence was mostly noise: during training, 60\% of records were \emph{uncertain} and 31\% \emph{contradicted}, while only 8\% were \emph{supported}, because the regions were poor and the thresholds wrong. Second, the decoder already sees the full image, so noisy evidence adds nothing it can use. This result changed our plan: instead of tuning Retell on noisy records, we first fixed Look (Section~\ref{sec:exp-look}) and Check (Section~\ref{sec:exp-check}). We also extended the evidence token so that Retell now receives Check's action and its suggested substitute, which the first version did not encode.
+
+%====================================================================
+\section{Summary and Next Steps}
+\label{sec:conclusion}
+
+\subsection{Work Done So Far}
+\begin{itemize}
+\item Built the full data pipeline: A/B split, a 169-class claim vocabulary, and cached BLIP and OWLv2 features (including the detector's per-box scale and shift).
+\item Fine-tuned BLIP's decoder (validation CIDEr 0.669 $\to$ 0.979) and generated drafts for half B and validation.
+\item Built and measured Look against human boxes: from 12.9\% to 80.4\% region accuracy.
+\item Built Check S4 with rival-aware evidence, per-class thresholds and five actions.
+\item Implemented the Retell pathway and the B0+, B2, B3 controls, verified zero initialisation, and ran a first training round.
+\item Built the blinded annotation tool and started the human pilot: 101 of 304 images labelled by one annotator.
+\end{itemize}
+
+\subsection{Main Results}
+\begin{itemize}
+\item Higher caption scores did not reduce unmentioned objects (RUOR 14.0\% $\to$ 15.8\%).
+\item Raw cross-attention is unusable for localisation because of attention sinks; a simple, gradient-free correction fixes most of it.
+\item For misidentified objects, the captioner's own attention finds the true object far more often than the detector's box for the wrong word (81.7\% vs.\ 22.3\%). Attention cannot, however, tell whether an object exists.
+\item Per-class, rival-aware verification reduces false alarms on correct claims about four times compared with our previous Check.
+\item Retell trained on noisy evidence ignored it. Good evidence must come first.
+\item First human labels: the draft error rate is about 8\% (3/37). S4's removals delete an object that is present in 77\% of cases, and every judged stuff removal was wrong, but its substitutes for truly misidentified objects are right in 6 of 7 cases.
+\end{itemize}
+
+\subsection{Changes Compared with the Proposal}
+During implementation, we improved several parts of the proposal: decoder-only fine-tuning with cached features; caching the detector's scale and shift; claim kinds; sink-corrected, head-selected attention with a new box ranking and three candidate boxes instead of raw last-$k$-layer attention with one box; five Check actions instead of three verdicts, with rival-aware evidence and per-class thresholds; and corruption labels from the captioner's runner-up word. Each change is justified by a measurement in Sections~\ref{sec:design} and~\ref{sec:experiments}. Settings that the proposal chose on validation (Look and Check settings, $\rho$) are chosen on half B, so that validation stays reserved for reporting. Two items are still temporary: Check thresholds are calibrated with reference captions instead of human labels, and the human error pilot has only started (Section~\ref{sec:exp-pilot}); it runs on half B for the same reason.
+
+\subsection{Status of the Planned Work}
+Table~\ref{tab:plan} lists the work packages of the proposal and their current status. Data preparation, the draft captioner, Look, Check and the B1/B2 baselines are done. Retell, B0+ and B3 are implemented and were trained once; they will be retrained with the new Look and Check records, together with the $\rho$ ablation. The reversed split, COCO evaluation, human annotation and the final analysis are the remaining work.
+
+\begin{table}[t]
+\caption{Status of the work packages in the proposal.}
+\label{tab:plan}
+\centering\footnotesize
+\begin{tabular}{@{}p{4.6cm}p{2.8cm}@{}}
+\toprule
+Work package & Status \\
+\midrule
+End-to-end pilot with overlays; fine-tune BLIP on A; cache OWLv2 & Done \\
+Human pilot labels & Started: 101 of 304 images, one annotator \\
+Human-set thresholds; test size $N$ & After the pilot \\
+Look, Check, B1, B2, synthetic corruption & Done (Look v4, Check S4) \\
+Retell pathway, B0+, B3 & Built and trained once; retraining next \\
+$\rho$ ablation; model selection & Next phase \\
+Reversed split; COCO inference and CHAIR & Next phase \\
+Blinded annotation, finding eligible H4 test claims, localisation boxes, statistics & Next phase (tool ready) \\
+Optional reference-guided feedback (RGF) diagnostic\textsuperscript{a}; final report & Final phase \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{7.4cm}{\scriptsize \textsuperscript{a}As defined in the proposal: Retell is run on validation with records derived from the reference captions instead of the detector. It uses privileged information, so it is only a diagnostic, not a measure of the deployable system.}
+\end{table}
+
+\subsection{Next Steps}
+\begin{enumerate}
+\item \textbf{Complete the human pilot.} Label the remaining 203 images, add a second annotator for Cohen's $\kappa$~\cite{cohen1960coefficient}, and report all groups with intervals. This fixes the draft error rate, the precision of S4's actions and the test sample size for H1. Then make a separate, pre-registered decision on S4's removals (for example, no removal of stuff claims) and check it on new labels.
+\item \textbf{Retrain Retell} with Look v4 and Check S4 records, including Check's action and substitute, and compare it with B0+, B2 and B3 under the same budget; run the $\rho$ ablation.
+\item \textbf{Evidence interventions (H4):} run each trained model with real, masked and false evidence. As defined in the proposal, \emph{target adoption} is the share of outputs that contain the human-verified correct label, and \emph{harmful adoption} is the share that contain the false label.
+\item \textbf{Reversed split and COCO (H1b):} fine-tune a second captioner on B and train Retell on A (Section~\ref{sec:design}); run all systems on the COCO Karpathy test split and compute CHAIR$_i$ and CHAIR$_s$; add METEOR and SPICE; re-run the word-replacement baseline B1 with S4 decisions.
+\item \textbf{Final evaluation:} blinded human labelling of the fixed test sample, paired bootstrap intervals, and the final report.
+\end{enumerate}
+
+\textbf{Risks.} (1) If the real draft error rate is 8\% or lower, H1 may be underpowered even with $N=400$ and the paired design (Table~\ref{tab:power}). As the proposal states, we will say so before the test evaluation, treat COCO CHAIR (H1b) as the main factuality evidence, and still report HICR with its interval. (2) Retell may still ignore the evidence, or follow S4's imprecise removals; the intervention tests and the B0+ control will show which, and B3 regions remain a complete fallback. (3) Annotation is our largest remaining workload, so the annotation tool is already finished and tested.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}
