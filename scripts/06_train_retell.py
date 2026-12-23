@@ -11,13 +11,14 @@ the number of updates. Only the evidence differs.
 """
 import argparse
 import math
+import json
 import time
 
 import numpy as np
 import torch
 
 import _common  # noqa: F401
-from lcr import cache, check, claims, config, data, evidence, metrics, pipeline, retell
+from lcr import cache, check, claims, config, data, evidence, metrics, pipeline, retell, record_migration
 from lcr.captioner import Captioner
 from lcr.vocab import CLASSES, KIND
 
@@ -25,9 +26,9 @@ from lcr.vocab import CLASSES, KIND
 class Bank:
     """Cached per-image inputs for one split."""
 
-    def __init__(self, rows):
+    def __init__(self, rows, queries=None):
         self.rows = {r["id"]: r for r in rows}
-        self.q = pipeline.class_queries()
+        self.q = pipeline.class_queries() if queries is None else queries
         self.blip, self.owl = {}, {}
 
     def _open(self, sp):
@@ -126,36 +127,66 @@ def main():
     ap.add_argument("--img-drop", type=float, default=0.0,
                     help="training only: probability that an example sees only a random subset of image patches")
     ap.add_argument("--img-keep", type=float, default=0.1, help="fraction of patches kept when --img-drop fires")
+    ap.add_argument("--preflight", action="store_true",
+                    help="validate the current S4 input artifacts and B membership without loading BLIP or training")
     a = ap.parse_args()
-    if a.attn == "lcr":
-        ap.error("Unified LCR is currently Look/Check only. Retell is deferred until their review is closed.")
-    if a.attn == "lcr" and a.decoder != "A":
+    current = a.attn == "lcr"
+    if a.attn == "lcr4":
+        ap.error("Use --attn lcr for the current S4 path, including verification")
+    if current and a.decoder != "A":
         ap.error("The unified bundle is calibrated for decoder A")
-    if a.epochs < 1 or a.bs < 1:
-        ap.error("epochs and bs must be positive")
+    if current and a.mode not in ("ours", "b0plus"):
+        ap.error("S4 development currently supports ours and b0plus; matched detector/tag controls need separate verification")
+    if a.preflight and not current:
+        ap.error("Preflight is for the current S4 path")
+    if a.epochs < 1 or a.bs < 1 or a.limit < 0:
+        ap.error("epochs and bs must be positive, and limit nonnegative")
     other = "B" if a.decoder == "A" else "A"
-    sfx = "" if a.attn == "raw" else f"_{a.attn}"
+    sfx = f"_{pipeline.lcr_tag()}" if current else ("" if a.attn == "raw" else f"_{a.attn}")
     name = a.mode + (f"_{a.tag}" if a.tag else "") + sfx
+
+    from lcr.region_evidence import partition
+    record_path = config.CACHE / "pipeline" / f"{a.decoder}_{other}{sfx}.json"
+    checker = None
+    record_sha = None
+    if current:
+        from lcr.region_evidence import RegionChecker
+        from lcr.retell_preflight import split_verified_rows
+        if sfx != "_lcr4":
+            raise ValueError("Current Retell development expects S4")
+        required = [record_path, config.RESULTS / "lcr4_contract.json",
+                    config.CACHE / "ckpt" / "decoder_A.pt", cache.blip_path("train"),
+                    cache.owl_path("train"), config.RESULTS / "confusion_table.json"]
+        missing = [str(p) for p in required if not p.is_file()]
+        if missing:
+            raise FileNotFoundError("Missing automatic inputs (not human labels): " + ", ".join(missing))
+        checker = RegionChecker.load()
+        record_sha = record_migration.file_sha256(record_path)
+        report = cache.load_json(config.RESULTS / "lcr4_contract.json")
+        if not record_migration.verified_s4(report, record_sha, checker.bundle["id"]):
+            raise ValueError("Use the verified migrated S4 artifact and run scripts/39_verify_lcr.py --mode check4")
+        rows = cache.load_json(record_path)
+        if record_migration.file_sha256(record_path) != record_sha:
+            raise ValueError("S4 records changed while loading")
+        fit_rows, cal_rows = split_verified_rows(rows, data.ids("B"), checker.bundle["id"], partition)
+        if a.preflight:
+            print(json.dumps(dict(bundle_id=checker.bundle["id"], records_sha256=record_sha,
+                                  fit=len(fit_rows), cal=len(cal_rows),
+                                  note="B_cal is development only; no human labels needed"), indent=2))
+            return
+        train, val = Bank(fit_rows, checker.queries), Bank(cal_rows, checker.queries)
+    else:
+        rows = cache.load_json(record_path)
+        train = Bank([r for r in rows if partition(r["id"]) == "fit"])
+        val = Bank([r for r in rows if partition(r["id"]) == "cal"])
 
     torch.manual_seed(config.SEED)
     rng = np.random.default_rng(config.SEED)
+    order_rng = np.random.default_rng(config.SEED)
     th = pipeline.thresholds()
     cap = Captioner(decoder_weights=str(config.CACHE / "ckpt" / f"decoder_{a.decoder}.pt"))
     pathway = retell.RetellPathway(cap.model).to(cap.dev).install(cap.model.text_decoder)
 
-    rows = cache.load_json(config.CACHE / "pipeline" / f"{a.decoder}_{other}{sfx}.json")
-    if a.attn == "lcr":
-        from lcr.region_evidence import RegionChecker
-        checker = RegionChecker.load()
-        if any(r.get("bundle_id") != checker.bundle["id"] for r in rows):
-            raise ValueError("Training records do not match the frozen LCR bundle")
-        train = Bank([r for r in rows if r["evidence_partition"] == "fit"])
-        val = Bank([r for r in rows if r["evidence_partition"] == "cal"])
-    else:
-        # Historical features still use a B-only held-out calibration subset for epoch diagnostics.
-        from lcr.region_evidence import partition
-        train = Bank([r for r in rows if partition(r["id"]) == "fit"])
-        val = Bank([r for r in rows if partition(r["id"]) == "cal"])
     train_ids = list(train.rows)[: a.limit or None]
     val_ids = list(val.rows)[: a.limit or None]
     refs = {i: data.references(i) for i in train_ids}
@@ -169,7 +200,8 @@ def main():
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=a.lr, total_steps=total, pct_start=0.1)
     log = dict(args=vars(a), thresholds=th, trainable_params=pathway.num_trainable(),
                selection="fixed final epoch; B_cal diagnostics; no validation epoch selection",
-               bundle_id=checker.bundle["id"] if a.attn == "lcr" else None,
+               bundle_id=checker.bundle["id"] if current else None,
+               records_sha256=record_sha, n_cal_images=len(val_ids),
                n_train_images=len(train_ids), loss_curve=[], gate_curve=[], epochs=[],
                evidence_stats=dict(tokens=0, corrupted=0, verdicts={}))
     # sanity: before any update the system must reproduce the frozen captioner
@@ -177,6 +209,8 @@ def main():
     g0, _ = evaluate(cap, pathway, val, val_ids[:16], a.mode, th, val_refs)
     log["init_identical_to_draft"] = all(g0[i] == val.rows[i]["draft"] for i in g0)
     print("init identical to drafts:", log["init_identical_to_draft"], flush=True)
+    if current and not log["init_identical_to_draft"]:
+        raise ValueError("Frozen captioner does not reproduce the sampled S4 drafts; resolve provenance before training")
 
     step, t0 = 0, time.time()
     ckpt = config.CACHE / "ckpt" / f"retell_{name}_{a.decoder}.pt"
@@ -184,7 +218,7 @@ def main():
         raise FileExistsError("Retell output exists; use a distinct --tag to keep this experiment separate")
     for ep in range(a.epochs):
         pathway.train()
-        order = rng.permutation(len(pairs)); run = []
+        order = order_rng.permutation(len(pairs)); run = []
         for s in range(0, len(order), a.bs):
             batch = [pairs[j] for j in order[s:s + a.bs]]
             feats = []
@@ -232,7 +266,8 @@ def main():
     # ---- final B_cal diagnostic, or explicit one-time validation reporting after training
     retell.load_pathway_state(pathway, torch.load(ckpt, map_location=cap.dev)); pathway.eval()
     if a.report_validation:
-        val = Bank(cache.load_json(config.CACHE / "pipeline" / f"{a.decoder}_validation{sfx}.json"))
+        val = Bank(cache.load_json(config.CACHE / "pipeline" / f"{a.decoder}_validation{sfx}.json"),
+                   checker.queries if current else None)
         if a.attn == "lcr" and any(r.get("bundle_id") != checker.bundle["id"] for r in val.rows.values()):
             raise ValueError("Validation records do not match the training bundle")
         val_ids = list(val.rows)[: a.limit or None]
@@ -249,7 +284,7 @@ def main():
         if cond == "real":
             real_used = used
         # behaviour is always traced against the REAL records so that conditions are comparable
-        beh = behaviour(gens, real_used if cond == "masked" else used, val, val_refs)
+        beh = behaviour(gens, real_used, val, val_refs)
         log["conditions"][cond] = {**metrics.caption_scores(gens, val_refs), **metrics.ruor(gens, val_refs), **beh}
         outputs[cond] = gens
         print(cond, log["conditions"][cond], flush=True)
@@ -260,7 +295,8 @@ def main():
     cache.save_json(log, config.RESULTS / f"retell_{name}.json")
     suffix = "validation" if a.report_validation else "B_cal"
     cache.save_json(dict(draft=draft, **outputs), config.CACHE / "pipeline" / f"retell_{name}_{suffix}_outputs.json")
-    cache.save_json(dict(bundle_id=log["bundle_id"], args=vars(a), report_split=log["report_split"],
+    cache.save_json(dict(bundle_id=log["bundle_id"], records_sha256=record_sha,
+                         args=vars(a), report_split=log["report_split"],
                          evidence_schema="per-region scores, pooled claim verdict, no image maximum",
                          final_epoch=a.epochs), ckpt.with_suffix(".json"))
 

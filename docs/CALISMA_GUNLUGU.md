@@ -841,3 +841,10 @@ Güç analizi: H1 için bağımsız tasarımda p0=0.08'de 7.469 iddia gerekir; e
   satırı veya kaynak düşmedi; Şekil 7 (Tablo VII'yi tekrarlayan çubuk grafik) çıkarıldı, related work alt başlıkları
   paragraf başlıklarına, hipotez listesi tek paragrafa, Bölüm V'teki yapılanlar/sonuçlar/sapmalar/sonraki adımlar
   tek liste ve hafta sütunlu plan tablosuna indirildi.
+
+
+### 2026-12-23 — Codex: önce otomatik işler, insan pilotu isteğe bağlı
+- Kullanıcı yeni insan etiketini Retell ve otomatik ölçümlerin ön koşulu olmaktan çıkardı. 101 görüntülük pilot korunur; P6 ve ek anotasyon ancak gerekli ise.
+- 06 için S4 veri ön kontrolü: güncel dosya adı, 39 doğrulama özeti SHA/bundle eşleşmesi, tam B üyeliği, deterministik fit/cal bölmesi (S4 tüm B üzerinde kalibre edildiği için B_cal bağımsız Check testi değil). Ours ve B0+ ile sınırlı; tarihsel det kayıtları eşlenmiş S4 ablation olarak kullanılmaz.
+- Eşlenmiş minibatch sırası için ayrı RNG, maskeli/sahte davranış ölçümü için gerçek kayıtlar, kanıt sorgularını S4 bundle'dan alma, örnek taslak replay uyuşmazlığında durma. Dört saf-Python ön kontrol testi ve syntax kontrolü geçti; gerçek cache/GPU koşulmadı. Yeni sonuç iddiası yok.
+- Sonraki: veri sahibinden 20 Kasım doğrulanmış A_B_lcr4.json + hash veya uyumlu ortamda 48/39; otomatik smoke ve B development. Ayrıntı: FINAL_SUBMISSION_PLAN.md.
