@@ -46,7 +46,7 @@ raises this to 80.4\%. On 300 synthetic word swaps, Look's region hits the real 
 against 22.3\% for the detector's box for the wrong word. Our current Check (S4) lowers false alarms on correct
 \emph{thing} claims from 11.7\% to 3.0\% (automatic reference proxy) while catching more clean synthetic
 errors. A first Retell run did not use the content of the evidence, which is why we fixed Look and Check first.
-Human evaluation and the final Retell training are next.
+A partial human pilot (one annotator, 101 of 304 images) found 3 of 37 random claims incorrect and 37 of 48 judged removals with a real referent. These are preliminary, not independent test results. Completing human evaluation and final Retell training remains pending.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -376,7 +376,7 @@ no evidence, and false evidence is adopted $\ge$25 points less often than correc
 within 3\% of B0, SPICE drop $\le$1 point. \textbf{H6:} the lower 95\% CI bound of (Ours $-$ B3) localisation
 accuracy is above $-5$ points (superiority only if the whole CI is above 0). All differences need paired
 image-level bootstrap 95\% CIs that exclude zero. Annotators label every concrete noun, including nouns outside
-$V$, so a system cannot hide errors in unchecked objects. Before human labels exist, a claim is called
+$V$, so a system cannot hide errors in unchecked objects. In the automatic proxy, a claim is called
 \emph{reference-supported} if a reference mentions its class; this is a proxy and labelled as such.
 
 \textbf{Sample size.} Two independent samples would need 7,469 claims per system to detect H1's 15\%
@@ -555,7 +555,7 @@ raw-attention regions, only 9.5\% of claims were supported and 30.3\% contradict
 correct. The rule baseline B1 then changed 689 words; by the reference proxy only 24 fixed an unsupported claim
 and 409 broke a supported one.
 
-\textbf{Current Check (S4).} Without human labels, we test Check on half B with five-fold cross-validation over
+\textbf{Current Check (S4).} Before the human pilot, we tested Check on half B with five-fold cross-validation over
 images. The \emph{false-alarm rate} is the share of reference-supported claims contradicted; the \emph{swap
 test} replaces correct claims with wrong labels (2,401 swaps, 834 ``clean'' swaps to a mutually exclusive name)
 and counts how many are caught. Table~\ref{tab:check} compares S4 with S2 (five actions, one shared threshold)
@@ -603,6 +603,42 @@ S4 w/o centred subst. & 3.0 & 4.1 & 80.8 & 55.5 & 85.9 \\
 sweeps $\lambda$ in Eq.~\eqref{eq:tau}; the star is the chosen $\lambda=2.5$.}
 \label{fig:tradeoff}
 \end{figure}
+
+\subsection{First Human Check of S4 (Partial Pilot)}
+\label{sec:exp-pilot}
+To see how S4 behaves on real drafts, we started the human pilot on half B. The annotation page shows each image with its B0 draft. The annotator labels every noun as correct, incorrect (\emph{misidentified}: the object is there but named wrong; or \emph{invented}: no such object), uncertain, or not an object. Only after that, two follow-up questions appear: whether S4's suggested name is right, and a box around the object the word refers to. The annotator does not see which nouns were sampled or what S4 decided. The sample has 100 random non-person claims (for natural error rates), the remaining 51 S4 replacements and 162 S4 removals after the random stratum, on 304 images in shuffled order. So far one team member has labelled the first 101 images (348 nouns). This is a partial, image-shuffled sample; claims within an image may be correlated. The counts are small, there is no second annotator yet (so no Cohen's $\kappa$), and the results are preliminary. Table~\ref{tab:pilot} summarises them.
+
+\begin{table}[t]
+\caption{First human labels (one annotator, first 101 of 304 pilot images, half B). ``Wrong'': the annotator labelled the claim incorrect. Wilson 95\% intervals.}
+\label{tab:pilot}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Group & Measure & Result & 95\% CI \\
+\midrule
+Random claims & draft claim wrong & 3/37 = 8.1\% & [2.8, 21.3] \\
+\midrule
+S4 replace & claim wrong & 7/13 = 53.8\% & [29.1, 76.8] \\
+ & substitute is right & 7/12 = 58.3\% & [32.0, 80.7] \\
+ & \quad if misidentified & 6/7 = 85.7\% & [48.7, 97.4] \\
+\midrule
+S4 remove & claim wrong & 21/48 = 43.8\% & [30.7, 57.7] \\
+ & object is present & 37/48 = 77.1\% & [63.5, 86.7] \\
+ & \quad thing: claim wrong & 21/35 = 60.0\% & [43.6, 74.4] \\
+ & \quad stuff: claim wrong & 0/13 = 0.0\% & [0.0, 22.8] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Natural error rate.} Of 37 random claims, 3 were wrong (8.1\%): one misidentified (a mask called a helmet) and two invented. This is close to the 8\% assumed in our power analysis, but the interval is wide. All three errors were thing claims (3 of 19); none of the 18 stuff claims was wrong. S4 kept two of the three errors and skipped the third.
+
+\textbf{S4 intervenes too often.} On real drafts, only about half of S4's replacements and 44\% of its removals target a wrong claim. In 77\% of removals the object is actually present, either named correctly or named wrong (in that case a replacement would have been the right action). The clearest failure is stuff: none of the 13 judged stuff removals (\emph{field}, \emph{water}, \emph{road}, \emph{beach}, \dots) was wrong. This agrees with the weak detector separation for stuff (AUROC 0.64) and with S4's higher false-alarm rate on stuff (5.4\%).
+
+\textbf{Substitutes are good when an error is real.} When S4 replaced a claim that really was misidentified, the suggested name was right in 6 of 7 cases (for example \emph{horses}$\to$\emph{dog}, \emph{scooter}$\to$\emph{unicycle}, \emph{fence}$\to$\emph{railing}). This matches the 91.2\% substitute accuracy on synthetic swaps and supports reading substitutes from Look's box (Section~\ref{sec:exp-wrong}). The preliminary evidence suggests that deciding \emph{when} to intervene is an important weakness; the substitute estimate is very uncertain (only seven cases).
+
+\textbf{Record provenance.} The annotation page was generated from \texttt{data-v1} using the explicit unrewritten-S4 override. The original action/substitute snapshot is retained; the witness-box correction had not been applied. The reported strata need the held-back key for independent reproduction. Intervals are claim-level Wilson intervals and do not account for clustering within images. The P6 box comparison remains pending and must refresh the boxes against verified records without changing the labelled claims or their actions. The sample did not include separate S2-disagreement, keep-elsewhere, or keep strata, so no conclusions on those groups are drawn. The key and existing labels must not be viewed by the second annotator before their independent labelling.
+
+\textbf{Consequences.} These preliminary results motivate a central design choice: Retell receives Check's evidence as input and must learn when to use it, rather than applying Check's decisions as fixed edits like B1. Real-draft results reveal intervention errors that the synthetic tests do not measure directly. Following the pilot protocol, we do not retune S4 on these labels; a change such as never removing stuff claims will be a separate, pre-registered decision checked on new labels.
 
 \subsection{Retell: First Training Run}
 \label{sec:exp-retell}
@@ -670,6 +706,7 @@ plus head selection raises region accuracy from 12.9\% to 80.4\%.
 detector's box for the wrong word (81.7\% vs.\ 22.3\%), but it cannot tell whether an object exists.
 \item Per-class, rival-aware verification cuts false alarms on correct thing claims about four times
 (automatic proxy).
+\item Partial human evaluation reveals a high removal-harm rate (37/48 judged removals); a second independent annotator and adjudication are still needed.
 \item Retell trained on noisy evidence did not use its content; good evidence must come first.
 \end{itemize}
 
@@ -693,7 +730,7 @@ Week & Work package & Status \\
 corruption & Done \\
 1--7 & Retell pathway, B0+, B3 & Built, trained once \\
 8 & Human pilot on half B (two annotators, Cohen's $\kappa$~\cite{cohen1960coefficient}): real error rate,
-S4 precision, test size $N$ & Next (tool ready) \\
+S4 precision, test size $N$ & Partial: 101/304; one annotator \\
 9 & Retrain LCR, B0+, B2, B3 with v4/S4 records incl.\ Check's action and substitute; $\rho$ ablation; epoch
 selection on held-out training images & Next \\
 10 & Reversed split; COCO inference, CHAIR$_i$/CHAIR$_s$ (H1b); METEOR, SPICE; B1 with S4 & Next \\
