@@ -4,6 +4,10 @@
 # Raw images are NOT in the release: run `python scripts/00_download.py` for Flickr8k + NLTK data.
 set -euo pipefail
 REPO=iboRotti52/look-check-retell; TAG=data-v1; DL=data/_release
+if [[ -e data/cache/pipeline/A_B_lcr4.json ]]; then
+  echo "Refusing to overwrite an existing S4 artifact with data-v1. Back up the current cache (or use a fresh checkout) before re-extracting." >&2
+  exit 1
+fi
 mkdir -p "$DL" data/cache/blip
 if command -v gh >/dev/null 2>&1; then
   gh release download "$TAG" -R "$REPO" -D "$DL" --skip-existing

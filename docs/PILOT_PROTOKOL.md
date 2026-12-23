@@ -78,3 +78,9 @@ python scripts/10_score_labels.py --name pilot_b labels_pilot_b_A.csv labels_pil
   `docs/generated/PILOT_BOX_COMPARISON_<ad>.md`.
 - Karar okuması (Astra): insan kutusu doğru adı bulup Look bulamıyorsa Look'u iyileştir; insan kutusu da bulamıyorsa önce
   detektörün önerileri ve sınıf ayrımı.
+
+## 2026-12-23 — kısmi etiket ve artefakt uyumu
+
+Zeynep'in 304 kartlık mevcut pilotu eski data-v1 kayıtlarından oluşturuldu (100 random, kalan replace/remove; diğer üç hedefli grup alınmadı). 101 kart tamam. Sayfayı/anahtarı yeniden oluşturmayın; ikinci etiketleyici önceki etiketleri ve sonuçları görmeden aynı kartların tamamını doldurmalı. `key.json` bağımsız etiketleme bitene kadar paylaşılmaz. Kısmi sayıların kaynağı `report/progress1_pilot/pilot/`.
+
+P6 için script 39'un doğruladığı yerel S4 dosyasının SHA-256'sı gerekli. Script 52 mevcut key'deki tüm örneklenmiş claim, caption, action ve substitute kimliklerini doğrulanmış kayıtla karşılaştırır, yalnız tanık kutusunu günceller. Bu sayede aksiyonlar aynıysa eski sayfadaki insan etiketleri korunur; uyuşmazlıkta analiz durur ve yeni pilot gerekebilir. Pilotun hedefli grupları doğal hata oranı veya nihai test değildir. 
