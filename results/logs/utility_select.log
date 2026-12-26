@@ -1,0 +1,30 @@
+  b0plus_s4c_lcr4          U +1.05 [-0.95, +2.95]  CIDEr 1.017 (-1.6%)  changed 1438  removed 37h/154r  added 32h/170r
+  LCR-G                    U +0.55 [-0.20, +1.40]  CIDEr 1.020 (-1.3%)  changed  124  removed 18h/19r  added 6h/18r  vs LCR-R +5.30 [+3.85, +6.85]
+  LCR-A                    U +0.45 [-0.15, +1.10]  CIDEr 1.029 (-0.4%)  changed   58  removed 11h/9r  added 4h/11r  vs LCR-R +5.20 [+3.90, +6.60]
+  ours_s4c_lcr4            U +0.30 [-1.70, +2.30]  CIDEr 1.018 (-1.5%)  changed 1473  removed 40h/164r  added 39h/169r  vs b0plus_s4c_lcr4 -0.75 [-1.80, +0.30]
+  S-s4bel                  U +0.25 [+0.05, +0.50]  CIDEr 1.036 (+0.3%)  changed   22  removed 5h/0r  added 0h/0r  vs S-s4bel@rand +0.50 [+0.20, +0.85]
+* U-full                   U +0.25 [-0.15, +0.75]  CIDEr 1.035 (+0.2%)  changed   34  removed 8h/8r  added 3h/8r  vs U-full@rand +1.30 [+0.60, +2.10]
+  U-det                    U +0.20 [-0.15, +0.60]  CIDEr 1.034 (+0.1%)  changed   21  removed 5h/3r  added 1h/3r  vs U-det@rand +0.75 [+0.20, +1.40]
+* S-s4                     U +0.15 [-0.10, +0.40]  CIDEr 1.035 (+0.2%)  changed   33  removed 5h/2r  added 0h/0r  vs S-s4@rand +0.55 [+0.20, +0.95]
+  B1                       U +0.10 [-0.30, +0.55]  CIDEr 1.032 (-0.1%)  changed   22  removed 4h/5r  added 1h/4r  vs LCR-R +4.85 [+3.55, +6.25]
+  S-arb+rep                U +0.10 [-0.25, +0.55]  CIDEr 1.033 (-0.0%)  changed   27  removed 5h/5r  added 1h/3r  vs S-arb@rand +0.35 [-0.10, +0.85]
+  S-arb                    U +0.10 [-0.10, +0.30]  CIDEr 1.034 (+0.1%)  changed   19  removed 3h/1r  added 0h/0r  vs S-arb@rand +0.35 [+0.10, +0.65]
+* U-cut                    U +0.10 [-0.15, +0.35]  CIDEr 1.036 (+0.2%)  changed   23  removed 4h/2r  added 0h/0r  vs U-cut@rand +0.45 [+0.10, +0.85]
+  U-cap                    U +0.05 [-0.15, +0.30]  CIDEr 1.033 (-0.1%)  changed    8  removed 2h/5r  added 2h/6r  vs U-cap@rand +0.35 [-0.00, +0.80]
+  U-img                    U +0.05 [-0.45, +0.60]  CIDEr 1.034 (+0.0%)  changed   43  removed 8h/14r  added 5h/12r  vs U-img@rand +1.20 [+0.35, +2.10]
+  B0                       U +0.00 [+0.00, +0.00]  CIDEr 1.033 (+0.0%)  changed    0  removed 0h/0r  added 0h/0r
+  S-arb@rand               U -0.25 [-0.45, -0.05]  CIDEr 1.033 (-0.0%)  changed   19  removed 0h/5r  added 0h/0r
+  S-s4bel@rand             U -0.25 [-0.50, -0.05]  CIDEr 1.033 (-0.1%)  changed   22  removed 0h/5r  added 0h/0r
+  U-cap@rand               U -0.30 [-0.70, +0.00]  CIDEr 1.031 (-0.3%)  changed    8  removed 0h/7r  added 3h/4r
+  U-cut@rand               U -0.35 [-0.60, -0.10]  CIDEr 1.031 (-0.2%)  changed   23  removed 0h/7r  added 0h/0r
+  S-s4@rand                U -0.40 [-0.70, -0.15]  CIDEr 1.033 (-0.1%)  changed   33  removed 0h/8r  added 0h/0r
+  U-det@rand               U -0.55 [-1.00, -0.20]  CIDEr 1.031 (-0.3%)  changed   21  removed 1h/8r  added 4h/0r
+  S-share                  U -0.65 [-1.15, -0.15]  CIDEr 1.040 (+0.7%)  changed  133  removed 6h/19r  added 0h/0r  vs S-share@rand +0.10 [-0.55, +0.70]
+  S-share@rand             U -0.75 [-1.20, -0.30]  CIDEr 1.034 (+0.0%)  changed  133  removed 3h/18r  added 0h/0r
+  S-bel                    U -0.80 [-1.40, -0.25]  CIDEr 1.042 (+0.8%)  changed  166  removed 10h/26r  added 0h/0r  vs S-bel@rand +0.25 [-0.45, +1.00]
+  S-bel@rand               U -1.05 [-1.60, -0.55]  CIDEr 1.032 (-0.2%)  changed  166  removed 4h/25r  added 0h/0r
+  U-full@rand              U -1.05 [-1.65, -0.55]  CIDEr 1.028 (-0.5%)  changed   34  removed 2h/15r  added 9h/1r
+  LCR-Aplus                U -1.15 [-2.35, +0.05]  CIDEr 1.021 (-1.2%)  changed  238  removed 24h/78r  added 17h/48r  vs LCR-R +3.60 [+2.00, +5.30]
+  U-img@rand               U -1.15 [-1.85, -0.55]  CIDEr 1.027 (-0.6%)  changed   43  removed 4h/19r  added 12h/4r
+  LCR-R                    U -4.75 [-6.00, -3.50]  CIDEr 0.985 (-4.7%)  changed  238  removed 3h/100r  added 28h/30r  vs LCR-R +0.00 [+0.00, +0.00]
+choice: U-full | not scored: {}

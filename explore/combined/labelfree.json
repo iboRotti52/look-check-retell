@@ -1,0 +1,68 @@
+{
+ "beam": {
+  "pi": 0.05393053016453382,
+  "pi_hat": 0.05781082088939092,
+  "U": 0.75,
+  "ci95": [
+   0.3,
+   1.3
+  ],
+  "expected_U": 0.8325385305513007,
+  "expected_U_no_shift": 0.8045614598944146,
+  "inside": true,
+  "doubted": 29,
+  "doubted_adapted": 32,
+  "adapted_wrong": 23
+ },
+ "git": {
+  "pi": 0.061821219715956555,
+  "pi_hat": 0.1672688945021028,
+  "U": 1.65,
+  "ci95": [
+   0.75,
+   2.601249999999993
+  ],
+  "expected_U": 2.2572456547028974,
+  "expected_U_no_shift": 1.6318558110011376,
+  "inside": true,
+  "doubted": 53,
+  "doubted_adapted": 130,
+  "adapted_wrong": 60
+ },
+ "n1": {
+  "pi": 0.08365019011406843,
+  "pi_hat": 0.12376844935559693,
+  "U": 2.1,
+  "ci95": [
+   1.15,
+   3.15
+  ],
+  "expected_U": 2.3071591630658275,
+  "expected_U_no_shift": 1.8758619982977986,
+  "inside": true,
+  "doubted": 55,
+  "doubted_adapted": 81,
+  "adapted_wrong": 55
+ },
+ "n2": {
+  "pi": 0.12396694214876033,
+  "pi_hat": 0.2177873635823301,
+  "U": 4.5,
+  "ci95": [
+   3.15,
+   6.0
+  ],
+  "expected_U": 4.12783612399022,
+  "expected_U_no_shift": 3.1632523882819368,
+  "inside": true,
+  "doubted": 90,
+  "doubted_adapted": 159,
+  "adapted_wrong": 99
+ },
+ "A": {
+  "near": 1,
+  "same_order": false,
+  "inside": 4,
+  "holds": false
+ }
+}

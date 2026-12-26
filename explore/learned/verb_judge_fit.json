@@ -1,0 +1,122 @@
+{
+ "beam|swap": {
+  "n": 90,
+  "better": 35,
+  "worse": 36,
+  "tie": 19,
+  "mean": -0.078,
+  "ci95": [
+   -0.4,
+   0.233
+  ],
+  "absent": [
+   6,
+   6
+  ],
+  "broken": [
+   0,
+   33
+  ],
+  "passes": false
+ },
+ "beam|tell": {
+  "n": 85,
+  "better": 50,
+  "worse": 18,
+  "tie": 17,
+  "mean": 0.576,
+  "ci95": [
+   0.271,
+   0.859
+  ],
+  "absent": [
+   4,
+   3
+  ],
+  "broken": [
+   0,
+   1
+  ],
+  "passes": true
+ },
+ "beam|own": {
+  "n": 93,
+  "better": 39,
+  "worse": 27,
+  "tie": 27,
+  "mean": 0.129,
+  "ci95": [
+   -0.14,
+   0.398
+  ],
+  "absent": [
+   6,
+   6
+  ],
+  "broken": [
+   0,
+   3
+  ],
+  "passes": false
+ },
+ "others|swap": {
+  "n": 40,
+  "better": 11,
+  "worse": 17,
+  "tie": 12,
+  "mean": -0.25,
+  "ci95": [
+   -0.575,
+   0.05
+  ],
+  "absent": [
+   11,
+   11
+  ],
+  "broken": [
+   8,
+   20
+  ],
+  "passes": false
+ },
+ "others|tell": {
+  "n": 36,
+  "better": 20,
+  "worse": 8,
+  "tie": 8,
+  "mean": 0.528,
+  "ci95": [
+   0.167,
+   0.861
+  ],
+  "absent": [
+   10,
+   6
+  ],
+  "broken": [
+   7,
+   6
+  ],
+  "passes": true
+ },
+ "others|own": {
+  "n": 40,
+  "better": 30,
+  "worse": 4,
+  "tie": 6,
+  "mean": 1.275,
+  "ci95": [
+   0.85,
+   1.675
+  ],
+  "absent": [
+   11,
+   2
+  ],
+  "broken": [
+   8,
+   1
+  ],
+  "passes": true
+ }
+}

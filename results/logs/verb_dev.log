@@ -1,0 +1,18 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 22783.35it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 5093.69it/s]
+cocodev0 962 captions, 24 with a doubted action
+cocodev0 0 / 24
+cocodev0 20 / 24
+cocodev0 done: {'swap': 24, 'tell': 23, 'own': 23}
+cocodev1 951 captions, 27 with a doubted action
+cocodev1 0 / 27
+cocodev1 20 / 27
+cocodev1 done: {'swap': 27, 'tell': 26, 'own': 27}
+cocodev0-git 964 captions, 18 with a doubted action
+cocodev0-git 0 / 18
+cocodev0-git done: {'swap': 18, 'tell': 17, 'own': 18}
+cocodev1-git 959 captions, 21 with a doubted action
+cocodev1-git 0 / 21
+cocodev1-git 20 / 21
+cocodev1-git done: {'swap': 21, 'tell': 21, 'own': 21}

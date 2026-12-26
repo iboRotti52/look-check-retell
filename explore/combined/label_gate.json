@@ -1,0 +1,82 @@
+{
+ "claims": 1680,
+ "wrong_coco": 91,
+ "wrong_plus": 85,
+ "states": {
+  "unresolved": 84,
+  "missing label": 6,
+  "verified wrong": 1
+ },
+ "missing_by_object": {
+  "dining table": 3,
+  "boat": 1,
+  "couch": 1,
+  "umbrella": 1
+ },
+ "flagged_wrong_by_state": {
+  "missing label": 1.0,
+  "verified wrong": 0.8,
+  "unresolved": 29.7
+ },
+ "old_gate_old_truth": {
+  "U": 0.47,
+  "ci95": [
+   0.017,
+   0.913
+  ]
+ },
+ "old_gate": {
+  "U": 0.4033333333333333,
+  "ci95": [
+   -0.07,
+   0.847
+  ]
+ },
+ "new_gate": {
+  "U": 0.4066666666666667,
+  "ci95": [
+   -0.063,
+   0.842
+  ]
+ },
+ "difference": {
+  "U": 0.003333333333333336,
+  "ci95": [
+   -0.053,
+   0.062
+  ]
+ },
+ "flags": {
+  "old": {
+   "wrong": 30.5,
+   "right": 18.4
+  },
+  "new": {
+   "wrong": 29.4,
+   "right": 17.2
+  }
+ },
+ "adopted": false,
+ "gate": {
+  "mu": [
+   2.516672463581816,
+   0.7253571428571418
+  ],
+  "sd": [
+   1.2045236141695246,
+   0.2807089098301231
+  ],
+  "w": [
+   4.6070548432889,
+   1.3227361051003232,
+   0.9679649019692316
+  ],
+  "features": [
+   "margin",
+   "share"
+  ],
+  "name": "belief",
+  "data": "beam",
+  "fitted_on": "cocofit, COCO + LVIS + Visual Genome labels; no VQA witness"
+ }
+}

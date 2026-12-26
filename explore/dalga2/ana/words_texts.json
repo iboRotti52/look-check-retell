@@ -1,0 +1,632 @@
+{
+ "validation:act|validation_0037": {
+  "B0": "a person in a green jacket is snowboarding down a snowy hill",
+  "LCR": "a person in a green jacket is jumping through the air on a snowboard",
+  "both": "a person in a green jacket is snowboarding down a snowy hill"
+ },
+ "validation:act|validation_0052": {
+  "B0": "a man in a blue shirt is playing with a black and white dog",
+  "LCR": "a man in a blue shirt is playing with a black and white dog",
+  "both": "a man in a blue shirt is catching a pink frisbee in the air"
+ },
+ "validation:act|validation_0053": {
+  "B0": "a woman is climbing a rocky mountain",
+  "LCR": "a woman is climbing a rocky mountain",
+  "both": "a girl is climbing a rocky mountain"
+ },
+ "validation:act|validation_0061": {
+  "B0": "a brown and white dog is laying on a tan leather chair",
+  "LCR": "a brown and white dog is laying on a tan leather chair",
+  "both": "a brown and white dog is jumping on a tan leather chair"
+ },
+ "validation:act|validation_0100": {
+  "B0": "a baseball player slides into home plate while the catcher tries to catch the ball",
+  "LCR": "a baseball player slides into home plate while the catcher tries to catch the ball",
+  "both": "a baseball player slides into home plate while the catcher tries to play"
+ },
+ "validation:act|validation_0104": {
+  "B0": "a man is standing in front of a yellow and blue sign",
+  "LCR": "a man is standing in front of a yellow and blue sign",
+  "both": "a man is walking past a yellow and blue sign"
+ },
+ "validation:say|validation_0124": {
+  "B0": "a man in a white shirt and black hat is doing a handstand on a skateboard",
+  "LCR": "a man doing a trick in the air",
+  "both": "a man in a white shirt and black hat is doing a handstand"
+ },
+ "validation:act|validation_0134": {
+  "B0": "a person is standing on a railroad track",
+  "LCR": "a person is standing on a railroad track",
+  "both": "a person is walking along a railroad track"
+ },
+ "validation:act|validation_0148": {
+  "B0": "a group of people are skiing down a snowy hill",
+  "LCR": "a group of people are skiing down a snowy hill",
+  "both": "a group of people are jumping in the air on skis"
+ },
+ "validation:act|validation_0214": {
+  "B0": "a person is standing in front of a waterfall",
+  "LCR": "a person is standing in front of a waterfall",
+  "both": "a person is walking in front of a waterfall"
+ },
+ "validation:act|validation_0220": {
+  "B0": "a woman in a straw hat is sitting in a boat filled with goods",
+  "LCR": "a woman in a straw hat is riding a boat filled with goods",
+  "both": "a woman in a straw hat is sitting in a boat filled with goods"
+ },
+ "validation:act|validation_0247": {
+  "B0": "a little girl in a red tank top and blue shorts is running on the sidewalk",
+  "LCR": "a little boy in a red tank top and blue shorts is walking on the sidewalk",
+  "both": "a woman in a red tank top and blue shorts is walking on the sidewalk"
+ },
+ "validation:act|validation_0308": {
+  "B0": "a boy in a red bathing suit is standing on top of a wooden structure",
+  "LCR": "a boy in a red bathing suit is standing on top of a wooden structure",
+  "both": "a boy in a red bathing suit is jumping off of a wooden platform"
+ },
+ "validation:act|validation_0321": {
+  "B0": "a boy is jumping through a large yellow tube",
+  "LCR": "a man is riding a yellow tube on a skateboard",
+  "both": "a boy is riding a yellow tube on a skateboard"
+ },
+ "validation:act|validation_0325": {
+  "B0": "a woman in a pink shirt is playing with a brown dog",
+  "LCR": "a woman in a pink shirt is playing with a brown dog",
+  "both": "a woman in a pink shirt is catching a red frisbee for a brown dog"
+ },
+ "validation:act|validation_0333": {
+  "B0": "a brown dog is running down a dirt path in the woods",
+  "LCR": "a brown dog is walking on a dirt path in the woods",
+  "both": "a brown dog is running down a dirt path in the woods"
+ },
+ "validation:act|validation_0361": {
+  "B0": "a group of people standing around a motorcycle",
+  "LCR": "a group of people standing around a motorcycle",
+  "both": "a group of people walking around a parking lot"
+ },
+ "validation:act|validation_0384": {
+  "B0": "a man and a woman sit on a tree branch",
+  "LCR": "a man and a woman lay on a tree branch",
+  "both": "a man and a woman sit on a tree branch"
+ },
+ "validation:act|validation_0389": {
+  "B0": "a man in a wetsuit is throwing a child into the air",
+  "LCR": "a man in a wetsuit is catching a child in the air",
+  "both": "a man in a wetsuit is throwing a child into the air"
+ },
+ "validation:act|validation_0418": {
+  "B0": "a young boy in a grey jacket is climbing on a slide",
+  "LCR": "a young boy in a grey jacket is standing on a slide",
+  "both": "a young boy in a grey jacket is climbing on a slide"
+ },
+ "validation:say|validation_0505": {
+  "B0": "two children are sitting on a wooden table",
+  "LCR": "two children smiling and posing for a picture",
+  "both": "two smiling girls sit at an outdoor bar"
+ },
+ "validation:act|validation_0510": {
+  "B0": "a woman in a red and black plaid shirt is pushing a shopping cart with a black dog",
+  "LCR": "a man in a red and black plaid shirt is pushing a shopping cart with a black dog",
+  "both": "a woman in a red and black plaid shirt is pushing a shopping cart with a black dog"
+ },
+ "validation:say|validation_0528": {
+  "B0": "a woman in a red sweater is talking on a cellphone",
+  "LCR": "a woman is in the middle of a group of people talking",
+  "both": "the woman is wearing a maroon jacket and has a cigarette in her ear"
+ },
+ "validation:say|validation_0530": {
+  "B0": "a man in a black coat and a white headdress is sitting on a blue bench",
+  "LCR": "a group of people are at a parade",
+  "both": "people sit at the top of a blue carousel"
+ },
+ "validation:act|validation_0557": {
+  "B0": "a little girl in a pink dress is walking on the sidewalk",
+  "LCR": "a little girl in a pink dress is walking on the sidewalk",
+  "both": "a little girl in a pink dress is standing on the sidewalk"
+ },
+ "validation:act|validation_0564": {
+  "B0": "two children wearing sunglasses and hats sit on the grass",
+  "LCR": "two children wearing sunglasses and hats lay on the grass",
+  "both": "two children wearing sunglasses and hats sit on the grass"
+ },
+ "validation:say|validation_0603": {
+  "B0": "a woman in a blue and black shirt is sitting at a table with a sewing machine",
+  "LCR": "a woman is sitting at a counter and smiling",
+  "both": "a woman is smiling and wearing glasses at a sewing machine"
+ },
+ "validation:act|validation_0661": {
+  "B0": "a police dog is standing in front of a crowd of people",
+  "LCR": "a police dog is walking in a parking lot",
+  "both": "a police dog is running towards a crowd of people"
+ },
+ "validation:say|validation_0682": {
+  "B0": "a girl in a triathlon suit is running in a race",
+  "LCR": "the little girl is running on the road",
+  "both": "a little girl running on a race course"
+ },
+ "validation:act|validation_0686": {
+  "B0": "a shirtless man is standing in front of a black and white photo",
+  "LCR": "a shirtless man is standing in front of a black and white photo",
+  "both": "a shirtless man is walking past a group of people"
+ },
+ "validation:act|validation_0711": {
+  "B0": "a girl in a red jacket is riding a red bike with a black and white dog beside her",
+  "LCR": "a girl in a red jacket is riding a red bike with a black and white dog beside her",
+  "both": "a girl in a red jacket is sitting on a red bike with a black and white dog beside her"
+ },
+ "validation:act|validation_0748": {
+  "B0": "two children are walking in the snow",
+  "LCR": "two children are standing in the snow",
+  "both": "two children are walking in the snow"
+ },
+ "validation:act|validation_0771": {
+  "B0": "a girl in a red graduation gown is throwing a red cap in the air",
+  "LCR": "a girl in a red graduation gown is holding up a red cap and tassel",
+  "both": "a girl in a red graduation gown is throwing a red cap in the air"
+ },
+ "validation:say|validation_0780": {
+  "B0": "a woman with a tattoo on her back is sitting on a bench in front of a group of people",
+  "LCR": "a woman with colorful hair and tattoos on her back and behind her is a group of people",
+  "both": "a pink haired girl is standing next to another girl in a black swimsuit"
+ },
+ "validation:say|validation_0829": {
+  "B0": "a girl in a red tank top and black shorts is jumping on a skateboard",
+  "LCR": "a girl in a red tank top rollerblades outside in front of children in red shorts",
+  "both": "the girl in the red shirt is jumping on rollerblades"
+ },
+ "validation:say|validation_0845": {
+  "B0": "a little girl in a red dress is surrounded by confecents",
+  "LCR": "a little girl in a red dress and holding colorful streamers",
+  "both": "a girl in a red dress is holding a party streamer"
+ },
+ "validation:say|validation_0848": {
+  "B0": "a girl in a blue shirt is jumping on a bench",
+  "LCR": "a little girl is jumping in the air",
+  "both": "a boy wearing a blue tshirt is jumping in the air"
+ },
+ "validation:act|validation_0892": {
+  "B0": "a brown and white dog is running on a dirt path",
+  "LCR": "a brown and white dog is running on a dirt path",
+  "both": "a brown and white dog is jumping in the air"
+ },
+ "validation:say|validation_0893": {
+  "B0": "a woman in a red jacket is looking at her cellphone",
+  "LCR": "the woman in the red coat is taking her picture",
+  "both": "a man in a red jacket is looking off into the distance"
+ },
+ "validation:say|validation_0933": {
+  "B0": "a group of children play with a white kite",
+  "LCR": "people holding a blue and white umbrella in the middle of a group of children",
+  "both": "a group of children play with a large white object"
+ },
+ "validation:act|validation_0961": {
+  "B0": "a group of baseball players stand together on the field",
+  "LCR": "a group of baseball players stand together on the field",
+  "both": "a group of baseball players walk on the field"
+ },
+ "validation-git:say|validation_0060": {
+  "B0": "a dog with a frisbee in its mouth in the ocean",
+  "LCR": "a dog is running through the water with a toy in its mouth",
+  "both": "a dog is running through the water with a red toy in its mouth"
+ },
+ "validation-git:act|validation_0061": {
+  "B0": "a brown and white dog laying on a couch",
+  "LCR": "a brown and white dog laying on a couch",
+  "both": "a brown and white dog jumping on a tan leather chair"
+ },
+ "validation-git:say|validation_0066": {
+  "B0": "a dog playing with a frisbee on a beach",
+  "LCR": "three dogs running on the beach",
+  "both": "two dogs are running on a sandy beach"
+ },
+ "validation-git:act|validation_0076": {
+  "B0": "a young boy holding a soccer ball in his hands",
+  "LCR": "a young boy playing with a soccer ball",
+  "both": "a young boy holding a soccer ball in his hands"
+ },
+ "validation-git:act|validation_0077": {
+  "B0": "a man riding on the back of a brown horse",
+  "LCR": "a man riding on the back of a brown horse",
+  "both": "a man falling off a horse"
+ },
+ "validation-git:act|validation_0081": {
+  "B0": "a dog that is standing in the water",
+  "LCR": "a dog that is standing in the water",
+  "both": "a dog that is swimming in a pool"
+ },
+ "validation-git:say|validation_0088": {
+  "B0": "three dogs playing in the snow with a frisbee",
+  "LCR": "three dogs are running in the snow",
+  "both": "three dogs playing in the snow"
+ },
+ "validation-git:say|validation_0092": {
+  "B0": "two men sitting on a bench looking at something",
+  "LCR": "a group of people sitting on a ledge near water",
+  "both": "a group of people sit near the water"
+ },
+ "validation-git:act|validation_0113": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "LCR": "a man flying through the air while riding a skateboard",
+  "both": "a man flying through the air while jumping on a skateboard"
+ },
+ "validation-git:act|validation_0134": {
+  "B0": "a train track with a small boat on it",
+  "LCR": "a man is standing on the railroad tracks",
+  "both": "a person is walking down train tracks"
+ },
+ "validation-git:act|validation_0137": {
+  "B0": "a man standing in the water with a fishing net in his hand",
+  "LCR": "a woman standing in the water with a fishing net in her hand",
+  "both": "a girl standing in the water with a fishing net in her hand"
+ },
+ "validation-git:act|validation_0139": {
+  "B0": "a person jumping in the air with their feet in the air",
+  "LCR": "a person hanging their feet out of a window",
+  "both": "a person jumping in the air with their feet in the air"
+ },
+ "validation-git:act|validation_0146": {
+  "B0": "two women sitting on a rock in a park",
+  "LCR": "two women sitting on a rock in a park",
+  "both": "two women standing on a rock in a park"
+ },
+ "validation-git:say|validation_0152": {
+  "B0": "a man holding a frisbee while standing next to a dog",
+  "LCR": "a man is shooting a gun at a dog",
+  "both": "a man stands with a gun near a brown and white dog"
+ },
+ "validation-git:act|validation_0153": {
+  "B0": "a young girl walking down a sidewalk while talking on a cell phone",
+  "LCR": "a young woman walking down a sidewalk while talking on a cell phone",
+  "both": "a young girl walking down a sidewalk while talking on a cell phone"
+ },
+ "validation-git:act|validation_0169": {
+  "B0": "a woman holding a baby",
+  "LCR": "a woman playing a hula hoop in front of a crowd of people",
+  "both": "a woman holding a baby"
+ },
+ "validation-git:act|validation_0188": {
+  "B0": "a man flying through the air while riding a bike",
+  "LCR": "a man flying through the air while riding a bike",
+  "both": "a man flying through the air while jumping his bike"
+ },
+ "validation-git:act|validation_0218": {
+  "B0": "a man riding a snowboard down a snow covered slope",
+  "LCR": "a person in a red jacket is skiing down a snowy mountain",
+  "both": "a person in a red jacket on a snowy mountain"
+ },
+ "validation-git:act|validation_0220": {
+  "B0": "a woman is sitting on a boat in the water",
+  "LCR": "a woman is riding in a boat filled with goods",
+  "both": "a woman is sitting on a boat in the water"
+ },
+ "validation-git:say|validation_0241": {
+  "B0": "a dog catching a frisbee on a beach",
+  "LCR": "a dog is jumping up at a tennis ball on a beach",
+  "both": "a dog jumps up to catch a yellow ball on the beach"
+ },
+ "validation-git:say|validation_0293": {
+  "B0": "a wet dog with a frisbee in it s mouth",
+  "LCR": "a dog with a tennis ball in its mouth is in the water",
+  "both": "a brown dog is swimming with a tennis ball in its mouth"
+ },
+ "validation-git:act|validation_0297": {
+  "B0": "a man riding a bike over a tree in a forest",
+  "LCR": "a man riding a bike over a tree in a forest",
+  "both": "a man jumping a dirt bike in the air"
+ },
+ "validation-git:act|validation_0308": {
+  "B0": "a yellow chair in a tree",
+  "LCR": "a boy on a swing",
+  "both": "a boy jumping on a trampoline in a tree"
+ },
+ "validation-git:act|validation_0315": {
+  "B0": "a man flying through the air while riding a bicycle",
+  "LCR": "a man flying through the air while riding a bicycle",
+  "both": "a man flying through the air while jumping a bike"
+ },
+ "validation-git:act|validation_0325": {
+  "B0": "a woman and her dog playing with a frisbee",
+  "LCR": "a woman and her dog playing with a frisbee",
+  "both": "a woman and her dog catching a red frisbee"
+ },
+ "validation-git:act|validation_0347": {
+  "B0": "a man and a woman playing frisbee on a baseball field",
+  "LCR": "a man and a woman playing frisbee on a baseball field",
+  "both": "a man and a woman catching a frisbee in the air"
+ },
+ "validation-git:act|validation_0350": {
+  "B0": "a woman is walking through the grass",
+  "LCR": "a woman is walking through the grass",
+  "both": "a woman is running on a rocky path"
+ },
+ "validation-git:act|validation_0361": {
+  "B0": "a crowd of people standing around a man on a bike",
+  "LCR": "a crowd of people standing around a man on a bike",
+  "both": "a crowd of people riding bikes in a parking lot"
+ },
+ "validation-git:say|validation_0366": {
+  "B0": "a man flying through the air while riding a snowboard",
+  "LCR": "a person is doing a jump in the air",
+  "both": "a man is jumping his bike on a dirt hill"
+ },
+ "validation-git:say|validation_0382": {
+  "B0": "a young man and a woman sitting on a subway train",
+  "LCR": "a young man and a woman sitting together looking at each other",
+  "both": "asian man and woman looking at each other"
+ },
+ "validation-git:act|validation_0384": {
+  "B0": "a man and a woman sitting on a tree trunk",
+  "LCR": "a man and a woman laying on a tree branch",
+  "both": "a man and a woman sitting on a tree trunk"
+ },
+ "validation-git:say|validation_0399": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "LCR": "a person jumping off a dock into the water",
+  "both": "a man is jumping off a dock into the water"
+ },
+ "validation-git:say|validation_0425": {
+  "B0": "two dogs playing in the snow with a frisbee",
+  "LCR": "two dogs running in the snow",
+  "both": "two dogs playing in the snow"
+ },
+ "validation-git:act|validation_0433": {
+  "B0": "a group of children looking up at a camera",
+  "LCR": "a group of children holding up glasses",
+  "both": "a group of children looking up at a camera"
+ },
+ "validation-git:act|validation_0444": {
+  "B0": "two men are swimming in the water near rocks",
+  "LCR": "two men are swimming in the water near rocks",
+  "both": "two men are jumping off rocks into a body of water"
+ },
+ "validation-git:say|validation_0445": {
+  "B0": "a man standing on a platform looking at a cell phone",
+  "LCR": "a man is standing on a bridge looking at the sky",
+  "both": "a man stands on a railing looking at the sky"
+ },
+ "validation-git:act|validation_0484": {
+  "B0": "a couple of dogs that are standing in the dirt",
+  "LCR": "a couple of dogs that are standing in the dirt",
+  "both": "a couple of dogs that are running in the dirt"
+ },
+ "validation-git:act|validation_0491": {
+  "B0": "a group of people standing around a display of stuffed animals",
+  "LCR": "a group of people standing around a display of stuffed animals",
+  "both": "a group of people hanging up stuffed animals"
+ },
+ "validation-git:act|validation_0499": {
+  "B0": "a young girl is throwing a kite in a park",
+  "LCR": "a young girl is playing in the grass in front of a building",
+  "both": "a young girl is throwing a kite in a park"
+ },
+ "validation-git:act|validation_0507": {
+  "B0": "a white and brown dog jumping into the water",
+  "LCR": "a white and brown dog running through the water",
+  "both": "a white and brown dog jumping into the water"
+ },
+ "validation-git:say|validation_0523": {
+  "B0": "actor on the set of tv teen drama",
+  "LCR": "the woman is walking along the street holding a cup of coffee",
+  "both": "a woman in a black coat is holding a drink"
+ },
+ "validation-git:say|validation_0525": {
+  "B0": "a person standing on a beach holding a surfboard",
+  "LCR": "a person standing on a beach near the ocean",
+  "both": "a child in a red shirt is standing on the shore of a beach looking into the ocean"
+ },
+ "validation-git:say|validation_0526": {
+  "B0": "a dog jumping in the air with a frisbee in its mouth",
+  "LCR": "a dog jumping in the air with a toy in its mouth",
+  "both": "a brown and white dog jumps in the air"
+ },
+ "validation-git:say|validation_0528": {
+  "B0": "a woman talking on a cell phone next to a man",
+  "LCR": "a woman is in the middle of a group of people talking",
+  "both": "the woman is wearing a maroon jacket and has a cigarette in her ear"
+ },
+ "validation-git:say|validation_0530": {
+  "B0": "a group of people stand in a hospital bed",
+  "LCR": "a group of people are at a parade",
+  "both": "people sit at the top of a blue carousel"
+ },
+ "validation-git:act|validation_0557": {
+  "B0": "a little girl walking down a sidewalk",
+  "LCR": "a little girl walking down a sidewalk",
+  "both": "a little girl standing on the sidewalk"
+ },
+ "validation-git:act|validation_0564": {
+  "B0": "a couple of kids that are sitting in the grass",
+  "LCR": "a couple of kids that are laying on the grass",
+  "both": "a couple of kids that are sitting in the grass"
+ },
+ "validation-git:act|validation_0565": {
+  "B0": "basketball player looks to pass the ball during the first half against american football team",
+  "LCR": "basketball player holds the ball in his right hand",
+  "both": "basketball player looks to pass the ball during the first half against american football team"
+ },
+ "validation-git:say|validation_0568": {
+  "B0": "a man doing a trick on a skateboard in a park",
+  "LCR": "a shirtless man is jumping into the air in front of a group of people",
+  "both": "a boy jumping in the air"
+ },
+ "validation-git:act|validation_0589": {
+  "B0": "a young man plays his guitar in a field of dry grass",
+  "LCR": "a young woman plays her guitar in a field of dry grass",
+  "both": "a young girl plays her guitar in a field of dry grass"
+ },
+ "validation-git:act|validation_0617": {
+  "B0": "a man standing next to a dog on a field",
+  "LCR": "a man standing next to a dog on a field",
+  "both": "a man jumping in the air with a dog in his arms"
+ },
+ "validation-git:act|validation_0628": {
+  "B0": "a man riding a snowboard on top of a wooden ramp",
+  "LCR": "a man riding a snowboard on top of a wooden ramp",
+  "both": "a man jumping a ramp in the snow"
+ },
+ "validation-git:say|validation_0658": {
+  "B0": "a man sitting on a bench with other people in the background",
+  "LCR": "a man in a black shirt is sitting and smiling at the camera",
+  "both": "a man in a black shirt is sitting on the grass"
+ },
+ "validation-git:act|validation_0661": {
+  "B0": "a police dog standing next to a police officer",
+  "LCR": "a police dog walking in a parking lot",
+  "both": "a police dog running towards a crowd of people"
+ },
+ "validation-git:act|validation_0668": {
+  "B0": "a white dog with a long tail walking through leaves",
+  "LCR": "a white dog with a long tail walking through leaves",
+  "both": "a white dog with a long tail running through the leaves"
+ },
+ "validation-git:say|validation_0682": {
+  "B0": "person competes in the triathlon",
+  "LCR": "the little girl is running on the road",
+  "both": "a little girl running on a race course"
+ },
+ "validation-git:act|validation_0691": {
+  "B0": "a dog that is standing in the sand",
+  "LCR": "a dog that is standing in the sand",
+  "both": "a dog that is running on the beach with a toy in its mouth"
+ },
+ "validation-git:say|validation_0703": {
+  "B0": "a dog with a frisbee in its mouth",
+  "LCR": "a brown dog is playing with a toy in its mouth",
+  "both": "a brown dog is jumping in the air to catch a toy"
+ },
+ "validation-git:act|validation_0726": {
+  "B0": "a dog that is standing on a log",
+  "LCR": "a dog that is running on the beach",
+  "both": "a dog that is jumping over a log on the beach"
+ },
+ "validation-git:say|validation_0733": {
+  "B0": "a group of horses running around a race track",
+  "LCR": "a group of greyhound dogs race at night",
+  "both": "a group of greyhound dogs racing on a track"
+ },
+ "validation-git:act|validation_0745": {
+  "B0": "american football player carries the ball during a game against american football team",
+  "LCR": "american football player carries the ball during a game against american football team",
+  "both": "american football player plays the ball in front of a large crowd"
+ },
+ "validation-git:act|validation_0748": {
+  "B0": "a couple of kids walking in the snow",
+  "LCR": "a couple of kids standing in the snow",
+  "both": "a couple of kids walking in the snow"
+ },
+ "validation-git:say|validation_0750": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "LCR": "a man is jumping in the air in a field",
+  "both": "a man in a blue suit is jumping in the air"
+ },
+ "validation-git:act|validation_0758": {
+  "B0": "a group of people climbing up a rock wall",
+  "LCR": "a group of people climbing up a rock wall",
+  "both": "a group of people jumping off a rock into the water"
+ },
+ "validation-git:say|validation_0770": {
+  "B0": "actor and person share a kiss on the set of tv teen drama",
+  "LCR": "a man and woman are standing outside",
+  "both": "a man and a woman kissing in front of a crowd"
+ },
+ "validation-git:act|validation_0798": {
+  "B0": "a woman sitting on the ground",
+  "LCR": "a woman sitting on the ground",
+  "both": "a woman standing next to a man in a black hoodie"
+ },
+ "validation-git:say|validation_0814": {
+  "B0": "this is a photo of me in a beach chair",
+  "LCR": "a boy with a large pile of junk on the beach",
+  "both": "a woman is covered with seaweed at the beach"
+ },
+ "validation-git:say|validation_0829": {
+  "B0": "a girl jumps on a skateboard in front of a fountain",
+  "LCR": "a girl in a red tank top rollerblades outside in front of children in red shorts",
+  "both": "the girl in the red shirt is jumping on rollerblades"
+ },
+ "validation-git:say|validation_0845": {
+  "B0": "a little girl in a red kimono holding a kite",
+  "LCR": "a little girl in a red dress and holding colorful streamers",
+  "both": "a girl in a red dress is holding a party streamer"
+ },
+ "validation-git:say|validation_0859": {
+  "B0": "a man playing frisbee with a dog on a field",
+  "LCR": "a man is playing with a dog",
+  "both": "a man is playing with a brown and black dog"
+ },
+ "validation-git:act|validation_0876": {
+  "B0": "a couple of dogs that are standing on a fence",
+  "LCR": "a couple of dogs that are standing on a fence",
+  "both": "a couple of dogs that are jumping over a fence"
+ },
+ "validation-git:act|validation_0892": {
+  "B0": "a dog jumping in the air to catch a frisbee",
+  "LCR": "a brown and black dog is running on a path",
+  "both": "a brown and black dog jumps in the air"
+ },
+ "validation-git:say|validation_0897": {
+  "B0": "a man with a tie around his back",
+  "LCR": "a man kissing a woman s head",
+  "both": "a man kisses a woman s face"
+ },
+ "validation-git:say|validation_0907": {
+  "B0": "two women sitting on a bench taking a selfie",
+  "LCR": "two women sitting on a wall and one is taking a picture",
+  "both": "two girls are sitting on a wall one taking a picture"
+ },
+ "validation-git:say|validation_0913": {
+  "B0": "a man and a woman sit on a truck in the desert",
+  "LCR": "a group of people stand behind a barbed fence",
+  "both": "a group of people are filling water into a yellow tank"
+ },
+ "validation-git:say|validation_0925": {
+  "B0": "a group of women playing a game of frisbee",
+  "LCR": "a group of women playing a game on the beach",
+  "both": "a group of women play in the sand on the beach"
+ },
+ "validation-git:say|validation_0933": {
+  "B0": "a group of people holding up a kite",
+  "LCR": "people holding a blue and white umbrella in the middle of a group of children",
+  "both": "a group of children play with a large white object"
+ },
+ "validation-git:act|validation_0934": {
+  "B0": "a girl in a skirt and boots walking down the street",
+  "LCR": "a woman in a skirt and boots walking down the street",
+  "both": "a girl in a skirt and boots walking down the street"
+ },
+ "validation-git:act|validation_0947": {
+  "B0": "a person riding a bike in a skate park",
+  "LCR": "a person riding a bike in a skate park",
+  "both": "a person jumping a bike in the air"
+ },
+ "validation-git:act|validation_0950": {
+  "B0": "a young girl with dreadlocks stands on the beach",
+  "LCR": "a young girl with dreadlocks stands on the beach",
+  "both": "a young girl with dreadlocks runs on the beach"
+ },
+ "validation-git:say|validation_0951": {
+  "B0": "a group of people jumping in the air to catch a frisbee",
+  "LCR": "five people jumping in the air",
+  "both": "five people jumping in the air in a desert"
+ },
+ "validation-git:act|validation_0973": {
+  "B0": "a little girl in a colorful swimsuit jumps into the water",
+  "LCR": "a little girl in a colorful swimsuit swims in a swimming pool",
+  "both": "a little girl in a colorful swimsuit jumps into the water"
+ },
+ "validation-git:act|validation_0977": {
+  "B0": "a woman in a white dress sitting on the beach",
+  "LCR": "a woman in a white dress standing on the beach",
+  "both": "a woman in a white dress sitting on the beach"
+ },
+ "validation-git:act|validation_0982": {
+  "B0": "olympic athlete reacts after winning the women s triathlon",
+  "LCR": "a girl in a blue tank top wearing goggles",
+  "both": "a girl wearing a swimming cap and goggles"
+ },
+ "validation-git:act|validation_0998": {
+  "B0": "a girl walks through a ruined building",
+  "LCR": "a girl walks through a ruined building",
+  "both": "a girl runs in front of an old building"
+ }
+}

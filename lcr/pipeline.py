@@ -242,7 +242,7 @@ def relabel(rec: dict, new_claim: str, prop, scores, alts: list[str]) -> dict:
 
 
 @torch.no_grad()
-def run_v4(cap, image_ids, bs=32, progress=None, sam=None, include_references=True):
+def run_v4(cap, image_ids, bs=32, progress=None, sam=None, include_references=True, texts_by_id=None):
     """Live E3 extraction without reading E3 maps or human boxes.
 
     Retokenise the finished draft exactly as scripts/25 did, and expose only k=4
@@ -262,7 +262,8 @@ def run_v4(cap, image_ids, bs=32, progress=None, sam=None, include_references=Tr
                 mm[sp], owls[sp] = cache.open_blip(sp), cache.OwlCache(sp)
             features.append(np.array(mm[sp][idx]))
         emb = torch.from_numpy(np.stack(features)).float().to(cap.dev)
-        texts = cap.decode(cap.generate(emb))
+        # texts_by_id: check given captions (teacher forced) instead of drafting new ones
+        texts = cap.decode(cap.generate(emb)) if texts_by_id is None else [texts_by_id[i] for i in chunk]
         for b, (iid, text) in enumerate(zip(chunk, texts)):
             ids, mask = cap.encode_captions([text])
             ids = ids.to(cap.dev)
@@ -298,12 +299,15 @@ def run_v4(cap, image_ids, bs=32, progress=None, sam=None, include_references=Tr
 
 
 @torch.no_grad()
-def run_lcr(cap, image_ids, bs=32, progress=None, sam=None):
-    """One live attention-object checker. References never enter this inference path."""
+def run_lcr(cap, image_ids, bs=32, progress=None, sam=None, texts_by_id=None):
+    """One live attention-object checker. References never enter this inference path.
+
+    `texts_by_id` checks finished captions instead of drafting (Retell's re-check)."""
     from .region_evidence import RegionChecker, partition, proposal_logits
     checker = RegionChecker.load()
     owls = {}
-    for row, maps in run_v4(cap, image_ids, bs=bs, progress=progress, sam=sam, include_references=False):
+    for row, maps in run_v4(cap, image_ids, bs=bs, progress=progress, sam=sam, include_references=False,
+                             texts_by_id=texts_by_id):
         sp, idx = data.parse_id(row["id"])
         if sp not in owls:
             owls[sp] = cache.OwlCache(sp)

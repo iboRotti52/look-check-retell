@@ -1,0 +1,54 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 18022.73it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 5334.93it/s]
+n1000s1 calibration [0.5641275030581114, 2.439806347200509]
+cocodev0 29 captions with a broken word
+cocodev0 0 / 24
+cocodev0 1000 drafts, 24 doubted, without a place from Look 1 changed 23
+cocodev1 23 captions with a broken word
+cocodev1 0 / 33
+cocodev1 1000 drafts, 33 doubted, without a place from Look 0 changed 33
+n1000s2 calibration [0.6064876386843925, 2.3575030424074424]
+cocodev0 29 captions with a broken word
+cocodev0 0 / 27
+cocodev0 1000 drafts, 27 doubted, without a place from Look 1 changed 26
+cocodev1 23 captions with a broken word
+cocodev1 0 / 40
+cocodev1 1000 drafts, 40 doubted, without a place from Look 0 changed 40
+n4000s1 calibration [0.726190362426971, 1.1281940071644554]
+cocodev0 29 captions with a broken word
+cocodev0 0 / 41
+cocodev0 1000 drafts, 41 doubted, without a place from Look 1 changed 40
+cocodev1 23 captions with a broken word
+cocodev1 0 / 47
+cocodev1 1000 drafts, 47 doubted, without a place from Look 0 changed 47
+n4000s2 calibration [0.7339098712344343, 1.1813094546473932]
+cocodev0 29 captions with a broken word
+cocodev0 0 / 34
+cocodev0 1000 drafts, 34 doubted, without a place from Look 1 changed 33
+cocodev1 23 captions with a broken word
+cocodev1 0 / 49
+cocodev1 1000 drafts, 49 doubted, without a place from Look 0 changed 49
+n16000s1 calibration [0.8521729144416305, 0.6290862569886118]
+cocodev0 29 captions with a broken word
+cocodev0 0 / 37
+cocodev0 1000 drafts, 37 doubted, without a place from Look 1 changed 36
+cocodev1 23 captions with a broken word
+cocodev1 0 / 50
+cocodev1 1000 drafts, 50 doubted, without a place from Look 0 changed 50
+n16000s2 calibration [0.8503977424638094, 0.6084767157083899]
+cocodev0 29 captions with a broken word
+cocodev0 0 / 34
+cocodev0 1000 drafts, 34 doubted, without a place from Look 1 changed 33
+cocodev1 23 captions with a broken word
+cocodev1 0 / 56
+cocodev1 50 / 56
+cocodev1 1000 drafts, 55 doubted, without a place from Look 0 changed 55
+n78783s1 calibration [0.9345074233337594, 0.20116887208068857]
+cocodev0 29 captions with a broken word
+cocodev0 0 / 38
+cocodev0 1000 drafts, 38 doubted, without a place from Look 1 changed 37
+cocodev1 23 captions with a broken word
+cocodev1 0 / 51
+cocodev1 50 / 51
+cocodev1 1000 drafts, 51 doubted, without a place from Look 0 changed 51

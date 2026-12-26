@@ -1,0 +1,44 @@
+{
+ "d": {
+  "rows": 4050,
+  "wanted": 681,
+  "pictures_with_a_wanted_one": 656,
+  "large_wanted": 226,
+  "auc_eye_and_size": 0.844,
+  "auc_plus_look": 0.849,
+  "gap": [
+   0.0048,
+   0.0016,
+   0.0084
+  ],
+  "wanted_if_looked_at": 0.391,
+  "n_looked_at": 266,
+  "wanted_if_not": 0.152,
+  "big_wanted_if_looked_at": 0.42,
+  "big_wanted_if_not": 0.369
+ },
+ "h beam": {
+  "right": 2757,
+  "('right', 'same')": 56,
+  "seen": 80,
+  "('seen', 'same')": 4,
+  "missed": 32,
+  "('missed', 'same')": 2
+ },
+ "h n1": {
+  "right": 2681,
+  "('right', 'same')": 93,
+  "seen": 154,
+  "('seen', 'same')": 17,
+  "missed": 44,
+  "('missed', 'same')": 5
+ },
+ "h n2": {
+  "right": 2460,
+  "('right', 'same')": 75,
+  "seen": 222,
+  "('seen', 'same')": 24,
+  "missed": 26,
+  "('missed', 'same')": 3
+ }
+}

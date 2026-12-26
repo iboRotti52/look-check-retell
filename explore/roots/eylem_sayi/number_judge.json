@@ -1,0 +1,57 @@
+{
+ "all": {
+  "new": 22,
+  "old": 26,
+  "tie": 12
+ },
+ "many -> 1": {
+  "new": 2,
+  "old": 8,
+  "tie": 0
+ },
+ "thing": {
+  "new": 17,
+  "old": 16,
+  "tie": 6
+ },
+ "3 -> 1": {
+  "new": 0,
+  "old": 2,
+  "tie": 1
+ },
+ "person": {
+  "new": 5,
+  "old": 10,
+  "tie": 6
+ },
+ "3 -> more": {
+  "new": 6,
+  "old": 6,
+  "tie": 0
+ },
+ "1 -> more": {
+  "new": 0,
+  "old": 5,
+  "tie": 1
+ },
+ "2 -> more": {
+  "new": 9,
+  "old": 1,
+  "tie": 2
+ },
+ "2 -> 1": {
+  "new": 1,
+  "old": 3,
+  "tie": 4
+ },
+ "many -> more": {
+  "new": 1,
+  "old": 0,
+  "tie": 2
+ },
+ "plural -> 1": {
+  "new": 3,
+  "old": 1,
+  "tie": 2
+ }
+}

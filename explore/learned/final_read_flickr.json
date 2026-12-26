@@ -1,0 +1,533 @@
+{
+ "our model": {
+  "LCR vs B0": {
+   "different": 59,
+   "better": 33,
+   "worse": 7,
+   "tie": 19,
+   "score": [
+    0.831,
+    0.542,
+    1.119
+   ],
+   "absent": [
+    20,
+    9
+   ],
+   "broken": [
+    2,
+    1
+   ]
+  },
+  "rerank vs B0": {
+   "different": 59,
+   "better": 31,
+   "worse": 8,
+   "tie": 20,
+   "score": [
+    0.78,
+    0.475,
+    1.068
+   ],
+   "absent": [
+    20,
+    10
+   ],
+   "broken": [
+    2,
+    1
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 8,
+   "better": 4,
+   "worse": 2,
+   "tie": 2,
+   "score": [
+    0.375,
+    -0.637,
+    1.333
+   ],
+   "absent": [
+    1,
+    0
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "our model, actions only": {
+  "LCR vs B0": {
+   "different": 38,
+   "better": 18,
+   "worse": 5,
+   "tie": 15,
+   "score": [
+    0.632,
+    0.289,
+    0.974
+   ],
+   "absent": [
+    4,
+    5
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "rerank vs B0": {
+   "different": 38,
+   "better": 18,
+   "worse": 5,
+   "tie": 15,
+   "score": [
+    0.632,
+    0.289,
+    0.974
+   ],
+   "absent": [
+    4,
+    5
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 0,
+   "better": 0,
+   "worse": 0,
+   "tie": 0,
+   "score": [
+    NaN,
+    0.0,
+    0.0
+   ],
+   "absent": [
+    0,
+    0
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "our model, objects": {
+  "LCR vs B0": {
+   "different": 21,
+   "better": 15,
+   "worse": 2,
+   "tie": 4,
+   "score": [
+    1.19,
+    0.667,
+    1.619
+   ],
+   "absent": [
+    16,
+    4
+   ],
+   "broken": [
+    2,
+    1
+   ]
+  },
+  "rerank vs B0": {
+   "different": 21,
+   "better": 13,
+   "worse": 3,
+   "tie": 5,
+   "score": [
+    1.048,
+    0.476,
+    1.571
+   ],
+   "absent": [
+    16,
+    5
+   ],
+   "broken": [
+    2,
+    1
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 8,
+   "better": 4,
+   "worse": 2,
+   "tie": 2,
+   "score": [
+    0.375,
+    -0.6,
+    1.333
+   ],
+   "absent": [
+    1,
+    0
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "GIT": {
+  "LCR vs B0": {
+   "different": 142,
+   "better": 106,
+   "worse": 15,
+   "tie": 21,
+   "score": [
+    1.127,
+    0.93,
+    1.317
+   ],
+   "absent": [
+    84,
+    12
+   ],
+   "broken": [
+    0,
+    1
+   ]
+  },
+  "rerank vs B0": {
+   "different": 142,
+   "better": 105,
+   "worse": 16,
+   "tie": 21,
+   "score": [
+    1.211,
+    1.007,
+    1.409
+   ],
+   "absent": [
+    84,
+    15
+   ],
+   "broken": [
+    0,
+    1
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 70,
+   "better": 17,
+   "worse": 23,
+   "tie": 30,
+   "score": [
+    -0.171,
+    -0.435,
+    0.071
+   ],
+   "absent": [
+    9,
+    6
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "GIT, actions only": {
+  "LCR vs B0": {
+   "different": 49,
+   "better": 27,
+   "worse": 14,
+   "tie": 8,
+   "score": [
+    0.49,
+    0.122,
+    0.837
+   ],
+   "absent": [
+    4,
+    5
+   ],
+   "broken": [
+    0,
+    1
+   ]
+  },
+  "rerank vs B0": {
+   "different": 49,
+   "better": 27,
+   "worse": 14,
+   "tie": 8,
+   "score": [
+    0.49,
+    0.122,
+    0.837
+   ],
+   "absent": [
+    4,
+    5
+   ],
+   "broken": [
+    0,
+    1
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 0,
+   "better": 0,
+   "worse": 0,
+   "tie": 0,
+   "score": [
+    NaN,
+    0.0,
+    0.0
+   ],
+   "absent": [
+    0,
+    0
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "GIT, objects": {
+  "LCR vs B0": {
+   "different": 93,
+   "better": 79,
+   "worse": 1,
+   "tie": 13,
+   "score": [
+    1.462,
+    1.269,
+    1.656
+   ],
+   "absent": [
+    80,
+    7
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "rerank vs B0": {
+   "different": 93,
+   "better": 78,
+   "worse": 2,
+   "tie": 13,
+   "score": [
+    1.591,
+    1.376,
+    1.796
+   ],
+   "absent": [
+    80,
+    10
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 70,
+   "better": 17,
+   "worse": 23,
+   "tie": 30,
+   "score": [
+    -0.171,
+    -0.429,
+    0.088
+   ],
+   "absent": [
+    9,
+    6
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "together": {
+  "LCR vs B0": {
+   "different": 201,
+   "better": 139,
+   "worse": 22,
+   "tie": 40,
+   "score": [
+    1.04,
+    0.869,
+    1.217
+   ],
+   "absent": [
+    104,
+    21
+   ],
+   "broken": [
+    2,
+    2
+   ]
+  },
+  "rerank vs B0": {
+   "different": 201,
+   "better": 136,
+   "worse": 24,
+   "tie": 41,
+   "score": [
+    1.085,
+    0.895,
+    1.272
+   ],
+   "absent": [
+    104,
+    25
+   ],
+   "broken": [
+    2,
+    2
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 78,
+   "better": 21,
+   "worse": 25,
+   "tie": 32,
+   "score": [
+    -0.115,
+    -0.392,
+    0.153
+   ],
+   "absent": [
+    10,
+    6
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "together, actions only": {
+  "LCR vs B0": {
+   "different": 87,
+   "better": 45,
+   "worse": 19,
+   "tie": 23,
+   "score": [
+    0.552,
+    0.276,
+    0.84
+   ],
+   "absent": [
+    8,
+    10
+   ],
+   "broken": [
+    0,
+    1
+   ]
+  },
+  "rerank vs B0": {
+   "different": 87,
+   "better": 45,
+   "worse": 19,
+   "tie": 23,
+   "score": [
+    0.552,
+    0.276,
+    0.84
+   ],
+   "absent": [
+    8,
+    10
+   ],
+   "broken": [
+    0,
+    1
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 0,
+   "better": 0,
+   "worse": 0,
+   "tie": 0,
+   "score": [
+    NaN,
+    0.0,
+    0.0
+   ],
+   "absent": [
+    0,
+    0
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "together, objects": {
+  "LCR vs B0": {
+   "different": 114,
+   "better": 94,
+   "worse": 3,
+   "tie": 17,
+   "score": [
+    1.412,
+    1.222,
+    1.604
+   ],
+   "absent": [
+    96,
+    11
+   ],
+   "broken": [
+    2,
+    1
+   ]
+  },
+  "rerank vs B0": {
+   "different": 114,
+   "better": 91,
+   "worse": 5,
+   "tie": 18,
+   "score": [
+    1.491,
+    1.261,
+    1.718
+   ],
+   "absent": [
+    96,
+    15
+   ],
+   "broken": [
+    2,
+    1
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 78,
+   "better": 21,
+   "worse": 25,
+   "tie": 32,
+   "score": [
+    -0.115,
+    -0.382,
+    0.151
+   ],
+   "absent": [
+    10,
+    6
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ }
+}

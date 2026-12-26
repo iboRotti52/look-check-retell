@@ -1,0 +1,41 @@
+{
+ "read": 36,
+ "means_a_COCO_thing": 13,
+ "right": {
+  "look": 10,
+  "look_eye": 11,
+  "look_kin": 5,
+  "look_eye_kin": 5,
+  "det": 3,
+  "eye": 9,
+  "eye_kin": 5,
+  "elsewhere": 2
+ },
+ "gaps": {
+  "look - det": [
+   0.538,
+   0.154,
+   0.846
+  ],
+  "look - eye": [
+   0.077,
+   -0.154,
+   0.308
+  ],
+  "look - eye_kin": [
+   0.385,
+   0.0,
+   0.692
+  ],
+  "look - elsewhere": [
+   0.615,
+   0.385,
+   0.846
+  ],
+  "look_eye - eye": [
+   0.154,
+   0.0,
+   0.385
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "all": {
+  "n": 119,
+  "better": 44,
+  "worse": 30,
+  "tie": 45,
+  "mean": 0.2,
+  "ci95": [
+   -0.02,
+   0.43
+  ],
+  "absent": [
+   20,
+   15
+  ]
+ },
+ "ours": {
+  "n": 64,
+  "better": 23,
+  "worse": 14,
+  "tie": 27,
+  "mean": 0.25,
+  "ci95": [
+   -0.05,
+   0.56
+  ],
+  "absent": [
+   12,
+   7
+  ]
+ },
+ "git": {
+  "n": 55,
+  "better": 21,
+  "worse": 16,
+  "tie": 18,
+  "mean": 0.15,
+  "ci95": [
+   -0.16,
+   0.47
+  ],
+  "absent": [
+   8,
+   8
+  ]
+ },
+ "told_from_the_person": {
+  "n": 20,
+  "better": 9,
+  "worse": 5,
+  "tie": 6,
+  "mean": 0.3,
+  "ci95": [
+   -0.25,
+   0.89
+  ],
+  "absent": [
+   4,
+   2
+  ]
+ },
+ "told_from_the_picture": {
+  "n": 99,
+  "better": 35,
+  "worse": 25,
+  "tie": 39,
+  "mean": 0.18,
+  "ci95": [
+   -0.05,
+   0.42
+  ],
+  "absent": [
+   16,
+   13
+  ]
+ },
+ "person_from_look": {
+  "n": 116,
+  "better": 42,
+  "worse": 30,
+  "tie": 44,
+  "mean": 0.17,
+  "ci95": [
+   -0.04,
+   0.4
+  ],
+  "absent": [
+   18,
+   15
+  ]
+ },
+ "gate": false
+}

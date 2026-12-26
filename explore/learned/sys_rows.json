@@ -1,0 +1,1348 @@
+{
+ "fit": {
+  "beam|system": {
+   "U": 5.97,
+   "changed": 225,
+   "removed": [
+    112,
+    34
+   ],
+   "added": [
+    4,
+    105
+   ],
+   "CHAIR_i": 1.54,
+   "recall": 42.3,
+   "CIDEr": 1.0471,
+   "broken": 0
+  },
+  "beam|onepool": {
+   "U": 6.13,
+   "changed": 225,
+   "removed": [
+    111,
+    27
+   ],
+   "added": [
+    4,
+    104
+   ],
+   "CHAIR_i": 1.56,
+   "recall": 42.36,
+   "CIDEr": 1.0467,
+   "broken": 0
+  },
+  "beam|elsewhere": {
+   "U": 5.73,
+   "changed": 225,
+   "removed": [
+    112,
+    34
+   ],
+   "added": [
+    4,
+    98
+   ],
+   "CHAIR_i": 1.54,
+   "recall": 42.22,
+   "CIDEr": 1.0454,
+   "broken": 0
+  },
+  "beam|no_look": {
+   "U": 5.53,
+   "changed": 225,
+   "removed": [
+    112,
+    36
+   ],
+   "added": [
+    4,
+    94
+   ],
+   "CHAIR_i": 1.55,
+   "recall": 42.16,
+   "CIDEr": 1.0461,
+   "broken": 0
+  },
+  "beam|pool": {
+   "U": 5.4,
+   "changed": 225,
+   "removed": [
+    112,
+    43
+   ],
+   "added": [
+    5,
+    98
+   ],
+   "CHAIR_i": 1.57,
+   "recall": 42.13,
+   "CIDEr": 1.0459,
+   "broken": 0
+  },
+  "beam|cut": {
+   "U": 2.57,
+   "changed": 122,
+   "removed": [
+    23,
+    9
+   ],
+   "added": [
+    2,
+    65
+   ],
+   "CHAIR_i": 3.55,
+   "recall": 42.14,
+   "CIDEr": 1.0409,
+   "broken": 0
+  },
+  "beam|words": {
+   "U": 1.97,
+   "changed": 94,
+   "removed": [
+    0,
+    4
+   ],
+   "added": [
+    2,
+    65
+   ],
+   "CHAIR_i": 4.05,
+   "recall": 42.19,
+   "CIDEr": 1.0399,
+   "broken": 0
+  },
+  "beam|raw": {
+   "U": 3.97,
+   "changed": 131,
+   "removed": [
+    112,
+    30
+   ],
+   "added": [
+    3,
+    40
+   ],
+   "CHAIR_i": 1.54,
+   "recall": 41.66,
+   "CIDEr": 1.0286,
+   "broken": 94
+  },
+  "beam|rand": {
+   "U": -0.3,
+   "changed": 163,
+   "removed": [
+    1,
+    82
+   ],
+   "added": [
+    2,
+    74
+   ],
+   "CHAIR_i": 4.09,
+   "recall": 41.47,
+   "CIDEr": 1.0279,
+   "broken": 0
+  },
+  "beam|draft": {
+   "U": 0.0,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "CHAIR_i": 4.06,
+   "recall": 41.56,
+   "CIDEr": 1.021,
+   "broken": 94
+  },
+  "beam|old": {
+   "U": 3.97,
+   "changed": 131,
+   "removed": [
+    112,
+    30
+   ],
+   "added": [
+    2,
+    39
+   ],
+   "CHAIR_i": 1.52,
+   "recall": 41.65,
+   "CIDEr": 1.0285,
+   "broken": 97
+  },
+  "n1|system": {
+   "U": 11.9,
+   "changed": 136,
+   "removed": [
+    74,
+    15
+   ],
+   "added": [
+    1,
+    61
+   ],
+   "CHAIR_i": 2.14,
+   "recall": 39.77,
+   "CIDEr": 0.6864,
+   "broken": 0
+  },
+  "n1|onepool": {
+   "U": 12.6,
+   "changed": 136,
+   "removed": [
+    74,
+    8
+   ],
+   "added": [
+    2,
+    62
+   ],
+   "CHAIR_i": 2.2,
+   "recall": 40.02,
+   "CIDEr": 0.6946,
+   "broken": 0
+  },
+  "n1|elsewhere": {
+   "U": 11.2,
+   "changed": 136,
+   "removed": [
+    74,
+    18
+   ],
+   "added": [
+    1,
+    57
+   ],
+   "CHAIR_i": 2.15,
+   "recall": 39.55,
+   "CIDEr": 0.6865,
+   "broken": 0
+  },
+  "n1|no_look": {
+   "U": 11.3,
+   "changed": 136,
+   "removed": [
+    74,
+    17
+   ],
+   "added": [
+    2,
+    58
+   ],
+   "CHAIR_i": 2.22,
+   "recall": 39.61,
+   "CIDEr": 0.6876,
+   "broken": 0
+  },
+  "n1|pool": {
+   "U": 11.5,
+   "changed": 136,
+   "removed": [
+    74,
+    19
+   ],
+   "added": [
+    2,
+    62
+   ],
+   "CHAIR_i": 2.22,
+   "recall": 39.68,
+   "CIDEr": 0.6986,
+   "broken": 0
+  },
+  "n1|cut": {
+   "U": 4.8,
+   "changed": 83,
+   "removed": [
+    20,
+    3
+   ],
+   "added": [
+    1,
+    32
+   ],
+   "CHAIR_i": 6.16,
+   "recall": 39.24,
+   "CIDEr": 0.6526,
+   "broken": 0
+  },
+  "n1|words": {
+   "U": 2.9,
+   "changed": 65,
+   "removed": [
+    1,
+    2
+   ],
+   "added": [
+    2,
+    32
+   ],
+   "CHAIR_i": 7.44,
+   "recall": 39.27,
+   "CIDEr": 0.6497,
+   "broken": 0
+  },
+  "n1|raw": {
+   "U": 8.9,
+   "changed": 75,
+   "removed": [
+    73,
+    13
+   ],
+   "added": [
+    1,
+    30
+   ],
+   "CHAIR_i": 2.27,
+   "recall": 38.86,
+   "CIDEr": 0.6575,
+   "broken": 61
+  },
+  "n1|rand": {
+   "U": 2.9,
+   "changed": 65,
+   "removed": [
+    1,
+    2
+   ],
+   "added": [
+    2,
+    32
+   ],
+   "CHAIR_i": 7.44,
+   "recall": 39.27,
+   "CIDEr": 0.6497,
+   "broken": 0
+  },
+  "n1|draft": {
+   "U": 0.0,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "CHAIR_i": 7.62,
+   "recall": 38.33,
+   "CIDEr": 0.6216,
+   "broken": 65
+  },
+  "n1|old": {
+   "U": 8.9,
+   "changed": 75,
+   "removed": [
+    73,
+    13
+   ],
+   "added": [
+    1,
+    30
+   ],
+   "CHAIR_i": 2.27,
+   "recall": 38.86,
+   "CIDEr": 0.657,
+   "broken": 62
+  },
+  "n2|system": {
+   "U": 17.3,
+   "changed": 201,
+   "removed": [
+    111,
+    31
+   ],
+   "added": [
+    2,
+    95
+   ],
+   "CHAIR_i": 2.23,
+   "recall": 37.43,
+   "CIDEr": 0.4925,
+   "broken": 0
+  },
+  "n2|onepool": {
+   "U": 18.1,
+   "changed": 201,
+   "removed": [
+    110,
+    25
+   ],
+   "added": [
+    4,
+    100
+   ],
+   "CHAIR_i": 2.44,
+   "recall": 37.77,
+   "CIDEr": 0.522,
+   "broken": 0
+  },
+  "n2|elsewhere": {
+   "U": 17.1,
+   "changed": 201,
+   "removed": [
+    111,
+    32
+   ],
+   "added": [
+    2,
+    94
+   ],
+   "CHAIR_i": 2.23,
+   "recall": 37.37,
+   "CIDEr": 0.4977,
+   "broken": 0
+  },
+  "n2|no_look": {
+   "U": 16.4,
+   "changed": 201,
+   "removed": [
+    111,
+    35
+   ],
+   "added": [
+    4,
+    92
+   ],
+   "CHAIR_i": 2.39,
+   "recall": 37.21,
+   "CIDEr": 0.5034,
+   "broken": 0
+  },
+  "n2|pool": {
+   "U": 17.2,
+   "changed": 201,
+   "removed": [
+    111,
+    38
+   ],
+   "added": [
+    4,
+    103
+   ],
+   "CHAIR_i": 2.38,
+   "recall": 37.46,
+   "CIDEr": 0.5257,
+   "broken": 0
+  },
+  "n2|cut": {
+   "U": 5.0,
+   "changed": 117,
+   "removed": [
+    25,
+    11
+   ],
+   "added": [
+    1,
+    37
+   ],
+   "CHAIR_i": 8.66,
+   "recall": 36.24,
+   "CIDEr": 0.4373,
+   "broken": 0
+  },
+  "n2|words": {
+   "U": 2.9,
+   "changed": 92,
+   "removed": [
+    3,
+    8
+   ],
+   "added": [
+    3,
+    37
+   ],
+   "CHAIR_i": 10.17,
+   "recall": 36.34,
+   "CIDEr": 0.4356,
+   "broken": 0
+  },
+  "n2|raw": {
+   "U": 14.4,
+   "changed": 112,
+   "removed": [
+    110,
+    23
+   ],
+   "added": [
+    2,
+    59
+   ],
+   "CHAIR_i": 2.43,
+   "recall": 36.56,
+   "CIDEr": 0.4581,
+   "broken": 89
+  },
+  "n2|rand": {
+   "U": 2.9,
+   "changed": 92,
+   "removed": [
+    3,
+    8
+   ],
+   "added": [
+    3,
+    37
+   ],
+   "CHAIR_i": 10.17,
+   "recall": 36.34,
+   "CIDEr": 0.4356,
+   "broken": 0
+  },
+  "n2|draft": {
+   "U": 0.0,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "CHAIR_i": 10.45,
+   "recall": 35.43,
+   "CIDEr": 0.4012,
+   "broken": 92
+  },
+  "n2|old": {
+   "U": 14.3,
+   "changed": 112,
+   "removed": [
+    110,
+    23
+   ],
+   "added": [
+    2,
+    58
+   ],
+   "CHAIR_i": 2.43,
+   "recall": 36.53,
+   "CIDEr": 0.4576,
+   "broken": 90
+  },
+  "system - system": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "system - onepool": [
+   -0.267,
+   -0.544,
+   -0.011
+  ],
+  "system - elsewhere": [
+   0.2,
+   -0.067,
+   0.456
+  ],
+  "system - no_look": [
+   0.489,
+   0.2,
+   0.822
+  ],
+  "system - pool": [
+   0.556,
+   0.2,
+   0.945
+  ],
+  "system - cut": [
+   4.844,
+   3.911,
+   5.878
+  ],
+  "system - words": [
+   5.711,
+   4.711,
+   6.8
+  ],
+  "system - raw": [
+   2.056,
+   1.556,
+   2.589
+  ],
+  "system - rand": [
+   7.622,
+   6.455,
+   8.789
+  ],
+  "system - draft": [
+   7.744,
+   6.6,
+   8.933
+  ],
+  "system - old": [
+   2.044,
+   1.544,
+   2.578
+  ]
+ },
+ "dev": {
+  "beam|system": {
+   "U": 5.3,
+   "changed": 138,
+   "removed": [
+    70,
+    26
+   ],
+   "added": [
+    0,
+    62
+   ],
+   "CHAIR_i": 1.68,
+   "recall": 41.94,
+   "CIDEr": 1.0491,
+   "broken": 0
+  },
+  "beam|onepool": {
+   "U": 5.6,
+   "changed": 138,
+   "removed": [
+    70,
+    20
+   ],
+   "added": [
+    0,
+    62
+   ],
+   "CHAIR_i": 1.68,
+   "recall": 42.03,
+   "CIDEr": 1.0503,
+   "broken": 0
+  },
+  "beam|elsewhere": {
+   "U": 5.35,
+   "changed": 138,
+   "removed": [
+    70,
+    27
+   ],
+   "added": [
+    0,
+    64
+   ],
+   "CHAIR_i": 1.68,
+   "recall": 41.95,
+   "CIDEr": 1.0509,
+   "broken": 0
+  },
+  "beam|no_look": {
+   "U": 5.25,
+   "changed": 138,
+   "removed": [
+    70,
+    27
+   ],
+   "added": [
+    0,
+    62
+   ],
+   "CHAIR_i": 1.68,
+   "recall": 41.92,
+   "CIDEr": 1.0486,
+   "broken": 0
+  },
+  "beam|pool": {
+   "U": 5.2,
+   "changed": 138,
+   "removed": [
+    70,
+    29
+   ],
+   "added": [
+    0,
+    63
+   ],
+   "CHAIR_i": 1.68,
+   "recall": 41.91,
+   "CIDEr": 1.0488,
+   "broken": 0
+  },
+  "beam|cut": {
+   "U": 2.15,
+   "changed": 67,
+   "removed": [
+    13,
+    3
+   ],
+   "added": [
+    0,
+    33
+   ],
+   "CHAIR_i": 3.68,
+   "recall": 41.84,
+   "CIDEr": 1.0446,
+   "broken": 0
+  },
+  "beam|words": {
+   "U": 1.6,
+   "changed": 52,
+   "removed": [
+    0,
+    1
+   ],
+   "added": [
+    0,
+    33
+   ],
+   "CHAIR_i": 4.1,
+   "recall": 41.88,
+   "CIDEr": 1.0439,
+   "broken": 0
+  },
+  "beam|raw": {
+   "U": 3.7,
+   "changed": 86,
+   "removed": [
+    70,
+    25
+   ],
+   "added": [
+    0,
+    29
+   ],
+   "CHAIR_i": 1.7,
+   "recall": 41.44,
+   "CIDEr": 1.0387,
+   "broken": 52
+  },
+  "beam|rand": {
+   "U": -1.25,
+   "changed": 108,
+   "removed": [
+    1,
+    63
+   ],
+   "added": [
+    3,
+    40
+   ],
+   "CHAIR_i": 4.24,
+   "recall": 41.01,
+   "CIDEr": 1.0345,
+   "broken": 0
+  },
+  "beam|draft": {
+   "U": 0.0,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "CHAIR_i": 4.15,
+   "recall": 41.37,
+   "CIDEr": 1.0335,
+   "broken": 52
+  },
+  "beam|old": {
+   "U": 3.7,
+   "changed": 86,
+   "removed": [
+    70,
+    25
+   ],
+   "added": [
+    0,
+    29
+   ],
+   "CHAIR_i": 1.7,
+   "recall": 41.44,
+   "CIDEr": 1.0388,
+   "broken": 54
+  },
+  "git|system": {
+   "U": 3.75,
+   "changed": 77,
+   "removed": [
+    64,
+    22
+   ],
+   "added": [
+    0,
+    33
+   ],
+   "CHAIR_i": 1.37,
+   "recall": 44.44,
+   "CIDEr": 1.2901,
+   "broken": 0
+  },
+  "git|onepool": {
+   "U": 3.65,
+   "changed": 77,
+   "removed": [
+    63,
+    19
+   ],
+   "added": [
+    0,
+    29
+   ],
+   "CHAIR_i": 1.41,
+   "recall": 44.42,
+   "CIDEr": 1.2887,
+   "broken": 0
+  },
+  "git|elsewhere": {
+   "U": 3.2,
+   "changed": 77,
+   "removed": [
+    64,
+    24
+   ],
+   "added": [
+    0,
+    24
+   ],
+   "CHAIR_i": 1.38,
+   "recall": 44.26,
+   "CIDEr": 1.2856,
+   "broken": 0
+  },
+  "git|no_look": {
+   "U": 2.85,
+   "changed": 77,
+   "removed": [
+    63,
+    28
+   ],
+   "added": [
+    0,
+    22
+   ],
+   "CHAIR_i": 1.41,
+   "recall": 44.17,
+   "CIDEr": 1.2842,
+   "broken": 0
+  },
+  "git|pool": {
+   "U": 3.4,
+   "changed": 77,
+   "removed": [
+    64,
+    29
+   ],
+   "added": [
+    0,
+    33
+   ],
+   "CHAIR_i": 1.38,
+   "recall": 44.33,
+   "CIDEr": 1.2862,
+   "broken": 0
+  },
+  "git|cut": {
+   "U": 0.6,
+   "changed": 23,
+   "removed": [
+    18,
+    6
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "CHAIR_i": 2.88,
+   "recall": 44.17,
+   "CIDEr": 1.2835,
+   "broken": 0
+  },
+  "git|words": {
+   "U": 0.0,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "CHAIR_i": 3.45,
+   "recall": 44.26,
+   "CIDEr": 1.2841,
+   "broken": 0
+  },
+  "git|raw": {
+   "U": 3.75,
+   "changed": 77,
+   "removed": [
+    64,
+    22
+   ],
+   "added": [
+    0,
+    33
+   ],
+   "CHAIR_i": 1.37,
+   "recall": 44.44,
+   "CIDEr": 1.2901,
+   "broken": 0
+  },
+  "git|rand": {
+   "U": -2.85,
+   "changed": 58,
+   "removed": [
+    3,
+    64
+   ],
+   "added": [
+    4,
+    8
+   ],
+   "CHAIR_i": 3.55,
+   "recall": 43.38,
+   "CIDEr": 1.2616,
+   "broken": 0
+  },
+  "git|draft": {
+   "U": 0.0,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "CHAIR_i": 3.45,
+   "recall": 44.26,
+   "CIDEr": 1.2841,
+   "broken": 0
+  },
+  "git|old": {
+   "U": 3.75,
+   "changed": 77,
+   "removed": [
+    64,
+    22
+   ],
+   "added": [
+    0,
+    33
+   ],
+   "CHAIR_i": 1.37,
+   "recall": 44.44,
+   "CIDEr": 1.2901,
+   "broken": 1
+  },
+  "n1|system": {
+   "U": 9.5,
+   "changed": 253,
+   "removed": [
+    138,
+    47
+   ],
+   "added": [
+    4,
+    103
+   ],
+   "CHAIR_i": 2.06,
+   "recall": 40.04,
+   "CIDEr": 0.6932,
+   "broken": 1
+  },
+  "n1|onepool": {
+   "U": 10.55,
+   "changed": 253,
+   "removed": [
+    138,
+    32
+   ],
+   "added": [
+    2,
+    107
+   ],
+   "CHAIR_i": 1.98,
+   "recall": 40.34,
+   "CIDEr": 0.7014,
+   "broken": 1
+  },
+  "n1|elsewhere": {
+   "U": 9.05,
+   "changed": 253,
+   "removed": [
+    138,
+    48
+   ],
+   "added": [
+    2,
+    93
+   ],
+   "CHAIR_i": 2.0,
+   "recall": 39.86,
+   "CIDEr": 0.6913,
+   "broken": 1
+  },
+  "n1|no_look": {
+   "U": 9.45,
+   "changed": 252,
+   "removed": [
+    138,
+    46
+   ],
+   "added": [
+    1,
+    98
+   ],
+   "CHAIR_i": 1.96,
+   "recall": 39.97,
+   "CIDEr": 0.6961,
+   "broken": 1
+  },
+  "n1|pool": {
+   "U": 9.85,
+   "changed": 252,
+   "removed": [
+    138,
+    50
+   ],
+   "added": [
+    2,
+    111
+   ],
+   "CHAIR_i": 1.99,
+   "recall": 40.12,
+   "CIDEr": 0.7017,
+   "broken": 1
+  },
+  "n1|cut": {
+   "U": 3.4,
+   "changed": 149,
+   "removed": [
+    37,
+    13
+   ],
+   "added": [
+    3,
+    47
+   ],
+   "CHAIR_i": 5.57,
+   "recall": 39.69,
+   "CIDEr": 0.6652,
+   "broken": 1
+  },
+  "n1|words": {
+   "U": 1.95,
+   "changed": 113,
+   "removed": [
+    4,
+    8
+   ],
+   "added": [
+    4,
+    47
+   ],
+   "CHAIR_i": 6.65,
+   "recall": 39.77,
+   "CIDEr": 0.6639,
+   "broken": 1
+  },
+  "n1|raw": {
+   "U": 7.5,
+   "changed": 150,
+   "removed": [
+    137,
+    41
+   ],
+   "added": [
+    4,
+    58
+   ],
+   "CHAIR_i": 2.13,
+   "recall": 39.42,
+   "CIDEr": 0.674,
+   "broken": 103
+  },
+  "n1|rand": {
+   "U": 1.95,
+   "changed": 113,
+   "removed": [
+    4,
+    8
+   ],
+   "added": [
+    4,
+    47
+   ],
+   "CHAIR_i": 6.65,
+   "recall": 39.77,
+   "CIDEr": 0.6639,
+   "broken": 1
+  },
+  "n1|draft": {
+   "U": 0.0,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "CHAIR_i": 6.71,
+   "recall": 39.16,
+   "CIDEr": 0.6441,
+   "broken": 113
+  },
+  "n1|old": {
+   "U": 7.55,
+   "changed": 150,
+   "removed": [
+    137,
+    41
+   ],
+   "added": [
+    4,
+    59
+   ],
+   "CHAIR_i": 2.13,
+   "recall": 39.44,
+   "CIDEr": 0.674,
+   "broken": 104
+  },
+  "n2|system": {
+   "U": 16.3,
+   "changed": 396,
+   "removed": [
+    218,
+    54
+   ],
+   "added": [
+    8,
+    170
+   ],
+   "CHAIR_i": 2.69,
+   "recall": 37.45,
+   "CIDEr": 0.4915,
+   "broken": 1
+  },
+  "n2|onepool": {
+   "U": 17.9,
+   "changed": 396,
+   "removed": [
+    216,
+    40
+   ],
+   "added": [
+    8,
+    190
+   ],
+   "CHAIR_i": 2.72,
+   "recall": 37.98,
+   "CIDEr": 0.5113,
+   "broken": 1
+  },
+  "n2|elsewhere": {
+   "U": 15.9,
+   "changed": 396,
+   "removed": [
+    217,
+    53
+   ],
+   "added": [
+    7,
+    161
+   ],
+   "CHAIR_i": 2.7,
+   "recall": 37.32,
+   "CIDEr": 0.4924,
+   "broken": 1
+  },
+  "n2|no_look": {
+   "U": 16.55,
+   "changed": 396,
+   "removed": [
+    219,
+    53
+   ],
+   "added": [
+    6,
+    171
+   ],
+   "CHAIR_i": 2.58,
+   "recall": 37.48,
+   "CIDEr": 0.5,
+   "broken": 1
+  },
+  "n2|pool": {
+   "U": 17.2,
+   "changed": 396,
+   "removed": [
+    220,
+    58
+   ],
+   "added": [
+    8,
+    190
+   ],
+   "CHAIR_i": 2.6,
+   "recall": 37.7,
+   "CIDEr": 0.5129,
+   "broken": 1
+  },
+  "n2|cut": {
+   "U": 5.55,
+   "changed": 251,
+   "removed": [
+    59,
+    12
+   ],
+   "added": [
+    8,
+    72
+   ],
+   "CHAIR_i": 8.45,
+   "recall": 36.57,
+   "CIDEr": 0.443,
+   "broken": 1
+  },
+  "n2|words": {
+   "U": 2.9,
+   "changed": 200,
+   "removed": [
+    7,
+    12
+   ],
+   "added": [
+    9,
+    72
+   ],
+   "CHAIR_i": 10.16,
+   "recall": 36.57,
+   "CIDEr": 0.4411,
+   "broken": 1
+  },
+  "n2|raw": {
+   "U": 13.9,
+   "changed": 216,
+   "removed": [
+    217,
+    43
+   ],
+   "added": [
+    3,
+    107
+   ],
+   "CHAIR_i": 2.59,
+   "recall": 36.63,
+   "CIDEr": 0.4616,
+   "broken": 180
+  },
+  "n2|rand": {
+   "U": 2.9,
+   "changed": 200,
+   "removed": [
+    7,
+    12
+   ],
+   "added": [
+    9,
+    72
+   ],
+   "CHAIR_i": 10.16,
+   "recall": 36.57,
+   "CIDEr": 0.4411,
+   "broken": 1
+  },
+  "n2|draft": {
+   "U": 0.0,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "CHAIR_i": 10.37,
+   "recall": 35.62,
+   "CIDEr": 0.4065,
+   "broken": 200
+  },
+  "n2|old": {
+   "U": 13.65,
+   "changed": 216,
+   "removed": [
+    217,
+    43
+   ],
+   "added": [
+    3,
+    102
+   ],
+   "CHAIR_i": 2.59,
+   "recall": 36.55,
+   "CIDEr": 0.4585,
+   "broken": 190
+  },
+  "system - system": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "system - onepool": [
+   -0.713,
+   -1.062,
+   -0.375
+  ],
+  "system - elsewhere": [
+   0.338,
+   0.05,
+   0.625
+  ],
+  "system - no_look": [
+   0.188,
+   -0.138,
+   0.512
+  ],
+  "system - pool": [
+   -0.2,
+   -0.55,
+   0.138
+  ],
+  "system - cut": [
+   5.787,
+   4.888,
+   6.713
+  ],
+  "system - words": [
+   7.1,
+   6.112,
+   8.113
+  ],
+  "system - raw": [
+   1.5,
+   1.075,
+   1.95
+  ],
+  "system - rand": [
+   8.525,
+   7.512,
+   9.612
+  ],
+  "system - draft": [
+   8.713,
+   7.6,
+   9.788
+  ],
+  "system - old": [
+   1.55,
+   1.125,
+   2.0
+  ]
+ }
+}

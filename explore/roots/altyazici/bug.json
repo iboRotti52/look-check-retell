@@ -1,0 +1,163 @@
+{
+ "cocofit2_0200": {
+  "stored": "a small plane is parked on the tarmacl.",
+  "cache": "a small plane is parked on the tarmacl.",
+  "no_cache": "a small plane is parked on the tarmacl.",
+  "greedy": "a small plane is parked on the tarmacl.",
+  "greedy_no_cache": "a small plane is parked on the tarmacl."
+ },
+ "cocofit2_0428": {
+  "stored": "a closeup of a girafing head.",
+  "cache": "a closeup of a girafing head.",
+  "no_cache": "a closeup of a girafing head.",
+  "greedy": "a giraffed is looking at the camera.",
+  "greedy_no_cache": "a giraffed is looking at the camera."
+ },
+ "cocofit1_0657": {
+  "stored": "three girafs stand on a dirt path.",
+  "cache": "three girafs stand on a dirt path.",
+  "no_cache": "three girafs stand on a dirt path.",
+  "greedy": "three girafs stand in a dirt path.",
+  "greedy_no_cache": "three girafs stand in a dirt path."
+ },
+ "cocofit1_0890": {
+  "stored": "a giraf standing in the bushes.",
+  "cache": "a giraf standing in the bushes.",
+  "no_cache": "a giraf standing in the bushes.",
+  "greedy": "a giraffe standing in a field of bushes.",
+  "greedy_no_cache": "a giraffe standing in a field of bushes."
+ },
+ "cocofit2_0029": {
+  "stored": "a giraf standing on a rock in a field.",
+  "cache": "a giraf standing on a rock in a field.",
+  "no_cache": "a giraf standing on a rock in a field.",
+  "greedy": "a giraffe standing on a rock in a field.",
+  "greedy_no_cache": "a giraffe standing on a rock in a field."
+ },
+ "cocofit0_0324": {
+  "stored": "a zebra and a girafund are standing in a zoo.",
+  "cache": "a zebra and a girafund are standing in a zoo.",
+  "no_cache": "a zebra and a girafund are standing in a zoo.",
+  "greedy": "a girafing animal is standing next to a zebra.",
+  "greedy_no_cache": "a girafing animal is standing next to a zebra."
+ },
+ "cocofit2_0953": {
+  "stored": "a pizza topped with spinles and spinles on a white cutting board.",
+  "cache": "a pizza topped with spinles and spinles on a white cutting board.",
+  "no_cache": "a pizza topped with spinles and spinles on a white cutting board.",
+  "greedy": "a pizza with spinles and spinles on top of it.",
+  "greedy_no_cache": "a pizza with spinles and spinles on top of it."
+ },
+ "cocofit0_0335": {
+  "stored": "a flock of birds are flying around a birdbate.",
+  "cache": "a flock of birds are flying around a birdbate.",
+  "no_cache": "a flock of birds are flying around a birdbate.",
+  "greedy": "a flock of birds is flying around a birdbat.",
+  "greedy_no_cache": "a flock of birds is flying around a birdbat."
+ },
+ "cocofit2_0450": {
+  "stored": "a giraf standing in a field of tall grass.",
+  "cache": "a giraf standing in a field of tall grass.",
+  "no_cache": "a giraf standing in a field of tall grass.",
+  "greedy": "a giraffe standing in a field of tall grass.",
+  "greedy_no_cache": "a giraffe standing in a field of tall grass."
+ },
+ "cocofit0_0899": {
+  "stored": "a group of girafs stand in a field.",
+  "cache": "a group of girafs stand in a field.",
+  "no_cache": "a group of girafs stand in a field.",
+  "greedy": "a group of girafs stand in a field.",
+  "greedy_no_cache": "a group of girafs stand in a field."
+ },
+ "cocofit2_0256": {
+  "stored": "two girafs stand near a tree.",
+  "cache": "two girafs stand near a tree.",
+  "no_cache": "two girafs stand near a tree.",
+  "greedy": "a giraffed is standing in a dirt field.",
+  "greedy_no_cache": "a giraffed is standing in a dirt field."
+ },
+ "cocofit0_0165": {
+  "stored": "a white plate topped with omele and oranges.",
+  "cache": "a white plate topped with omele and oranges.",
+  "no_cache": "a white plate topped with omele and oranges.",
+  "greedy": "a plate of omele with oranges and a glass of water.",
+  "greedy_no_cache": "a plate of omele with oranges and a glass of water."
+ },
+ "cocofit0_0959": {
+  "stored": "two girafs are touching noses.",
+  "cache": "two girafs are touching noses.",
+  "no_cache": "two girafs are touching noses.",
+  "greedy": "two girafs are touching noses.",
+  "greedy_no_cache": "two girafs are touching noses."
+ },
+ "cocofit2_0471": {
+  "stored": "a white airplane is parked on the tarmacl.",
+  "cache": "a white airplane is parked on the tarmacl.",
+  "no_cache": "a white airplane is parked on the tarmacl.",
+  "greedy": "a white airplane is parked on the tarmacl.",
+  "greedy_no_cache": "a white airplane is parked on the tarmacl."
+ },
+ "cocofit2_0194": {
+  "stored": "a toothbrush and toothpasde in a cup on a white counter.",
+  "cache": "a toothbrush and toothpasde in a cup on a white counter.",
+  "no_cache": "a toothbrush and toothpasde in a cup on a white counter.",
+  "greedy": "a toothbrush and toothpasde in a cup on a white sink.",
+  "greedy_no_cache": "a toothbrush and toothpasde in a cup on a white sink."
+ },
+ "cocofit0_0520": {
+  "stored": "a girafing animal is crossing the road.",
+  "cache": "a girafing animal is crossing the road.",
+  "no_cache": "a girafing animal is crossing the road.",
+  "greedy": "a girafund is walking on the side of the road.",
+  "greedy_no_cache": "a girafund is walking on the side of the road."
+ },
+ "cocofit0_0733": {
+  "stored": "a tall building with a steep steep and a clock at the top.",
+  "cache": "a tall building with a steep steep and a clock at the top.",
+  "no_cache": "a tall building with a steep steep and a clock at the top.",
+  "greedy": "a tall building with a steep steep and a clock on the top.",
+  "greedy_no_cache": "a tall building with a steep steep and a clock on the top."
+ },
+ "cocofit2_0065": {
+  "stored": "two brown and white girafs stand in front of a rock wall.",
+  "cache": "two brown and white girafs stand in front of a rock wall.",
+  "no_cache": "two brown and white girafs stand in front of a rock wall.",
+  "greedy": "two girafs are standing in a zoo enclosure.",
+  "greedy_no_cache": "two girafs are standing in a zoo enclosure."
+ },
+ "cocofit0_0058": {
+  "stored": "a bowl of oatme and a cup of coffee on a table.",
+  "cache": "a bowl of oatme and a cup of coffee on a table.",
+  "no_cache": "a bowl of oatme and a cup of coffee on a table.",
+  "greedy": "a green bowl of oatme and a green bowl of oatme and a green bowl of oatme.",
+  "greedy_no_cache": "a green bowl of oatme and a green bowl of oatme and a green bowl of oatme."
+ },
+ "cocofit0_0147": {
+  "stored": "a giraf is eating grass in a field.",
+  "cache": "a giraf is eating grass in a field.",
+  "no_cache": "a giraf is eating grass in a field.",
+  "greedy": "a giraffe is eating grass in a field.",
+  "greedy_no_cache": "a giraffe is eating grass in a field."
+ },
+ "cocofit1_0284": {
+  "stored": "a girafund standing in front of a rock wall.",
+  "cache": "a girafund standing in front of a rock wall.",
+  "no_cache": "a girafund standing in front of a rock wall.",
+  "greedy": "a giraffe standing in front of a rock wall.",
+  "greedy_no_cache": "a giraffe standing in front of a rock wall."
+ },
+ "cocofit2_0784": {
+  "stored": "a girafing animal is walking through the grass.",
+  "cache": "a girafing animal is walking through the grass.",
+  "no_cache": "a girafing animal is walking through the grass.",
+  "greedy": "a giraffe is walking through the grass.",
+  "greedy_no_cache": "a giraffe is walking through the grass."
+ },
+ "cocofit0_0072": {
+  "stored": "a blue and white plate with oranges and broccoles.",
+  "cache": "a blue and white plate with oranges and broccoles.",
+  "no_cache": "a blue and white plate with oranges and broccoles.",
+  "greedy": "a plate of food containing broccoles and oranges.",
+  "greedy_no_cache": "a plate of food containing broccoles and oranges."
+ }
+}

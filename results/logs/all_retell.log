@@ -1,0 +1,14 @@
+name, memory.total [MiB]
+NVIDIA L4, 23034 MiB
+{
+  "bundle_id": "c7156af83dcca3b4",
+  "records_sha256": "ce88b386bb2faa5b1346612d7227f74d92f75b64a2fd50239ddded7546ad722e",
+  "fit": 2365,
+  "cal": 635,
+  "note": "B_cal is development only; no human labels needed"
+}
+18:57:44 start s4c_b0plus
+19:11:10 done s4c_b0plus
+19:11:10 start s4c_ours
+19:33:15 done s4c_ours
+19:33:15 start s4cd_b0plus

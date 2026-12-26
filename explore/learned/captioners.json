@@ -1,0 +1,512 @@
+{
+ "ours": {
+  "draft": {
+   "U": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "CHAIR_i": 4.15,
+   "recall": 41.37,
+   "CIDEr": 1.0335,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ]
+  },
+  "system": {
+   "U": [
+    5.25,
+    3.9,
+    6.601
+   ],
+   "CHAIR_i": 1.68,
+   "recall": 41.92,
+   "CIDEr": 1.0529,
+   "changed": 185,
+   "removed": [
+    70,
+    31
+   ],
+   "added": [
+    0,
+    66
+   ]
+  },
+  "pool": {
+   "U": [
+    5.15,
+    3.7,
+    6.55
+   ],
+   "CHAIR_i": 1.68,
+   "recall": 41.89,
+   "CIDEr": 1.0526,
+   "changed": 185,
+   "removed": [
+    70,
+    34
+   ],
+   "added": [
+    0,
+    67
+   ]
+  },
+  "onepool": {
+   "U": [
+    5.55,
+    4.2,
+    6.95
+   ],
+   "CHAIR_i": 1.68,
+   "recall": 42.02,
+   "CIDEr": 1.054,
+   "changed": 185,
+   "removed": [
+    70,
+    25
+   ],
+   "added": [
+    0,
+    66
+   ]
+  },
+  "rand": {
+   "U": [
+    -1.3,
+    -2.4,
+    -0.2
+   ],
+   "CHAIR_i": 4.24,
+   "recall": 41.0,
+   "CIDEr": 1.0382,
+   "changed": 155,
+   "removed": [
+    1,
+    68
+   ],
+   "added": [
+    3,
+    44
+   ]
+  },
+  "CIDEr change": [
+   0.019,
+   0.012,
+   0.027
+  ]
+ },
+ "GIT": {
+  "draft": {
+   "U": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "CHAIR_i": 3.45,
+   "recall": 44.26,
+   "CIDEr": 1.2841,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ]
+  },
+  "system": {
+   "U": [
+    3.95,
+    2.75,
+    5.251
+   ],
+   "CHAIR_i": 1.37,
+   "recall": 44.5,
+   "CIDEr": 1.292,
+   "changed": 115,
+   "removed": [
+    64,
+    24
+   ],
+   "added": [
+    0,
+    39
+   ]
+  },
+  "pool": {
+   "U": [
+    3.6,
+    2.4,
+    4.9
+   ],
+   "CHAIR_i": 1.37,
+   "recall": 44.39,
+   "CIDEr": 1.2881,
+   "changed": 115,
+   "removed": [
+    64,
+    31
+   ],
+   "added": [
+    0,
+    39
+   ]
+  },
+  "onepool": {
+   "U": [
+    3.85,
+    2.65,
+    5.15
+   ],
+   "CHAIR_i": 1.4,
+   "recall": 44.48,
+   "CIDEr": 1.2906,
+   "changed": 115,
+   "removed": [
+    63,
+    21
+   ],
+   "added": [
+    0,
+    35
+   ]
+  },
+  "rand": {
+   "U": [
+    -2.65,
+    -3.55,
+    -1.8
+   ],
+   "CHAIR_i": 3.55,
+   "recall": 43.45,
+   "CIDEr": 1.2638,
+   "changed": 94,
+   "removed": [
+    3,
+    66
+   ],
+   "added": [
+    4,
+    14
+   ]
+  },
+  "CIDEr change": [
+   0.008,
+   0.003,
+   0.013
+  ]
+ },
+ "ViT-GPT2": {
+  "draft": {
+   "U": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "CHAIR_i": 4.34,
+   "recall": 45.32,
+   "CIDEr": 1.263,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ]
+  },
+  "system": {
+   "U": [
+    5.2,
+    3.85,
+    6.7
+   ],
+   "CHAIR_i": 1.21,
+   "recall": 45.38,
+   "CIDEr": 1.274,
+   "changed": 183,
+   "removed": [
+    103,
+    43
+   ],
+   "added": [
+    3,
+    47
+   ]
+  },
+  "pool": {
+   "U": [
+    4.55,
+    3.2,
+    6.05
+   ],
+   "CHAIR_i": 1.22,
+   "recall": 45.18,
+   "CIDEr": 1.2736,
+   "changed": 183,
+   "removed": [
+    104,
+    61
+   ],
+   "added": [
+    4,
+    52
+   ]
+  },
+  "onepool": {
+   "U": [
+    5.75,
+    4.3,
+    7.2
+   ],
+   "CHAIR_i": 1.21,
+   "recall": 45.55,
+   "CIDEr": 1.2734,
+   "changed": 183,
+   "removed": [
+    104,
+    36
+   ],
+   "added": [
+    4,
+    51
+   ]
+  },
+  "rand": {
+   "U": [
+    -4.75,
+    -6.001,
+    -3.5
+   ],
+   "CHAIR_i": 4.63,
+   "recall": 43.89,
+   "CIDEr": 1.2275,
+   "changed": 150,
+   "removed": [
+    4,
+    120
+   ],
+   "added": [
+    8,
+    29
+   ]
+  },
+  "CIDEr change": [
+   0.011,
+   0.004,
+   0.019
+  ]
+ },
+ "BLIP-large": {
+  "draft": {
+   "U": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "CHAIR_i": 3.38,
+   "recall": 47.44,
+   "CIDEr": 1.1355,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ]
+  },
+  "system": {
+   "U": [
+    1.95,
+    0.949,
+    2.95
+   ],
+   "CHAIR_i": 1.64,
+   "recall": 47.14,
+   "CIDEr": 1.1386,
+   "changed": 91,
+   "removed": [
+    60,
+    28
+   ],
+   "added": [
+    2,
+    9
+   ]
+  },
+  "pool": {
+   "U": [
+    1.95,
+    0.85,
+    3.0
+   ],
+   "CHAIR_i": 1.67,
+   "recall": 47.16,
+   "CIDEr": 1.132,
+   "changed": 91,
+   "removed": [
+    60,
+    39
+   ],
+   "added": [
+    3,
+    21
+   ]
+  },
+  "onepool": {
+   "U": [
+    2.65,
+    1.65,
+    3.7
+   ],
+   "CHAIR_i": 1.66,
+   "recall": 47.38,
+   "CIDEr": 1.1317,
+   "changed": 91,
+   "removed": [
+    59,
+    19
+   ],
+   "added": [
+    2,
+    15
+   ]
+  },
+  "rand": {
+   "U": [
+    -2.6,
+    -3.5,
+    -1.85
+   ],
+   "CHAIR_i": 3.41,
+   "recall": 46.59,
+   "CIDEr": 1.1246,
+   "changed": 71,
+   "removed": [
+    4,
+    59
+   ],
+   "added": [
+    2,
+    5
+   ]
+  },
+  "CIDEr change": [
+   0.003,
+   -0.002,
+   0.008
+  ]
+ },
+ "BLIP-2": {
+  "draft": {
+   "U": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "CHAIR_i": 2.48,
+   "recall": 49.25,
+   "CIDEr": 1.382,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ]
+  },
+  "system": {
+   "U": [
+    0.7,
+    -0.15,
+    1.55
+   ],
+   "CHAIR_i": 1.46,
+   "recall": 48.92,
+   "CIDEr": 1.3782,
+   "changed": 80,
+   "removed": [
+    38,
+    37
+   ],
+   "added": [
+    3,
+    16
+   ]
+  },
+  "pool": {
+   "U": [
+    0.65,
+    -0.2,
+    1.501
+   ],
+   "CHAIR_i": 1.4,
+   "recall": 48.87,
+   "CIDEr": 1.3764,
+   "changed": 80,
+   "removed": [
+    39,
+    41
+   ],
+   "added": [
+    2,
+    17
+   ]
+  },
+  "onepool": {
+   "U": [
+    1.15,
+    0.4,
+    2.0
+   ],
+   "CHAIR_i": 1.39,
+   "recall": 49.03,
+   "CIDEr": 1.3756,
+   "changed": 80,
+   "removed": [
+    38,
+    28
+   ],
+   "added": [
+    1,
+    14
+   ]
+  },
+  "rand": {
+   "U": [
+    -1.65,
+    -2.4,
+    -0.95
+   ],
+   "CHAIR_i": 2.36,
+   "recall": 48.65,
+   "CIDEr": 1.3653,
+   "changed": 65,
+   "removed": [
+    5,
+    46
+   ],
+   "added": [
+    0,
+    8
+   ]
+  },
+  "CIDEr change": [
+   -0.004,
+   -0.009,
+   0.001
+  ]
+ }
+}

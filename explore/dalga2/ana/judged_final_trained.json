@@ -1,0 +1,288 @@
+{
+ "trained vs LCR, all": {
+  "n": 160,
+  "better": 30,
+  "worse": 64,
+  "tie": 66,
+  "mean": -0.369,
+  "ci95": [
+   -0.548,
+   -0.191
+  ],
+  "absent": [
+   10,
+   29
+  ],
+  "broken": [
+   0,
+   4
+  ]
+ },
+ "trained vs LCR, COCO GIT": {
+  "n": 50,
+  "better": 8,
+  "worse": 23,
+  "tie": 19,
+  "mean": -0.48,
+  "ci95": [
+   -0.76,
+   -0.2
+  ],
+  "absent": [
+   4,
+   10
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "trained vs LCR, COCO ours": {
+  "n": 34,
+  "better": 5,
+  "worse": 14,
+  "tie": 15,
+  "mean": -0.441,
+  "ci95": [
+   -0.794,
+   -0.088
+  ],
+  "absent": [
+   3,
+   8
+  ],
+  "broken": [
+   0,
+   1
+  ]
+ },
+ "trained vs LCR, Flickr8k GIT": {
+  "n": 66,
+  "better": 16,
+  "worse": 24,
+  "tie": 26,
+  "mean": -0.227,
+  "ci95": [
+   -0.515,
+   0.076
+  ],
+  "absent": [
+   3,
+   10
+  ],
+  "broken": [
+   0,
+   2
+  ]
+ },
+ "trained vs LCR, Flickr8k ours": {
+  "n": 10,
+  "better": 1,
+  "worse": 3,
+  "tie": 6,
+  "mean": -0.5,
+  "ci95": [
+   -1.102,
+   0.1
+  ],
+  "absent": [
+   0,
+   1
+  ],
+  "broken": [
+   0,
+   1
+  ]
+ },
+ "trained vs B0, all": {
+  "n": 160,
+  "better": 104,
+  "worse": 14,
+  "tie": 42,
+  "mean": 0.95,
+  "ci95": [
+   0.775,
+   1.123
+  ],
+  "absent": [
+   117,
+   29
+  ],
+  "broken": [
+   0,
+   4
+  ]
+ },
+ "trained vs B0, COCO GIT": {
+  "n": 50,
+  "better": 31,
+  "worse": 7,
+  "tie": 12,
+  "mean": 0.64,
+  "ci95": [
+   0.34,
+   0.92
+  ],
+  "absent": [
+   31,
+   10
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "trained vs B0, COCO ours": {
+  "n": 34,
+  "better": 16,
+  "worse": 4,
+  "tie": 14,
+  "mean": 0.765,
+  "ci95": [
+   0.353,
+   1.176
+  ],
+  "absent": [
+   25,
+   8
+  ],
+  "broken": [
+   0,
+   1
+  ]
+ },
+ "trained vs B0, Flickr8k GIT": {
+  "n": 66,
+  "better": 50,
+  "worse": 3,
+  "tie": 13,
+  "mean": 1.227,
+  "ci95": [
+   0.985,
+   1.485
+  ],
+  "absent": [
+   54,
+   10
+  ],
+  "broken": [
+   0,
+   2
+  ]
+ },
+ "trained vs B0, Flickr8k ours": {
+  "n": 10,
+  "better": 7,
+  "worse": 0,
+  "tie": 3,
+  "mean": 1.3,
+  "ci95": [
+   0.6,
+   2.0
+  ],
+  "absent": [
+   7,
+   1
+  ],
+  "broken": [
+   0,
+   1
+  ]
+ },
+ "LCR vs B0, all": {
+  "n": 160,
+  "better": 122,
+  "worse": 6,
+  "tie": 32,
+  "mean": 1.319,
+  "ci95": [
+   1.146,
+   1.487
+  ],
+  "absent": [
+   117,
+   10
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "LCR vs B0, COCO GIT": {
+  "n": 50,
+  "better": 39,
+  "worse": 4,
+  "tie": 7,
+  "mean": 1.12,
+  "ci95": [
+   0.82,
+   1.4
+  ],
+  "absent": [
+   31,
+   4
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "LCR vs B0, COCO ours": {
+  "n": 34,
+  "better": 23,
+  "worse": 1,
+  "tie": 10,
+  "mean": 1.206,
+  "ci95": [
+   0.794,
+   1.588
+  ],
+  "absent": [
+   25,
+   3
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "LCR vs B0, Flickr8k GIT": {
+  "n": 66,
+  "better": 52,
+  "worse": 1,
+  "tie": 13,
+  "mean": 1.455,
+  "ci95": [
+   1.212,
+   1.682
+  ],
+  "absent": [
+   54,
+   3
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "LCR vs B0, Flickr8k ours": {
+  "n": 10,
+  "better": 8,
+  "worse": 0,
+  "tie": 2,
+  "mean": 1.8,
+  "ci95": [
+   1.1,
+   2.4
+  ],
+  "absent": [
+   7,
+   0
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "G4": false
+}

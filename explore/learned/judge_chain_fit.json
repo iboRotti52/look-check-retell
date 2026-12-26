@@ -1,0 +1,82 @@
+{
+ "draft": {
+  "absent": 84,
+  "broken": 29,
+  "score": 2.36
+ },
+ "kin": {
+  "absent": 19,
+  "broken": 25,
+  "score": 3.53
+ },
+ "today": {
+  "absent": 13,
+  "broken": 6,
+  "score": 4.15
+ },
+ "chain": {
+  "absent": 21,
+  "broken": 42,
+  "score": 3.23
+ },
+ "kin vs draft": {
+  "better": 80,
+  "worse": 11,
+  "tie": 17,
+  "mean": 1.167,
+  "ci95": [
+   0.907,
+   1.426
+  ]
+ },
+ "today vs draft": {
+  "better": 92,
+  "worse": 2,
+  "tie": 14,
+  "mean": 1.787,
+  "ci95": [
+   1.556,
+   2.019
+  ]
+ },
+ "today vs kin": {
+  "better": 44,
+  "worse": 6,
+  "tie": 58,
+  "mean": 0.62,
+  "ci95": [
+   0.407,
+   0.843
+  ]
+ },
+ "chain vs draft": {
+  "better": 75,
+  "worse": 15,
+  "tie": 18,
+  "mean": 0.87,
+  "ci95": [
+   0.62,
+   1.111
+  ]
+ },
+ "chain vs kin": {
+  "better": 5,
+  "worse": 21,
+  "tie": 82,
+  "mean": -0.296,
+  "ci95": [
+   -0.463,
+   -0.148
+  ]
+ },
+ "chain vs today": {
+  "better": 11,
+  "worse": 65,
+  "tie": 32,
+  "mean": -0.917,
+  "ci95": [
+   -1.167,
+   -0.676
+  ]
+ }
+}

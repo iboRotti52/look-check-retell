@@ -1,0 +1,122 @@
+{
+ "fitted_on": "Karpathy val, cocofit shards [0, 1, 2], human object labels",
+ "bundle_id": "c7156af83dcca3b4",
+ "dev_run": true,
+ "labelled_classes": [
+  "airplane",
+  "backpack",
+  "bag",
+  "ball",
+  "bat",
+  "bed",
+  "bench",
+  "bicycle",
+  "bird",
+  "boat",
+  "book",
+  "bottle",
+  "bus",
+  "canoe",
+  "car",
+  "cat",
+  "chair",
+  "couch",
+  "cow",
+  "cup",
+  "dog",
+  "duck",
+  "elephant",
+  "frisbee",
+  "glove",
+  "goat",
+  "horse",
+  "kayak",
+  "kite",
+  "motorcycle",
+  "phone",
+  "racket",
+  "scooter",
+  "sheep",
+  "sign",
+  "skateboard",
+  "ski",
+  "snowboard",
+  "surfboard",
+  "table",
+  "train",
+  "truck",
+  "umbrella",
+  "unicycle"
+ ],
+ "gates": {
+  "S-human": {
+   "features": [
+    "margin",
+    "share"
+   ],
+   "mu": [
+    2.516672463581816,
+    0.7253571428571418
+   ],
+   "sd": [
+    1.2045236131695245,
+    0.28070890883012306
+   ],
+   "w": [
+    4.500313280477141,
+    1.274197692591901,
+    1.0220739836927561
+   ],
+   "n": 1680,
+   "threshold": 0.5,
+   "max_flags": 3,
+   "unlabelled": "same"
+  },
+  "S-human-a2": {
+   "features": [
+    "margin",
+    "share"
+   ],
+   "mu": [
+    2.4710299109860623,
+    0.721396598030437
+   ],
+   "sd": [
+    1.220712643935103,
+    0.2795933568894604
+   ],
+   "w": [
+    4.344423076049083,
+    1.330868555924538,
+    0.9452903741169595
+   ],
+   "n": 1117,
+   "threshold": 0.46469665291077805,
+   "max_flags": 3,
+   "unlabelled": "skip"
+  },
+  "S-human-a5": {
+   "features": [
+    "margin",
+    "share"
+   ],
+   "mu": [
+    2.4710299109860623,
+    0.721396598030437
+   ],
+   "sd": [
+    1.220712643935103,
+    0.2795933568894604
+   ],
+   "w": [
+    4.344423076049083,
+    1.330868555924538,
+    0.9452903741169595
+   ],
+   "n": 1117,
+   "threshold": 0.800699927427916,
+   "max_flags": 3,
+   "unlabelled": "skip"
+  }
+ }
+}

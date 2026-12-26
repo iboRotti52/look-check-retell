@@ -1,0 +1,20 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 17067.47it/s]
+init identical to drafts: True
+ep 0 step 100/1110 loss 1.905 0.4 min
+ep 0 step 200/1110 loss 1.858 1.3 min
+ep 0 step 300/1110 loss 1.859 2.8 min
+epoch 1 {'epoch': 1, 'train_loss': 1.8765006571202665}
+ep 1 step 400/1110 loss 1.854 3.9 min
+ep 1 step 500/1110 loss 1.832 4.8 min
+ep 1 step 600/1110 loss 1.830 5.9 min
+ep 1 step 700/1110 loss 1.838 6.9 min
+epoch 2 {'epoch': 2, 'train_loss': 1.8352632316383155}
+ep 2 step 800/1110 loss 1.794 7.9 min
+ep 2 step 900/1110 loss 1.813 8.9 min
+ep 2 step 1000/1110 loss 1.792 9.9 min
+ep 2 step 1100/1110 loss 1.789 10.9 min
+epoch 3 {'epoch': 3, 'train_loss': 1.7971780857524355}
+real {'BLEU-4': 34.32143949233694, 'CIDEr': 1.0034244884074102, 'RUOR': 17.22772277227723, 'claims': 1515, 'claims_per_image': 2.3858267716535435, 'changed_captions': 77.16535433070867, 'n_contradicted': 0, 'contradicted_claim_retained': nan, 'alternative_adopted': nan, 'supported_claim_retained': nan, 'ref_supported_retained': 91.50485436893204, 'ref_unsupported_retained': 62.76150627615063}
+masked {'BLEU-4': 34.32143949233694, 'CIDEr': 1.0034244884074102, 'RUOR': 17.22772277227723, 'claims': 1515, 'claims_per_image': 2.3858267716535435, 'changed_captions': 77.16535433070867, 'n_contradicted': 0, 'contradicted_claim_retained': nan, 'alternative_adopted': nan, 'supported_claim_retained': nan, 'ref_supported_retained': 91.50485436893204, 'ref_unsupported_retained': 62.76150627615063}
+sensitivity {'masked': 0.0}

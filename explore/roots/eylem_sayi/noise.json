@@ -1,0 +1,95 @@
+{
+ "a verb said by one human is said (or a kin) by how many of the other four, mean share": 0.225,
+ "stand: when two or more say it, share who say it": [
+  0.55,
+  374
+ ],
+ "sit: when two or more say it, share who say it": [
+  0.56,
+  451
+ ],
+ "hold: when two or more say it, share who say it": [
+  0.57,
+  224
+ ],
+ "ride: when two or more say it, share who say it": [
+  0.61,
+  307
+ ],
+ "play: when two or more say it, share who say it": [
+  0.61,
+  148
+ ],
+ "ski: when two or more say it, share who say it": [
+  0.57,
+  182
+ ],
+ "surf: when two or more say it, share who say it": [
+  0.62,
+  164
+ ],
+ "fly: when two or more say it, share who say it": [
+  0.65,
+  119
+ ],
+ "eat: when two or more say it, share who say it": [
+  0.64,
+  110
+ ],
+ "walk: when two or more say it, share who say it": [
+  0.55,
+  126
+ ],
+ "park: when two or more say it, share who say it": [
+  0.57,
+  98
+ ],
+ "drive: when two or more say it, share who say it": [
+  0.58,
+  223
+ ],
+ "look: when two or more say it, share who say it": [
+  0.51,
+  105
+ ],
+ "graze: when two or more say it, share who say it": [
+  0.64,
+  110
+ ],
+ "our verbs": {
+  "n": 2221,
+  "said_by_nobody": 0.227,
+  "nobody_and_two_say_a_rival": 0.09
+ },
+ "our number disagrees with the human boxes (all / at least .2 of the largest)": {
+  "1": [
+   0.267,
+   0.161,
+   2851
+  ],
+  "2": [
+   0.504,
+   0.426,
+   383
+  ],
+  "3": [
+   0.611,
+   0.611,
+   54
+  ],
+  "4": [
+   0.75,
+   0.5,
+   4
+  ],
+  "many": [
+   0.07,
+   0.167,
+   443
+  ]
+ },
+ "all numbers disagree (.2)": [
+  0.195,
+  3735
+ ]
+}

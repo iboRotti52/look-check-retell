@@ -1,0 +1,245 @@
+{
+ "beam": {
+  "counts": {
+   "doubted": 87,
+   "reach": 46,
+   "passed_trained": 27,
+   "passed_frozen": 13,
+   "kept_word_trained": 8,
+   "kept_word_frozen": 26,
+   "taken_trained": 27,
+   "taken_frozen": 14,
+   "differ": 24
+  },
+  "B0": {
+   "U": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "CHAIR_i": 4.148,
+   "CIDEr": 1.0335,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ]
+  },
+  "LCR": {
+   "U": [
+    5.25,
+    3.95,
+    6.6
+   ],
+   "CHAIR_i": 1.682,
+   "CIDEr": 1.0529,
+   "removed": [
+    70,
+    31
+   ],
+   "added": [
+    0,
+    66
+   ]
+  },
+  "trained first": {
+   "U": [
+    4.85,
+    3.55,
+    6.15
+   ],
+   "CHAIR_i": 1.653,
+   "CIDEr": 1.0496,
+   "removed": [
+    71,
+    35
+   ],
+   "added": [
+    0,
+    61
+   ]
+  },
+  "trained - LCR": {
+   "U": [
+    -0.4,
+    -0.75,
+    -0.15
+   ],
+   "CIDEr": [
+    -0.0033,
+    -0.0083,
+    0.0006
+   ],
+   "CHAIR_i": [
+    -0.029,
+    -0.1,
+    0.008
+   ]
+  }
+ },
+ "git": {
+  "counts": {
+   "doubted": 77,
+   "reach": 54,
+   "passed_trained": 41,
+   "passed_frozen": 33,
+   "kept_word_trained": 7,
+   "kept_word_frozen": 15,
+   "taken_trained": 41,
+   "taken_frozen": 33,
+   "differ": 30
+  },
+  "B0": {
+   "U": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "CHAIR_i": 3.453,
+   "CIDEr": 1.2841,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ]
+  },
+  "LCR": {
+   "U": [
+    3.95,
+    2.8,
+    5.25
+   ],
+   "CHAIR_i": 1.371,
+   "CIDEr": 1.292,
+   "removed": [
+    64,
+    24
+   ],
+   "added": [
+    0,
+    39
+   ]
+  },
+  "trained first": {
+   "U": [
+    3.4,
+    2.3,
+    4.55
+   ],
+   "CHAIR_i": 1.376,
+   "CIDEr": 1.2885,
+   "removed": [
+    64,
+    24
+   ],
+   "added": [
+    0,
+    28
+   ]
+  },
+  "trained - LCR": {
+   "U": [
+    -0.55,
+    -0.9,
+    -0.25
+   ],
+   "CIDEr": [
+    -0.0035,
+    -0.0068,
+    -0.0006
+   ],
+   "CHAIR_i": [
+    0.005,
+    0.002,
+    0.009
+   ]
+  }
+ },
+ "fit": {
+  "counts": {
+   "doubted": 133,
+   "reach": 72,
+   "passed_trained": 56,
+   "passed_frozen": 25,
+   "kept_word_trained": 7,
+   "kept_word_frozen": 45,
+   "taken_trained": 56,
+   "taken_frozen": 25,
+   "differ": 48
+  },
+  "B0": {
+   "U": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "CHAIR_i": 4.063,
+   "CIDEr": 1.021,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ]
+  },
+  "LCR": {
+   "U": [
+    6.1333,
+    4.9667,
+    7.3
+   ],
+   "CHAIR_i": 1.54,
+   "CIDEr": 1.0496,
+   "removed": [
+    112,
+    39
+   ],
+   "added": [
+    4,
+    115
+   ]
+  },
+  "trained first": {
+   "U": [
+    5.5333,
+    4.4333,
+    6.6333
+   ],
+   "CHAIR_i": 1.546,
+   "CIDEr": 1.0465,
+   "removed": [
+    112,
+    44
+   ],
+   "added": [
+    4,
+    102
+   ]
+  },
+  "trained - LCR": {
+   "U": [
+    -0.6,
+    -0.9667,
+    -0.3
+   ],
+   "CIDEr": [
+    -0.0031,
+    -0.0065,
+    -0.0002
+   ],
+   "CHAIR_i": [
+    0.006,
+    0.003,
+    0.011
+   ]
+  }
+ }
+}

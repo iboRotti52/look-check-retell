@@ -1,0 +1,11 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 15289.63it/s]
+16 / 558 claims 0.3 min
+336 / 558 claims 6.4 min
+cocofit0 558 claims -> /content/job/explore/zoom/out/zoom_cocofit0.json
+16 / 540 claims 0.3 min
+336 / 540 claims 6.1 min
+cocofit1 540 claims -> /content/job/explore/zoom/out/zoom_cocofit1.json
+16 / 557 claims 0.3 min
+336 / 557 claims 6.5 min
+cocofit2 557 claims -> /content/job/explore/zoom/out/zoom_cocofit2.json

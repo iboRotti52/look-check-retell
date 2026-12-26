@@ -1,0 +1,51 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 10512.93it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 4850.97it/s]
+cocodev0-vitgpt2 1 captions with a broken word
+cocodev0-vitgpt2 0 / 128
+cocodev0-vitgpt2 50 / 128
+cocodev0-vitgpt2 100 / 128
+cocodev0-vitgpt2 1000 drafts, 64 doubted, without a place from Look 0 changed 64
+cocodev1-vitgpt2 1 captions with a broken word
+cocodev1-vitgpt2 0 / 132
+cocodev1-vitgpt2 50 / 132
+cocodev1-vitgpt2 100 / 132
+cocodev1-vitgpt2 1000 drafts, 66 doubted, without a place from Look 0 changed 66
+cocodev0-blipl 0 captions with a broken word
+cocodev0-blipl 0 / 62
+cocodev0-blipl 50 / 62
+cocodev0-blipl 1000 drafts, 31 doubted, without a place from Look 0 changed 30
+cocodev1-blipl 0 captions with a broken word
+cocodev1-blipl 0 / 84
+cocodev1-blipl 50 / 84
+cocodev1-blipl 1000 drafts, 42 doubted, without a place from Look 0 changed 42
+cocodev0-blip2 1 captions with a broken word
+cocodev0-blip2 0 / 48
+cocodev0-blip2 1000 drafts, 24 doubted, without a place from Look 0 changed 24
+cocodev1-blip2 1 captions with a broken word
+cocodev1-blip2 0 / 64
+cocodev1-blip2 50 / 64
+cocodev1-blip2 1000 drafts, 32 doubted, without a place from Look 0 changed 32
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 16214.47it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 6673.18it/s]
+cocodev0-vitgpt2 936 captions, 21 with a doubted action
+cocodev0-vitgpt2 0 / 21
+cocodev0-vitgpt2 20 / 21
+cocodev0-vitgpt2 done: {'swap': 21, 'tell': 20, 'own': 21}
+cocodev1-vitgpt2 934 captions, 32 with a doubted action
+cocodev1-vitgpt2 0 / 32
+cocodev1-vitgpt2 20 / 32
+cocodev1-vitgpt2 done: {'swap': 32, 'tell': 32, 'own': 32}
+cocodev0-blipl 969 captions, 14 with a doubted action
+cocodev0-blipl 0 / 14
+cocodev0-blipl done: {'swap': 14, 'tell': 13, 'own': 14}
+cocodev1-blipl 958 captions, 6 with a doubted action
+cocodev1-blipl 0 / 6
+cocodev1-blipl done: {'swap': 6, 'tell': 6, 'own': 6}
+cocodev0-blip2 976 captions, 11 with a doubted action
+cocodev0-blip2 0 / 11
+cocodev0-blip2 done: {'swap': 11, 'tell': 11, 'own': 11}
+cocodev1-blip2 968 captions, 12 with a doubted action
+cocodev1-blip2 0 / 12
+cocodev1-blip2 done: {'swap': 12, 'tell': 11, 'own': 12}

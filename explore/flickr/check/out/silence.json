@@ -1,0 +1,242 @@
+{
+ "said": {
+  "yes": 132,
+  "no": 5,
+  "unclear": 3,
+  "really_absent": 0.036
+ },
+ "near": {
+  "yes": 55,
+  "no": 4,
+  "unclear": 11,
+  "really_absent": 0.068
+ },
+ "silent": {
+  "yes": 58,
+  "no": 18,
+  "unclear": 8,
+  "really_absent": 0.237
+ },
+ "rival": {
+  "unclear": 8,
+  "no": 9,
+  "yes": 13,
+  "really_absent": 0.409
+ },
+ "said by one": {
+  "yes": 10,
+  "unclear": 2,
+  "no": 2,
+  "really_absent": 0.167
+ },
+ "rival by one or two": {
+  "unclear": 4,
+  "no": 5,
+  "yes": 8,
+  "really_absent": 0.385
+ },
+ "rival by three or more": {
+  "yes": 5,
+  "no": 4,
+  "unclear": 4,
+  "really_absent": 0.444
+ },
+ "unsaid, by thing": {
+  "shirt": {
+   "no": 2,
+   "yes": 19,
+   "unclear": 1
+  },
+  "man": {
+   "yes": 8,
+   "unclear": 3,
+   "no": 2
+  },
+  "woman": {
+   "unclear": 4,
+   "no": 1,
+   "yes": 6
+  },
+  "field": {
+   "yes": 7,
+   "no": 1,
+   "unclear": 2
+  },
+  "jacket": {
+   "yes": 5,
+   "unclear": 2,
+   "no": 2
+  },
+  "toy": {
+   "yes": 5,
+   "no": 3,
+   "unclear": 1
+  },
+  "grass": {
+   "yes": 6
+  },
+  "girl": {
+   "yes": 3,
+   "unclear": 2,
+   "no": 1
+  },
+  "street": {
+   "yes": 3,
+   "no": 1,
+   "unclear": 1
+  },
+  "uniform": {
+   "yes": 5
+  },
+  "table": {
+   "yes": 3,
+   "no": 1
+  },
+  "boy": {
+   "yes": 2,
+   "unclear": 1,
+   "no": 1
+  },
+  "swimsuit": {
+   "yes": 3,
+   "unclear": 1
+  },
+  "shorts": {
+   "yes": 4
+  },
+  "wall": {
+   "yes": 4
+  },
+  "bench": {
+   "yes": 2,
+   "no": 2
+  },
+  "pants": {
+   "yes": 4
+  },
+  "dirt": {
+   "yes": 2,
+   "unclear": 1
+  },
+  "ball": {
+   "no": 3
+  },
+  "ramp": {
+   "yes": 2,
+   "unclear": 1
+  },
+  "vest": {
+   "unclear": 2,
+   "yes": 1
+  },
+  "park": {
+   "unclear": 2,
+   "yes": 1
+  },
+  "bag": {
+   "yes": 2
+  },
+  "ocean": {
+   "yes": 2
+  },
+  "tree": {
+   "yes": 2
+  },
+  "dress": {
+   "yes": 1,
+   "unclear": 1
+  },
+  "building": {
+   "yes": 2
+  },
+  "rock": {
+   "no": 2
+  },
+  "helmet": {
+   "yes": 2
+  },
+  "suit": {
+   "yes": 2
+  },
+  "floor": {
+   "yes": 1,
+   "no": 1
+  },
+  "window": {
+   "yes": 2
+  },
+  "river": {
+   "yes": 1,
+   "unclear": 1
+  },
+  "car park": {
+   "no": 1
+  },
+  "drink": {
+   "no": 1
+  },
+  "boat": {
+   "yes": 1
+  },
+  "train": {
+   "yes": 1
+  },
+  "rope": {
+   "no": 1
+  },
+  "hill": {
+   "yes": 1
+  },
+  "crowd": {
+   "yes": 1
+  },
+  "fence": {
+   "yes": 1
+  },
+  "soccer": {
+   "yes": 1
+  },
+  "pool": {
+   "yes": 1
+  },
+  "wetsuit": {
+   "yes": 1
+  },
+  "skateboard": {
+   "unclear": 1
+  },
+  "store": {
+   "yes": 1
+  },
+  "horse": {
+   "no": 1
+  },
+  "snow": {
+   "yes": 1
+  },
+  "phone": {
+   "no": 1
+  },
+  "couch": {
+   "no": 1
+  },
+  "sweater": {
+   "yes": 1
+  },
+  "umbrella": {
+   "yes": 1
+  },
+  "ski": {
+   "no": 1
+  },
+  "costume": {
+   "yes": 1
+  },
+  "dog": {
+   "no": 1
+  },
+  "bridge": {
+   "yes": 1
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "fit": {
+  "real": {
+   "doubted": 45,
+   "without_draws": 0,
+   "used": {
+    "cascade": 0,
+    "two witnesses": 18,
+    "control": 14
+   },
+   "U": {
+    "cascade": 0.93,
+    "two witnesses": 0.8,
+    "control": 0.87
+   },
+   "two witnesses - cascade": [
+    -0.13,
+    -0.43,
+    0.13
+   ],
+   "two witnesses - control": [
+    -0.07,
+    -0.27,
+    0.13
+   ]
+  },
+  "perfect": {
+   "doubted": 71,
+   "without_draws": 20,
+   "used": {
+    "cascade": 0,
+    "two witnesses": 21,
+    "control": 15
+   },
+   "U": {
+    "cascade": 2.87,
+    "two witnesses": 3.03,
+    "control": 3.03
+   },
+   "two witnesses - cascade": [
+    0.17,
+    -0.1,
+    0.43
+   ],
+   "two witnesses - control": [
+    0.0,
+    -0.23,
+    0.2
+   ]
+  }
+ }
+}

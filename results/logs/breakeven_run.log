@@ -1,0 +1,5 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 7752.81it/s]
+beam {'S-s4': 7, 'S-lp': 7, 'rand': 7}
+n1 {'S-s4': 20, 'S-lp': 15, 'rand': 20}
+n2 {'S-s4': 27, 'S-lp': 26, 'rand': 27}

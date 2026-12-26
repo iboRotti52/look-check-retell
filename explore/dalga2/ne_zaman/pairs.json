@@ -1,0 +1,482 @@
+{
+ "ilk_ilkeler_say|always": {
+  "changed": 100,
+  "better": 48,
+  "worse": 20,
+  "mean_per_picture": 0.52,
+  "ci95": [
+   0.26,
+   0.77
+  ],
+  "against_always": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "absent_or_broken": -17
+ },
+ "ilk_ilkeler_say|pair: gain > 0": {
+  "changed": 86,
+  "better": 44,
+  "worse": 14,
+  "mean_per_picture": 0.56,
+  "ci95": [
+   0.33,
+   0.79
+  ],
+  "against_always": [
+   0.04,
+   -0.03,
+   0.12
+  ],
+  "absent_or_broken": -18
+ },
+ "ilk_ilkeler_say|doubt of old, same number": {
+  "changed": 86,
+  "better": 41,
+  "worse": 18,
+  "mean_per_picture": 0.4,
+  "ci95": [
+   0.17,
+   0.63
+  ],
+  "against_always": [
+   -0.12,
+   -0.25,
+   -0.01
+  ],
+  "absent_or_broken": -15
+ },
+ "ilk_ilkeler_say|difference of doubts, same n": {
+  "changed": 86,
+  "better": 42,
+  "worse": 16,
+  "mean_per_picture": 0.5,
+  "ci95": [
+   0.26,
+   0.74
+  ],
+  "against_always": [
+   -0.02,
+   -0.12,
+   0.08
+  ],
+  "absent_or_broken": -17
+ },
+ "ilk_ilkeler_say|pair: gain > .5": {
+  "changed": 51,
+  "better": 29,
+  "worse": 8,
+  "mean_per_picture": 0.35,
+  "ci95": [
+   0.16,
+   0.55
+  ],
+  "against_always": [
+   -0.17,
+   -0.35,
+   0.0
+  ],
+  "absent_or_broken": -11
+ },
+ "ilk_ilkeler_dev|always": {
+  "changed": 100,
+  "better": 33,
+  "worse": 29,
+  "mean_per_picture": 0.13,
+  "ci95": [
+   -0.13,
+   0.38
+  ],
+  "against_always": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "absent_or_broken": -7
+ },
+ "ilk_ilkeler_dev|pair: gain > 0": {
+  "changed": 82,
+  "better": 28,
+  "worse": 23,
+  "mean_per_picture": 0.18,
+  "ci95": [
+   -0.05,
+   0.41
+  ],
+  "against_always": [
+   0.05,
+   -0.05,
+   0.16
+  ],
+  "absent_or_broken": -7
+ },
+ "ilk_ilkeler_dev|doubt of old, same number": {
+  "changed": 82,
+  "better": 29,
+  "worse": 26,
+  "mean_per_picture": 0.12,
+  "ci95": [
+   -0.11,
+   0.36
+  ],
+  "against_always": [
+   -0.01,
+   -0.1,
+   0.08
+  ],
+  "absent_or_broken": -7
+ },
+ "ilk_ilkeler_dev|difference of doubts, same n": {
+  "changed": 82,
+  "better": 27,
+  "worse": 23,
+  "mean_per_picture": 0.16,
+  "ci95": [
+   -0.07,
+   0.38
+  ],
+  "against_always": [
+   0.03,
+   -0.07,
+   0.14
+  ],
+  "absent_or_broken": -7
+ },
+ "ilk_ilkeler_dev|pair: gain > .5": {
+  "changed": 36,
+  "better": 16,
+  "worse": 10,
+  "mean_per_picture": 0.2,
+  "ci95": [
+   0.04,
+   0.39
+  ],
+  "against_always": [
+   0.07,
+   -0.1,
+   0.25
+  ],
+  "absent_or_broken": -5
+ },
+ "ilk_ilkeler_doubt|always": {
+  "changed": 106,
+  "better": 41,
+  "worse": 25,
+  "mean_per_picture": 0.292,
+  "ci95": [
+   0.04,
+   0.55
+  ],
+  "against_always": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "absent_or_broken": -12
+ },
+ "ilk_ilkeler_doubt|pair: gain > 0": {
+  "changed": 80,
+  "better": 35,
+  "worse": 12,
+  "mean_per_picture": 0.415,
+  "ci95": [
+   0.19,
+   0.65
+  ],
+  "against_always": [
+   0.123,
+   0.02,
+   0.24
+  ],
+  "absent_or_broken": -14
+ },
+ "ilk_ilkeler_doubt|doubt of old, same number": {
+  "changed": 80,
+  "better": 34,
+  "worse": 21,
+  "mean_per_picture": 0.283,
+  "ci95": [
+   0.04,
+   0.54
+  ],
+  "against_always": [
+   -0.009,
+   -0.1,
+   0.08
+  ],
+  "absent_or_broken": -11
+ },
+ "ilk_ilkeler_doubt|difference of doubts, same n": {
+  "changed": 80,
+  "better": 34,
+  "worse": 15,
+  "mean_per_picture": 0.34,
+  "ci95": [
+   0.1,
+   0.59
+  ],
+  "against_always": [
+   0.047,
+   -0.05,
+   0.15
+  ],
+  "absent_or_broken": -12
+ },
+ "ilk_ilkeler_doubt|pair: gain > .5": {
+  "changed": 42,
+  "better": 22,
+  "worse": 5,
+  "mean_per_picture": 0.358,
+  "ci95": [
+   0.17,
+   0.56
+  ],
+  "against_always": [
+   0.066,
+   -0.1,
+   0.24
+  ],
+  "absent_or_broken": -11
+ },
+ "supheci_rand|always": {
+  "changed": 200,
+  "better": 86,
+  "worse": 68,
+  "mean_per_picture": 0.2,
+  "ci95": [
+   -0.04,
+   0.44
+  ],
+  "against_always": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "absent_or_broken": -38
+ },
+ "supheci_rand|pair: gain > 0": {
+  "changed": 102,
+  "better": 66,
+  "worse": 12,
+  "mean_per_picture": 0.56,
+  "ci95": [
+   0.41,
+   0.71
+  ],
+  "against_always": [
+   0.36,
+   0.2,
+   0.52
+  ],
+  "absent_or_broken": -48
+ },
+ "supheci_rand|doubt of old, same number": {
+  "changed": 102,
+  "better": 68,
+  "worse": 13,
+  "mean_per_picture": 0.525,
+  "ci95": [
+   0.36,
+   0.69
+  ],
+  "against_always": [
+   0.325,
+   0.17,
+   0.48
+  ],
+  "absent_or_broken": -48
+ },
+ "supheci_rand|difference of doubts, same n": {
+  "changed": 102,
+  "better": 69,
+  "worse": 11,
+  "mean_per_picture": 0.575,
+  "ci95": [
+   0.42,
+   0.74
+  ],
+  "against_always": [
+   0.375,
+   0.22,
+   0.53
+  ],
+  "absent_or_broken": -49
+ },
+ "supheci_rand|pair: gain > .5": {
+  "changed": 67,
+  "better": 53,
+  "worse": 4,
+  "mean_per_picture": 0.48,
+  "ci95": [
+   0.35,
+   0.62
+  ],
+  "against_always": [
+   0.28,
+   0.11,
+   0.46
+  ],
+  "absent_or_broken": -41
+ },
+ "final_beam|always": {
+  "changed": 185,
+  "better": 117,
+  "worse": 16,
+  "mean_per_picture": 0.908,
+  "ci95": [
+   0.74,
+   1.07
+  ],
+  "against_always": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "absent_or_broken": -59
+ },
+ "final_beam|pair: gain > 0": {
+  "changed": 157,
+  "better": 109,
+  "worse": 9,
+  "mean_per_picture": 0.892,
+  "ci95": [
+   0.74,
+   1.05
+  ],
+  "against_always": [
+   -0.016,
+   -0.09,
+   0.05
+  ],
+  "absent_or_broken": -58
+ },
+ "final_beam|doubt of old, same number": {
+  "changed": 157,
+  "better": 97,
+  "worse": 14,
+  "mean_per_picture": 0.757,
+  "ci95": [
+   0.59,
+   0.92
+  ],
+  "against_always": [
+   -0.151,
+   -0.23,
+   -0.08
+  ],
+  "absent_or_broken": -55
+ },
+ "final_beam|difference of doubts, same n": {
+  "changed": 157,
+  "better": 106,
+  "worse": 10,
+  "mean_per_picture": 0.854,
+  "ci95": [
+   0.7,
+   1.01
+  ],
+  "against_always": [
+   -0.054,
+   -0.13,
+   0.02
+  ],
+  "absent_or_broken": -56
+ },
+ "final_beam|pair: gain > .5": {
+  "changed": 103,
+  "better": 79,
+  "worse": 4,
+  "mean_per_picture": 0.703,
+  "ci95": [
+   0.56,
+   0.85
+  ],
+  "against_always": [
+   -0.205,
+   -0.32,
+   -0.09
+  ],
+  "absent_or_broken": -51
+ },
+ "final_git|always": {
+  "changed": 115,
+  "better": 83,
+  "worse": 9,
+  "mean_per_picture": 0.991,
+  "ci95": [
+   0.78,
+   1.19
+  ],
+  "against_always": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "absent_or_broken": -44
+ },
+ "final_git|pair: gain > 0": {
+  "changed": 97,
+  "better": 76,
+  "worse": 2,
+  "mean_per_picture": 0.991,
+  "ci95": [
+   0.82,
+   1.17
+  ],
+  "against_always": [
+   0.0,
+   -0.11,
+   0.11
+  ],
+  "absent_or_broken": -42
+ },
+ "final_git|doubt of old, same number": {
+  "changed": 97,
+  "better": 75,
+  "worse": 7,
+  "mean_per_picture": 0.948,
+  "ci95": [
+   0.75,
+   1.14
+  ],
+  "against_always": [
+   -0.043,
+   -0.1,
+   0.02
+  ],
+  "absent_or_broken": -44
+ },
+ "final_git|difference of doubts, same n": {
+  "changed": 97,
+  "better": 76,
+  "worse": 3,
+  "mean_per_picture": 0.983,
+  "ci95": [
+   0.81,
+   1.16
+  ],
+  "against_always": [
+   -0.009,
+   -0.1,
+   0.09
+  ],
+  "absent_or_broken": -43
+ },
+ "final_git|pair: gain > .5": {
+  "changed": 57,
+  "better": 50,
+  "worse": 1,
+  "mean_per_picture": 0.713,
+  "ci95": [
+   0.54,
+   0.89
+  ],
+  "against_always": [
+   -0.278,
+   -0.43,
+   -0.12
+  ],
+  "absent_or_broken": -32
+ }
+}

@@ -1,0 +1,1402 @@
+{
+ "n2|cocofit0_0015": {
+  "re_det": "a red refrigerator sits in front of a store window.",
+  "check": "a red refrigerator sits in front of a store window.",
+  "re_full": "a red refrigerator sits in front of a store window."
+ },
+ "n2|cocofit0_0025": {
+  "re_det": "a train is passing through the woods.",
+  "check": "a train is passing through the woods.",
+  "re_full": "a train is passing through the woods."
+ },
+ "beam|cocofit0_0026": {
+  "re_det": "a black and grey suitcase with a green and yellow button on it.",
+  "check": "a black and grey suitcase with a green and yellow button on it.",
+  "re_full": "a black and grey suitcase with a cup of tea on top."
+ },
+ "n1|cocofit0_0026": {
+  "re_det": "a white cup is sitting on top of a black suitcase.",
+  "check": "a white cup is sitting on top of a black suitcase.",
+  "re_full": "a black and grey suitcase with a cup of tea on top."
+ },
+ "n2|cocofit0_0026": {
+  "re_det": "someone sipped out a cup of coffee while sitting in a chair.",
+  "check": "someone sipped out a cup of tea while sitting in a chair.",
+  "re_full": "someone sipped out a cup of tea while sitting in a chair."
+ },
+ "n2|cocofit0_0027": {
+  "re_det": "a blender is next to a bunch of vegetables.",
+  "check": "a blender is next to a bunch of vegetables.",
+  "re_full": "a blender is next to a bunch of vegetables."
+ },
+ "n1|cocofit0_0034": {
+  "re_det": "a truck is loaded with a large elephant.",
+  "check": "a truck is loaded with an elephant on the back.",
+  "re_full": "a truck is loaded with a large animal on the back of it."
+ },
+ "n2|cocofit0_0050": {
+  "re_det": "a blue and yellow motorcycle is parked in front of a building.",
+  "check": "a green and yellow motorcycle parked in front of a building.",
+  "re_full": "a green and yellow motorcycle parked in front of a store."
+ },
+ "beam|cocofit0_0053": {
+  "re_det": "a statue of a man in a hat and coat is sitting on a bench.",
+  "re_full": "a statue of a man in a hat and coat is sitting on a bench."
+ },
+ "n2|cocofit0_0067": {
+  "re_det": "light shines on the top right corner of a two toned wall.",
+  "re_full": "light shines on the top right corner of a two toned wall."
+ },
+ "beam|cocofit0_0071": {
+  "re_det": "a man is throwing a blue and white frisbee at a young boy in a park.",
+  "re_full": "a man is throwing a blue and white frisbee at a child in a park."
+ },
+ "beam|cocofit0_0078": {
+  "re_det": "a closeup of a toy car and a toy car on a black surface.",
+  "re_full": "a toy car is parked on top of a black counter."
+ },
+ "n1|cocofit0_0078": {
+  "re_det": "a miniature model of a car is on a black surface.",
+  "re_full": "a miniature model of a car is sitting on top of a black counter."
+ },
+ "n2|cocofit0_0078": {
+  "re_det": "a toy car is parked next to another toy car.",
+  "re_full": "a toy car is parked on top of a black counter."
+ },
+ "n2|cocofit0_0089": {
+  "re_det": "a teddy in a desert army camouflage vest on a beach while another looks on.",
+  "re_full": "a teddy in a desert army camouflage vest on a beach while another looks on."
+ },
+ "n1|cocofit0_0093": {
+  "re_det": "a plate with a slice of pizza and a cup of coffee.",
+  "re_full": "a plate with a slice of pizza and a cup of coffee."
+ },
+ "n2|cocofit0_0093": {
+  "re_det": "a plate with a slice of pizza and a cup of coffee.",
+  "re_full": "a plate with a slice of pizza and a cup of coffee."
+ },
+ "beam|cocofit0_0096": {
+  "re_det": "a dog is laying on a bed covered with blankets.",
+  "re_full": "a dog is sleeping on a bed covered with blankets."
+ },
+ "n1|cocofit0_0096": {
+  "re_det": "a dog is sleeping on a bed covered with blankets.",
+  "re_full": "a dog is sleeping on a bed covered with blankets."
+ },
+ "n2|cocofit0_0101": {
+  "re_det": "a red train is on the tracks.",
+  "re_full": "a train is coming down the tracks."
+ },
+ "beam|cocofit0_0105": {
+  "re_det": "a woman is holding an umbrella over her head.",
+  "re_full": "a woman is holding an umbrella over a table covered with a black cloth."
+ },
+ "n1|cocofit0_0110": {
+  "re_det": "a red brick building with a bridge in the background.",
+  "re_full": "a red brick building with a bridge in the background."
+ },
+ "n1|cocofit0_0115": {
+  "re_det": "a clock is on the wall in a restaurant.",
+  "re_full": "there is a clock on the wall in a fast food restaurant."
+ },
+ "n2|cocofit0_0007": {
+  "re_det": "a man wearing a helmet riding a motorcycle.",
+  "re_full": "a man wearing a helmet riding a motorcycle in the desert."
+ },
+ "beam|cocofit0_0012": {
+  "re_det": "a man in a brown jacket is eating a hot dog.",
+  "re_full": "a man in a brown jacket is eating a hamburger."
+ },
+ "n1|cocofit0_0022": {
+  "re_det": "a patient s room is unlited and ready for a patient.",
+  "re_full": "a patient s room is unlited and ready for use."
+ },
+ "n1|cocofit0_0027": {
+  "re_det": "a blender is next to a bunch of vegetables.",
+  "re_full": "a blender is next to a bunch of vegetables."
+ },
+ "n2|cocofit0_0033": {
+  "re_det": "two orange kittens cuddle in a clay bowl.",
+  "re_full": "two orange kittens cuddle in a clay bowl."
+ },
+ "n1|cocofit0_0036": {
+  "re_det": "a small brown brush a brown wire and a white brush.",
+  "re_full": "a small brown brush a brown wire brush and a blue toothbrush."
+ },
+ "n2|cocofit0_0036": {
+  "re_det": "a small bottle brush a blow gun and a small brush brush.",
+  "re_full": "a small bottle brush a blow gun and a small brush brush."
+ },
+ "n1|cocofit0_0039": {
+  "re_det": "a blue and white tea pot and a bowl of fruit on a wooden table.",
+  "re_full": "a blue and white tea pot is next to a plate of sliced fruit."
+ },
+ "n2|cocofit0_0039": {
+  "re_det": "a blue and white tea pot and a bowl of fruit on a wooden table.",
+  "re_full": "a blue and white tea pot is next to a plate of sliced fruit."
+ },
+ "n2|cocofit0_0047": {
+  "re_det": "a kitchen with a microwave and a microwave in the middle of it.",
+  "re_full": "a kitchen with cabinets and a microwave in the middle of it."
+ },
+ "n1|cocofit0_0060": {
+  "re_det": "a child is playing with a blue frisbee in the grass.",
+  "re_full": "a child is playing with a blue frisbee near a pond."
+ },
+ "n1|cocofit0_0077": {
+  "re_det": "a closeup of a toilet in a tiled bathroom.",
+  "re_full": "a closeup of a toilet in a tiled bathroom."
+ },
+ "n2|cocofit0_0077": {
+  "re_det": "a closeup of the toilet in a tiled bathroom.",
+  "re_full": "a closeup of the toilet in a tiled bathroom."
+ },
+ "n2|cocofit0_0115": {
+  "re_det": "a clock is on the wall in a restaurant.",
+  "re_full": "there is a clock on the wall in a fast food restaurant."
+ },
+ "n1|cocofit0_0126": {
+  "re_det": "a person in sunglasses and a gray sweat - shirt is flying a colorful kite.",
+  "re_full": "a person in sunglasses and a gray sweat - shirt is flying a colorful kite."
+ },
+ "n2|cocofit0_0128": {
+  "re_det": "a woman in green headband with long hair is holding a yellow object in her hand.",
+  "re_full": "a woman in green headband with long hair is holding a banana in her hand."
+ },
+ "n2|cocofit0_0140": {
+  "re_det": "a man sits behind a blue and yellow kite.",
+  "re_full": "a man sits behind a blue and yellow kite."
+ },
+ "n1|cocofit0_0144": {
+  "re_det": "a group of people are standing on a snowy mountain.",
+  "re_full": "a group of people standing on top of a snow covered mountain."
+ },
+ "beam|cocofit0_0146": {
+  "re_det": "a blue and red parking meter with a picture of a cat on it.",
+  "re_full": "a blue and red parking meter with a picture of two dogs on it."
+ },
+ "n2|cocofit0_0146": {
+  "re_det": "a blue and brown parking meter depicting three cats is drawn on and around the sides of the picture of each animal.",
+  "re_full": "a blue and brown parking meter depicting three cats is drawn on and around the sides of the picture of each animal."
+ },
+ "beam|cocofit0_0155": {
+  "re_det": "a woman is sitting at a table in a bathroom.",
+  "re_full": "a woman is sitting at a table in a dark room."
+ },
+ "n1|cocofit0_0166": {
+  "re_det": "a black kitten walks up close to a remote control.",
+  "re_full": "a black kitten walks up close to a silver cellphone."
+ },
+ "n2|cocofit0_0166": {
+  "re_det": "the black kitten walks up close to the remote control.",
+  "re_full": "the black kitten walks up close to a silver cellphone."
+ },
+ "n2|cocofit0_0168": {
+  "re_det": "two monitor monitors are shown the first of the two monitors, the second of the two monitors, and the second of the two monitors.",
+  "re_full": "two monitor monitors are shown the first of the three shelves above the desk."
+ },
+ "n1|cocofit0_0170": {
+  "re_det": "a black and white cow is laying down in a pen.",
+  "re_full": "a black and white cow is laying down in a fenced area."
+ },
+ "n2|cocofit0_0170": {
+  "re_det": "a dark black calf is resting in a pen.",
+  "re_full": "a dark black calf is resting under a red fence."
+ },
+ "n1|cocofit0_0172": {
+  "re_det": "a white and blue train is stopped at a station.",
+  "re_full": "a white and blue train is stopped at a train station."
+ },
+ "n2|cocofit0_0172": {
+  "re_det": "a white and blue train is stopped at a station.",
+  "re_full": "a white and blue train is stopped at a train station."
+ },
+ "n2|cocofit0_0175": {
+  "re_det": "how to make a swiss army knife from a swiss army knife",
+  "re_full": "how to make a mini drone with a camera"
+ },
+ "n2|cocofit0_0179": {
+  "re_det": "a man is sitting at a table in front of two laptop computers.",
+  "re_full": "a classroom with laptops and a projector screen."
+ },
+ "beam|cocofit0_0188": {
+  "re_det": "a pan of chicken and vegetables cooking on a stove.",
+  "re_full": "a pan of chicken and vegetables cooking on a stove."
+ },
+ "n2|cocofit0_0198": {
+  "re_det": "the white cat has fur on its fur and is looking at the cat on the tv screen.",
+  "re_full": "the white cat has fur on its fur and is looking at the cat on the tv screen."
+ },
+ "n2|cocofit0_0203": {
+  "re_det": "a red glove is outstretched for an orange ball.",
+  "re_full": "a red glove is outstretched for an orange ball."
+ },
+ "n1|cocofit0_0212": {
+  "re_det": "a black and white dog is standing in front of a green fence.",
+  "re_full": "a black and white dog is standing on gravel with a yellow object in its mouth."
+ },
+ "n1|cocofit0_0213": {
+  "re_det": "a cat is sitting on some books.",
+  "re_full": "a cat is sitting on some books."
+ },
+ "n2|cocofit0_0214": {
+  "re_det": "a close up of a veggie salad with green beans and red potatoes.",
+  "re_full": "a close up of a veggie salad with green beans and eggs."
+ },
+ "n1|cocofit0_0215": {
+  "re_det": "the blue building is an illuminated building that is lit up at night.",
+  "re_full": "the blue building is an illuminated building that is lit up at night."
+ },
+ "n2|cocofit0_0215": {
+  "re_det": "the blue building is an illuminated building that is lit by a pole.",
+  "re_full": "the blue building is an illuminated building that is lit by a pole."
+ },
+ "n2|cocofit0_0216": {
+  "re_det": "a little girl is sitting on a red and white striped chair with a stuffed animal.",
+  "re_full": "a little girl is sitting on a striped chair with a stuffed animal."
+ },
+ "n1|cocofit0_0220": {
+  "re_det": "a woman is waiting to cross the street in front of a store.",
+  "re_full": "a woman is waiting to cross the street in front of a store."
+ },
+ "n1|cocofit0_0222": {
+  "re_det": "a living room scene is seen from the hallway.",
+  "re_full": "a living room scene is seen from the hallway."
+ },
+ "beam|cocofit0_0229": {
+  "re_det": "a woman is doing a back bend on the beach.",
+  "re_full": "a woman is playing with a yellow ball on the beach."
+ },
+ "n1|cocofit0_0234": {
+  "re_det": "a brown horse is standing in a field.",
+  "re_full": "a horse is standing in a field looking at the water."
+ },
+ "n2|cocofit0_0234": {
+  "re_det": "a brown horse is standing in a field.",
+  "re_full": "a horse is standing in a field looking at the water."
+ },
+ "n2|cocofit0_0235": {
+  "re_det": "a bunch of various kitchen items in a grey metal stand while a woman sits at a table.",
+  "re_full": "a bunch of various kitchen items in a grey metal stand while a light shines on the wall behind them."
+ },
+ "n2|cocofit0_0241": {
+  "re_det": "a man is sitting on a bench and feeding seagulls.",
+  "re_full": "a man is sitting on a bench and feeding seagulls."
+ },
+ "n2|cocofit0_0252": {
+  "re_det": "the plants are hanging on the brick wall.",
+  "re_full": "the plants are growing in a wheelbarrow."
+ },
+ "n2|cocofit0_0264": {
+  "re_det": "there is a pair of brown teddy bears in a white bag.",
+  "re_full": "there is a pair of stuffed animals in a bed."
+ },
+ "beam|cocofit0_0267": {
+  "re_det": "a man in a blue shirt is driving a red truck filled with bananas.",
+  "re_full": "a man in a blue shirt is driving a red truck with bananas in the back."
+ },
+ "beam|cocofit0_0288": {
+  "re_det": "a man is sitting in the back of a truck with a bunch of bananas on top.",
+  "re_full": "a man is sitting in the driver seat of a white truck with a bunch of bananas on top."
+ },
+ "n1|cocofit0_0288": {
+  "re_det": "a man sitting in the back of a truck with a bunch of bananas on top of his head.",
+  "re_full": "a man sitting in the driver seat of a white truck with a bunch of bananas on top."
+ },
+ "n2|cocofit0_0291": {
+  "re_det": "the red street sign is surrounded by stickers.",
+  "re_full": "the red street sign is surrounded by stickers."
+ },
+ "n2|cocofit0_0296": {
+  "re_det": "this is a homemade pizza next to a glass of beer on a table while a person sits in the background.",
+  "re_full": "this is a homemade pizza next to a glass of beer on a table while a plate of chips sits on the table."
+ },
+ "beam|cocofit0_0298": {
+  "re_det": "a boy in a sweater is drinking water from a bottle.",
+  "re_full": "a boy in a sweater is drinking from a bottle."
+ },
+ "beam|cocofit0_0309": {
+  "re_det": "two cats are sleeping on a couch in front of a blue wall.",
+  "re_full": "two cats are sleeping on a couch in front of a blue wall."
+ },
+ "n1|cocofit0_0311": {
+  "re_det": "a woman in a white shirt is sitting on a bench in an airport.",
+  "re_full": "a woman in a white shirt is waiting for her luggage at the airport."
+ },
+ "n2|cocofit0_0312": {
+  "re_det": "a red fire hydrant is shown in this picture.",
+  "re_full": "a red fire hydrant is shown in this picture."
+ },
+ "n1|cocofit0_0315": {
+  "re_det": "a man carries a boat on the back of a yellow truck.",
+  "re_full": "a man carries a boat on the back of a yellow truck."
+ },
+ "beam|cocofit0_0325": {
+  "re_det": "a black and white dog is sleeping on a brown dog bed.",
+  "re_full": "a dog is sleeping on a dog bed in a room."
+ },
+ "n1|cocofit0_0325": {
+  "re_det": "a black and white dog is sleeping on a brown dog bed.",
+  "re_full": "a dog is sleeping on a dog bed in a room."
+ },
+ "n2|cocofit0_0325": {
+  "re_det": "a black and white dog is sleeping on a brown dog bed.",
+  "re_full": "a dog is sleeping on a dog bed in a room."
+ },
+ "n1|cocofit0_0337": {
+  "re_det": "there are two white wickered chairs on the side of the water.",
+  "re_full": "there are two white wickered chairs under a bridge."
+ },
+ "n2|cocofit0_0337": {
+  "re_det": "there are two chairs and a bird near the water.",
+  "re_full": "there are two white chairs under a bridge."
+ },
+ "n2|cocofit0_0348": {
+  "re_det": "a cat drinking a drink of beverage from a bottle.",
+  "re_full": "a cat drinking a drink of beverage from a bottle."
+ },
+ "n2|cocofit0_0353": {
+  "re_det": "a white and blue painted toilet sits on the ground.",
+  "re_full": "a white toilet with a blue and white design is being painted."
+ },
+ "n1|cocofit0_0357": {
+  "re_det": "a man is sitting at a desk with a laptop computer in front of him.",
+  "re_full": "a laptop computer sits on a desk in an office."
+ },
+ "n2|cocofit0_0357": {
+  "re_det": "a man is sitting at a desk with a laptop computer in front of him.",
+  "re_full": "a laptop computer sits on a desk in an office."
+ },
+ "n1|cocofit0_0359": {
+  "re_det": "a long train is at the end of the track.",
+  "re_full": "a long train is at the end of the track."
+ },
+ "n1|cocofit0_0379": {
+  "re_det": "a boy in a red jacket is playing tennis.",
+  "re_full": "a boy in a red jacket is playing tennis."
+ },
+ "n2|cocofit0_0389": {
+  "re_det": "an athlete rides a skateboard down a ramp.",
+  "re_full": "an athlete rides a skateboard down a ramp covered in graffiti."
+ },
+ "n2|cocofit0_0390": {
+  "re_det": "a white toilet and a white sink in a bathroom.",
+  "re_full": "a white toilet with a green star on the seat and a white toilet with a green star on the seat."
+ },
+ "n1|cocofit0_0403": {
+  "re_det": "a man sits at a table with plates of food.",
+  "re_full": "a group of people sitting at a table with plates of food."
+ },
+ "n2|cocofit0_0403": {
+  "re_det": "a man sits at a table with plates of food.",
+  "re_full": "a group of people sitting at a table with plates of food."
+ },
+ "n1|cocofit0_0405": {
+  "re_det": "a horse and buggy is parked in front of a barn.",
+  "re_full": "a horse and buggy is pulling a carriage down a dirt road."
+ },
+ "n2|cocofit0_0413": {
+  "re_det": "a white couch with a green seat and a flower in a white vase.",
+  "re_full": "a white couch with a flower in a glass vase on top of it."
+ },
+ "beam|cocofit0_0414": {
+  "re_det": "a man is sitting in the middle of an airplane.",
+  "re_full": "a man is sitting in the middle of a train."
+ },
+ "n2|cocofit0_0423": {
+  "re_det": "two bighorns are running on a rocky hill.",
+  "re_full": "two bighorns are walking on a rocky hill."
+ },
+ "beam|cocofit0_0424": {
+  "re_det": "a green fire hydrant with a red flower on top of it.",
+  "re_full": "a green fire hydrant with a bird on top of it."
+ },
+ "n1|cocofit0_0435": {
+  "re_det": "a man in a blue cap is putting something into a container.",
+  "re_full": "a man in a blue cap is putting something into a white container."
+ },
+ "n2|cocofit0_0437": {
+  "re_det": "the man sailing a sail.",
+  "re_full": "the man sailing a sail."
+ },
+ "beam|cocofit0_0440": {
+  "re_det": "a child in a blue shirt is in the water on a blue surfboard.",
+  "re_full": "a child in a blue shirt is in the water on a blue surfboard."
+ },
+ "beam|cocofit0_0443": {
+  "re_det": "a cake with a man on a surfboard on top of it.",
+  "re_full": "a cake with a man on a boat and a palm tree on top."
+ },
+ "n1|cocofit0_0443": {
+  "re_det": "a toy person is standing on a surfboard in the middle of a cake.",
+  "re_full": "a toy person is standing on a beach with a palm tree on top of a cake."
+ },
+ "n2|cocofit0_0443": {
+  "re_det": "a toy person with long hair rides a surfboard.",
+  "re_full": "a toy person with long hair rides a boat on a beach."
+ },
+ "n2|cocofit0_0444": {
+  "re_det": "a little girl poses for the camera.",
+  "re_full": "a little girl poses for a picture at a diner table."
+ },
+ "n1|cocofit0_0447": {
+  "re_det": "a jersey worn by the boston red sox is on display at the boston red sox museum.",
+  "re_full": "a jersey worn by the boston red sox is on display at the museum."
+ },
+ "n2|cocofit0_0447": {
+  "re_det": "a suit worn by the boston red sox is on display at the boston red sox museum.",
+  "re_full": "a suit worn by the boston red sox is on display at the boston red sox museum."
+ },
+ "n1|cocofit0_0448": {
+  "re_det": "a closeup of three hotdogs on a bun.",
+  "re_full": "a closeup of three hotdogs on a white background."
+ },
+ "n2|cocofit0_0457": {
+  "re_det": "men playing soccer in a field.",
+  "re_full": "men playing frisbee in a field."
+ },
+ "beam|cocofit0_0464": {
+  "re_det": "a person is sitting in a chair under an umbrella.",
+  "re_full": "a person is sitting in a chair under an umbrella."
+ },
+ "n1|cocofit0_0464": {
+  "re_det": "a person is sitting in a chair under an umbrella.",
+  "re_full": "a person is sitting in a chair under an umbrella."
+ },
+ "n2|cocofit0_0464": {
+  "re_det": "a person is sitting in a chair under an umbrella.",
+  "re_full": "a person is sitting in a chair under an umbrella."
+ },
+ "n2|cocofit0_0465": {
+  "re_det": "a man is standing in front of a sign that says public market center.",
+  "re_full": "a public market center with a red sign and a clock."
+ },
+ "n1|cocofit0_0470": {
+  "re_det": "a red car is driving down a city street.",
+  "re_full": "a yellow traffic light on a pole in a city street."
+ },
+ "n2|cocofit0_0470": {
+  "re_det": "a red car is driving down a city street.",
+  "re_full": "a yellow traffic light on a pole in a city street."
+ },
+ "beam|cocofit0_0476": {
+  "re_det": "a white dog is playing with a green ball in the water.",
+  "re_full": "a white dog is playing with a green ball in the water."
+ },
+ "n1|cocofit0_0478": {
+  "re_det": "the man is standing in the middle of a city street.",
+  "re_full": "the man is walking across the intersection of a city street."
+ },
+ "n2|cocofit0_0480": {
+  "re_det": "a chubby woman sits on a bench wearing a yellow dress and hat.",
+  "re_full": "a chubby woman sits on a bench wearing a yellow dress and a hat."
+ },
+ "n1|cocofit0_0488": {
+  "re_det": "a group of people with luggage at an airport.",
+  "re_full": "a group of people with luggage at an airport."
+ },
+ "n2|cocofit0_0488": {
+  "re_det": "a group of people are waiting for their luggage at the airport.",
+  "re_full": "a group of people are waiting for their luggage at the airport."
+ },
+ "n2|cocofit0_0490": {
+  "re_det": "a red and white bus is parked in a parking lot.",
+  "re_full": "a red and white bus is parked on the side of the road."
+ },
+ "n1|cocofit0_0496": {
+  "re_det": "a man drives a green bus down the street.",
+  "re_full": "a man drives a green bus down the street."
+ },
+ "n1|cocofit0_0498": {
+  "re_det": "the sign is hanging from the side of the building that says stop street.",
+  "re_full": "the sign is hanging from the side of the building that says system street."
+ },
+ "beam|cocofit0_0507": {
+  "re_det": "a bathroom with a white sink and green walls.",
+  "re_full": "a bathroom with a white sink and a black dog on the wall."
+ },
+ "n1|cocofit0_0507": {
+  "re_det": "a bathroom with a white toilet and a picture hanging on the wall.",
+  "re_full": "a bathroom with a white toilet and a picture hanging on the wall."
+ },
+ "n1|cocofit0_0509": {
+  "re_det": "two black cats are laying in a bathtub.",
+  "re_full": "two black cats are laying in a white bathtub."
+ },
+ "n2|cocofit0_0515": {
+  "re_det": "two people stand outside on steps as one carries a snowboard.",
+  "re_full": "two people stand outside on steps as one carries a snowboard."
+ },
+ "n2|cocofit0_0519": {
+  "re_det": "the little blond toddler in red eats food.",
+  "re_full": "the little blond toddler in red eats food."
+ },
+ "n2|cocofit0_0521": {
+  "re_det": "an orange bucket filled with a lot of white fish noodle green onions and carrots.",
+  "re_full": "an orange bucket filled with a lot of white fish noodle green onions and meat."
+ },
+ "n2|cocofit0_0522": {
+  "re_det": "the man is sitting on a red scooter in front of a bus.",
+  "re_full": "the man is sitting on a red scooter in front of a bus."
+ },
+ "n2|cocofit0_0523": {
+  "re_det": "an unusual sign outside an empty building reads in blue that says ' kidney bean '.",
+  "re_full": "an unusual sign outside an empty building reads in blue that says ' kidney bean '."
+ },
+ "n1|cocofit0_0535": {
+  "re_det": "people are skateboarding down a city street.",
+  "re_full": "people rollerblades down a city street."
+ },
+ "beam|cocofit0_0547": {
+  "re_det": "a sheep is sitting on a rock in a field.",
+  "re_full": "a brown dog is standing on a rock wall."
+ },
+ "n1|cocofit0_0547": {
+  "re_det": "a sheep is sitting on a rock in a field.",
+  "re_full": "a brown dog is standing on a rock wall."
+ },
+ "n2|cocofit0_0547": {
+  "re_det": "a sheep is sitting on a rock in a field.",
+  "re_full": "a brown dog is standing on a rock wall."
+ },
+ "n1|cocofit0_0548": {
+  "re_det": "a white toilet bowl with the lid down.",
+  "re_full": "a white toilet in a bathroom stall."
+ },
+ "n2|cocofit0_0548": {
+  "re_det": "a white toilet bowl with the lid down.",
+  "re_full": "a white toilet in a bathroom stall."
+ },
+ "beam|cocofit0_0549": {
+  "re_det": "a little boy is sitting in a chair and playing with a green toy.",
+  "re_full": "a little boy is sitting in a chair and playing with a green toy."
+ },
+ "n2|cocofit0_0550": {
+  "re_det": "the small train that runs down the hill that is surrounded by power lines.",
+  "re_full": "the small train that runs down the hill that is surrounded by power lines."
+ },
+ "beam|cocofit0_0554": {
+  "re_det": "a plastic container with a sandwich and a snack on it.",
+  "re_full": "a plastic container with a sandwich and vegetables."
+ },
+ "n1|cocofit0_0554": {
+  "re_det": "a container containing a hot dog and a sandwich with cheese and carrots.",
+  "re_full": "a container containing a hot dog and some vegetables."
+ },
+ "n2|cocofit0_0560": {
+  "re_det": "two zebras are standing in a grassy field.",
+  "re_full": "two zebras are grazing in a field."
+ },
+ "n2|cocofit0_0563": {
+  "re_det": "a black cat and a brown and white cat are facing each other.",
+  "re_full": "a black cat and a brown and white cat are facing each other."
+ },
+ "beam|cocofit0_0565": {
+  "re_det": "a plate of meat and rice with a fork on the side.",
+  "re_full": "a plate of meat and rice with a fork on it."
+ },
+ "n1|cocofit0_0565": {
+  "re_det": "a plate of rice and meat with a fork on it.",
+  "re_full": "a plate of meat and rice with a fork on it."
+ },
+ "n1|cocofit0_0569": {
+  "re_det": "someone holds a hot dog in front of a baseball field.",
+  "re_full": "someone holds a hot dog in front of a baseball field."
+ },
+ "n2|cocofit0_0569": {
+  "re_det": "someone holds a hot dog in front of a baseball field.",
+  "re_full": "someone holds a hot dog in front of a baseball field."
+ },
+ "n2|cocofit0_0574": {
+  "re_det": "a sign in english is hanging from a tree.",
+  "re_full": "a sign in english is hanging on a pole in front of a tree."
+ },
+ "beam|cocofit0_0591": {
+  "re_det": "a white dog is running through a grassy field.",
+  "re_full": "a white dog is running down a dirt path in a grassy field."
+ },
+ "n2|cocofit0_0591": {
+  "re_det": "two sheep is running away down a field as a mountain in the background.",
+  "re_full": "two sheep is running away down a field as a man is walking behind them."
+ },
+ "n2|cocofit0_0615": {
+  "re_det": "five stuffed bears hang from harness.",
+  "re_full": "five stuffed bears hang from harnesses."
+ },
+ "n2|cocofit0_0618": {
+  "re_det": "a black and white cat is laying on a computer keyboard.",
+  "re_full": "a black and white cat is laying on a computer keyboard."
+ },
+ "n2|cocofit0_0619": {
+  "re_det": "the bananas are placed in a bowl of fruit.",
+  "re_full": "the bananas are placed in a bowl of red apples."
+ },
+ "beam|cocofit0_0620": {
+  "re_det": "a man in a hat and tie is sitting on a step.",
+  "re_full": "a man in a hat and tie is sitting on a bench with his head in his hands."
+ },
+ "n1|cocofit0_0620": {
+  "re_det": "a man is rubbing his head while sitting on a bench.",
+  "re_full": "a man is rubbing his head while sitting on a bench."
+ },
+ "n2|cocofit0_0620": {
+  "re_det": "a man is rubbing his hand on his face while sitting on a bench.",
+  "re_full": "a man is rubbing his hand on his face while sitting on a bench."
+ },
+ "beam|cocofit0_0644": {
+  "re_det": "a computer and a monitor are sitting on a bookshelf.",
+  "re_full": "a computer and a monitor are on a desk in front of a bookshelf."
+ },
+ "beam|cocofit0_0646": {
+  "re_det": "a woman in a white shirt is riding a bike with a dog on her shoulder.",
+  "re_full": "a woman in a white shirt is riding a bike with a dog on her back."
+ },
+ "n2|cocofit0_0647": {
+  "re_det": "a man is walking past a restaurant with a blue and white umbrella.",
+  "re_full": "a man in a blue shirt is walking past a restaurant."
+ },
+ "n2|cocofit0_0650": {
+  "re_det": "a clean white bathroom a wall mounted mirror and a white sink.",
+  "re_full": "a clean white bathroom a wall mounted mirror and a white sink."
+ },
+ "n1|cocofit0_0653": {
+  "re_det": "a man is skiing down a snowy hill.",
+  "re_full": "a man is skiing down a snowy hill."
+ },
+ "n1|cocofit0_0660": {
+  "re_det": "a person is flying a kite in the snow.",
+  "re_full": "a person is flying a kite in the snow."
+ },
+ "n2|cocofit0_0660": {
+  "re_det": "a dog is running through the snow.",
+  "re_full": "a group of horses graze in the snow."
+ },
+ "beam|cocofit0_0671": {
+  "re_det": "a sticker with the words love written on it is attached to a pole.",
+  "re_full": "a sticker with the words love written on it is attached to a parking meter."
+ },
+ "n1|cocofit0_0676": {
+  "re_det": "a bike is parked in a parking lot.",
+  "re_full": "a bike is parked in a subway station."
+ },
+ "n1|cocofit0_0678": {
+  "re_det": "three dogs and a dog are sleeping on a couch.",
+  "re_full": "three dogs and a dog are sleeping on a couch."
+ },
+ "n1|cocofit0_0683": {
+  "re_det": "a white cat is playing with a toothbrush.",
+  "re_full": "a white cat is playing with a toothbrush."
+ },
+ "n2|cocofit0_0683": {
+  "re_det": "a white cat is playing with a toothbrush.",
+  "re_full": "a white cat is playing with a toothbrush."
+ },
+ "n2|cocofit0_0688": {
+  "re_det": "a bathroom with a mirror and a soap dispenser.",
+  "re_full": "there is a silver radio and some vases on a shelf."
+ },
+ "beam|cocofit0_0694": {
+  "re_det": "a person is holding a hotdog with mustard on it.",
+  "re_full": "a person is holding a hotdog and a bowl of pickles."
+ },
+ "n1|cocofit0_0711": {
+  "re_det": "a man is parasailing in the middle of the ocean.",
+  "re_full": "a man is parasailing in the middle of the ocean."
+ },
+ "n2|cocofit0_0711": {
+  "re_det": "a man is parasailing in the middle of the ocean.",
+  "re_full": "a man is parasailing in the middle of the ocean."
+ },
+ "n1|cocofit0_0713": {
+  "re_det": "a toddler in a red flowered dress drinks from a bottle.",
+  "re_full": "a toddler in a red flowered dress drinks from a bottle."
+ },
+ "n2|cocofit0_0714": {
+  "re_det": "a big tree has fallen to several small chairs in a yard.",
+  "re_full": "a big tree has fallen to several small chairs and a white fence."
+ },
+ "n1|cocofit0_0716": {
+  "re_det": "a white cat is drinking from a white bowl in a kitchen sink.",
+  "re_full": "a white cat is sitting in a white bowl on a kitchen sink."
+ },
+ "n2|cocofit0_0716": {
+  "re_det": "a white cat is drinking from a white bowl in a kitchen sink.",
+  "re_full": "a white cat is sitting in a white bowl on a kitchen sink."
+ },
+ "beam|cocofit0_0719": {
+  "re_det": "a group of people holding a blue ball in the sand.",
+  "re_full": "a group of people holding a blue ball in the sand."
+ },
+ "n1|cocofit0_0719": {
+  "re_det": "six people hold a blue ball in the middle of a pile of dirt.",
+  "re_full": "six people hold their hands around a blue ball in the sand."
+ },
+ "n2|cocofit0_0719": {
+  "re_det": "six people hold a blue ball in the middle of a pile of dirt.",
+  "re_full": "six people hold their hands around a blue ball in the sand."
+ },
+ "n1|cocofit0_0739": {
+  "re_det": "a bus is driving down a city street at dusk.",
+  "re_full": "a bus is driving down a city street at dusk."
+ },
+ "n1|cocofit0_0746": {
+  "re_det": "a container of food containing chicken, carrots, and apples.",
+  "re_full": "a container of food containing chicken, carrots, and carrots."
+ },
+ "n2|cocofit0_0746": {
+  "re_det": "a container with fruit and sliced chicken and carrots.",
+  "re_full": "a container with fruit and sliced chicken and carrots."
+ },
+ "n2|cocofit0_0747": {
+  "re_det": "a train is passing under a bridge in the snow.",
+  "re_full": "a train is passing under a bridge in the snow."
+ },
+ "n2|cocofit0_0759": {
+  "re_det": "a black bear is climbing a tree.",
+  "re_full": "a black bear is climbing a tree."
+ },
+ "n1|cocofit0_0762": {
+  "re_det": "a cow and a girafy in a field of grass.",
+  "re_full": "a cow is standing in the middle of a field with a group of girafs behind it."
+ },
+ "n2|cocofit0_0783": {
+  "re_det": "a woman in a blue sweater is looking down at a toilet.",
+  "re_full": "a woman in a blue sweater is cleaning a white toilet."
+ },
+ "n2|cocofit0_0798": {
+  "re_det": "there is an elephant standing next to another elephant.",
+  "re_full": "there is an elephant standing next to another elephant."
+ },
+ "n2|cocofit0_0809": {
+  "re_det": "a large and very decorative framed picture of flowers hangs on the wall.",
+  "re_full": "a large and very decorative framed picture of flowers hangs on the wall of a white room."
+ },
+ "n2|cocofit0_0824": {
+  "re_det": "one person attempts to throw the next player who just hit the ball.",
+  "re_full": "one person attempts to throw the next player who just hit the ball."
+ },
+ "beam|cocofit0_0828": {
+  "re_det": "a picture of a kitchen with a stove and a sink.",
+  "re_full": "a picture of a kitchen with a stove and a sink."
+ },
+ "n1|cocofit0_0830": {
+  "re_det": "a white van is parked next to a yellow umbrella.",
+  "re_full": "a white van is parked next to a yellow umbrella."
+ },
+ "n1|cocofit0_0834": {
+  "re_det": "a bunch of bananas, apples, and oranges.",
+  "re_full": "a closeup of a bunch of fruit and a banana."
+ },
+ "n2|cocofit0_0834": {
+  "re_det": "a bunch of bananas, apples, and oranges.",
+  "re_full": "a closeup of a bunch of fruit and a banana."
+ },
+ "n2|cocofit0_0837": {
+  "re_det": "a yellow cart is parked on the side of the road.",
+  "re_full": "a red stop sign stands on the corner of a street."
+ },
+ "n2|cocofit0_0843": {
+  "re_det": "the man is in a white jersey surrounded by boys in sports uniforms with the man on top of it.",
+  "re_full": "the man is in a white jersey surrounded by boys in sports uniforms with the man on top of it."
+ },
+ "n2|cocofit0_0847": {
+  "re_det": "a large couch is covered with green cloth and a brown dog is laying on it.",
+  "re_full": "a large couch is covered with green cloth and a small dog is sleeping on it."
+ },
+ "n2|cocofit0_0854": {
+  "re_det": "a woman and a man and a dog stand under one umbrella looking towards a boat while another watches.",
+  "re_full": "a woman and a man and a dog stand under one umbrella looking towards a boat while another watches."
+ },
+ "n1|cocofit0_0855": {
+  "re_det": "a girl sitting on a bench with a backpack in front of her.",
+  "re_full": "a girl sitting on a bench in front of a luggage cart."
+ },
+ "n1|cocofit0_0862": {
+  "re_det": "a woman is sitting on a chair in front of a television.",
+  "re_full": "a man is watching a video on a television screen."
+ },
+ "n2|cocofit0_0862": {
+  "re_det": "a woman is sitting on a chair in front of a television.",
+  "re_full": "a man is watching a video on a television screen."
+ },
+ "n1|cocofit0_0874": {
+  "re_det": "a road sign sits submerged in flood as a tree stands in the middle of the road.",
+  "re_full": "a road sign sits submerged in flood as a storm approaches in the background."
+ },
+ "n2|cocofit0_0874": {
+  "re_det": "a road sign sits submerged in flood as a tree stands in the middle of the road.",
+  "re_full": "a road sign sits submerged in flood as a storm approaches in the background."
+ },
+ "beam|cocofit0_0897": {
+  "re_det": "a man in a brown shirt is holding a knife and a bowl of vegetables.",
+  "re_full": "a man in a brown shirt is holding a knife in his hand."
+ },
+ "beam|cocofit0_0905": {
+  "re_det": "a man and a woman are sitting at a table in front of a laptop.",
+  "re_full": "a man and a woman are sitting in front of a laptop computer."
+ },
+ "n1|cocofit0_0907": {
+  "re_det": "the man is holding up a cellphone with a blue screen.",
+  "re_full": "the man is holding up a cellphone with a blue screen."
+ },
+ "n2|cocofit0_0913": {
+  "re_det": "a girafing picture of a girafing animal.",
+  "re_full": "a girafing picture of a girafing face."
+ },
+ "n2|cocofit0_0929": {
+  "re_det": "young asian girl drinking beer while standing next to another young indian man holding wii game controllers.",
+  "re_full": "young asian girl drinking beer while standing next to another young indian man holding wii game controllers."
+ },
+ "n1|cocofit0_0930": {
+  "re_det": "people are walking through a busy market.",
+  "re_full": "people are standing in a busy market."
+ },
+ "n2|cocofit0_0933": {
+  "re_det": "a smiling woman sits on the floor with a golden retriever.",
+  "re_full": "a smiling woman sits on the floor next to a golden retriever."
+ },
+ "n2|cocofit0_0938": {
+  "re_det": "the man is skiing down a snowy hill.",
+  "re_full": "the man is skiing down a snowy hill."
+ },
+ "n2|cocofit0_0943": {
+  "re_det": "a man playing with his three cats.",
+  "re_full": "a man playing with his three cats."
+ },
+ "n2|cocofit0_0946": {
+  "re_det": "a cup of coffee and a cellphone on a table.",
+  "re_full": "a cup of tea and a cellphone on a table."
+ },
+ "n1|cocofit0_0962": {
+  "re_det": "two brown bears one is standing on a rocky shore.",
+  "re_full": "two brown bears one is standing on a rocky shore."
+ },
+ "n2|cocofit0_0962": {
+  "re_det": "two brown bears one is standing on a rocky shore.",
+  "re_full": "two brown bears one is standing on a rocky shore."
+ },
+ "n1|cocofit0_0966": {
+  "re_det": "a bed in a dirty room with a bowl of water on the floor.",
+  "re_full": "a bed in a dirty room."
+ },
+ "n2|cocofit0_0966": {
+  "re_det": "a bed in a dirty room with a bowl of water on the floor.",
+  "re_full": "a bed in a dirty room."
+ },
+ "beam|cocofit0_0968": {
+  "re_det": "a plate with a sandwich and a fork on it.",
+  "re_full": "a plate with a sandwich and a knife on it."
+ },
+ "n2|cocofit0_0971": {
+  "re_det": "a red umbrella is hanging from the side of a white building.",
+  "re_full": "a red umbrella is hanging from the side of a white building."
+ },
+ "beam|cocofit0_0984": {
+  "re_det": "a man is standing in front of a white house and a brown dog is sitting in the grass.",
+  "re_full": "a man is standing in front of a white house with a brown dog in front of him."
+ },
+ "n2|cocofit0_0986": {
+  "re_det": "the egg stuffed rabbit is being stuffed into the egg and served on a plate with a side of rice.",
+  "re_full": "the egg stuffed rabbit is being stuffed into a baguetr and served on a plate."
+ },
+ "n1|cocofit0_0992": {
+  "re_det": "a boy walks into the ocean as the waves break.",
+  "re_full": "a boy walks into the ocean as the waves break."
+ },
+ "beam|cocofit0_0996": {
+  "re_det": "a green and white street sign on a pole.",
+  "re_full": "a man is standing under a traffic light."
+ },
+ "n2|cocofit0_0996": {
+  "re_det": "a stop light and a green street sign on a pole.",
+  "re_full": "a stop light with a green and yellow sign on a pole in front of some trees."
+ },
+ "n2|cocofit1_0015": {
+  "re_det": "a plate of meat, vegetables, and a glass of red wine.",
+  "re_full": "a plate of meat, vegetables, and a glass of red wine."
+ },
+ "n1|cocofit1_0033": {
+  "re_det": "a train cake is decorated like a train.",
+  "re_full": "a train cake is decorated like a train."
+ },
+ "n2|cocofit1_0042": {
+  "re_det": "the black and white cow eats green grass whilst the black and white cow looks on.",
+  "re_full": "the black and white cow eats green grass whilst the black and white cow looks on."
+ },
+ "n1|cocofit1_0044": {
+  "re_det": "two stuffed animals are laying on the floor in a bedroom.",
+  "re_full": "there is a child ' s room with a bed and toys."
+ },
+ "n2|cocofit1_0044": {
+  "re_det": "two stuffed animals are laying on the floor in a bedroom.",
+  "re_full": "there is a child ' s room with a bed and toys."
+ },
+ "beam|cocofit1_0049": {
+  "re_det": "a man is sitting at a desk with two computer monitors.",
+  "re_full": "a man is sitting at a desk with two laptops and a computer screen."
+ },
+ "n1|cocofit1_0049": {
+  "re_det": "a man is sitting at a desk with two computer monitors.",
+  "re_full": "a man is sitting at a desk with two laptops and a computer screen."
+ },
+ "n2|cocofit1_0049": {
+  "re_det": "a man is sitting at a desk with two computer monitors.",
+  "re_full": "a man is sitting at a desk with two laptops and a computer screen."
+ },
+ "n1|cocofit1_0062": {
+  "re_det": "a man in a red jacket is skiing down a snowy hill.",
+  "re_full": "a man in a red jacket is skiing down a snowy mountain."
+ },
+ "n2|cocofit1_0062": {
+  "re_det": "a man in a red jacket is skiing down a snowy hill.",
+  "re_full": "a man in a red jacket is skiing down a snowy mountain."
+ },
+ "beam|cocofit1_0065": {
+  "re_det": "a man in a green jacket is standing in front of a bus stop sign.",
+  "re_full": "a man in a green jacket is standing in front of a bus stop sign."
+ },
+ "n2|cocofit1_0068": {
+  "re_det": "a crystaled plate full of oranges.",
+  "re_full": "a crystaled plate full of oranges sits on a wooden table."
+ },
+ "n1|cocofit1_0073": {
+  "re_det": "the rice dish is sitting on a white plate with a fork in it.",
+  "re_full": "the rice dish is sitting on a white plate with a fork in it."
+ },
+ "beam|cocofit1_0074": {
+  "re_det": "a black and white photo of a book with a knife sticking out of it.",
+  "re_full": "a black and white photo of a book with a knife sticking out of it."
+ },
+ "n1|cocofit1_0074": {
+  "re_det": "a book on a table with a knife sticking out of it.",
+  "re_full": "a book on a table with a knife sticking out of it."
+ },
+ "n2|cocofit1_0080": {
+  "re_det": "a tv sits on a table next to a chair.",
+  "re_full": "a tv remote control sits in front of a christmas tree."
+ },
+ "n2|cocofit1_0087": {
+  "re_det": "a metal slattle and another person in a black and white photo.",
+  "re_full": "a metal slattle and another person in a white shirt are standing on a bridge near a body of water."
+ },
+ "n1|cocofit1_0102": {
+  "re_det": "three seagulls are sitting on a boat and one has a fishing net.",
+  "re_full": "three seagulls are sitting on a boat and one has a fishing net."
+ },
+ "n2|cocofit1_0102": {
+  "re_det": "there are two birds sitting on the back of the boat while another is standing in the water.",
+  "re_full": "there are two birds sitting on the back of the boat while another is standing in the water."
+ },
+ "n1|cocofit1_0108": {
+  "re_det": "a group of cows graze in a field.",
+  "re_full": "a group of cows graze in a field."
+ },
+ "n2|cocofit1_0108": {
+  "re_det": "a group of cows graze in a field.",
+  "re_full": "a group of cows graze in a field."
+ },
+ "n1|cocofit1_0110": {
+  "re_det": "a person points at a pizza in a cardboard box.",
+  "re_full": "a person is taking a slice of a pizza from a cardboard box."
+ },
+ "n2|cocofit1_0110": {
+  "re_det": "a person points at a pizza in a cardboard box.",
+  "re_full": "a person is taking a slice of a pizza from a cardboard box."
+ },
+ "beam|cocofit1_0111": {
+  "re_det": "a traffic light with a face painted on it.",
+  "re_full": "a woman is standing at the top of a traffic light."
+ },
+ "n1|cocofit1_0111": {
+  "re_det": "a traffic light with a face painted on it.",
+  "re_full": "a woman is standing at the top of a traffic light."
+ },
+ "n2|cocofit1_0111": {
+  "re_det": "a traffic light with a face painted on it.",
+  "re_full": "a woman is standing at the top of a traffic light."
+ },
+ "n1|cocofit1_0112": {
+  "re_det": "two people at a table in the rain.",
+  "re_full": "two people at a table in the rain."
+ },
+ "n2|cocofit1_0112": {
+  "re_det": "two people at a wooden table with one drinking beer.",
+  "re_full": "two people at a wooden table with one drinking beer."
+ },
+ "n1|cocofit1_0116": {
+  "re_det": "a camera is attached to a camera and a plate of food is on the table.",
+  "re_full": "a camera is attached to a camera on a table with a plate of food and a drink."
+ },
+ "beam|cocofit1_0120": {
+  "re_det": "a yellow rubber duck sits on the edge of a bathroom sink.",
+  "re_full": "a yellow rubber duck is sitting on the edge of a bathroom sink."
+ },
+ "n1|cocofit1_0120": {
+  "re_det": "a yellow rubber duck sits on the edge of a bathroom sink.",
+  "re_full": "a yellow rubber duck is sitting on the edge of a bathroom sink."
+ },
+ "n2|cocofit1_0120": {
+  "re_det": "a bathroom sink with a rubber duck bottle of deter and tooth paste toy.",
+  "re_full": "a bathroom sink with a rubber duck bottle of deter and tooth paste toy."
+ },
+ "beam|cocofit1_0121": {
+  "re_det": "a white microwave sits on a counter next to a toaster.",
+  "re_full": "a white microwave sits on a counter next to a toaster and toaster."
+ },
+ "n2|cocofit1_0121": {
+  "re_det": "a microwave sits on a counter next to an egg being placed in a bowl.",
+  "re_full": "a microwave sits on a counter next to an egg being placed on top of a toaster."
+ },
+ "n1|cocofit1_0131": {
+  "re_det": "a woman in an orange skirt and white cap prepares to hit a tennis ball.",
+  "re_full": "a woman in an orange skirt and white cap prepares to hit a tennis ball."
+ },
+ "n2|cocofit1_0140": {
+  "re_det": "the house is white and has a red fire hydrant in front of it.",
+  "re_full": "the house is next to a red fire hydrant."
+ },
+ "n2|cocofit1_0150": {
+  "re_det": "a white toilet in a bathroom stall.",
+  "re_full": "a white toilet in a tiled bathroom stall."
+ },
+ "n2|cocofit1_0151": {
+  "re_det": "the woman is preparing food in the kitchen.",
+  "re_full": "the woman is preparing food in the kitchen."
+ },
+ "n2|cocofit1_0157": {
+  "re_det": "a black man in a blue kimono holding a red box of candy.",
+  "re_full": "a black man in a blue kimono holding a red box and an umbrella."
+ },
+ "n1|cocofit1_0159": {
+  "re_det": "a man eats a chocolate covered cookie from a jar.",
+  "re_full": "a man eats a chocolate covered cookie with a banana in his hand."
+ },
+ "n2|cocofit1_0159": {
+  "re_det": "a man eats peanut butter while holding a jar of nutella ice cream.",
+  "re_full": "a man eats a peanut butter spread while holding a can of nut butter."
+ },
+ "n1|cocofit1_0183": {
+  "re_det": "a black and white cat is standing in a white kitchen.",
+  "re_full": "a white kitchen with a black stove and a basket on the counter."
+ },
+ "n2|cocofit1_0186": {
+  "re_det": "older woman with a scarf looks at herself in a restaurant.",
+  "re_full": "older woman with a scarf looks at herself while sitting at a table."
+ },
+ "beam|cocofit1_0190": {
+  "re_det": "a brown dog is sticking its head out of a car window.",
+  "re_full": "a brown dog is sticking its head out of the window of a silver truck."
+ },
+ "n1|cocofit1_0190": {
+  "re_det": "a brown dog is sticking its head out of a car window.",
+  "re_full": "a brown dog is sticking its head out of the window of a silver truck."
+ },
+ "n2|cocofit1_0194": {
+  "re_det": "a kitchen with a black refrigerator and a red towel hanging on the wall.",
+  "re_full": "a kitchen with a black refrigerator and a blue wall."
+ },
+ "beam|cocofit1_0195": {
+  "re_det": "a grey cat is licking its lips while sitting on a chair.",
+  "re_full": "a grey cat is licking its lips while sitting on a chair."
+ },
+ "n2|cocofit1_0201": {
+  "re_det": "a cow sits in grass alongside the fence.",
+  "re_full": "a cow sits in grass alongside the fence."
+ },
+ "n2|cocofit1_0203": {
+  "re_det": "a blue tray with two sandwiches and a drink.",
+  "re_full": "a blue tray with two sandwiches and a drink."
+ },
+ "n1|cocofit1_0206": {
+  "re_det": "a traffic light is on a pole in front of a tall building.",
+  "re_full": "a traffic light and a building in the background."
+ },
+ "n2|cocofit1_0211": {
+  "re_det": "a child is standing up to catch a green frisbee.",
+  "re_full": "a child is standing up to catch a green frisbee."
+ },
+ "n2|cocofit1_0212": {
+  "re_det": "a bus in light colored is driving at a street.",
+  "re_full": "a bus in light colored is driving at a street."
+ },
+ "beam|cocofit1_0236": {
+  "re_det": "an old phone booth in the woods.",
+  "re_full": "an old telephone in the woods."
+ },
+ "n1|cocofit1_0236": {
+  "re_det": "an old phone booth in the woods.",
+  "re_full": "an old telephone in the woods."
+ },
+ "n2|cocofit1_0236": {
+  "re_det": "an old phone booth in the woods.",
+  "re_full": "an old telephone in the woods."
+ },
+ "n2|cocofit1_0241": {
+  "re_det": "a black female on a computer working on a mouse.",
+  "re_full": "a black female on a computer working on a mouse."
+ },
+ "n2|cocofit1_0242": {
+  "re_det": "a black and white cat is sitting on a stuffed animal.",
+  "re_full": "a fluffy cat is sitting in a stuffed animal chair."
+ },
+ "n2|cocofit1_0245": {
+  "re_det": "a woman takes the baton as the court stands by her behind her.",
+  "re_full": "a woman takes the baton as the court stands by her behind her."
+ },
+ "beam|cocofit1_0247": {
+  "re_det": "a cat is sitting in a white sink.",
+  "re_full": "a cat is sitting inside of a white toilet."
+ },
+ "n1|cocofit1_0251": {
+  "re_det": "a white and red car parked on grass next to a yellow car.",
+  "re_full": "a white and red car parked on grass next to a yellow car."
+ },
+ "n2|cocofit1_0255": {
+  "re_det": "three bowls containing vegetables and meat.",
+  "re_full": "three bowls containing vegetables and meat on a table."
+ },
+ "n2|cocofit1_0263": {
+  "re_det": "several chairs and colorful umbrellas sit and sit on a sandy beach.",
+  "re_full": "several chairs and colorful umbrellas sit and sit on a sandy beach."
+ },
+ "beam|cocofit1_0267": {
+  "re_det": "a boy is sitting on the ground with a baseball bat in his hand.",
+  "re_full": "a boy is sitting on the ground with a baseball bat in his hand."
+ },
+ "n2|cocofit1_0267": {
+  "re_det": "a child wears a green hat while riding a skateboard and has his legs bent over the ground.",
+  "re_full": "a child wears a green hat while riding a skateboard and has his legs bent over the ground."
+ },
+ "n2|cocofit1_0268": {
+  "re_det": "three people walk one of which has a blue bag on her shoulder.",
+  "re_full": "three people walk one of which has a blue bag on her shoulder."
+ },
+ "n1|cocofit1_0272": {
+  "re_det": "a horse and carriage is pulling a wagon filled with hay.",
+  "re_full": "a horse and carriage is pulling a wagon filled with passengers."
+ },
+ "n2|cocofit1_0273": {
+  "re_det": "a man waits to put a tennis ball in his hand.",
+  "re_full": "a man waits to put a tennis ball on the court."
+ },
+ "n1|cocofit1_0275": {
+  "re_det": "a sink and a radiac is in the corner of a bathroom.",
+  "re_full": "a sink and a radiac is in a small bathroom."
+ },
+ "beam|cocofit1_0278": {
+  "re_det": "a red tray with food and a fork and knife.",
+  "re_full": "a red tray with food and a fork and knife."
+ },
+ "n1|cocofit1_0278": {
+  "re_det": "a red tray with a breakfast tray and a fork and knife.",
+  "re_full": "a red tray with food and a fork and knife."
+ },
+ "n2|cocofit1_0278": {
+  "re_det": "a red tray with a breakfast tray and a fork and knife.",
+  "re_full": "a red tray with food and a fork and knife."
+ },
+ "n1|cocofit1_0287": {
+  "re_det": "children holding up colorful paper decorations.",
+  "re_full": "children are holding up colorful paper decorations."
+ },
+ "n2|cocofit1_0287": {
+  "re_det": "children holding up colorful paper decorations.",
+  "re_full": "children are holding up colorful paper decorations."
+ },
+ "beam|cocofit1_0290": {
+  "re_det": "a closeup of a laptop and a mouse on a desk.",
+  "re_full": "a closeup of a laptop and a mouse on a desk."
+ },
+ "n1|cocofit1_0291": {
+  "re_det": "a man in a khaki restaurant putting a mug of beer on a plate.",
+  "re_full": "a man in a khaki restaurant putting a mug of beer into a plate of food."
+ },
+ "beam|cocofit1_0292": {
+  "re_det": "a street sign with a picture of a dragon on it.",
+  "re_full": "a street sign with a picture of a dinosaur on it."
+ },
+ "n1|cocofit1_0296": {
+  "re_det": "a white police car is next to a white train with a red light on top.",
+  "re_full": "a white police car is next to a white train."
+ },
+ "n2|cocofit1_0302": {
+  "re_det": "an orange cat drinks from a white computer keyboard.",
+  "re_full": "an orange cat drinks from a white computer keyboard."
+ },
+ "n1|cocofit1_0303": {
+  "re_det": "a white airplane is in the air.",
+  "re_full": "a white and red airplane in the air."
+ },
+ "n2|cocofit1_0303": {
+  "re_det": "a white airplane is in the air.",
+  "re_full": "a white and red airplane in the air."
+ },
+ "beam|cocofit1_0305": {
+  "re_det": "a brown and black dog is sleeping on the sand.",
+  "re_full": "a brown and black dog is sleeping on the sand."
+ },
+ "n1|cocofit1_0305": {
+  "re_det": "a brown and black dog is sleeping on the sand.",
+  "re_full": "a brown and black dog is sleeping on the sand."
+ },
+ "n2|cocofit1_0305": {
+  "re_det": "a brown and black dog is sleeping on the sand.",
+  "re_full": "a brown and black dog is sleeping on the sand."
+ },
+ "n1|cocofit1_0306": {
+  "re_det": "a bench sits in front of a fence with palm trees in the background.",
+  "re_full": "a bench sits in the middle of a tennis court."
+ },
+ "n2|cocofit1_0306": {
+  "re_det": "a bench sits in front of a fence with palm trees in the background.",
+  "re_full": "a bench sits in the middle of a tennis court."
+ },
+ "n2|cocofit1_0316": {
+  "re_det": "a red truck is parked in front of a brick building.",
+  "re_full": "a red truck is parked in front of a building."
+ },
+ "n2|cocofit1_0321": {
+  "re_det": "an older woman and a younger man play a video game.",
+  "re_full": "an older woman and a younger man play a video game."
+ },
+ "beam|cocofit1_0322": {
+  "re_det": "a white cat is sitting on a black shoe.",
+  "re_full": "a white cat is sitting inside of a black purse."
+ },
+ "n1|cocofit1_0322": {
+  "re_det": "a cat is sitting inside of a shoe.",
+  "re_full": "a cat is sitting inside of a black purse."
+ },
+ "n2|cocofit1_0322": {
+  "re_det": "a kitten is sitting inside of a black shoe.",
+  "re_full": "a kitten is sitting inside of a black purse."
+ },
+ "beam|cocofit1_0326": {
+  "re_det": "a man in a white shirt is holding a knife over a bowl of food.",
+  "re_full": "a man in a white shirt is holding a knife over a bowl of chopped vegetables."
+ },
+ "beam|cocofit1_0328": {
+  "re_det": "a plate of food with a book and a lemon.",
+  "re_full": "a plate of food and a book on a table."
+ },
+ "n2|cocofit1_0331": {
+  "re_det": "a boy is wearing a black ball mitten.",
+  "re_full": "a boy is wearing a black ball mitten and a yellow shirt."
+ },
+ "n1|cocofit1_0332": {
+  "re_det": "a red van is parked on the side of the road.",
+  "re_full": "a red and white van is parked on the side of the road."
+ },
+ "n2|cocofit1_0338": {
+  "re_det": "a green and black bus is driving down the road.",
+  "re_full": "a black bus is driving down the road."
+ },
+ "n2|cocofit1_0341": {
+  "re_det": "a person gets thrown into the air on a snowboard.",
+  "re_full": "a person gets thrown into the air on a snowboard."
+ },
+ "n1|cocofit1_0346": {
+  "re_det": "a large green bus is parked on the side of the road.",
+  "re_full": "a large green bus with a bunch of plants on top of it."
+ },
+ "n2|cocofit1_0346": {
+  "re_det": "a large green bus is parked on the side of the road.",
+  "re_full": "a large green bus with a bunch of plants on top of it."
+ },
+ "n1|cocofit1_0352": {
+  "re_det": "a train is on the tracks at night.",
+  "re_full": "a train on the tracks at night."
+ },
+ "beam|cocofit1_0356": {
+  "re_det": "a red apple is in a glass jar.",
+  "re_full": "an orange ball is in a glass jar."
+ },
+ "n1|cocofit1_0358": {
+  "re_det": "a white cat wearing a red santa hat.",
+  "re_full": "a white cat wearing a red santa hat."
+ },
+ "n2|cocofit1_0360": {
+  "re_det": "a bed with some plush bears on it.",
+  "re_full": "a bed with some plush bears on it."
+ },
+ "n2|cocofit1_0361": {
+  "re_det": "a person is sitting on a bench in front of a building.",
+  "re_full": "a person in a white shirt is sitting on a bench in the middle of the street."
+ },
+ "n1|cocofit1_0362": {
+  "re_det": "a fireplace in a kitchen next to a sink.",
+  "re_full": "a fireplace in a kitchen next to a sink and stove."
+ },
+ "n2|cocofit1_0364": {
+  "re_det": "a red bus is parked next to a green bus.",
+  "re_full": "a red bus is parked next to a green bus."
+ },
+ "n2|cocofit1_0366": {
+  "re_det": "a man is riding a horse on the beach.",
+  "re_full": "a man is riding a horse on the beach."
+ },
+ "beam|cocofit1_0368": {
+  "re_det": "a baby is sitting at a table with a plate of waffles and a bowl of ice cream.",
+  "re_full": "a baby is sitting at a table with a plate of waffles and ice cream."
+ },
+ "n2|cocofit1_0368": {
+  "re_det": "a little girl is sitting at a table with two plates of food.",
+  "re_full": "a baby is sitting at a table with a plate of waffles and a bowl of ice cream."
+ },
+ "n1|cocofit1_0373": {
+  "re_det": "a picture of a fish and a watch hanging from the ceiling.",
+  "re_full": "a picture of a fish and a watch on a wall."
+ },
+ "beam|cocofit1_0382": {
+  "re_det": "a woman is standing in a kitchen.",
+  "re_full": "a woman is standing in a kitchen."
+ },
+ "n1|cocofit1_0382": {
+  "re_det": "a woman is standing in a kitchen.",
+  "re_full": "a woman is standing in a kitchen."
+ },
+ "n2|cocofit1_0382": {
+  "re_det": "a woman is standing in a kitchen.",
+  "re_full": "a woman is standing in a kitchen."
+ },
+ "n2|cocofit1_0383": {
+  "re_det": "a yellow and green train is parked in a parking lot.",
+  "re_full": "a yellow and green train is parked in a parking lot."
+ },
+ "n1|cocofit1_0386": {
+  "re_det": "a closeup of a brown and white giraf standing next to a rock.",
+  "re_full": "a closeup of a brown and white giraf standing next to a rock."
+ },
+ "n2|cocofit1_0386": {
+  "re_det": "a closeup of a brown and white giraf standing next to a rock.",
+  "re_full": "a closeup of a brown and white giraf standing next to a rock."
+ },
+ "n2|cocofit1_0394": {
+  "re_det": "a small colorful jug sits on a table in front of a store window.",
+  "re_full": "a small colorful jug sits on a table in front of a window."
+ },
+ "beam|cocofit1_0399": {
+  "re_det": "two dogs are sitting in the driver ' s seat of a white car.",
+  "re_full": "two dogs are sitting in the driver ' s seat of a white car."
+ },
+ "n2|cocofit1_0402": {
+  "re_det": "people in a crowded meeting room looking at a computer screen.",
+  "re_full": "people in a crowded meeting room looking at a computer screen."
+ },
+ "n1|cocofit1_0411": {
+  "re_det": "a man in a black shirt and hat is standing in front of a pile of oranges.",
+  "re_full": "a man in a black shirt and hat is standing next to a pile of oranges."
+ },
+ "n1|cocofit1_0425": {
+  "re_det": "a group of zebra crossing the road while one looks on.",
+  "re_full": "a group of zebra crossing the road while one zebra stands in the middle of the road."
+ },
+ "n2|cocofit1_0436": {
+  "re_det": "two large yellow bananas on a pink plate while in a kitchen.",
+  "re_full": "two large yellow bananas on a pink plate while in a kitchen."
+ },
+ "beam|cocofit1_0454": {
+  "re_det": "a baby moose is standing next to a larger animal.",
+  "re_full": "a brown dog is standing next to a brown dog in the grass."
+ }
+}

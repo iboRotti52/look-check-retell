@@ -1,0 +1,11 @@
+{
+ "regions": 252731,
+ "objects": 133395,
+ "images": 20000,
+ "held_out": {
+  "loss": 0.5260302424430847,
+  "weight_decay": 0.0001,
+  "right_on_objects": 0.8711972236633301,
+  "right_name": 0.9402845501899719
+ }
+}

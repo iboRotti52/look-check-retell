@@ -1,0 +1,89 @@
+{
+ "action: own use": {
+  "n": 134,
+  "wrong": 23,
+  "auroc": 0.775,
+  "ci95": [
+   0.675,
+   0.865
+  ]
+ },
+ "action: use of the verb or a kin": {
+  "n": 137,
+  "wrong": 25,
+  "auroc": 0.789,
+  "ci95": [
+   0.683,
+   0.88
+  ]
+ },
+ "action: kin against the strongest rival": {
+  "n": 137,
+  "wrong": 25,
+  "auroc": 0.793,
+  "ci95": [
+   0.69,
+   0.888
+  ]
+ },
+ "action: a rival 1.0 times likelier": {
+  "flagged_wrong": 16,
+  "flagged_right": 22,
+  "wrong": 29,
+  "right": 114
+ },
+ "action: a rival 2.7 times likelier": {
+  "flagged_wrong": 13,
+  "flagged_right": 18,
+  "wrong": 29,
+  "right": 114
+ },
+ "action: a rival 7.4 times likelier": {
+  "flagged_wrong": 13,
+  "flagged_right": 13,
+  "wrong": 29,
+  "right": 114
+ },
+ "action: a rival 20.1 times likelier": {
+  "flagged_wrong": 13,
+  "flagged_right": 13,
+  "wrong": 29,
+  "right": 114
+ },
+ "number: number word against the others": {
+  "n": 256,
+  "wrong": 29,
+  "auroc": 0.887,
+  "ci95": [
+   0.814,
+   0.945
+  ]
+ },
+ "number: singular against plural": {
+  "n": 256,
+  "wrong": 29,
+  "auroc": 0.716,
+  "ci95": [
+   0.592,
+   0.838
+  ]
+ },
+ "number: boxes and the statement": {
+  "n": 255,
+  "wrong": 29,
+  "auroc": 0.922,
+  "ci95": [
+   0.881,
+   0.957
+  ]
+ },
+ "number: boxes + word eye (plain sum)": {
+  "n": 255,
+  "wrong": 29,
+  "auroc": 0.942,
+  "ci95": [
+   0.904,
+   0.972
+  ]
+ }
+}

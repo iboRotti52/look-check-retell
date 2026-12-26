@@ -1,0 +1,20 @@
+W1224 15:10:44.853000 38175 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 75886.69it/s]
+n1 95
+0
+40
+80
+n2 138
+0
+40
+80
+120
+a and b by source [n wrong, a, n right, b]: {'beam': [30, 1.0, 15, 0.47], 'n1': [75, 1.24, 20, 0.45], 'n2': [110, 1.22, 28, 0.57]}
+{'a': 1.1953488372093024, 'b': 0.5079365079365079, 'n': [215, 63], 'beam': {'tpr': 0.32967032967032966, 'fpr': 0.009439899307740718, 'pi': 0.05416666666666667, 'claims_per_image': 0.56}, 'n1': {'tpr': 0.5357142857142857, 'fpr': 0.013937282229965157, 'pi': 0.08888888888888889, 'claims_per_image': 0.525}, 'n2': {'tpr': 0.6547619047619048, 'fpr': 0.021756021756021756, 'pi': 0.1154639175257732, 'claims_per_image': 0.485}, 'git': {'tpr': 0.32967032967032966, 'fpr': 0.009439899307740718, 'pi': 0.05416666666666667, 'claims_per_image': 0.56}}
+beam {'pi': 0.054, 'predicted': 0.914, 'U': 0.75, 'ci95': [0.3, 1.3], 'inside': True, 'label_free': 0.984, 'label_free_inside': True, 'doubted': 29, 'doubted_wrong': 20, 'removed': [12, 2], 'added': [0, 5], 'CHAIR_i': [4.14794331144141, 3.7447988904299585]}
+git {'pi': 0.062, 'predicted': 1.189, 'U': 1.65, 'ci95': [0.75, 2.601249999999993], 'inside': True, 'label_free': 1.985, 'label_free_inside': True, 'doubted': 53, 'doubted_wrong': 35, 'removed': [32, 14], 'added': [4, 19], 'CHAIR_i': [3.452811575139757, 2.5513585155732272]}
+n1 {'pi': 0.084, 'predicted': 2.476, 'U': 2.1, 'ci95': [1.15, 3.15], 'inside': True, 'label_free': 2.272, 'label_free_inside': True, 'doubted': 55, 'doubted_wrong': 39, 'removed': [36, 15], 'added': [1, 22], 'CHAIR_i': [6.70584168683028, 5.516759776536313]}
+n2 {'pi': 0.124, 'predicted': 4.227, 'U': 4.5, 'ci95': [3.15, 6.0], 'inside': True, 'label_free': 3.827, 'label_free_inside': True, 'doubted': 90, 'doubted_wrong': 74, 'removed': [75, 18], 'added': [4, 37], 'CHAIR_i': [10.36957301758163, 7.841700256504214]}
+label-free inside 4 confirmed: True
+order [['beam', 'git', 'n1', 'n2'], ['beam', 'git', 'n1', 'n2']] inside 4 confirmed: True

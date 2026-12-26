@@ -1,0 +1,59 @@
+{
+ "nobody says it": {
+  "flagged_wrong": 20,
+  "flagged_right": 20,
+  "wrong": 29,
+  "right": 114
+ },
+ "nobody says it, nobody says a rival": {
+  "flagged_wrong": 4,
+  "flagged_right": 6,
+  "wrong": 29,
+  "right": 114
+ },
+ "nobody says it, 1 or more say a rival": {
+  "flagged_wrong": 16,
+  "flagged_right": 14,
+  "wrong": 29,
+  "right": 114
+ },
+ "nobody says it, 2 or more say a rival": {
+  "flagged_wrong": 13,
+  "flagged_right": 7,
+  "wrong": 29,
+  "right": 114
+ },
+ "nobody says it, 3 or more say a rival": {
+  "flagged_wrong": 13,
+  "flagged_right": 3,
+  "wrong": 29,
+  "right": 114
+ },
+ "share of kin among kin + rival (silence ignored)": {
+  "n": 143,
+  "wrong": 29,
+  "auroc": 0.818,
+  "ci95": [
+   0.726,
+   0.897
+  ]
+ },
+ "kin minus rival": {
+  "n": 143,
+  "wrong": 29,
+  "auroc": 0.818,
+  "ci95": [
+   0.724,
+   0.895
+  ]
+ },
+ "kin": {
+  "n": 143,
+  "wrong": 29,
+  "auroc": 0.797,
+  "ci95": [
+   0.703,
+   0.875
+  ]
+ }
+}

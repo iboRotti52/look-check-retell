@@ -1,0 +1,8 @@
+build/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+# main.pdf embeds Flickr8k images (Fig. 3): share it in the group channel, not in the public repository
+main.pdf

@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 11897.41it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights:  87%|████████▋ | 364/418 [00:00<00:00, 3625.52it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 3664.11it/s]
+train_0of12 0 / 1000 16
+train_0of12 400 / 1000 641
+train_0of12 800 / 1000 1317
+train_0of12 1626 claims 151 wrong

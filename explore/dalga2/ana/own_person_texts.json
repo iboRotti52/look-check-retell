@@ -1,0 +1,362 @@
+{
+ "validation|validation_0411": {
+  "B0": "a man and a woman are in a swimming pool",
+  "again": "two people are playing in a swimming pool",
+  "LCR": "a man and a woman are in a swimming pool"
+ },
+ "validation|validation_0057": {
+  "B0": "a man in a white helmet is climbing a pole",
+  "again": "an electrical worker is working on a telephone pole",
+  "LCR": "a boy in a white helmet is climbing a pole"
+ },
+ "validation|validation_0641": {
+  "B0": "a man and a woman are standing in the mud near the water",
+  "again": "two people are playing in the sand at the beach",
+  "LCR": "a man and a woman are standing in the mud near the water"
+ },
+ "validation|validation_0931": {
+  "B0": "a man stands on a rocky outcropping",
+  "again": "a woman is standing on top of a rock with a view of mountains",
+  "LCR": "a woman stands on a rocky outcropping"
+ },
+ "validation|validation_0091": {
+  "B0": "a man wearing red sunglasses stands in front of a red car",
+  "again": "a woman in glasses and a gray jacket is standing on the street near a red car",
+  "LCR": "a woman wearing red sunglasses stands in front of a red car"
+ },
+ "validation|validation_0537": {
+  "B0": "a woman in a brown shirt is playing baseball while a boy in a red shirt watches",
+  "again": "a girl takes a swing at a baseball game",
+  "LCR": "a woman in a brown shirt is playing baseball while a boy in a red shirt watches"
+ },
+ "validation|validation_0743": {
+  "B0": "a man in a brown jacket is standing next to a woman in a white shirt",
+  "again": "a couple posing for a picture in front of a building",
+  "LCR": "a man in a brown jacket is standing next to a woman in a white shirt"
+ },
+ "validation|validation_0600": {
+  "B0": "a man is walking across a rope bridge",
+  "again": "a group of people on a rope bridge",
+  "LCR": "a woman is walking across a rope bridge"
+ },
+ "validation|validation_0556": {
+  "B0": "a man and a woman are sitting on the ground in front of a house",
+  "again": "two women sit on the ground and talk",
+  "LCR": "a man and a woman are sitting on the ground in front of a house"
+ },
+ "validation|validation_0833": {
+  "B0": "a man is running with a white dog in a field",
+  "again": "a boy is running with a white and brown dog",
+  "LCR": "a boy is running with a white dog in a field"
+ },
+ "validation|validation_0010": {
+  "B0": "a man is spraying water on himself",
+  "again": "a child plays with a sprinkler in a green field",
+  "LCR": "a boy is spraying water on himself"
+ },
+ "validation|validation_0247": {
+  "B0": "a little girl in a red tank top and blue shorts is running on the sidewalk",
+  "again": "a little boy plays in the middle of a plaza",
+  "LCR": "a woman in a red tank top and blue shorts is running on the sidewalk"
+ },
+ "validation|validation_0985": {
+  "B0": "a woman in a white shirt and blue shorts is suspended on a rope",
+  "again": "a girl in a white shirt is suspended from a pole",
+  "LCR": "a girl in a white shirt and blue shorts is suspended on a rope"
+ },
+ "validation|validation_0098": {
+  "B0": "a woman is playing with a dog on the floor",
+  "again": "a man in a blue and orange striped shirt is petting a dog",
+  "LCR": "a man is playing with a dog on the floor"
+ },
+ "validation|validation_0698": {
+  "B0": "a girl in a green dress is running down a stone path",
+  "again": "a boy in a green shirt is sitting on a stone wall",
+  "LCR": "a boy in a green dress is running down a stone path"
+ },
+ "validation|validation_0324": {
+  "B0": "a man in a brown jacket is standing in front of a group of children",
+  "again": "a group of people gathered in a park",
+  "LCR": "a man in a brown jacket is standing in front of a group of children"
+ },
+ "validation|validation_0898": {
+  "B0": "a man is holding a fish while a young boy watches",
+  "again": "a man holds a large fish while a child watches",
+  "LCR": "a man is holding a fish while a young boy watches"
+ },
+ "validation|validation_0094": {
+  "B0": "a little girl in a blue shirt is playing with a colorful toy",
+  "again": "a child plays with a colorful toy at a playground",
+  "LCR": "a little boy in a blue shirt is playing with a colorful toy"
+ },
+ "validation|validation_0117": {
+  "B0": "a boy in a brown shirt is playing with a yellow and blue ball",
+  "again": "a child in a brown shirt is throwing a ball",
+  "LCR": "a girl in a brown shirt is playing with a yellow and blue ball"
+ },
+ "validation|validation_0360": {
+  "B0": "a man and a woman pose for a picture in front of a waterfall",
+  "again": "a man and a boy pose for a picture in front of a waterfall",
+  "LCR": "a man and a woman pose for a picture in front of a waterfall"
+ },
+ "validation|validation_0138": {
+  "B0": "a man in a red shirt is playing a video game",
+  "again": "two children are playing video games in a room with a large green and blue rug",
+  "LCR": "a boy in a red shirt is playing a video game"
+ },
+ "validation|validation_0569": {
+  "B0": "a woman is riding a bike in front of a tall building",
+  "again": "a man is riding a bike on a city street",
+  "LCR": "a man is riding a bike in front of a tall building"
+ },
+ "validation|validation_0570": {
+  "B0": "a woman sits on a bench in front of a store",
+  "again": "two people sitting on a bench in front of a building",
+  "LCR": "a man sits on a bench in front of a store"
+ },
+ "validation|validation_0317": {
+  "B0": "a boy and a girl are jumping in the air on the beach",
+  "again": "a boy is jumping in the air on the beach",
+  "LCR": "a boy and a girl are jumping in the air on the beach"
+ },
+ "validation|validation_0623": {
+  "B0": "a girl in a white shirt is playing soccer",
+  "again": "a boy on a soccer field is about to kick the ball",
+  "LCR": "a boy in a white shirt is playing soccer"
+ },
+ "validation|validation_0802": {
+  "B0": "a girl sits at a picnic table with a man behind her",
+  "again": "a girl sits at a picnic table and drinks from a white cup",
+  "LCR": "a girl sits at a picnic table with a man behind her"
+ },
+ "validation|validation_0949": {
+  "B0": "a man is pushing a woman in a cart down the street",
+  "again": "a man is pushing another man in a cart down the street",
+  "LCR": "a man is pushing a woman in a cart down the street"
+ },
+ "validation|validation_0483": {
+  "B0": "a girl in a blue shirt and a boy in a yellow shirt pose for a picture",
+  "again": "two people in blue shirts and jeans pose for the camera",
+  "LCR": "a girl in a blue shirt and a boy in a yellow shirt pose for a picture"
+ },
+ "validation|validation_0199": {
+  "B0": "a man and a little girl are playing in the sand at the beach",
+  "again": "a little girl in a yellow hat is playing in the sand at the beach",
+  "LCR": "a man and a little girl are playing in the sand at the beach"
+ },
+ "validation|validation_0456": {
+  "B0": "a boy in a black jacket and a black beanie is walking in the snow",
+  "again": "a man with a black hat and a black jacket is walking in the snow",
+  "LCR": "a man in a black jacket and a black beanie is walking in the snow"
+ },
+ "validation|validation_0174": {
+  "B0": "a woman is swimming with a black dog in the ocean",
+  "again": "a person is swimming with a dog in the water",
+  "LCR": "a boy is swimming with a black dog in the ocean"
+ },
+ "validation|validation_0522": {
+  "B0": "a man in a black shirt and blue shorts is riding a bike in the woods",
+  "again": "a woman is riding a bicycle in the woods",
+  "LCR": "a woman in a black shirt and blue shorts is riding a bike in the woods"
+ },
+ "validation|validation_0508": {
+  "B0": "a woman is sitting on a red couch with a stuffed animal in front of her",
+  "again": "a child is sitting on a red couch next to a brown teddy bear",
+  "LCR": "a girl is sitting on a red couch with a stuffed animal in front of her"
+ },
+ "validation|validation_0242": {
+  "B0": "a little girl is playing with a video game controller",
+  "again": "a baby is playing with a video game controller",
+  "LCR": "a little boy is playing with a video game controller"
+ },
+ "validation|validation_0459": {
+  "B0": "a man in a black shirt is jumping in the air",
+  "again": "a boy is jumping in the air",
+  "LCR": "a boy in a black shirt is jumping in the air"
+ },
+ "validation|validation_0440": {
+  "B0": "a man is walking a brown dog on a leash",
+  "again": "a woman in a black shirt and blue jeans is walking a brown dog on a leash",
+  "LCR": "a woman is walking a brown dog on a leash"
+ },
+ "validation|validation_0487": {
+  "B0": "a woman in a black shirt is helping a young boy in a yellow shirt into a bag",
+  "again": "a woman in a black shirt is helping a little girl in a yellow shirt to put on her shoes",
+  "LCR": "a woman in a black shirt is helping a young boy in a yellow shirt into a bag"
+ },
+ "validation|validation_0575": {
+  "B0": "a man is sitting on a rock in the middle of a river",
+  "again": "a boy is sitting on a rock in the middle of a river",
+  "LCR": "a boy is sitting on a rock in the middle of a river"
+ },
+ "validation|validation_0574": {
+  "B0": "a man in red pants and a black jacket is skiing down a snowy hill",
+  "again": "a person in a red and white outfit is skiing down a snowy hill",
+  "LCR": "a woman in red pants and a black jacket is skiing down a snowy hill"
+ },
+ "validation|validation_0568": {
+  "B0": "a shirtless man is doing a trick on a trampoline",
+  "again": "a boy is falling off a green trampoline",
+  "LCR": "a shirtless boy is doing a trick on a trampoline"
+ },
+ "validation|validation_0131": {
+  "B0": "a man in a black ninja suit is jumping high in the air",
+  "again": "a person in black and red jumps through the air",
+  "LCR": "a boy in a black ninja suit is jumping high in the air"
+ },
+ "validation|validation_0282": {
+  "B0": "a man is jumping off of a sand dune into the ocean",
+  "again": "two people are jumping in the air on a sandy beach",
+  "LCR": "a girl is jumping off of a sand dune into the ocean"
+ },
+ "validation|validation_0253": {
+  "B0": "a man in a green jacket and a boy in a blue shirt walk down the street",
+  "again": "a man and a child are standing on a street near a traffic light",
+  "LCR": "a man in a green jacket and a boy in a blue shirt walk down the street"
+ },
+ "validation|validation_0814": {
+  "B0": "a boy is covered in seaweed on the beach",
+  "again": "a woman is covered in mud and mud",
+  "LCR": "a woman is covered in seaweed on the beach"
+ },
+ "validation-git|validation_0483": {
+  "B0": "a woman standing next to a man in a blue shirt",
+  "again": "two people in jeans pose for a picture",
+  "LCR": "a woman standing next to a man in a blue shirt"
+ },
+ "validation-git|validation_0612": {
+  "B0": "a man and a woman playing an electric guitar on stage",
+  "again": "a man playing an electric guitar on stage",
+  "LCR": "a man and a woman playing an electric guitar on stage"
+ },
+ "validation-git|validation_0808": {
+  "B0": "a young boy on a swing at the park",
+  "again": "a little girl in a red shirt is swinging on a swing",
+  "LCR": "a young girl on a swing at the park"
+ },
+ "validation-git|validation_0137": {
+  "B0": "a man standing in the water with a fishing net in his hand",
+  "again": "a woman in a red shirt and hat is standing at the edge of a lake with a fishing net in her hand",
+  "LCR": "a girl standing in the water with a fishing net in her hand"
+ },
+ "validation-git|validation_0558": {
+  "B0": "a young man squats in a flooded field",
+  "again": "a boy is playing in the mud",
+  "LCR": "a young boy squats in a flooded field"
+ },
+ "validation-git|validation_0929": {
+  "B0": "a woman in a cowboy hat stands in front of a crowd",
+  "again": "a woman wearing a straw hat looks off to the left",
+  "LCR": "a woman in a cowboy hat stands in front of a crowd"
+ },
+ "validation-git|validation_0215": {
+  "B0": "a man standing next to a horse holding a bucket",
+  "again": "a boy is holding a bucket and a horse is standing next to him",
+  "LCR": "a boy standing next to a horse holding a bucket"
+ },
+ "validation-git|validation_0286": {
+  "B0": "a boy jumping in the air with a red couch",
+  "again": "a girl is jumping on a red couch",
+  "LCR": "a girl jumping in the air with a red couch"
+ },
+ "validation-git|validation_0848": {
+  "B0": "a young man is standing on the bleachers with his hands in the air",
+  "again": "a girl in a blue shirt is jumping on a bench",
+  "LCR": "a young girl is standing on the bleachers with her hands in the air"
+ },
+ "validation-git|validation_0508": {
+  "B0": "a boy sitting on a couch with a stuffed animal in the background",
+  "again": "a child is sitting on a red couch next to a brown teddy bear",
+  "LCR": "a girl sitting on a couch with a stuffed animal in the background"
+ },
+ "validation-git|validation_0686": {
+  "B0": "a black and white photo of a woman s torso",
+  "again": "a black and white photo of a naked man on a wall",
+  "LCR": "a black and white photo of a man s torso"
+ },
+ "validation-git|validation_0542": {
+  "B0": "a young man doing a handstand on a grass field",
+  "again": "a person doing a handstand on the grass",
+  "LCR": "a young boy doing a handstand on a grass field"
+ },
+ "validation-git|validation_0868": {
+  "B0": "a boy and a girl playing in the water",
+  "again": "two children play in a sprinkler",
+  "LCR": "a boy and a girl playing in the water"
+ },
+ "validation-git|validation_0091": {
+  "B0": "a man with a camera and a camera around his neck",
+  "again": "a woman in glasses and a gray jacket is standing on the street near a red car",
+  "LCR": "a woman with a camera and a camera around her neck"
+ },
+ "validation-git|validation_0839": {
+  "B0": "a woman running along the beach",
+  "again": "a little girl in a red shirt is running on the beach",
+  "LCR": "a girl running along the beach"
+ },
+ "validation-git|validation_0609": {
+  "B0": "a woman playing a violin on a stage",
+  "again": "a man plays the violin while another man stands behind him",
+  "LCR": "a man playing a violin on a stage"
+ },
+ "validation-git|validation_0574": {
+  "B0": "a man is skiing down a hill on a sunny day",
+  "again": "a person in a red and white outfit is skiing down a snowy hill",
+  "LCR": "a woman is skiing down a hill on a sunny day"
+ },
+ "validation-git|validation_0646": {
+  "B0": "a man sitting in a tent in the snow",
+  "again": "a woman in a purple and green tent is sitting in the snow",
+  "LCR": "a woman sitting in a tent in the snow"
+ },
+ "validation-git|validation_0589": {
+  "B0": "a young man plays his guitar in a field of dry grass",
+  "again": "a woman in a red shirt is playing a yellow guitar",
+  "LCR": "a young girl plays her guitar in a field of dry grass"
+ },
+ "validation-git|validation_0267": {
+  "B0": "a little girl on skis in the snow",
+  "again": "a child in a purple jacket is skiing down a snowy hill",
+  "LCR": "a little boy on skis in the snow"
+ },
+ "validation-git|validation_0010": {
+  "B0": "a man playing with a toy gun in a field",
+  "again": "a child plays with a sprinkler in a green field",
+  "LCR": "a boy playing with a toy gun in a field"
+ },
+ "validation-git|validation_0342": {
+  "B0": "a man petting a dog in a black shirt",
+  "again": "a boy in a black shirt is petting a brown and white dog",
+  "LCR": "a boy petting a dog in a black shirt"
+ },
+ "validation-git|validation_0094": {
+  "B0": "little girl playing with a toy",
+  "again": "a child plays with a colorful toy at a playground",
+  "LCR": "little boy playing with a toy"
+ },
+ "validation-git|validation_0240": {
+  "B0": "a group of young men jumping in the air",
+  "again": "a group of children jumping in the air",
+  "LCR": "a group of young men jumping in the air"
+ },
+ "validation-git|validation_0138": {
+  "B0": "a man playing a video game on a bed",
+  "again": "two children are playing video games in a room with a large green and blue rug",
+  "LCR": "a boy playing a video game on a bed"
+ },
+ "validation-git|validation_0893": {
+  "B0": "a man in a red and yellow jacket pointing at something",
+  "again": "a woman in a red jacket is looking at her cellphone",
+  "LCR": "a woman in a red and yellow jacket pointing at something"
+ },
+ "validation-git|validation_0604": {
+  "B0": "person celebrates winning the gold medal in the women s race",
+  "again": "person celebrates winning the gold medal on a motorcycle",
+  "LCR": "person celebrates winning the gold medal in the women s race"
+ },
+ "validation-git|validation_0473": {
+  "B0": "a boy and a girl swimming underwater in a swimming pool",
+  "again": "two children play underwater in a swimming pool",
+  "LCR": "a boy and a girl swimming underwater in a swimming pool"
+ }
+}

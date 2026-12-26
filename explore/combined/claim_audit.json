@@ -1,0 +1,17 @@
+{
+ "COCO right": {
+  "yes": 73,
+  "unsure": 13,
+  "no": 5
+ },
+ "COCO wrong, caught": {
+  "no": 23,
+  "unsure": 8,
+  "yes": 1
+ },
+ "COCO wrong, missed": {
+  "unsure": 16,
+  "no": 35,
+  "yes": 8
+ }
+}

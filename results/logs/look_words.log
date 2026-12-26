@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 17294.21it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights:  85%|████████▌ | 356/418 [00:00<00:00, 3555.82it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 3583.20it/s]
+cocofit0-n1 236 / 1000 50
+cocofit0-n1 505 / 1000 100
+cocofit0-n1 734 / 1000 150
+cocofit1 14 / 1000 200
+cocofit1 327 / 1000 250
+cocofit1 652 / 1000 300
+cocofit1 927 / 1000 350
+cocofit2 268 / 1000 400
+cocofit2 556 / 1000 450
+cocofit2 846 / 1000 500
+{'images': 3000, 'eye': 167, 'broken': 112, 'no_word': 1640, 'no_place': 9, 'same_place': 544} 528 eligible, 310 with different repairs

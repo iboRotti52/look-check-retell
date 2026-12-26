@@ -1,0 +1,1110 @@
+{
+ "swap": {
+  "n": 214,
+  "true": 107,
+  "images": 33,
+  "auc": {
+   "detector": [
+    0.529,
+    0.447,
+    0.606
+   ],
+   "detector_phrase": [
+    0.525,
+    0.451,
+    0.601
+   ],
+   "largest": [
+    0.571,
+    0.483,
+    0.647
+   ],
+   "look_colour": [
+    0.694,
+    0.596,
+    0.805
+   ],
+   "look_own_noun": [
+    0.493,
+    0.43,
+    0.548
+   ],
+   "look_bare": [
+    0.716,
+    0.624,
+    0.816
+   ],
+   "look_colour+det": [
+    0.694,
+    0.611,
+    0.779
+   ],
+   "look_own_noun+det": [
+    0.57,
+    0.48,
+    0.661
+   ],
+   "look_bare+det": [
+    0.72,
+    0.638,
+    0.799
+   ],
+   "other": [
+    0.559,
+    0.486,
+    0.62
+   ],
+   "whole": [
+    0.548,
+    0.489,
+    0.607
+   ],
+   "human_box": [
+    0.932,
+    0.862,
+    0.979
+   ]
+  },
+  "gap": {
+   "look_colour - detector": [
+    0.165,
+    0.089,
+    0.252
+   ],
+   "look_colour - detector_phrase": [
+    0.169,
+    0.093,
+    0.257
+   ],
+   "look_colour - largest": [
+    0.123,
+    0.018,
+    0.238
+   ],
+   "look_colour - whole": [
+    0.146,
+    0.067,
+    0.222
+   ],
+   "look_bare - detector": [
+    0.187,
+    0.115,
+    0.265
+   ],
+   "look_bare - detector_phrase": [
+    0.191,
+    0.103,
+    0.273
+   ],
+   "look_bare - largest": [
+    0.145,
+    0.037,
+    0.26
+   ],
+   "look_bare - whole": [
+    0.168,
+    0.083,
+    0.242
+   ],
+   "look_own_noun - detector": [
+    -0.035,
+    -0.107,
+    0.043
+   ],
+   "look_own_noun - detector_phrase": [
+    -0.032,
+    -0.072,
+    0.012
+   ],
+   "look_own_noun - largest": [
+    -0.078,
+    -0.172,
+    0.028
+   ],
+   "look_own_noun - whole": [
+    -0.055,
+    -0.099,
+    -0.006
+   ],
+   "look_bare+det - detector": [
+    0.192,
+    0.111,
+    0.28
+   ],
+   "look_bare+det - detector_phrase": [
+    0.195,
+    0.099,
+    0.293
+   ],
+   "look_bare+det - largest": [
+    0.149,
+    0.054,
+    0.252
+   ],
+   "look_bare+det - whole": [
+    0.172,
+    0.103,
+    0.251
+   ]
+  },
+  "place_hit_true_caption": {
+   "detector": 0.383,
+   "detector_phrase": 0.682,
+   "largest": 0.505,
+   "look_colour": 0.505,
+   "look_own_noun": 0.729,
+   "look_bare": 0.533,
+   "look_noun": 0.729,
+   "look_colour+det": 0.579,
+   "look_own_noun+det": 0.757,
+   "look_bare+det": 0.607,
+   "look_noun+det": 0.757,
+   "other": 0.14
+  },
+  "place_hit_swapped_caption": {
+   "detector": 0.383,
+   "detector_phrase": 0.196,
+   "largest": 0.505,
+   "look_colour": 0.542,
+   "look_own_noun": 0.14,
+   "look_bare": 0.533,
+   "look_noun": 0.14,
+   "look_colour+det": 0.617,
+   "look_own_noun+det": 0.29,
+   "look_bare+det": 0.607,
+   "look_noun+det": 0.29,
+   "other": 0.374
+  }
+ },
+ "swap_wear": {
+  "n": 82,
+  "true": 41,
+  "images": 17,
+  "auc": {
+   "detector": [
+    0.48,
+    0.425,
+    0.541
+   ],
+   "detector_phrase": [
+    0.579,
+    0.512,
+    0.642
+   ],
+   "largest": [
+    0.599,
+    0.494,
+    0.708
+   ],
+   "look_colour": [
+    0.6,
+    0.474,
+    0.748
+   ],
+   "look_own_noun": [
+    0.524,
+    0.43,
+    0.606
+   ],
+   "look_bare": [
+    0.612,
+    0.486,
+    0.755
+   ],
+   "look_colour+det": [
+    0.723,
+    0.578,
+    0.839
+   ],
+   "look_own_noun+det": [
+    0.612,
+    0.508,
+    0.709
+   ],
+   "look_bare+det": [
+    0.723,
+    0.578,
+    0.839
+   ],
+   "other": [
+    0.535,
+    0.385,
+    0.639
+   ],
+   "whole": [
+    0.557,
+    0.512,
+    0.603
+   ],
+   "human_box": [
+    0.946,
+    0.872,
+    0.988
+   ]
+  },
+  "gap": {
+   "look_colour - detector": [
+    0.12,
+    -0.021,
+    0.286
+   ],
+   "look_colour - detector_phrase": [
+    0.021,
+    -0.13,
+    0.164
+   ],
+   "look_colour - largest": [
+    0.001,
+    -0.221,
+    0.232
+   ],
+   "look_colour - whole": [
+    0.043,
+    -0.088,
+    0.179
+   ],
+   "look_bare - detector": [
+    0.131,
+    -0.012,
+    0.299
+   ],
+   "look_bare - detector_phrase": [
+    0.032,
+    -0.117,
+    0.171
+   ],
+   "look_bare - largest": [
+    0.012,
+    -0.206,
+    0.244
+   ],
+   "look_bare - whole": [
+    0.054,
+    -0.072,
+    0.196
+   ],
+   "look_own_noun - detector": [
+    0.043,
+    -0.08,
+    0.142
+   ],
+   "look_own_noun - detector_phrase": [
+    -0.055,
+    -0.129,
+    0.011
+   ],
+   "look_own_noun - largest": [
+    -0.076,
+    -0.265,
+    0.092
+   ],
+   "look_own_noun - whole": [
+    -0.033,
+    -0.117,
+    0.042
+   ],
+   "look_bare+det - detector": [
+    0.243,
+    0.07,
+    0.377
+   ],
+   "look_bare+det - detector_phrase": [
+    0.144,
+    -0.029,
+    0.279
+   ],
+   "look_bare+det - largest": [
+    0.124,
+    -0.033,
+    0.306
+   ],
+   "look_bare+det - whole": [
+    0.166,
+    0.033,
+    0.277
+   ]
+  },
+  "place_hit_true_caption": {
+   "detector": 0.268,
+   "detector_phrase": 0.585,
+   "largest": 0.488,
+   "look_colour": 0.268,
+   "look_own_noun": 0.463,
+   "look_bare": 0.268,
+   "look_noun": 0.463,
+   "look_colour+det": 0.561,
+   "look_own_noun+det": 0.707,
+   "look_bare+det": 0.561,
+   "look_noun+det": 0.707,
+   "other": 0.0
+  },
+  "place_hit_swapped_caption": {
+   "detector": 0.268,
+   "detector_phrase": 0.195,
+   "largest": 0.488,
+   "look_colour": 0.293,
+   "look_own_noun": 0.098,
+   "look_bare": 0.268,
+   "look_noun": 0.098,
+   "look_colour+det": 0.561,
+   "look_own_noun+det": 0.293,
+   "look_bare+det": 0.561,
+   "look_noun+det": 0.293,
+   "other": 0.049
+  }
+ },
+ "swap_dog": {
+  "n": 132,
+  "true": 66,
+  "images": 16,
+  "auc": {
+   "detector": [
+    0.548,
+    0.408,
+    0.671
+   ],
+   "detector_phrase": [
+    0.498,
+    0.389,
+    0.614
+   ],
+   "largest": [
+    0.549,
+    0.432,
+    0.65
+   ],
+   "look_colour": [
+    0.743,
+    0.607,
+    0.873
+   ],
+   "look_own_noun": [
+    0.477,
+    0.397,
+    0.559
+   ],
+   "look_bare": [
+    0.771,
+    0.637,
+    0.89
+   ],
+   "look_colour+det": [
+    0.673,
+    0.549,
+    0.787
+   ],
+   "look_own_noun+det": [
+    0.548,
+    0.408,
+    0.682
+   ],
+   "look_bare+det": [
+    0.716,
+    0.575,
+    0.83
+   ],
+   "other": [
+    0.572,
+    0.486,
+    0.659
+   ],
+   "whole": [
+    0.551,
+    0.454,
+    0.67
+   ],
+   "human_box": [
+    0.921,
+    0.812,
+    0.989
+   ]
+  },
+  "gap": {
+   "look_colour - detector": [
+    0.196,
+    0.103,
+    0.287
+   ],
+   "look_colour - detector_phrase": [
+    0.245,
+    0.159,
+    0.337
+   ],
+   "look_colour - largest": [
+    0.194,
+    0.091,
+    0.311
+   ],
+   "look_colour - whole": [
+    0.193,
+    0.108,
+    0.262
+   ],
+   "look_bare - detector": [
+    0.223,
+    0.155,
+    0.294
+   ],
+   "look_bare - detector_phrase": [
+    0.273,
+    0.191,
+    0.355
+   ],
+   "look_bare - largest": [
+    0.222,
+    0.116,
+    0.339
+   ],
+   "look_bare - whole": [
+    0.22,
+    0.141,
+    0.291
+   ],
+   "look_own_noun - detector": [
+    -0.07,
+    -0.157,
+    0.034
+   ],
+   "look_own_noun - detector_phrase": [
+    -0.021,
+    -0.069,
+    0.038
+   ],
+   "look_own_noun - largest": [
+    -0.072,
+    -0.174,
+    0.05
+   ],
+   "look_own_noun - whole": [
+    -0.073,
+    -0.141,
+    -0.013
+   ],
+   "look_bare+det - detector": [
+    0.168,
+    0.075,
+    0.268
+   ],
+   "look_bare+det - detector_phrase": [
+    0.218,
+    0.091,
+    0.345
+   ],
+   "look_bare+det - largest": [
+    0.167,
+    0.045,
+    0.306
+   ],
+   "look_bare+det - whole": [
+    0.165,
+    0.036,
+    0.269
+   ]
+  },
+  "place_hit_true_caption": {
+   "detector": 0.455,
+   "detector_phrase": 0.742,
+   "largest": 0.515,
+   "look_colour": 0.652,
+   "look_own_noun": 0.894,
+   "look_bare": 0.697,
+   "look_noun": 0.894,
+   "look_colour+det": 0.591,
+   "look_own_noun+det": 0.788,
+   "look_bare+det": 0.636,
+   "look_noun+det": 0.788,
+   "other": 0.227
+  },
+  "place_hit_swapped_caption": {
+   "detector": 0.455,
+   "detector_phrase": 0.197,
+   "largest": 0.515,
+   "look_colour": 0.697,
+   "look_own_noun": 0.167,
+   "look_bare": 0.697,
+   "look_noun": 0.167,
+   "look_colour+det": 0.652,
+   "look_own_noun+det": 0.288,
+   "look_bare+det": 0.636,
+   "look_noun+det": 0.288,
+   "other": 0.576
+  }
+ },
+ "skipped": 7,
+ "drafts_all": {
+  "n": 332,
+  "true": 314,
+  "images": 295,
+  "auc": {
+   "detector": [
+    0.677,
+    0.581,
+    0.764
+   ],
+   "detector_phrase": [
+    0.643,
+    0.537,
+    0.743
+   ],
+   "largest": [
+    0.742,
+    0.643,
+    0.823
+   ],
+   "look_colour": [
+    0.665,
+    0.562,
+    0.757
+   ],
+   "look_own_noun": [
+    0.662,
+    0.553,
+    0.757
+   ],
+   "look_bare": [
+    0.662,
+    0.563,
+    0.753
+   ],
+   "look_colour+det": [
+    0.678,
+    0.578,
+    0.773
+   ],
+   "look_own_noun+det": [
+    0.671,
+    0.565,
+    0.766
+   ],
+   "look_bare+det": [
+    0.673,
+    0.574,
+    0.768
+   ],
+   "other": [
+    0.616,
+    0.521,
+    0.719
+   ],
+   "whole": [
+    0.652,
+    0.547,
+    0.77
+   ]
+  },
+  "gap": {
+   "look_colour - detector": [
+    -0.012,
+    -0.119,
+    0.089
+   ],
+   "look_colour - detector_phrase": [
+    0.022,
+    -0.042,
+    0.092
+   ],
+   "look_colour - largest": [
+    -0.077,
+    -0.182,
+    0.008
+   ],
+   "look_colour - whole": [
+    0.013,
+    -0.124,
+    0.136
+   ],
+   "look_bare - detector": [
+    -0.015,
+    -0.119,
+    0.084
+   ],
+   "look_bare - detector_phrase": [
+    0.019,
+    -0.042,
+    0.091
+   ],
+   "look_bare - largest": [
+    -0.08,
+    -0.189,
+    0.007
+   ],
+   "look_bare - whole": [
+    0.01,
+    -0.132,
+    0.133
+   ],
+   "look_own_noun - detector": [
+    -0.015,
+    -0.115,
+    0.078
+   ],
+   "look_own_noun - detector_phrase": [
+    0.019,
+    -0.076,
+    0.098
+   ],
+   "look_own_noun - largest": [
+    -0.08,
+    -0.186,
+    0.004
+   ],
+   "look_own_noun - whole": [
+    0.01,
+    -0.131,
+    0.135
+   ],
+   "look_bare+det - detector": [
+    -0.004,
+    -0.106,
+    0.071
+   ],
+   "look_bare+det - detector_phrase": [
+    0.03,
+    -0.023,
+    0.092
+   ],
+   "look_bare+det - largest": [
+    -0.069,
+    -0.18,
+    0.009
+   ],
+   "look_bare+det - whole": [
+    0.021,
+    -0.124,
+    0.14
+   ]
+  }
+ },
+ "drafts_wear": {
+  "n": 150,
+  "true": 139,
+  "images": 132,
+  "auc": {
+   "detector": [
+    0.713,
+    0.598,
+    0.807
+   ],
+   "detector_phrase": [
+    0.669,
+    0.526,
+    0.814
+   ],
+   "largest": [
+    0.831,
+    0.715,
+    0.917
+   ],
+   "look_colour": [
+    0.7,
+    0.535,
+    0.844
+   ],
+   "look_own_noun": [
+    0.716,
+    0.566,
+    0.86
+   ],
+   "look_bare": [
+    0.691,
+    0.53,
+    0.837
+   ],
+   "look_colour+det": [
+    0.71,
+    0.571,
+    0.84
+   ],
+   "look_own_noun+det": [
+    0.729,
+    0.587,
+    0.859
+   ],
+   "look_bare+det": [
+    0.698,
+    0.564,
+    0.824
+   ],
+   "other": [
+    0.585,
+    0.441,
+    0.718
+   ],
+   "whole": [
+    0.663,
+    0.536,
+    0.783
+   ]
+  },
+  "gap": {
+   "look_colour - detector": [
+    -0.013,
+    -0.164,
+    0.142
+   ],
+   "look_colour - detector_phrase": [
+    0.031,
+    -0.094,
+    0.137
+   ],
+   "look_colour - largest": [
+    -0.131,
+    -0.309,
+    -0.008
+   ],
+   "look_colour - whole": [
+    0.037,
+    -0.156,
+    0.232
+   ],
+   "look_bare - detector": [
+    -0.022,
+    -0.174,
+    0.13
+   ],
+   "look_bare - detector_phrase": [
+    0.022,
+    -0.097,
+    0.129
+   ],
+   "look_bare - largest": [
+    -0.14,
+    -0.308,
+    -0.021
+   ],
+   "look_bare - whole": [
+    0.027,
+    -0.166,
+    0.218
+   ],
+   "look_own_noun - detector": [
+    0.003,
+    -0.16,
+    0.143
+   ],
+   "look_own_noun - detector_phrase": [
+    0.047,
+    -0.056,
+    0.15
+   ],
+   "look_own_noun - largest": [
+    -0.114,
+    -0.299,
+    0.024
+   ],
+   "look_own_noun - whole": [
+    0.053,
+    -0.115,
+    0.213
+   ],
+   "look_bare+det - detector": [
+    -0.014,
+    -0.155,
+    0.105
+   ],
+   "look_bare+det - detector_phrase": [
+    0.029,
+    -0.065,
+    0.134
+   ],
+   "look_bare+det - largest": [
+    -0.132,
+    -0.296,
+    -0.014
+   ],
+   "look_bare+det - whole": [
+    0.035,
+    -0.124,
+    0.198
+   ]
+  }
+ },
+ "drafts_dog": {
+  "n": 182,
+  "true": 175,
+  "images": 167,
+  "auc": {
+   "detector": [
+    0.64,
+    0.494,
+    0.776
+   ],
+   "detector_phrase": [
+    0.662,
+    0.522,
+    0.796
+   ],
+   "largest": [
+    0.626,
+    0.484,
+    0.769
+   ],
+   "look_colour": [
+    0.647,
+    0.507,
+    0.78
+   ],
+   "look_own_noun": [
+    0.621,
+    0.489,
+    0.786
+   ],
+   "look_bare": [
+    0.649,
+    0.51,
+    0.782
+   ],
+   "look_colour+det": [
+    0.672,
+    0.514,
+    0.818
+   ],
+   "look_own_noun+det": [
+    0.629,
+    0.489,
+    0.798
+   ],
+   "look_bare+det": [
+    0.673,
+    0.519,
+    0.82
+   ],
+   "other": [
+    0.644,
+    0.483,
+    0.801
+   ],
+   "whole": [
+    0.59,
+    0.403,
+    0.791
+   ]
+  },
+  "gap": {
+   "look_colour - detector": [
+    0.007,
+    -0.05,
+    0.073
+   ],
+   "look_colour - detector_phrase": [
+    -0.016,
+    -0.069,
+    0.045
+   ],
+   "look_colour - largest": [
+    0.02,
+    -0.029,
+    0.078
+   ],
+   "look_colour - whole": [
+    0.056,
+    -0.108,
+    0.217
+   ],
+   "look_bare - detector": [
+    0.009,
+    -0.046,
+    0.073
+   ],
+   "look_bare - detector_phrase": [
+    -0.013,
+    -0.066,
+    0.046
+   ],
+   "look_bare - largest": [
+    0.023,
+    -0.028,
+    0.081
+   ],
+   "look_bare - whole": [
+    0.059,
+    -0.105,
+    0.221
+   ],
+   "look_own_noun - detector": [
+    -0.019,
+    -0.173,
+    0.092
+   ],
+   "look_own_noun - detector_phrase": [
+    -0.041,
+    -0.192,
+    0.067
+   ],
+   "look_own_noun - largest": [
+    -0.005,
+    -0.148,
+    0.105
+   ],
+   "look_own_noun - whole": [
+    0.031,
+    -0.227,
+    0.249
+   ],
+   "look_bare+det - detector": [
+    0.033,
+    -0.002,
+    0.094
+   ],
+   "look_bare+det - detector_phrase": [
+    0.011,
+    -0.027,
+    0.066
+   ],
+   "look_bare+det - largest": [
+    0.047,
+    0.004,
+    0.101
+   ],
+   "look_bare+det - whole": [
+    0.083,
+    -0.067,
+    0.236
+   ]
+  }
+ },
+ "drafts_wear_several": {
+  "n": 60,
+  "true": 53,
+  "images": 49,
+  "auc": {
+   "detector": [
+    0.65,
+    0.487,
+    0.818
+   ],
+   "detector_phrase": [
+    0.642,
+    0.401,
+    0.801
+   ],
+   "largest": [
+    0.822,
+    0.692,
+    0.946
+   ],
+   "look_colour": [
+    0.763,
+    0.495,
+    0.938
+   ],
+   "look_own_noun": [
+    0.776,
+    0.496,
+    0.969
+   ],
+   "look_bare": [
+    0.752,
+    0.491,
+    0.934
+   ],
+   "look_colour+det": [
+    0.698,
+    0.431,
+    0.903
+   ],
+   "look_own_noun+det": [
+    0.741,
+    0.483,
+    0.942
+   ],
+   "look_bare+det": [
+    0.674,
+    0.425,
+    0.878
+   ],
+   "other": [
+    0.577,
+    0.321,
+    0.821
+   ],
+   "whole": [
+    0.733,
+    0.517,
+    0.923
+   ]
+  },
+  "gap": {
+   "look_colour - detector": [
+    0.113,
+    -0.193,
+    0.357
+   ],
+   "look_colour - detector_phrase": [
+    0.121,
+    -0.024,
+    0.305
+   ],
+   "look_colour - largest": [
+    -0.059,
+    -0.356,
+    0.145
+   ],
+   "look_colour - whole": [
+    0.03,
+    -0.25,
+    0.269
+   ],
+   "look_bare - detector": [
+    0.102,
+    -0.198,
+    0.338
+   ],
+   "look_bare - detector_phrase": [
+    0.111,
+    -0.029,
+    0.294
+   ],
+   "look_bare - largest": [
+    -0.07,
+    -0.37,
+    0.123
+   ],
+   "look_bare - whole": [
+    0.019,
+    -0.247,
+    0.264
+   ],
+   "look_own_noun - detector": [
+    0.127,
+    -0.173,
+    0.347
+   ],
+   "look_own_noun - detector_phrase": [
+    0.135,
+    0.024,
+    0.283
+   ],
+   "look_own_noun - largest": [
+    -0.046,
+    -0.363,
+    0.145
+   ],
+   "look_own_noun - whole": [
+    0.043,
+    -0.171,
+    0.209
+   ],
+   "look_bare+det - detector": [
+    0.024,
+    -0.255,
+    0.238
+   ],
+   "look_bare+det - detector_phrase": [
+    0.032,
+    -0.092,
+    0.181
+   ],
+   "look_bare+det - largest": [
+    -0.148,
+    -0.409,
+    0.026
+   ],
+   "look_bare+det - whole": [
+    -0.059,
+    -0.26,
+    0.136
+   ]
+  }
+ }
+}

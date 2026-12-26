@@ -8,6 +8,18 @@ Ayrıntılı geçmiş: `docs/handoff/transcript_main.md` (ilk büyük oturumun d
 
 ---
 
+## Şu anki durum (2026-12-23)
+
+**Final teslim 31 Aralık 2026** (≤5 sayfa IEEE rapor, ≤10 dk video, demo). Kullanıcı kararı: kalan sürede çıkabilecek en iyi
+sonuç; makaleleri incele, kendi çözümümüzü üret. Retell artık açık. Dal: `final/submission` (PR 7'nin üstünde, commit yok).
+- **S4 kayıtları doğrulandı:** veri sahibinin makinesinde `39 --mode check4 --live` geçti; SHA `ce88b386bb2f…`.
+- **Protokol:** `docs/RETELL_S4_PROTOKOL.md` (sistemler, seçim kuralı, CEM kaybı, ablation'lar; hepsi S4 Retell sonuçlarından önce).
+- **Kod:** `lcr/guided.py` (LCR-G, B1), `evidence.counterfactual` + `retell.margin_loss` (CEM), `scripts/53_retell_eval.py`
+  (test, `results/retell_frozen.json` olmadan açılmaz).
+- **Koşuyor:** Colab T4'te `colab/run_retell_s4.sh` (B0+, LCR-T ve görüntü düşürmeli eşleri), arkasında `colab/run_retell_cem.sh`.
+
+**Sıradaki:** Colab sonuçları → B_cal kararı → ikinci tohum, COCO CHAIR → validation bir kez → dondur → test bir kez → rapor, demo, sunum.
+
 ## Şu anki durum (2026-11-19)
 
 **Astra ile ana depo incelemesi.** A/B üyeliği ve B kayıtları 3.000'er görüntülük bölmeyle eşleşiyor.
@@ -848,3 +860,411 @@ Güç analizi: H1 için bağımsız tasarımda p0=0.08'de 7.469 iddia gerekir; e
 - 06 için S4 veri ön kontrolü: güncel dosya adı, 39 doğrulama özeti SHA/bundle eşleşmesi, tam B üyeliği, deterministik fit/cal bölmesi (S4 tüm B üzerinde kalibre edildiği için B_cal bağımsız Check testi değil). Ours ve B0+ ile sınırlı; tarihsel det kayıtları eşlenmiş S4 ablation olarak kullanılmaz.
 - Eşlenmiş minibatch sırası için ayrı RNG, maskeli/sahte davranış ölçümü için gerçek kayıtlar, kanıt sorgularını S4 bundle'dan alma, örnek taslak replay uyuşmazlığında durma. Dört saf-Python ön kontrol testi ve syntax kontrolü geçti; gerçek cache/GPU koşulmadı. Yeni sonuç iddiası yok.
 - Sonraki: veri sahibinden 20 Kasım doğrulanmış A_B_lcr4.json + hash veya uyumlu ortamda 48/39; otomatik smoke ve B development. Ayrıntı: FINAL_SUBMISSION_PLAN.md.
+
+### 2026-12-23 — Claude: final hazırlığı başladı
+- `tests/test_unified_lcr.py`: Retell engelini varsayan test, PR 7 engeli kaldırınca doğrulanmış veriyle gerçek eğitim
+  başlatıyordu; test artık kaydı kendisi doğrulanmamış yapıyor. Yarım çıktı kalmadı.
+- `06_train_retell.py`: `--cem*`, `--seed`, `--no-epoch-eval`. `pipeline.run_lcr(texts_by_id=…)`: verilen cümleyi denetler.
+- Yeni: `lcr/guided.py`, `scripts/53_retell_eval.py`, `colab/run_retell_{s4,cem}.sh`, `tests/test_{guided,cem}.py`, protokol.
+- Akşam: ilk B_cal sonucu (eğitimsiz sistemler): LCR-A+ net +1,91 [0,30, 3,58], RUOR 16,2 → 15,1, CIDEr aynı. Tablo protokolde.
+- Sekiz subagent çalışıyor: COCO CHAIR, literatür, rapor, demo; dört kâşif `explore/{ceilings,decoding,training,evidence}/`.
+- Deney bitişi 26 Aralık Cumartesi sabahı.
+- Gece: rapor taslağı, demo, COCO, literatür ve ilk kâşif bitti. Bulgu: referans vekili yanıltıcı, yasaklayıp yeniden üretmek yeni yanlış nesne
+  sokuyor; ana ölçüt COCO + kör görsel değerlendirme olacak (protokol 'Sonuçlar'). COCO hazırlığı Colab'da CEM arkasında, skorlama dondurmadan sonra.
+- 17:09: LCR-T (s4c) bitti: maskeli duyarlılık %22,0, sahte %0,0; kapılar ≤ 0,005. S4 kanıtıyla da içerik okunmuyor. Yöntem seçimi COCO Karpathy val'de
+  (insan etiketi) yapılacak; kodu hazırlanıyor. Bekleyen: decoding ve training kâşifleri.
+- 17:25: dört kâşif de bitti; üçü bağımsız olarak "yalnız çıkar" dedi. Yeni yöntem LCR-S (`lcr/subtract.py`, `scripts/57_subtract.py`,
+  `tests/test_subtract.py`), ön kaydı protokolde. COCO dev (Karpathy val 2.000) hazırlığı ve ardından `colab/run_dev_compare.sh` Colab'da
+  (`/content/coco`, log `/content/dev.log`). Eğitim kâşifinin metin-komutlu düzenleyicisi (`explore/training/`) CEM'den sonra denenecek aday.
+- 17:45: dört rota ayarlandı (`explore/ROTALAR.md`). Hakem LCR-S'in serbest kesiminde kusur buldu; bütün-öbek kesimine geçildi (B_fit S-s4: 68
+  düzenlemede 1 otomatik kusur), eşleşmiş `@rand` grup içinden. Protokol sonuçtan önce güncellendi, Colab paketi yenilendi.
+- 17:35: rota 1 (metin-komutlu düzenleyici), 2 (insan etiketli kapı, `cocofit`), 3 (Look testi) hazır; hepsi sonuçtan önce PLAN.md yazdı. Colab kuyruğu:
+  COCO dev hazırlığı → `run_dev_compare.sh` (dev.log) → `run_routes.sh` (routes.log) → düzenleyici (editor.log); yanında run.log ve cem.log.
+  Colab hesabı aynı anda tek GPU oturumuna izin veriyor. `A_validation_lcr4.json` hazır (seçimde kullanılmıyor). Kullanıcı: ekipten etiketleme istenmeyecek.
+- 17:36: demo gerçek modellerle doğrulandı; LCR-R kontrolü bitti (rastgele müdahale net −5,04, vekil). LCR-S B_cal koşusu Mac'te.
+- 17:44: kör AI hakem S-bel'i eledi (70 doğru nesneye karşı 10 yanlış), S-s4 kararsız (10'a 8). Rota 2 öncelikli. Colab COCO dev: records aşaması.
+
+### MOLA — 2026-12-23 17:53 (Claude 5 saatlik limiti; 21:20'de sıfırlanıyor)
+Döngü durduruldu, subagent çalışmıyor, Mac'te model işi yok. Colab (`Untitled6.ipynb`, T4) kendi başına sürüyor. **Devam ederken sırayla:**
+1. Colab terminali: `/content/{coco,dev,routes,editor,run,cem}.log`. `dev.log`'da "DEV COMPARE DONE" → `/content/coco/dev_compare_out.tgz`'yi HEMEN indir;
+   sonra `/content/job/retell_s4_out.tgz`, `/content/coco/{cocofit_out,look_out,route1_out}.tgz`, `/content/job/retell_cem_out.tgz` ve gerekli checkpoint'ler.
+2. COCO dev'de U ve CHAIR'i oku, protokole yaz (S-bel/S-share final adayı değil).
+3. `cocofit_out.tgz` → Mac'te `explore/evidence/fit_human_gate.py` → dev'de bir kez. Rota 2 öncelikli.
+4. Look testi ve düzenleyici sonuçları; kazananı yeni oturumda, görülmemiş görüntülerle kör AI hakeme ver.
+5. LCR-S'te iki kesim düzeltmesi ("while" önünde fiil, "put something"), `scripts/56`'da COCO anahtarları, `report/progress1` derleme artıkları.
+Commit yok; her şey `final/submission` dalında çalışma ağacında.
+
+### 2026-12-23 21:46 — devam; Colab makinesi silinmiş
+- Mola sırasında Colab T4 makinesi kapanmış (21:46'da boş, 9 dakikalık yeni makine bulundu). İndirilmemiş her şey gitti: s4c/s4cd eğitimleri,
+  COCO dev kayıtları. Olası neden: işler terminalde koşuyordu, defterde çalışan hücre yoktu. LCR-T s4c'nin protokole yazılmış sayıları duruyor.
+- Yeni düzen: `colab/run_all.sh` (L4, iki koşut şerit: eğitim + değerlendirme), `colab/watch.py` (defter hücresi: ilerlemeyi yazar, biten her
+  arşivi hemen indirir). Paket `output/colab_retell/all_job.tgz`.
+- LCR-S'te iki kesim düzeltildi (fiili götüren "while" kesimi ve "putting"in yeri artık kesilmiyor) + test; hiçbir COCO dev çıktısı görülmeden.
+- 22:12: L4'te iki ölçüm süreci + eğitim belleğe sığmadı (OOM, sonuç kaybı yok); ölçüm şeridi JOBS=1 ile kaldığı yerden sürüyor. İlk eğitim (s4c_b0plus) L4'te ~13 dk. `scripts/58_select_retell.py` önceden yazılı seçim kuralını uygular; `scripts/56` COCO biçimine bağlandı.
+- 22:17 (eğitim beklerken): LCR-S canlı demoya eklendi (`lcr/live.py`, `scripts/54_demo.py`; aynı `lcr/subtract.py` kodu, test 21/21, 3 görüntüde gerçek
+  model). Rapora LCR-S yöntemi, "kanıta ne zaman güvenmeli" paragrafı ve en yakın işler (See or Guess, SENTINEL, REVERSE, ClashEval…) girdi;
+  şu an 6 sayfa, sonuçlar gelince elenen sistemler çıkarılıp 5'e indirilecek. Video akışı ve konuşma planı: `docs/SUNUM_PLANI.md` (dağılımı ekip onaylamalı).
+- 22:24: kullanıcı: "amaç aynı kalsın, proje şu anki halinde kalmak zorunda değil, ilk ilkelerden iyileştir". Protokole iki yön ön kayıtlandı: U (beklenen
+  doğruluğu artırmayan düzenleme yapma; tek ilke) ve Z (Look kutusunu büyütüp BLIP'e görüntü olarak geri ver). Üç subagent: `explore/zoom`, `explore/utility`,
+  `explore/redteam` (bağımsız eleştirmen). Test kilidi ortaklaştırıldı (`config.require_frozen`), `colab/run_final.sh` hazır; tüm testler geçti (230). Slaytlar beklemede.
+- 22:25: kullanıcı: Cumartesi sabahına kadar rapor/demo/slayt bitirilmeyecek; sürekli düşün, dene, ilerlet.
+- 22:29–22:38: bağımsız eleştirmen (`explore/redteam/REVIEW.md`). Doğrulanan hatalar düzeltildi: "sahte kanıt" testi S4'te kanıtı değiştirmiyordu (17:09'daki
+  "%0,0" yorumu geri alındı), seçim betiği kontrolsüz sistemi geçiriyordu, rastgele eş şanstan kötüydü, checkpoint'ler arşivlenmiyordu. Yeni `reverse`
+  müdahalesi. Yama düşürme, CEM ablation'ları ve öğrenilmiş düzenleyici durduruldu. Başabaş deneyi ön kayıtlandı (`scripts/59_breakeven.py`, `colab/run_lane3.sh`).
+- 22:40: yön U (tek beklenen-doğruluk kuralı, `explore/utility/`) hazır, 17 test; ön denemede S-bel'e üstünlük yok, asıl sınav `cocofit`+dev. Aday listesi daraltıldı:
+  S-s4, S-human, U-full/U-cut, Z. Colab sırası: dev karşılaştırması → cocofit → Look testi; LCR-T müdahaleleri → CEM → başabaş (lane3) ve yön U (lane4).
+  LCR-T ve B0+ checkpoint'leri Mac'e indi.
+- 22:40: onarılmış müdahale testi: LCR-T kanıta tepki veriyor ama yönünde değil (tut→sil −0,8 puan [−2,3, 0,6], 866 iddia). `scripts/60_interventions.py`.
+- 22:44: kullanıcı: "rastgele denemek yerine akıl yürüt, ideal sistemi sen kur". Yargılanmış 144 iddiadan tıkanma çıkarıldı: hata küçük kutularda (%18'e karşı %1,8),
+  zeminde 0/37; S4'ün zararı çoğunlukla zeminden. İdeal sistem ve tek belirleyici deney (ikinci bakış, `explore/second_look/`) protokolde. Karartma testi sıradan çıktı.
+  COCO dev betiğinde kayıt hatası (coco.register) ve erken duran izleyici hücre düzeltildi.
+- 22:54: yön Z pilotu olumlu (Look kırpığını da gören decoder 43 yanlış iddianın 14'ünü bıraktı, yeni yanlış nesne 0; 60 doğrunun 7'si de gitti → kapı şart). Birleşik
+  sistem `LCR` protokolde; dev yalnız onunla bir kez okunacak. Serbest devamın cümlenin kalanını da değiştirdiğini gördüm → yalnız şüpheli öbeği değiştiren sürüm (Z-in) istendi.
+  Colab: lane5 (ikinci bakış) → lane6 (yön Z, yalnız cocofit). CEM eğitimi 900/1110. adım civarında.
+- 23:05: Z-in (yalnız şüpheli öbek) pilotu temiz; Look'un yeri bu sürümde fark göstermedi, karar cocofit'te. Colab'da dev karşılaştırması ve CEM bitti ama Chrome art arda indirmeyi engelliyor; sonuç terminalden okunuyor.
+- 23:08: İLK COCO DEV: taslakta 2.893 anmanın 120'si uydurma (CHAIR_i 4,15); S-s4 5 yanlış/2 doğru çıkardı, S-bel insan etiketiyle de zararlı (U −0,80). CEM ÇALIŞTI: Retell artık Check'i dinliyor (tut→sil: 84,7→23,4; LCR-T 83,4→82,6). Ayrıntı protokolde. lane7: CEM müdahaleleri + CEM uygulayıcısı cocofit'te.
+- 23:12: Chrome izniyle indirmeler çalışıyor; dev sonuçları ve CEM modeli Mac'te. CEM çıktıları okundu: kelimeye uyuyor ama sık sık eş anlamlıya kaçıyor (protokolde).
+- 23:30: başabaş deneyi: Check'le düzeltme hata ~%3,5–3,8'i geçince kazandırıyor, altyazıcı güveninden iyi (n1, n2'de GA > 0). CEM aynı tanımla −71,5 puan [−74,7, −68,3].
+- 00:04: CEM+ hem kaliteyi hem uyumu düzeltti (CIDEr 1,005; şüpheli kelime %24 kalıyor; eş anlamlıya kaçış neredeyse yok). cocofit: insan etiketli kapı 32 yanlış/17 doğru, U +0,50 [0,03, 0,93]; yalnız 91 yanlış iddia → n1/n2 taslaklarıyla etiketli veri artırılıyor (lane9). Küçük kutu bulgusu COCO'da tekrarlanmadı.
+- 00:04: CEM+ kanıtı iki yönde de okuyor (tut→sil −70,6; tut kanıtı silinince −6,0; şüpheli→tut +18).
+- 00:06: yön U: cocofit'te U-full +0,83 [0,27, 1,43], S-s4'ten +0,87 [0,40, 1,37] iyi; dev'de +0,25 [−0,15, 0,75]. İkamede Look kutusu üstünlük göstermedi.
+- 00:36: ikinci bakışın OWLv2-large adımı yavaş; bekleyen işler ona bağlı kalmasın diye uygulayıcılar (CEM+, CEM) ve yön Z yan şeritte başlatıldı (lane6–8 yerine lane10). per_claim.py yol hatası düzeltildi.
+- 01:08: yön Z cocofit: Look kırpığıyla yeniden yazma U +0,87 [0,37, 1,43], çıkarmadan +0,60, başka yerdeki kırpıktan +0,40 [0,07, 0,80] iyi (Look'un ilk insan etiketli katkısı). Tanık olarak katkısı 0.
+- 01:27: ikinci bakış: detektörle büyütme karar vermeye katkı vermedi (AUROC −0,001). Büyütme yalnız yazmaya yarıyor.
+- 01:42: dev okuma betiği (explore/combined/dev.py) hazır; dev düzeltme metinleri Colab'da önceden üretiliyor (lane12, etiket okunmadan).
+- 02:40: BİRLEŞİK SİSTEM DEV'DE ÇALIŞTI: U +0,70 [0,20, 1,30]; CHAIR_i 4,15 → 3,32 (−%20); CIDEr 1,0335 → 1,0321. Look'un yeri dev'de fark göstermedi (0,00). Sırada kör AI hakem.
+- 02:44: kademeli LCR2 (önce yakından bak, bırakmazsa CEM+'a söyle, olmazsa çıkar; bozukluk süzgeci) cocofit'te +1,23 [0,63, 1,87], başka yere bakan eşinden +0,47 [0,10, 0,87]. Kör AI hakem turu başladı (89 görüntü, 210 cümle, output/judge/lcr2).
+- 02:46: kör AI hakem: LCR yanlış nesneyi 65→13 indirdi, 48 iyi/16 kötü; LCR2 şartı geçemedi, bırakıldı. Dondurulacak sistem LCR + bozukluk süzgeci. Sırada CEM+ tohumları (416, 417) ve yalnız-hedef ablation'ı.
+
+### DURUM ÖZETİ — 2026-12-24 02:50 (buradan devam edilir)
+**Sistem (dondurulacak):** taslak (BLIP) → Look kutusu → Check kapısı `explore/combined/gate.json` {detektör payı, 10 örnekte geçme payı, BLIP-VQA P(evet)}, P(doğru) < 0,5 olan en
+şüpheli tek iddia → CEM+ (`retell_ours_cemplus_lcr4_A.pt`), taslak şüpheli öbeğe kadar kilitli, görüntü + Look kırpığı (`explore/combined/zoomed.py`) → `compare.broken` süzgeci → kesme → taslak.
+**Kanıt:** dev (2.000, bir kez): U +0,70 [0,20, 1,30], CHAIR_i 4,15 → 3,32, CIDEr −%0,1; kör AI hakem 48 iyi/16 kötü. Başabaş ~%3,5–3,8. CEM+ kanıtı iki yönde okuyor.
+**Olumsuzlar (rapora):** ikinci bakış karar vermeye katmadı; Look'un yeri dev'de fark göstermedi; LCR2 hakemden geçemedi; küçük kutu bulgusu COCO'da yok; S-bel ve RUOR vekili yanıltıcı.
+**Koşan:** Colab lane13 (CEM+ tohum 416/417, yalnız-hedef) → `out/seeds.tgz`.
+**Kalan:** seeds'i oku (`scripts/60_interventions.py ours_cemplus_lcr4 ours_cemplus416_lcr4 ours_cemplus417_lcr4 ours_targetonly_lcr4`) → `colab/run_final.sh`'i yeni sisteme göre yaz (COCO test 5.000:
+prep, samples, VQA, zoomed, coco_probe'dan yalnız cut, sonra `dev.py`'nin test sürümü; Flickr8k test) → 26 Aralık sabahı `results/retell_frozen.json` → test bir kez → Colab'ı kapat → rapor/demo/slayt.
+- 03:44: CEM+ üç tohumda aynı (tut→sil −70,6/−70,6/−71,0); iki terim de gerekli (yalnız hedef −37). LCR+koru etkisiz → tasarım kapandı, 26 Aralık sabahı donacak. Son GPU deneyi: dış altyazıcı GIT (lane14, `explore/external`). Final betikleri hazır.
+- 04:01: DIŞ ALTYAZICI: GIT cümlelerinde ayarsız LCR: U +1,40 [0,60, 2,20], CHAIR_i 3,45 → 2,27 (−%34), CIDEr 1,284 → 1,282; yalnız çıkarmadan +1,00 [0,40, 1,65].
+
+### DURUM ÖZETİ — 2026-12-24 04:05 (buradan devam edilir)
+**Tasarım kapandı:** LCR (kapı `gate.json` + CEM+ önek kilitli + Look kırpığı) + bozukluk süzgeci. Yeni varyant yok. Colab kapatıldı; bütün çıktılar ve modeller Mac'te (`output/colab_retell/in`).
+**Ana sonuçlar:** dev (BLIP taslağı) CHAIR_i 4,15 → 3,32, U +0,70 [0,20, 1,30]; **GIT taslağı 3,45 → 2,27, U +1,40 [0,60, 2,20]**; CEM+ üç tohumda aynı, iki terimi de gerekli; başabaş ~%3,5–3,8.
+**Koşan:** kör AI hakem, GIT turu (`output/judge/git`) → `judge.py score --name git --labels output/judge/git/labels_AI.csv --kind AI`.
+**26 Aralık sabahı:** `results/retell_frozen.json` → yeni L4 makinesi: paket (kod + explore + gate.json), `SETUP_ONLY=1 bash colab/run_retell_s4.sh`, `retell_ours_cemplus_lcr4_A.pt`'yi yükle (96 MB, 10 MB'lık parçalar),
+`bash colab/run_final2.sh coco|test|validation`, izleyici hücre `%run /content/job/colab/watch.py` → test'te kör hakem → rapor (5 sayfa), demo, slayt (`docs/SUNUM_PLANI.md`), video.
+- 04:06: kör hakem GIT turu: yanlış nesne 25 → 9, 29 iyi/11 kötü; ama COCO'nun 'yanlış' dediği 38 taslağın 20'sinde hakem yanlış görmedi (çoğu masa) → CHAIR kazancı üst tahmin diye yazılacak.
+- 04:36: dondurmadan önce ikinci bağımsız inceleme başladı (explore/redteam/REVIEW2.md); tam test takımı geçti (287).
+
+### DURUM ÖZETİ — 2026-12-24 04:42 (buradan devam edilir; öncekilerin yerine geçer)
+İkinci bağımsız inceleme iki ciddi sorun buldu, ikisi de doğrulandı (protokolün sonu): (1) kapıdaki BLIP-VQA tanığı COCO val görüntüleriyle eğitilmiş; (2) dev'deki +0,70 süzgeçsiz
+okumaydı, donacak sistem **+0,50 [0,00, 1,05]**, CHAIR_i 4,15 → 3,49. "−%34" özet/videoda kullanılmayacak. **Birincil satır artık `LCR-clean`** (`gate_clean.json`, VQA'sız): BLIP dev +0,45
+[−0,05, 1,00], GIT +0,70 [−0,05, 1,50]; CHAIR_i düşüşü ikisinde de anlamlı.
+**Düzeltildi:** final.py (temiz satır, dondurma özeti denetimi, kayıt sırası), run_final2.sh (checkpoint ve özet denetimi, yarım örnekleme), zoomed.py (validation yolu).
+**26 Aralık'tan önce kalan:** (a) temiz ikinci tanık: VQA2.0/COCO val görmemiş bir modelle (ör. SigLIP, bölge/görüntü–kelime skoru) **tek, ön kayıtlı deneme**; `cocofit`'te belief'i geçerse
+LCR-clean kapısına girer; (b) `zoomed.py`'a `re_look` satırı; (c) `external/drafts.py` ve `run_final2.sh`'i Flickr8k test + GIT taslakları için genişlet, hakemden "tam şu kelime yanlış mı"yı da iste.
+**26 Aralık sabahı:** `retell_frozen.json` = {"sha256": final.digest(), sistem tarifi} → testler bir kez → hakem → rapor, demo, slayt. Colab kapalı; L4 gerektiğinde açılacak.
+- 04:57: temiz tanık adayı SigLIP (WebLI; 68 kümeye karşı ayıklanmış) için tek ön kayıtlı deneme L4'te başladı (explore/witness, colab/run_siglip.sh). Final testine LCR@untrained satırı eklendi.
+- 05:07: SigLIP tanığı benimsenmedi (U +0,50'ye karşı belief +0,57); LCR-clean = belief, kesin. Colab kapatılıyor.
+- 05:08: final testi Flickr8k test + GIT taslaklarına genişletildi, test kilidi '-git' adlarını da kapsıyor.
+
+### DURUM ÖZETİ — 2026-12-24 05:08 (buradan devam edilir; öncekilerin yerine geçer)
+**Yöntem işi bitti.** Donacak sistem: LCR-clean (kapı `gate_clean.json`: detektör payı + 10 örnekte geçme payı) birincil; LCR (+VQA, COCO'da kirli) ikincil; uygulayıcı CEM+ + Look kırpığı + süzgeç.
+SigLIP denemesi olumsuz, başka tanık yok. Colab kapalı, her şey Mac'te. Final paketi `output/colab_retell/final_job.tgz` (dondurma dosyası eklenince yeniden üret), CEM+ parçaları `output/colab_retell/parts/`.
+**Dondurma (kullanıcı "bugün" derse hemen, yoksa 26 Aralık sabahı):** `results/retell_frozen.json` = {"sha256": explore/combined/final.py digest(), tarif, tarih} → paketi yeniden üret → L4: `SETUP_ONLY=1 bash
+colab/run_retell_s4.sh`, parçaları birleştir, `colab/run_final2.sh coco`, `test`, `git` (watch.py hücresi run_all yerine bu betikleri izler) → kör AI hakem Flickr8k test → rapor (≤5 sayfa), demo, slayt, video.
+- 10:17: etiket gürültüsü hipotezi çürütüldü (91'de 6), kapı değişmedi; kör görsel denetim hazırlandı.
+- 10:23: kör denetim (59 kaçanın 35'inde nesne yok), rakip sinyali benimsenmedi, kapı kapandı. Halka ayrıştırması: kusursuz kapıda CEM+ 82/91, eğitimsiz 44/91 onarım; U farkı +0,93 [0,43, 1,47]. ladder.py final testine eklendi; kör onarım denetimi başladı (output/judge/repairs).
+
+### DURUM ÖZETİ — 2026-12-24 10:30 (buradan devam edilir; öncekilerin yerine geçer)
+**Kullanıcı 26 Aralık sabahına kadar yöntemi ilerletmemizi istedi; tasarım yeniden açıldı.** Bugün: (1) kapı veriyle iyileşmiyor (öğrenme eğrisi düz), SigLIP ve rakip farkı benimsenmedi, **kapı kapalı**;
+(2) kaçan hataların çoğu tür karıştırması (ayı→köpek), kör denetim 35/59; (3) kusursuz kapıda CEM+ yanlışların 82/91'ini, eğitimsiz 48/91'ini onarıyor; (4) **gerçek kapıda eğitimsiz yeniden yazım üç kümede de
+daha yüksek U veriyor → birincil sistem `LCR-clean` artık eğitimsiz yeniden yazım (re_look) kullanır**, CEM+ ikinci satır (`@cem`). Dereceli itaat benimsenmedi.
+**Bekleyen:** `output/judge/primary/labels.json` → `explore/combined/primary_audit.py score`; onaylanmazsa birincil yeniden CEM+.
+**Dondurma:** 26 Aralık sabahı (cron) ya da kullanıcı "bugün dondur" derse. Adımlar önceki özetteki gibi; paket yeniden üretildi (`final_job.tgz`), `run_final2.sh coco` artık `ladder.py --split test` de koşar.
+**Sonradan (demo/sunum için fikir):** kullanıcı yanlış kelimeyi kendisi gösterirse (kusursuz kapı) CEM+ cümleyi onarır; canlı demoda gösterilebilir.
+- 10:35: yeni birincil sistem kör hakemde onaylandı (olmayan nesne 57→28, 50 iyi/18 kötü/46 eşit); veto benimsenmedi; tüm testler geçti (296). Üçüncü bağımsız inceleme başladı (explore/redteam/REVIEW3.md).
+
+### DURUM ÖZETİ — 2026-12-24 10:45 (buradan devam edilir; öncekilerin yerine geçer)
+**Yöntem:** birincil `LCR-clean` (VQA'sız kapı + donmuş altyazıcının Look kırpığıyla yeniden yazması), kör hakemde onaylı. Üçüncü inceleme (REVIEW3) bütün sayıları doğruladı; iki süreç kusuru düzeltildi (tam dondurma listesi: 66 dosya,
+`final.py freeze`; sürdürülebilir `run_final2.sh`). Yeni varyant yok.
+**Süren:** Colab'da (Untitled6, T4) dev üzerinde baştan sona **prova**: `run_rehearsal.sh prep` → `run_final2.sh rehearsal` → `final_rehearsal.tgz`. Beklenen birincil U +0,85, çıkan 13/2, giren 0/6; CEM+ +0,45, 17/9, 2/3
+(T4'te yarım duyarlılık yüzünden birkaç cümle farklı olabilir). Sonra: Flickr dalının provası (`drafts.py --split validation` ve `zoomed.py --limit`, puansız).
+**Dondurma günü:** `.venv/bin/python explore/combined/final.py freeze` → `results/retell_frozen.json`'ı pakete koy (`final_job.tgz`) → L4: `SETUP_ONLY=1 bash colab/run_retell_s4.sh`, CEM+ parçaları, `run_final2.sh coco`, sonra `test`, `git`
+(coco önce: SAM'ı o indirir) → kör hakem → rapor, demo, slayt, video.
+- 10:46: kullanıcı isteğiyle geriye dönük inceleme (tek subagent) başladı → explore/redteam/RETROSPECTIVE.md: eski hatalı varsayımlar, gözden kaçan bulgular, final için öngörüler. Gelince bulguları kendin doğrula.
+- 11:02: geriye dönük inceleme bitti ve doğrulandı; H1b sözü ve B0+ kıyası final koşusuna eklendi (`h1b.py`, dondurma listesi 68 dosya, B0+ parçaları `output/colab_retell/parts/b0plus.part-*`, sha256 42d9406e026a51e5…).
+  Hipotezlerin okunuşu ve yazılı öngörüler protokolde. Colab provası sürüyor (yeni `run_final2.sh rehearsal` B0+'ı da koşar). Rapor yazılırken protokoldeki "Raporda düzeltilecek cümleler" listesi uygulanır.
+- 11:08: kullanıcı: öneriye harfiyen bağlı kalmak gerekmez; H1–H6 ve %10 hedefi ölçüt olmaktan çıktı, B0+ kıyası betimsel satır olarak kaldı.
+- 11:12: kullanıcı daha güçlü Colab GPU'suna izin verdi. Prova T4'te sürüyor (GPU %99 dolu, kayıtların yarısı bitti; yeniden kurmak kazandırmaz). **Final koşusu A100'de** (yoksa L4) yapılacak.
+- 11:13: düzeltme: H1–H6 çıkarılmadı, bugünkü sisteme uyarlandı (protokol, Uyarlanmış hipotezler); birincil ölçüt H2 = U > 0.
+- 11:46: COCO dalının provası geçti: metinler birebir, U +0,80 (önce +0,85); fark yalnız 10 rastgele örnekten gelen `share`'den (16 iddia eşik değiştirdi). Kusursuz kapı teşhisi birebir (40/59, 23/59).
+  **Sıradaki (protokol "Daha çok örnek"):** Colab'da (tek oturum sınırı: önce T4 bitsin ve kapansın) Untitled8.ipynb, A100 seçili → `output/colab_retell/samples_job.tgz` (sha256 a925af412c5d) → `run_more_samples.sh` → `external.tgz`
+  → `explore/combined/more_samples.py` kararı. Benimsenirse: gate_clean/gate yeni ağırlıklar, `run_final2.sh`'te scripts/32'ye `--samples 50`, dondurma özeti yenilenir. Flickr dalı provası T4'te sürüyor (logs.tgz).
+- 12:16: kullanıcı: vakit daha önemli, en güçlü GPU. T4 kapandı (COCO provası tamamen inmişti: `rehearsal_3.tgz`; dev'de göreli düşüş B0'a göre %9,0, B0+'a göre %5,0). G4 istendi, boşta olmadığı için **A100** geldi.
+  Untitled8.ipynb'de `run_g4.sh`: 100 örnek × 3.000 cocofit (→ external.tgz) ve aynı anda Flickr dalı provası (→ logs.tgz). `run_final2.sh test` artık SAM'ı da indirir. Colab'da aynı anda tek sekme/oturum açık olmalı; Untitled6 sekmesi kapatıldı.
+
+### DURUM ÖZETİ — 2026-12-24 12:42 (buradan devam edilir; öncekilerin yerine geçer)
+**Birincil sistem:** `LCR-clean` = VQA'sız kapı (detektör payı + **50 örnekte** geçme payı; yeni `gate_clean.json`) + donmuş altyazıcının Look kırpığıyla yeniden yazması. 10 → 50 örnek yazılı kuralla benimsendi (cocofit U +0,48 → +0,64, fark +0,16 [0,06, 0,26]).
+**Provalar:** COCO yolu T4'te geçti (10 örnekli eski kapıyla). Flickr yolu SAM önbellek hatasıyla durdu, düzeltildi. **Şimdi A100'de (Untitled8) ikisi birden yeni kapıyla:** `run_rehearsal2.sh` → logs.tgz (Flickr), final_rehearsal.tgz (COCO dev; betimsel).
+**Dondurma günü (26 Aralık sabahı ya da kullanıcı "bugün dondur" derse):** `final.py freeze` → `retell_frozen.json`'ı pakete ekle → Untitled8, en güçlü GPU (G4/A100), tek oturum: `SETUP_ONLY=1 bash colab/run_retell_s4.sh`, CEM+ ve B0+ parçaları (22 dosya),
+`run_final2.sh coco`, `test`, `git` → kör hakem → rapor, demo, slayt, video.
+- 12:56: Flickr dalının provası A100'de geçti (FLICKR DONE; 1.000 görüntü, 50 örnek, GIT taslakları, 32 düzeltme); Flickr puanlayıcısı uydurma cümlelerle test edildi. COCO provası (yeni kapı) sürüyor.
+
+### DURUM ÖZETİ — 2026-12-24 13:35 (buradan devam edilir; öncekilerin yerine geçer)
+**Final hattı baştan sona prova edildi ve hazır.** Birincil `LCR-clean` (VQA'sız kapı, 50 örnek) + donmuş altyazıcının Look kırpığıyla yeniden yazması. Son prova (dev, A100): U +0,75 [0,30, 1,30], 12/2 çıkan, 0/5 giren. Flickr dalı da geçti.
+Testler: tests 240, cem+zoom 26, combined+second_look+utility+witness 37. `final_job.tgz` depo ile aynı (68 dosyanın 64'ü pakette; 2'si release'den, 2'si parçalardan gelir). Dondurma dosyası henüz yok, test kapalı, commit yok, Colab kapalı.
+**Yöntemde açık iş yok.** Kapı sinyali, örnek sayısı, uygulayıcı kuralları kapalı. Bilinen zayıflık: Look'un yerinin düzeltmeye katkısı dev'de görülmüyor.
+**Açık pürüz:** Untitled8'de Chrome birkaç indirmeden sonra yenilerini kaydetmedi (panelden "İndir" de); final öncesi kullanıcı Chrome'da colab.research.google.com için otomatik indirmeye izin vermeli.
+**Sıradaki:** dondurma + test (26 Aralık 08.07 cron'u, ya da kullanıcı "bugün dondur" derse hemen).
+- 13:48: kullanıcı "vakit var, düşün" dedi; test Cumartesi'ye kaldı. **Look gerçek hatada yanlış adlandırılan nesneyi %69 buluyor** (detektör %54, başka yer %10; COCO insan kutuları, 68 iddia). Katkı yeniden yazıcıda kayboluyor (doğru ad %15).
+  Buradan tek uygulayıcı: **Adlandıran Retell** (Look yeri, detektör oradakinin adını, Retell cümleyi verir; `lcr/naming.py`, `explore/combined/named.py`). Protokolde ön kayıtlı; Mac'te koşuyor.
+- 14:07: Adlandıran Retell benimsenmedi (0,71'e 1,01); Look katkısı adlandırmada +0,43 [0,16, 0,72] → final testine @named/@named_ctrl satırları eklendi (`named_test.py`).
+- 14:09: final kodu @named satırlarıyla sınandı (13/13 aynı), paket yenilendi. Kapsam ön koşulu (`offlist.py`, 1.694 liste dışı iddia, 69 yanlış) Mac'te koşuyor: AUROC ≥ 0,85 ise genişletme.
+- 14:30: kapsam genişletmesinin ağır kısmı ön koşul beklenmeden A100'de başladı (`run_offlist.sh`, üç süreç yan yana → second.tgz; karar betiği `offlist_gate.py`). G4 boşta yoktu; hesap aynı anda tek GPU oturumuna izin veriyor.
+- 14:37: kapsam ön koşulu sağlandı (AUROC 0,867); A100 çıkarımı sürüyor. Takılan prova arşivi indi (reh5_full.tgz, sha f68fc5a98e5f).
+- 14:47: kapsam genişletmesi benimsenmedi (U 0,00; hata oranı %4,1 ≈ başabaş). Sistem aynı.
+- 14:48: Colab kapatıldı. 'Kural' sınaması (`law.py`): aynı sistem dört hata oranında, tahmin önce; dev kısmı Mac'te koşuyor.
+- 14:50: **kural dev'de 4/4 tuttu** (0,75/0,75; 0,97/1,65; 2,04/2,10; 3,50/4,50). Final testine ikincil olarak ekleniyor (run_final2.sh law).
+
+### DURUM ÖZETİ — 2026-12-24 14:55 (buradan devam edilir; öncekilerin yerine geçer)
+**Birincil sistem değişmedi:** `LCR-clean` (VQA'sız kapı, 50 örnek; donmuş altyazıcı + Look kırpığı). Bugün öğleden sonra: Look gerçek hatada nesneyi %69 buluyor (insan kutuları); adlandıran Retell ve kapsam genişletmesi benimsenmedi;
+**kazanç kuralı dev'de 4/4 tuttu**. Final testine iki önceden yazılmış ikincil sınama eklendi: `@named − @named_ctrl` (Look'un katkısı) ve `run_final2.sh law` (dört hata oranında tahmin).
+**Süren:** Untitled8, L4: `run_full_rehearsal.sh` (bütün final yolu dev'de) → final_rehearsal.tgz, final_law_rehearsal.tgz. Beklenen dondurma özeti: 76 dosya, a35180e340e9b921.
+**Final günü sırası:** freeze → coco → law → test → git → kör hakem → rapor, demo, slayt. Cron 26 Aralık 08.07 (yenilendi).
+- 14:58: etiketsiz kural: EM'li biçim tutmadı (π̂ GIT'te %17/%6), uyarlanan kapı koşulmadı. Yalın biçim (kapının kendi olasılıkları) test öngörüsü olarak `law.py`'ye eklendi.
+- 15:14: kural parametreleri cocofit n1/n2 ile güçlendirildi (a 1,20, b 0,51; 215+63 örnek); güç hesabı eski okumanın kural doğruyken bile ~yarı yarıya düşeceğini gösterdi → okuma düzeltildi (tahminin kendi hatası + 'sabit tahmini yarı hatayla yen' şartı). Dev'de hata 0,32'ye 1,49. Yama provaya gönderildi.
+- 15:19: kuralın göz denetimi başladı: dev n1/n2'de değişen 127 cümle, kör A/B, taze hakem (output/judge/law → law_audit.py score).
+- 15:22: **göz denetimi kuralı doğruladı**: n1 39/6/2, n2 68/8/4 (iyi/kötü/eşit); olmayan nesne 35→8, 62→20; net tercih hata oranıyla aynı sırada (0,40 < 0,95 < 1,65 < 3,00).
+
+### DURUM ÖZETİ — 2026-12-24 15:27 (buradan devam edilir; öncekilerin yerine geçer)
+**Kullanıcı döngünün istemini kendi yazdı; her alarmda aynen kullanılır** (metin: hafıza `feedback-loop-prompt-dec24`). Durum isteme değil **buraya** yazılır. Cumartesi 08.07'deki otomatik dondurma/test alarmı **silindi**:
+test, araştırma bitince elle ve bir kez (sıra: `final.py freeze` → paket → Colab: `run_final2.sh coco`, `law`, `test`, `git` → kör hakem). Rapor araştırmadan sonra, hafta sonu.
+**Elde duran sistem:** `LCR-clean` (50 örnekli VQA'sız kapı + donmuş altyazıcının Look kırpığıyla yeniden yazması), dev U +0,75. Kazanç kuralı dev'de ve kör hakemde tuttu. Test kapalı.
+**Süren:** Untitled8 (L4) `run_full_rehearsal.sh` → final_rehearsal.tgz, final_law_rehearsal.tgz (Mac'te bekleyici var; dosya özeti d27d898593770432).
+**Ağırlıklar:** `data/cache/ckpt/*.pt` Mac'te; CEM+ ve B0+ parçaları `output/colab_retell/parts/`. Colab'da eğitilen her ağırlık makine kapanmadan indirilip sha256'sı karşılaştırılır.
+- 15:30: **Öğrenilmiş Check** başladı (protokolde ön kayıtlı): 12.000 train2014 görüntüsü × 3 taslak, altyazıcı iç durumu + Look bölgesi + bugünkü sinyaller; `explore/learned/{extract,train}.py`, `colab/run_learned.sh` → learned.tgz (scores.npz, model.pt, report.json).
+  Prova duraklatıldı (cocodev0 örneklemesinde); aynı makinede `run_final2.sh rehearsal` ile sürer. DİKKAT: makineye cocodev n1/n2/git'in kısaltılmış kayıtları kondu; law provasından önce silinmeli. Kapı değişirse prova yeni kapıyla yapılır.
+- 15:53: kullanıcı eski GPU kısıtlarını kaldırdı: **Colab'da o an en güçlü GPU**; GPU çalışırken geliştirme sürer, iş varken alarm beklenmez; GPU değişmeden önce çıktı ve ağırlıklar Mac'e alınır. İstem güncellendi (hafıza).
+- 15:59: L4 kapatıldı (cocofit0 özellikleri Mac'te, özet tuttu). Yeni makineye `learned_job2.tgz` (e04c62434b5e) gidiyor: öğrenilmiş Check + hazır düzeltmelerin puanlanması. Karar betikleri hazır: `explore/learned/decide.py fit|dev`, `one_rule.py fit|dev` (testli). Seçim tavanı: hazır düzeltmelerin en iyisi U 1,60 (cocofit) / 1,45 (dev); birincil 0,77 / 0,75 (etiketle seçilmiş tavan, sistem değil).
+- 16:08: L4'te öğrenilmiş Check işi + 'Yeniden anlatma' örneklemesi (709 görüntü × 50) koşuyor. Karar: explore/learned/retell_again.py fit gate. TLC/HaloProbe/CLOSE okundu.
+- 16:13: Bulgu: bugünkü sistem cocofit'te 45 şüpheli cümlenin 19'unda metni değiştiremiyor (kelime kesilemiyor, yeniden yazan aynı şeyi söylüyor). **Sıradaki adım:** `draws_scalars.tgz` + `draws.tgz` inince data/cache/learned'e aç → `retell_again.py fit gate` → geçerse dev bir kez → `judge.py make` + kör hakem (JUDGE.md). `learned.tgz` inince `decide.py fit`, `one_rule.py fit`, `retell_again.py fit learned`.
+- 16:49: Yeniden anlatma dev'de tek kez okundu (results/logs/retell_again_dev.log).
+
+### DURUM ÖZETİ — 2026-12-24 16:51
+- **Yeniden anlatma** (explore/learned/retell_again.py): Check'in zaten ürettiği 50 cümleden, inandığı nesnelerle çelişmeyen en olasını seçmek. cocofit ve dev sonuçları protokolde. Aday sistem: re_look → kesme → yeniden anlatma ("cascade"). A+B (en yüksek E[U]) U'da iki veride önde (+0,50; +0,70) ama kazancı eklenen doğru nesneden.
+- **Koşan:** kör hakem (output/judge/retell, labels_1.json + labels_2.json → birleştir → `judge.py score retell`); Colab L4'te öğrenilmiş Check özellikleri (12 parça; ek hat 11, 9, 7. parçaları yapıyor, **eğitim başlamadan ek hat kapanmış olmalı**), sonra eğitim → learned.tgz.
+- **Sonra:** hakem kararı → geçerse final.py'ye basamak (50 örneğin METİNLERİ testte saklanmalı) → provalar; learned.tgz → decide.py fit, retell_again.py fit learned, one_rule.py fit.
+- extract.py toplu işliyor (yaklaşık 3 kat hızlı, eskisiyle sayısal olarak aynı).
+- 16:52: KARAR: yeniden anlatma basamağı birincil sisteme eklendi (hakem 24/4/15, olmayan 18→3). Sıradaki: final.py + law.py + run_final2.sh'a eklemek, test, prova.
+- 16:56: yeniden anlatma final.py, law.py, run_final2.sh'a bağlandı; kural sabitleri yenilendi (a 1,40, b 0,76), dev'de tutuyor. Prova GPU boşalınca.
+- 16:57: eşik formülü (a/(a+b)=0,648) cocofit'te işaret olarak doğrulandı, kazanç +0,10; devamı öğrenilmiş Check'ten sonra.
+- 17:00: explore/learned/extract.py → **claim_features.py** (explore/evidence/extract.py ile ad çakışması final koşusunu durdururdu; test eklendi). Prova klasörü pkg3/job güncel (yeni basamak dahil); GPU boşalınca tgz yapılıp provası koşacak (run_full_rehearsal.sh, ckpt parçaları yeniden yüklenmeli). Liste dışı + yeniden anlatma Mac'te koşuyor → offlist_retell.py score.
+- 17:05: liste dışı + yeniden anlatma tutmadı (dev −0,30), kapandı. Mac'te eşik 0,648 dilimi için n1/n2/GIT düzeltmeleri üretiliyor (threshold_write).
+- 17:08: VGD ve Self-Validation okundu (en yakın iki iş); yenilik iddiası literatür dosyasında daraltıldı.
+- 17:11: `explore/combined/retell.py` `import final` ile explore/evidence/final.py'yi alıyordu (final günü çökerdi) → evidence_final.py / evidence_extract.py olarak adlandırıldı; her final betiğinin doğru modülü aldığını sınayan kalıcı test eklendi. Colab VM'de /content/reh/job: yeni prova paketi (reh7b_job.tgz) + eşik dilimi üretimi (slice.tgz inecek → threshold.py fit, dev). cemplus/b0plus parçaları /content'e yükleniyor; özellik işi bitince: `cd /content/reh/job && setsid bash colab/run_full_rehearsal.sh >> /content/all.log` (çıktısı /content/reh/job/out, elle /content/job/out'a kopyalanmalı).
+- 17:27: eşik 0,648 tutmadı (birleşik +0,01 / −0,10), 0,5 kalıyor.
+- 17:31: VM'de zincir (/content/colab/run_chain.sh): öğrenilmiş Check eğitimi bitince → /content/reh/job tam prova → explore/external/newcap.py (vitgpt2, blipl, blip2; kuralın etiketsiz öngörüsü). İnecekler: learned.tgz, final_rehearsal.tgz, final_law_rehearsal.tgz, newcap.tgz. Mac'te: `newcap.py predict` (önce, etiketsiz) → `newcap.py score`.
+- 18:02: öğrenilmiş Check verisi 10/12 parça; eğitim ~18:25. Bağımsız denetim (REVIEW4.md: yeniden anlatma basamağı, final bağlantısı, newcap) başladı.
+- 18:11: REVIEW4 bulguları doğrulandı ve düzeltildi (inanç marjı, @rand, @likely, eksik metin denetimi, newcap). Check marjı bütün görüntüden: Look'un Check'e katkısı gösterilemedi (look_in_check.json). veto.tgz inecek → retell_again yeniden okunacak.
+- 18:12: 'iki tanık' (Look'un adı + captioner'ın kendi cümlesi) tutmadı, kapandı.
+- 18:21: düzeltilmiş marjla yeniden okuma: dev'de 0/227 değişim, karar geçerli; sabitler a 1,41 b 0,75. VM'de /content/reh/job güncel (patch_r5).
+- 18:27: öğrenilmiş Check yazılı kuralla tutmadı (hepsi −0,02; stack +0,07); ışın AUROC +0,024 anlamlı. Gerekçeli yeniden açma: gerçek düzeltmelerle dev sınavı (stack_edits.py jobs→write (Colab)→score). learned/decide.py → learned_decide.py (ad çakışması). Prova koşuyor.
+- 18:38: stack kapısı gerçek düzeltmelerle geçti (dev +0,41 [0,00;0,85]; birlikte +0,32 [0,05;0,60]); kör hakem output/judge/stack.
+- 18:39: KARAR: öğrenilmiş Check (stack) hakemi geçti (49/30/38; olmayan 50→32) → yeni birincil LCR-stack. Yapılıyor: gate_stack.json, apply.py, final.py/law.py/retell.py/run_final2.sh/newcap bağlantısı, kural sabitleri, testler, yeniden prova.
+- 18:44: kural stack ile dev'de 0,20 hata (sabit 1,65); GIT etiketsiz öngörü fazla. VM'de prova stack ile yeniden başlatılıyor (patch_r6, run_chain2.sh).
+- 18:48: VM'de iki iş: /content/reh/job run_chain2.sh (stack ile tam prova → newcap) ve /content/job run_region.sh (Look'un Check payı; region.tgz). Beklenen parmak izi 299b693ffd8abfe6 (83 dosya).
+- 19:25: dev yanlışlarının dağılımı: denetlenen 59 (30 yakalandı), liste dışı 30, kişi 14, orange 15. Kullanıcı zayıflıkların giderilmesini istedi; sıra protokolde. VM: prova 'edits' adımında, region ve curve koşuyor.
+
+### DURUM ÖZETİ — 2026-12-24 19:34
+- **Birincil sistem:** LCR-stack (kapı = detektör marjı + 50 örnek payı + öğrenilmiş Check; re_look → kesme → yeniden anlatma). dev U ışın 1,40; hakem onayladı.
+- **VM (L4) koşanlar:** /content/reh/job tam prova (stack) → newcap (run_chain2.sh); /content/job run_region.sh (Look'un Check payı). /content/wide/job = geniş Check'in **küçük denemesi** (oradaki u_captions_0of16.json 256 görüntülük; gerçek koşuda kullanılmaz).
+- **Sıradaki büyük iş:** geniş Check (kişi + liste dışı + bütün train2014). Paket output/colab_retell/wide_job.tgz (colab/run_wide.sh, watch.py onu başlatır). Prova+newcap+region inince makineyi en güçlü karta çevir (G4 → A100 → L4), wide_job.tgz yükle, hücre: tar + watch.py. İnince: wide_decide.py listed / outside → wide_edits.py write (GPU) → score → kör hakem.
+- Deneme ölçüsü: 256 görüntüde 74'ü tutuldu, 75 yanlış söz → tamamında ~24 bin yanlış söz bekleniyor (bugünkü 1.510).
+- Kaçan 29 yanlışın yalnız 12'si gerçek yanlış (göz denetimi).
+- 19:41: Astra görüşü alındı; Look−detektör 69/54 kıyası haksız çıktı (küçük kutu şartı), geri çekildi. VM'de probe.py apply bütün önerileri iki gözle kaydediyor; prova ve region_control SIGSTOP ile duraklatıldı, probe bitince otomatik sürer.
+- 19:42: Astra'nın dört kod uyarısı düzeltildi (kapsam gerçek iddiayla, ortalamalar kat içinde, AUROC eşitlik, deneme parçaları ayrı ad); wide_job.tgz yeniden paketlenmeli. probe.tgz inince: tar → data/cache/learned, `probe_report.py fit`. Şart protokolde.
+- 20:00: Astra 2. tur alındı ve kaydedildi; göz %92,9 ad doğruluğu; run_wide.sh gözü içeriyor (ayrık 20 bin/62 bin). eye0-2.tgz inecek → probe_report.py fit.
+- 20:13: ZİNCİR cocofit'te çalıştı: look3 1,17→1,33 (+0,17 [0,03;0,33]); göz görüntü AUROC 0,946 (sıfır-atış 0,899). Look ≈ süzgeçsiz detektör. Sırada: region_control bitsin → en güçlü GPU'ya geç → wide_job2.tgz (göz 20 bin + geniş Check). Eski sistemin provası durdurulacak (sistem değişiyor).
+- 20:21: zincir modülü explore/learned/namer.py (4 kaynak, look3 / tür içi / detektör / başka yer; 5 test geçti). Cocofit havuz +0,29 [0,09;0,50]. Göz GIT'in fazla şüphesini çözmedi. Eski sistemin provası durduruldu (sistem değişebilir); newcap sonra yeniden. Karar yolu: 20 bin'lik göz → cocofit kör hakem (3 kol) → tek hâl dev.
+- 20:26: region_control bitti: detektör kutusu > Look > başka yer (Check için). Geniş Check'e detektör kutusu eklendi (wide_job3.tgz). L4 VM kapatılıyor; üstündeki her sonuç Mac'te (prova yarım, bilerek bırakıldı). G4→A100→L4 isteniyor.
+- 20:32: A100 alındı (G4 yoktu); wide_job3.tgz koşuyor (kurulum 20:31). Bekle: probe_fit.tgz, probe_dev.tgz, probe.tgz (20 bin'lik göz) → namer.py fit + kör hakem.
+- 20:33: namer.py write: her taslak için final yolunun okuyacağı eye_<stem>.json; adım cascade'in süzgecinden geçiyor (56 adın 5'i eleniyor).
+- 20:36: naming adımı final.py ve law.py'ye bağlandı; anahtar compare.STEPS (şimdi kapalı, 'eye' eklenince açılır). Kapalıyken law_dev.json ve law_parameters.json bit bit aynı. train2014.zip 16 parçayla <1 dk (tek bağlantı 15 dk); run_wide.sh yeniden başlatıldı.
+- 20:46: YENİ ANA FİKİR 'bakan göz' (explore/learned/tagger.py): SigLIP2-so400m-512 + LoRA (son 14 katman) + 80 sorgulu başlık, train2014'te 'nesne var mı'. Protokolde önceden yazıldı. A100'de run_tagger.sh, geniş hattın yanında. Sonuç: tagger.tgz.
+- 20:51: GPU sırası: bölge gözü (20 bin) → probe*.tgz iner → geniş hat durur, tagger tam hızla sürer (VM'de bekçiler kurulu) → tagger.tgz. Geniş altyazı/özellik hattı bilerek durduruluyor: bakan göz tutarsa gerek kalmayabilir; tutmazsa "bash colab/run_wide.sh" kaldığı yerden devam eder.
+  Değerlendirme hazır: explore/learned/seeing.py fit (rastgele skorla kuru koşu şans düzeyinde). wide_edits.py write: kişi/liste dışı düzeltme metinleri (GPU).
+- 21:19: TEK KELİMELİK ZİNCİR BIRAKILDI (hakem 11/65). final/law/compare eski hâline döndü. told.py fit Mac'te koşuyor (eğitilmiş Retell'e ad). tagger A100'de, ~22:05.
+- 21:23: H4 SONUCU: eğitilmiş Retell doğru adı %38 yazıyor, yalanı %0 (told_result_fit.json). Pil %13, şarjda değil: Mac'te ağır iş yok. tagger ilk epoch'u da indirilecek (tagger_e1.tgz).
+- 21:31: Mac şarjda. KAPALI DÖNGÜ yazıldı (seeing_edits.py: jobs/write/score; repair(loop=True) her yeni cümledeki bütün nesnelere inanç ister). Sıra: tagger.tgz iner → seeing.py fit → seeing_edits.py jobs fit → pack_seeing → VM'de run_seeing.sh fit → score fit → hakem (4 kol) → seçilen kol dev'e bir kez. Ardından yeni kanıtla eğitilmiş Retell (CEM+) yan yana (kullanıcıya söz verildi).
+- 21:47: seeing_edits.py'ye 'trained' kolu (CEM+ yeni kapıyla) eklendi; literatür: REVERSE. tagger 4600/6564.
+- 22:06: BAKAN GÖZ TUTTU: AUROC 0,955→0,990; yakalanan yanlış 41→112 (doğru 16→21), kişi/liste dışı dahil. run_seeing.sh fit A100'de.
+- 22:13: GERÇEK DÜZELTMELER: döngü beam U 1,17→4,20, CHAIR_i 3,22→1,45; hakem seeing_fit (152) sürüyor. Sırada VM: drafts→pools→see→retell_eye train.
+- 22:22: **DURUM ÖZETİ.** Hakem (152): döngü/bugünkü 110 iyi, 12 kötü; olmayan nesne 100→24. Check = yalnız göz (seeing_belief.json). VM'de: run_seeing.sh dev 2 (→ seeing_dev.tgz), sonra fit kalanı; run_drafts.sh (16 parça, 9 yeniden); ikisi bitince run_eye.sh 5 kendiliğinden (çiftler → göz → retell_eye eğitimi → metinler).
+  Sırada: seeing_dev.tgz → `seeing_edits.py score dev` (tek sınav) → hakem dev → eye_system.py'yi dev'de koşup aynı cümleleri verdiğini doğrula → final.py'ye satırlar, kazanç kuralı sabitleri yeniden → prova. Pilot (Flickr8k insan etiketi): 8/12 yakalama, 2 yanlış alarm.
+- 22:28: DEV GEÇTİ: beam U 1,40→3,65, GIT 1,65→3,75, ortalama +4,34 [3,51;5,15]. Hakem seeing_dev sürüyor.
+- 22:32: HAKEM DEV GEÇTİ (126/21/45; olmayan nesne 105→38). LCR-eye yeni birincil. CEM+ döngü içinde hakemde eşit (10/5/177). VM: eye_system dev → drafts → run_extra → run_eye.
+- 22:34: final.py (PRIMARY=LCR-eye), run_final2.sh, h1b, eye_law.py, newcap.py yeni sisteme bağlandı; test_compare 16 geçti. VM sırası: drafts→extra→eye(çift/see/train)+newcap.
+- 22:37: **DURUM ÖZETİ.** LCR-eye dev'de U ve hakemle benimsendi. VM (A100, Untitled8) kendiliğinden sırada: eye_system dev → eye_system.tgz; drafts (16 parça; 9 yeniden yazılacak) → run_extra (cocofit + dev n1/n2 → eye_extra.tgz) → run_eye (çift/see/train → retell_eye.tgz, retell_eye_texts.tgz) ve eğitimle birlikte run_newcap (newcap.tgz). retell_eye.py kuru koşusu geçti; hedeflere nokta ve "t - shirt" düzeltmesi yüklendi.
+  Sırada (Mac): eye_system'in dev cümleleri seeing_texts_dev'deki döngüyle aynı mı; eye_law parameters → newcap predict → score; retell_eye'yi döngünün ilk adımı olarak ölç (U + hakem); sonra prova (run_final2.sh rehearsal) ve dondurma.
+- 22:46: eye_system dev'de doğrulandı (73/74 birebir). Kontroller eye_rows.json: rastgele −2,65, Look − başka yer +0,25 [0,00;0,50]. extra sürüyor, sonra pools.
+- 22:54: kazanç kuralı yeni sistemde dev'de 4/4, etiketsiz de 4/4. newcap öne alındı. drafts parça 9 tek başına bitiyor, sonra çiftler.
+- 23:03: REVIEW5 işlendi (yalnız prova kaldı). Hakem pool_fit (117) sürüyor. VM: pools 200/2345 (5 parça), newcap blipl; blip2 eğitimle birlikte.
+- 23:07: rank_edits.py: tek havuz +0,33 [0,11;0,60] yalnız havuza göre, +0,20 sisteme göre. retell_eye gelince havuza aday olarak eklenecek, üçlü hakem.
+- 23:23: KULLANICI 'yine düşün' dedi → hata sayımı (120 son cümle: %40 kusurlu; eylem 18, sayı 11, nesne 10, bozuk 10). spelling.py: gerçek kelime şartı U 3,97→5,80, CIDEr 1,029→1,047, bozuk 102→0. Sırada sentence.py (SigLIP2 ile bütün cümle) ve retell_eye.
+- 23:23: docs/BEKLEYEN_ISLER.md açıldı: bekleyen bütün işler tek listede.
+- 23:25: SigLIP2 benzerliği bırakıldı. wordeye.py (kelime gözü) sıraya girdi (retell_eye'den sonra). 3 subagent: altyazici, eylem_sayi, look. 5 saatlik limit %62 (01:10'da sıfırlanır).
+- 23:50: newcap vitgpt2/blipl hazır, blip2 ayarı düzeltilip yeniden koşuyor (tahmin üçü birlikte gelince yazılacak; puana bakılmadı). retell_eye eğitimi 400/3000. altyazici subagent'ı kök neden buldu (sürüyor): kütüphanedeki BLIP çözücüsünün GİRİŞ kelime vektörleri yanlış (çıkış matrisi üstüne yazılmış); doğru vektörle P(##raf|gi) 0,11→0,97.
+- 23:56: newcap: CHAIR_i 4,34→1,21 / 3,38→1,64 / 2,48→1,52; etiketsiz tahmin 0/3 (a,b altyazıcıya bağlı). Neden → 'inandığını koru' seçimi: +0,96 [0,60;1,31].
+- 23:59: Look subagent'ı: vazgeçilmez işi yok; H6 olumsuz sonuç olarak yazılacak.
+- 00:00: retell_eye ilk hâli kanıtı okumuyor → eşli eğitim (run_paired.sh). Kelime gözü rivaleye ile değişti (susmak kanıt değil). İki subagent (look, eylem_sayi) bitti, altyazici sürüyor.
+- 00:04: bozuk kelimenin kökü: kütüphane suçsuz (özgün dosyada da bağlı); spelling kalıyor. SİSTEM 2 yazıldı (eye_system.py: gerçek kelime + inandığını koru), cocofit VM'de. İki eğitim yan yana.
+
+### MOLA — 2026-12-25 00:10 (5 saatlik limit %95; 01:10'da sıfırlanır)
+**Devam ederken ilk işler, sırayla:**
+1. Kör hakem hazır: output/judge/sys2_fit_view (31 sayfa, 122 görüntü; kollar draft/old/system). Subagent'a önceki hakem istemiyle ver (yalnız o klasör, labels.json oraya) → labels'ı output/judge/sys2_fit/'e kopyala → `judge_distinct.py score sys2_fit`.
+2. Geçerse Sistem 2'yi dev'de bir kez koş: VM'de `eye_system.py --stems cocodev0 cocodev1 cocodev0-git cocodev1-git` + n1/n2 (--no-rand) → `sys_rows.py dev` → dev hakemi.
+3. İnen/inecek dosyalar: retell_eye_paired.tgz (eşli Retell; ~00:45), words.tgz (kelime gözü; 00:09'da hâlâ etiket hazırlıyordu, GPU'ya geçmemişti: words_train.log'a bak). sys_cocofit0-n1 arşivde yok: sys_fit.log'a bak.
+4. sys_rows.json: Sistem 2 beam U 6,13 (eski 3,97), bozuk 97→0; ama "yalnız havuz" da 6,13 → Look ve kesme U'ya katkı vermiyor; hakem eşitse sadeleştirme düşünülür (kural: önerinin yapısı korunur, dürüst satır verilir).
+VM: Untitled8, A100, sekme 717388485, terminal ~(1240,500), dosya yükleme girdisi "file-input label upload". Bütün ağırlıklar Mac'te: tagger.pt, retell_*; VM'de tek kopya olan yalnız süren iki eğitim.
+- 00:13: kullanıcı önerisiyle Astra 6.3'e (high) tek soru: Look'un gerçek işi ne? Cevap: /private/tmp/claude-501/s/657790406388/scratchpad/astra_look_answer.md (gelince iddiaları kendim doğrula, sonra protokole).
+- 00:16: Astra cevapladı (docs/ASTRA_GORUS_LOOK_ISI.md): önce liste dışı kelimelerde Look kutusu − detektör kutusu düzeltme deneyi. Limit %98, 01:09'da devam.
+- 00:41: retell_eye_paired.tgz indi, sağlam, output/colab_retell/in/ içinde (ağırlık dahil mi: listeye bak). Açılmadı/okunmadı: 01:10'dan sonra H4 + yalnız Look değiştirilen kol. words.tgz bekleniyor (yeni bekleyici kur).
+- 01:16: kör hakem Sistem 2 lehine (71/20/31, kazanç kelime adımından). Eşli Retell bırakıldı (fark 9,6 puan < 25). İki kod hatası düzeltildi: "sweatshirt" bölünmesi (claims.hyphen) ve aday olasılığının anahtarı. **VM'de:** run_sys2b.sh (dev sınavı + n1/n2 → sys_dev.tgz, sys_noisy.tgz), look_words.py (→ look_words.tgz), kelime gözü (words.tgz).
+- Sistem 2 final hattına bağlandı (final.py PRIMARY="LCR-2", eye_law sys_*.json okur, run_final2.sh); eski hâl output/backup_sys1/. eye_law_parameters.json henüz ESKİ sistemin: sys_noisy.tgz inince `eye_law.py parameters`. Dev kalırsa yedekten geri al.
+- Sonuçlar inince: sys_rows.py dev; look_words.py sheets → hakem → decide; read_words.py rival.
+- 01:29: dev sınavı: Sistem 2 beam U 5,60 (eski 3,70), GIT 3,65 (3,75), ortalama fark +0,90 [0,50; 1,30]. İki kör hakem sürüyor: sys2_dev (122), look_words (200). words.tgz ve sys_noisy.tgz bekleniyor.
+- 01:32: Look'un liste dışı sınavı GEÇMEDİ (Look−detektör 78/58, p=0,10; Look−tam görüntü 34/52). Look kalır, katkı iddiası yok.
+- 01:35: Sistem 2 dev hakemini geçti (54/21/47). Yeni soru: Look önce mi tek havuz mu → sys_noisy.tgz inince order_judge.py + hakem (order_fit).
+- 01:47: **Kelime gözü eylem sınavını geçti** (AUROC 0,858; 12/15). Eylem düzeltmesi yazıldı (verb_system.py; şart protokolde), cocofit cümleleri VM'de → verb_fit.tgz → `verb_judge.py make fit` → hakem → `decide fit`.
+- **Karar: Look önce** (sınırda: 20/32/37, [−0,44; 0,00]; beam 11/5). eye_system.py değişti; bütün satırlar run_sys3.sh ile yeniden (sys3.tgz) → sys_rows.py fit/dev, eye_law.py parameters + report dev.
+- 01:54: **Eylem "söyle" kolu cocofit hakemini geçti** (beam 50/18/17). Mantık düzeltmesi (rakip zaten söylenmişse sayılmaz). Dev sınavı kuyrukta: verb_dev.tgz → `verb_judge.py make dev` → hakem → `decide dev`.
+- **Yeni fikir: doğru adı söyle** (tell_system.py): göz 133 şüphenin 59'unda aynı türden doğru nesneyi biliyor (57/59). cocofit kuyrukta: tell_fit.tgz.
+- 02:09: doğru adı söyle: cocofit beam U 5,97 → 6,93 (+0,97 [0,47; 1,47]). İki hakem sürüyor: tell_fit (92), verb_dev (87).
+- 02:11: **eylem adımı dev sınavını geçti (52/14/21)** → sistemde. lcr_rows.py üç parçayı birleştiriyor. tell_dev.tgz indi ama tell_fit hakemi bitmeden puanlanmaz.
+- 02:18: **Sistem şu an:** gerçek kelime → nesne (göz; Look'un yeri → kesme → 50 cümle; ikinci denetim) → eylem (kelime gözü; "söyle"). Kod: eye_system.py, verb_system.py, lcr_rows.py; final.py PRIMARY="LCR-2", testler 78/78. eye_law_parameters.json yeni sistem için kuruldu, dev'de tutuyor.
+- "Doğru adı söyle" hakemde kaldı (23/42), U yanıltmıştı; Look'un yeri adın doğru şeye ait olduğunu biliyor ama dedektörün yeri de (0,63/0,67).
+- **Üçüncü göz** (thingeye.py, LVIS doğrulanmış cevapları) A100'de eğitiliyor (~02:57'de iner: things.tgz). Sınav: thing_exam.py (360 iddia, kör okuma sürüyor) → labels.json'u output/judge/things/'e kopyala → `thing_exam.py score`.
+- 03:03: üçüncü göz sınavı geçti (AUROC 0,86) ama kapsam %1 → sisteme eklenmedi (protokol). **Sade final:** exam.py + run_exam.sh + run_exam_setup.sh; paket colab/pack_final.sh. Prova VM'de /content/reh/job içinde: rehearsal → law_rehearsal → flickr_rehearsal; arşivler exam_*.tgz iner. Başarı ölçütü: exam_rehearsal'daki LCR satırları dev tablosuna yakın (U 5,25).
+- 03:32: Astra'nın son incelemesi (docs/ASTRA_GORUS_FINAL.md) doğrulandı: 87/13 eski sıraya aitti; kontroller eylemle karışıktı (düzeltildi); kazanç kuralı manşet değil; rakip fiil sorusunun ayırt etme üstünlüğü yok. Tavsiye: yöntemi dondur, değerlendirmeyi düzelt, bitmiş sistemi taslağa ve yeniden sıralamaya karşı kör yargılat, sonra yaz. Hakemler sürüyor: final_beam (185), final_git (115). Kopyala: labels.json view → asıl klasör; `judge_distinct.py score final_beam|final_git`.
+- 03:37: **SON SİSTEMİN HAKEMİ: 200 iyi / 25 kötü / 75 eşit** (beam 117/16, GIT 83/9; olmayan nesne 133 → 40). Yeniden sıralamaya üstünlük yok (25/20). Son açıklayıcı deney VM'de: eye_curve.py (sıfır atış, dedektör, 1k/4k/16k görüntü) → curve.tgz → Mac'te `eye_curve.py read`.
+- 03:44: kural provası tuttu; testler 326/326 (242 + 48 + 36). Final paketi exam_job.tgz yenilendi (parçalar final günü yeniden bölünecek). Bekleniyor: exam_flickr_rehearsal.tgz, curve.tgz.
+- 04:07: Flickr provası bitti; eylem adımında isim/fiil hatası düzeltildi (verb_system.is_noun; dev 90/90 aynı). Flickr8k validation hakemi sürüyor: final_flickr (201) → labels'ı output/judge/final_flickr/'e kopyala → final_read.py flickr; anahtarlar validation|... ve validation-git|...; eylem alt kümesi (rerank vs LCR değil, @no_action farkı) ayrıca okunur. curve.tgz bekleniyor.
+- 04:11: Flickr8k validation hakemi: 139/22/40 (nesne 94/3, eylem 45/19); eylem adımı kalır. İkinci hakem (Astra, 100 görüntü) sürüyor → second_judge.py read. curve.tgz bekleniyor.
+- 04:11: ikinci hakem (Astra) aynı yönde: 68/12/20; 68/68 yön uyumu, kappa 0,81.
+- 04:43: yalnız Check değişik sistem: U 1,55/1,60 (eğitimsiz) → 3,05 → 4,95 → 5,30 → 5,40 (1k/4k/16k/79k). Beklenti tuttu. others.tgz (yeni altyazıcılar) bekleniyor → captioners.py.
+- 04:59: beş altyazıcıda CHAIR_i düşüyor (captioners.json). A100'de eğrinin tohumları: run_seeds.sh (~2,5 saat) → seeds.tgz → aç → `eye_curve.py read` ve `score`. Bitince VM'i kapat (kredi), final günü yeni VM + 26 parça yükleme.
+- 05:31: yeni deney VM'de: her altyazıcı kendi onarımını yazsın (own_writer.py write → own.tgz → score; hakem gerekirse Astra ile: final_texts_own.json, kollar B0=taslak, rerank=bugünkü sistem, LCR=kendi). Tohum eğitimleri sürüyor (seeds.tgz).
+- 05:42: Check takılabilir: dört altyazıcı kendi yazıcısıyla U > 0 (own_writer.json); Astra hakem 83/18. Astra ile hakemlik betiği: explore/learned/astra_judge.sh (ucuz; test hakeminde kullanılabilir). seeds.tgz bekleniyor (~07:30).
+- 06:29: en yakın iki çalışma okundu (Rohrbach 2018 §2.2; JAMES 2612.04517): 'az etiket yeter' ve 'sınıflandırıcıyla denetleme' yenilik diye sunulmayacak.
+- 07:21: eğrinin tohumları bitti, çok kararlı (U 3,03 / 4,88 / 5,32 / 5,50).
+- 07:22: bütün arşivler Mac'te (output/colab_retell/in), A100 makinesi kapatıldı. **Final günü (Cumartesi sabahı):** 1) `exam.py freeze` 2) `bash colab/pack_final.sh exam_job` ve exam.part-* bölme 3) yeni VM (en güçlü kart), parçalar: exam (2), b0plus (11), cemplus (11), tagger (3), rival (3) 4) `run_exam_setup.sh coco law flickr` 5) sonuç: öngörülerle kıyas; Flickr8k test hakemi (Claude ve/veya astra_judge.sh).
+- 07:28: rastgele 200 cümle, Astra: hatalı %25 → %19 (13 temiz, 1 bozuk); kalan hata nesne/eylem/sayı arasında eşit.
+- 08:27: testler 327/327 (242 + 49 + 36). Yedek: output/backup_2026-12-25.tgz (144 MB; kod, belgeler, sonuçlar, dört göz ağırlığı; aynı diskte). Commit atılmadı (290 değişiklik). **Commit atılırsa `output/` eklenmemeli:** .gitignore'da değil ve içinde veri seti görüntülü hakem sayfaları var.
+  (Düzeltme: output/judge zaten .gitignore'da; dışarıda bırakılması gerekenler output/reh_exam ve output/backup*.)
+- 09:11: kullanıcı 'niye durdun; proje hâlâ Flickr8k altyazılama mı' dedi → **Check yalnız Flickr8k ile** deneyi L4'te (flickr_eye.py; run_flickr_eye.sh; ~35 dk) → flickr_eye.tgz → aç → `flickr_eye.py score` → judge_distinct make final_flickreye (final_texts_flickreye.json) → astra_judge.sh → final_read.py flickreye. Watch hücresi defterin sonunda; bozuk '/colab/watch.py' hücresi çalıştırılmaz.
+- 09:20: kullanıcı ~1 saat içinde kullanımı sıfırlayacak; subagent'larla **öze dönüş** (Flickr8k + Look→Check→Retell). Özet: explore/flickr/BRIEF.md; dört ajan: check, retell, look, olcum (NOT.md'leri).
+- 09:27: kullanıcı 'genel subagent demiştim' dedi: yanına üç konu sınırsız ajan (explore/genel: ilk_ilkeler, kalan_hata, supheci). Flickr dördü de sürüyor.
+- 09:30: olcum ajanı bitti; exam.py/run_exam.sh Flickr satırları düzeltildi. Kuyruk: explore/flickr/olcum/run_rows.sh (validation B0+/CEM+; b0plus/cemplus parçaları ister). L4'te flickr göz eğitimi yavaş (13 img/s), ~10:25.
+- 09:36: kalan_hata ajanı: once.py ('X and X' → 'X') sisteme girdi (69/0/3). Flickr'daki kuyruk sürüyor.
+- 09:38: supheci + retell ajanları bitti; protokol ve SONUC_DIZINI düzeltildi (birincil: LCR − @words). Sırada: rt.py (iki cevap tek yerde) GPU kuyruğuna: explore/flickr/retell/run_rt.sh setup, two; tagger parçaları ister. Dondurmadan önce **yeni paketle flickr_rehearsal + law_rehearsal**. Bekleyen ajanlar: look, ilk_ilkeler. VM kuyruğu: flickr_eye → fliceye v2 → plain.
+- 09:44: look ajanı bitti: renk/giyside de Look'a özgü katkı yok; Look = açıklama ve ölçüm. Bekleyen ajan: ilk_ilkeler.
+- 09:55: ilk_ilkeler ajanı bitti: 'say' (inanılan adaylardan fotoğrafa en çok yakışanı) cocodev karar turunu geçti (41/25/40, olmayan nesne 25→12), Flickr8k turu Astra limitini bekliyor (14.22). astra_judge.sh limitten sonra sürdürülebilir.
+- 09:55: say_score.py: say U'ya zarar vermiyor (+0,40 / +0,20, aralıklar 0'ı içeriyor).
+- 10:07: say kuralı choice.py olarak hazır (uygulanmadı; şart Flickr8k hakemi 14.22). Colab: flickr_eye eğitimi bitti, uygulanıyor.
+- 10:12: kullanıcı isteğiyle ikinci subagent dalgası (explore/dalga2: bastan, gecmis, sorulmayan, ne_zaman, literatur, denetim); hakem turları 14.22'de topluca.
+- 10:25: dalga2/ne_zaman bitti: hata dedektörünü sinyal sınırlıyor (en çok sayılar), sistem değişmez. Kalan beş ajan sürüyor.
+- 10:45: flickr_eye indi: sık nesnede 0,944, nadirde 0,737; COCO'da zararlı, Flickr8k'da 180 cümle hakem bekliyor. Colab sekmesi donmuştu, yeniden bağlandı; fliceye v2 eğitimi sürüyor.
+- 10:45: dalga2/gecmis bitti: kaçırılmış sıçrama yok; üç küçük karar (fiil tabanı, eşik, üçüncü göz) hakem bekliyor. Kalan ajanlar: bastan, literatur, denetim, sorulmayan (son kontrol).
+- 10:46: dalga2/bastan bitti: 'tek şüphe, tek onarım' en az eşit puan, çok daha sade; hakem 14.22 (bastan_one). Flickr8k adayları Mac'te üretiliyor (dalga2/ana/flickr_one.py).
+- 10:48: dalga2/denetim bitti, yaması uygulandı (paket eksik dosya yüzünden Cumartesi başlamayacaktı). exam_job yeniden paketlendi (154c189c16d1). Kalan ajanlar: literatur, sorulmayan (son kontrol).
+- 10:54: Claude limiti sıfırlandı (haftalık %3); Astra hâlâ 14.22. İkinci kör hakem (Claude) tek onarımı geçirdi (38/30/52). Entegrasyon kopyada hazır. Flickr8k adayları üretiliyor (76/80).
+- 10:54: KULLANICI: Astra'ya ara. Betik kilitlendi, bekleyen turlar Claude hakemine geçti.
+- 10:55: dalga2/literatur bitti: en yakın iş CEBC (ACL 2026); insan etiketine karşı göz 0,64 AUROC. Kalan: sorulmayan. Hakem: bastan_rest (Claude) sürüyor.
+- 10:56: kullanıcı: planlı Astra turları koşulabilir, devam ona göre kurgulanmaz → yalnız altı tura izin; kararlar Claude hakeminde.
+- 10:59: tek onarım nesnede 26/13 (taze hakem), eylemde 6/17 kaldı → melez aday (nesne+sözcük tek onarım, eylem eski). cocodev U 5,90 / 4,20. integrate/ güncel, kopyada 18 test. Bekleyen: bastan_flickr ve sorulmayan_number Claude hakemleri; Colab fliceye v2 600/687.
+- 11:03: **TEK ONARIM ANA SİSTEM OLDU** (one_repair.py; Flickr8k 66/45, nesne 26/13). Bütün testler geçti, paket e9c3de43f87f. Sayılar kapandı (25 < 30 cümle). Sırada GPU provası.
+- 11:06: **Flickr8k-only Check 123/16** (Flickr8k validation, kör Claude). Final'e ikincil satır olarak girecek; fliceye v2 bekleniyor.
+- 11:14: kişi sorusu geçti (45/15), final'e own_data satırı eklendi, paket yenilendi, tam prova L4 sırasında.
+- 11:17: kişi sorusu ana sistemde, COCO turu 59/2 (!). Flickr8k turu için kelime gözü Mac'te uygulanıyor.
+- 11:25: kişi sorusu sisteme girdi (COCO 59/2, Flickr8k 24/0). Yeni paket; tam prova Colab'a konuyor.
+- 11:29: own_data kişi onarımı aynı kalıyor (22/23). Prova bekleniyor.
+- 11:46: eğitilmiş Retell (retell_two): taslağa 104/14, bugünkü sisteme 30/64, aday olarak yalnız 16 kez seçiliyor → kapandı, rapora bulgu. Bugünkü sistem aynı turda 122/6.
+- 11:48: üçüncü göz ve eşik kapandı; testin son planı ve öngörüler protokole yazıldı. Prova sürüyor.
+- 12:11: renk sorusu bırakıldı (erişim %2,4 içinde 36 cümle). Kalan Flickr8k hataları çoklu hatalı cümlelerde toplanıyor. Prova 'eyes' adımında (coco).
+- 13:03: COCO provası geçti (PRIMARY +4,0); hata sayımı 111/8, −5,8 puan. Flickr8k provası sürüyor.
+- 13:30: tam prova bitti (hatasız); hakem adımı provada altı ajanla koşuyor; exam_judge.py'de bir hata düzeldi.
+- 13:31: Colab L4 kapatıldı (altı arşiv Mac'te, gzip denetimi tamam). Cumartesi yeni makine: parçalar exam 2 (dondurduktan sonra yeniden paketle!), b0plus 11, cemplus 11, tagger 3, rival 3, things 3, people 3.
+- 13:35: altı hakemlik prova tablosu: COCO 242/29, Flickr8k 168/25; yeniden sıralamaya üstünlük kesin. exam_judge.py: own okuması ve katmanlı hata sayımı eklendi.
+- 13:43: dokunulmayan hatalara gözle bakınca bulundu: 'skateboarder' içindeki kaykay sorulmuyordu → rider_word.py, kör 21/0, sisteme girdi.
+- 13:46: MOLA (limit). rider_word sistemde; number_word hakem bekliyor, bağlı değil. Ayrıntı BEKLEYEN_ISLER sonunda.
+- 15:31: sayı kuralı 36/10 ama olmayan nesne 8→9: yazılı şart gereği alınmadı.
+- 15:33: COCO gözle incelendi, ortak eksik soru yok; after_retell 8/1019 → eklenmedi. Bütün testler 375 geçti. Atıf doğrulaması başladı.
+- 15:34: new_refs.bib 22 kaydın 21'i resmî kayıtla birebir, afriat2026seeing doğrulanamadı (explore/dalga2/literatur/DOGRULAMA.md).
+- 15:48: HATA ve düzeltmesi: dondurma provası kopyasında lcr bağlantı olduğundan retell_frozen.json 14 sn gerçek projede oluştu (15:48:15-15:48:29). Hiçbir şey test verisini okumadı (değişen dosya yok, test çıktısı yok), dosya kaldırıldı, kilit kapalı.
+- 15:49: dry_freeze.sh: 118 dosya, paket dondurmayla uyuşuyor. own_data birleşimi 37/19 ve eylem-yeniden anlatma 6/2 (binde 1): alınmadı.
+- 16:16: kullanıcı 'olay bu ya biraz' → Flickr8k gözü bugünkü onarımla ana sisteme girdi (42/16; yalnız Flickr8k'da).
+- 16:34: ikinci gözün boş şüpheleri: iki gözün ortalaması < 0 şartı girdi (28/2; aynı etiketlerden bulundu, testte ölçülecek).
+- 16:56: Mac şarjda. fresh_doubt.py: iki göz kuralı, görülmemiş 500 Flickr8k fotoğrafında sınanıyor (Mac GPU). İki gözden sonra kalan Flickr8k hataları (330 cümlenin 92'si) dağınık: eylem 31, nesne 30, nitelik 20, sayı 18. Kendini tekrar eden cümle 6.000'de 2: kural eklenmedi.
+- 17:07: iki göz kuralı görülmemiş fotoğraflarda geçti (8/14 ↔ 3/33); sistemde kalıyor. Yedek: backup_2026-12-25c.
+- 17:42: kelime/eylem gözü Flickr8k ile sürdürülüyor (home_words.py, run_home_words.sh; Colab T4, defter Untitled8, Browser 1). Arşivler: home_eye.tgz, home_words.tgz → 1. kapı home_words.json; 2. kapı explore/dalga2/ana/words_texts.py sheets → kör hakem. final_home tarzı okunur.
+- 18:19: T4'te bellek yetmedi; iş L4'te yeniden başladı (18:16). Hata olursa home_failed.tgz iner.
+- 18:25: L4'te eğitim yürüyor (5.500 fotoğraf, 5.271'inde eylem sorusu; 18,8 GB).
+- 18:44: kelime gözü 1. kapıyı geçti; home_words.tgz (eylem adımı) bekleniyor → words_texts.py sheets.
+- 18:47: home_words: 126 cümle değişiyor (eylem 80, seçim 46 dolayı); boş şüphe 42→33, doğru yakalama 24→23; CIDEr bizim .9891→.9941, GIT .8213→.8272. Kör hakem final_words sürüyor → read_words.py.
+- 18:49: home_words 2. kapıda kaldı (34/43), alınmadı. L4 açıkken iki gözlü sistemin flickr_rehearsal'ı GPU'da ilk kez koşulacak (/content/reh/job).
+- 18:51: flickr_rehearsal L4'te başladı (/content/reh/job, paket e360309e5047, 33 parça ~2 dk'da gönderildi) → exam_flickr_rehearsal.tgz; Mac'teki satırlarla karşılaştır (check_home.py mantığı).
+- 19:19: flickr provası 18:55'te durmuştu (WordNet; klasörü elle bağladığım için). Kurulum sağlamlaştırıldı, prova 19:18'de sürdürüldü.
+- 20:32: iki gözlü Flickr8k provası GPU'da geçti, Mac'le fark 0. İkinci arşiv Chrome'da sessizce kaybolmuştu; yeni sekmeyle indi.
+- 20:45: onarım inanılan nesneyi nadiren götürüyor (14/312, 12 iyi 1 kötü); 96 şey gözü liste dışında yetersiz (AUROC .71). İkisi de kapandı.
+- 20:47: rescore.py bugünkü kodla: COCO satırları birebir (U 5,55; CHAIR_i 1,68; birincil +4,00). Flickr farkları yalnız iki göz + rider.
+- 20:51: KULLANICI: 'astraya da sor' (teşhis: kayıp fark edilmeyen hatalarda). Tek soru xhigh ile soruldu; hakem kilidi (ASTRA_PAUSED) duruyor.
+- 20:52: liste dışı eşyada altyazıcının tutarlılığı yazı-tura (.53). Astra cevabı bekleniyor (scratchpad/astra_reach_answer.md).
+- 20:55: Astra cevabı işlendi: teşhis ayakta (%84 şüphesiz), neden cümlesi yumuşatıldı; yeni deney yok, sabah dondurma.
+- 21:06: KULLANICI: "neden daha vakit var ya" → yönteme dönüldü; "emin değilsen astraya sor". Fark edilmeyen 64 cümleye gözle bakıldı: sayı ~14, doğru şey yanlış kişi ~9. Listesiz göz ön sınavda elendi (oracle.py). Koşan: fresh_two.py (sayı kuralı, yeni fotoğraflar) → one_person.py (kişi kişi bakma pilotu).
+- Hakem zinciri (make/read, dört kol) kopyada uçtan uca denendi, çalışıyor.
+- 21:47: PİL %12, prizde değil. fresh_two.py run sürüyor (eye_git kaldı; kesilirse aynı komutla sürer) → sheets → hakem → read. one_person.py score bekletildi.
+- 21:55: sayı kuralı: 709 yeni 'two' cümlesinin 64'ü değişti (bizim 31, GIT 33); kör hakem fresh_two_view → fresh_two.py read.
+- 22:00: sayı kuralı 51/5 ile geçti, sisteme bağlandı (en son adım). one_person pilotu sürüyor.
+- 22:20: "tek kişi" pilotu geçti (.735 ↔ .678; Look'un kişisi .758). one_person.py onarımıyla yarı B'de sınanıyor: A100, run_person.sh → person.tgz → output/fresh_person + explore/combined/out/person_*.json → fresh_person.py sheets → hakem → read. Geçerse yalnız Flickr8k'ya bağlanır + GPU provası.
+- Mac belleği: BLIP işini Mac'te 256'lık partiyle koşma (28 GB takas, Chrome dondu). Colab'da eski sekmeler kapanmıyor (kaydedilmemiş uyarısı); sayfayı yenileyince aynı makineye bağlandı.
+- 22:34: person.tgz indi (154 şüphe / 801; 119 onarım); kör hakem fresh_person_view → fresh_person.py read.
+- 22:39: "tek kişi" + yeniden anlatma 44/30, kaldı. Aynı soruyla yalnız kelimeyi değiştirme (person_word_repair.py): shares.tgz bekleniyor → sheets → hakem fresh_person_word → read (tür tür).
+- 22:46: kesite bakan altyazıcıyla tek kelime 18/18, kaldı. Son deneme: kesite bakan eğitilmiş göz, 81 öneri; hakem fresh_person_eye_view → person_eye_repair.py read (şart 3 kat). A100 hakem bitene kadar açık.
+- 22:49: MOLA (limit %88, 01.30'da sıfırlanır). Colab kapalı, süren iş yok. Tek kişi ailesi kapandı. Sonraki uyanış 01.35 civarı; değerli fikir yoksa sabahı bekle.
+- 01:31: limit sıfırlandı, devam. Dondurma sabaha kadar yok; testler + dry_freeze şimdi, ardından tek fikir araması.
+- 01:34: hazır tanık (Qwen3-VL-8B) denemesi: protokol + witness.py + run_witness.sh; Colab'a yükleniyor → witness.tgz → witness.py read.
+- 01:48: **Büyük bulgu:** hazır tanık (Qwen3-VL-8B, ayarsız) fark etmediğimiz kusurları AUROC .925 ile ayırıyor (kapı 1 geçti). Sade zincir (witness_system.py) A100'de: chain.tgz + chain_direct.tgz inecek → output/witness/chain/ → rows → otomatik puan + kör hakem. Hata olursa chain_failed.tgz.
+- 02:02: zincir 'write' adımında (6 süreç, ~1.877 şüpheli cümle), sonra believe; ardından insan sınavı kuyrukta. Tanık sürümü sabitlenecek (0c351dd0…). Tutarsa: run_exam.sh'e ayrı 'witness' hedefi, birincil ölçüt değişmez. Mac pilde (~05.00'e kadar).
+- 02:40: chain.tgz geldi; otomatik tablo protokolde (T U 3,35 CIDEr 1,078; S 5,10/1,096; R 7,15/1,091; LCR 5,55/1,066). Hakem turu: output/judge/chain_{ours,git}_view → chain_score.py read.
+- 02:41: Look'un ilk açık etkisi: yalnız Look'un yazımına inanılan 95, yalnız başka yerinkine 53 fotoğraf (p=.0007, look_first.py). Hakem turu iki Claude ajanında; people.tgz + chain_direct.tgz bekleniyor.
+- 02:53: T (düz zincir) hakemden geçti (92/22, S 88/13, R 42/4) → ana sistem; run_exam.sh 'witness' hedefi + exam_witness.py yazıldı (120 taslaklık GPU provası kuyrukta: exam_witness_rehearsal.tgz). witness4.tgz = insan sınavı + direct.
+- 03:04: **ANA SİSTEM DEĞİŞTİ: düz zincir (T).** İnsan işaretlerinde AUROC .861; Look'un katkısı ilk kez sıfırdan ayrık (+0,50/+0,55); GPU provası 466/480 aynı; 391 test ve dondurma provası (122 dosya) geçti; Colab kapatılıyor. Sabah listesi: BEKLEYEN_ISLER 'CUMARTESİ SABAHI — GEÇERLİ LİSTE'. Mac pilde.
+- 03:08: Astra havuz hatası buldu (63/1.877), düzeltildi; T'de 3 cümle değişti; Look +0,40 [0,05; 0,80]; T@plain aynı adaylarla 1,00; hakem turlarına T@rewrite kolu. Dondurmaya hazır.
+- 03:09: hakem turları dört kolla uydurma etiketle uçtan uca denendi, silindi. Araştırma bitti; sıra BEKLEYEN_ISLER 'CUMARTESİ SABAHI' 1. adım (priz!). Alarm 07:57.
+- 09:05: SİSTEM DONDURULDU (122 dosya). Paket kuruldu; sıra Colab.
+- 09:07: Colab'a geçilemedi: Chrome açık ama Claude eklentisi hesaba bağlı değil (iki deneme). Dondurulmuş paket sha 8a0bf4a86a51 hazır. Bağlanınca BEKLEYEN_ISLER 'CUMARTESİ SABAHI' 3. adım. DONAN DOSYALARA (lcr/*, explore/learned/…) DOKUNMA; demo ayrı dosyada.
+- 09:21: Colab bekleniyor (eklenti bağlı değil). Rapor yeniden yazıldı (report/final/main.tex, eskisi main_v1_old.tex): düz zincir, 4 sayfa, sayılar scripts/62_report_numbers.py'den (--dev yerleşim için; testten sonra argümansız), örnek şekli scripts/63_report_examples.py. Testten sonra 5 TODO cümlesi + üye katkıları.
+- 09:37: Chrome bağlandı, test koşusu başlıyor.
+- 09:44: TEST KOŞUSU: L4 (A100/G4 boşta değil), run_exam_setup.sh coco law flickr; paket sha 8a0bf4a86a51 doğrulandı. Tanık adımı (witness) L4'te ~5 sa sürer: üç arşiv indikten sonra güçlü kartta ayrı koşulacak (taslaklar exam_*.tgz içinde); boşta kart yoksa aynı L4'te.
+- 09:46: demo scripts/64_demo_chain.py (Colab GPU) ve SUNUM_PLANI.md düz zincire göre yenilendi; demo GPU'da henüz denenmedi.
+- 09:47: **TEST AÇILDI**: [exam coco] prep 06:46 UTC'de başladı (donma denetimi geçti, parmak izi 122 dosya). Ardından law, flickr, sonra kuyrukta witness (durdurmak için /content/nowitness).
+- 10:16: v2 kodu hazır (explore/v2: infill, teach, small, score; colab/run_v2.sh; v2.tgz). MÜHÜR: test arşivleri açılmaz (protokol, İKİNCİ SÜRÜM). Ön deneme: infill 3 gerçek örnekte doğru dolduruyor ('three children…').
+- 10:17: insan sayfası hazır ve tarayıcıda denendi (explore/v2/human.py + human_page.html); gerçek sayfa test cümleleri donup açılınca üretilecek.
+- 10:59: v2 test adımı yazıldı (exam_v2.py, run_v2_test.sh); taught.py eklendi; Mac şarjda.
+- 11:03: sıradaki iş (GPU doluyken): sunum slaytları iskeleti, SUNUM_PLANI.md'ye göre; sayı yerleri boş.
+- 11:07: exam_coco.tgz indi, bütün, MÜHÜRLÜ: output/exam_sealed/ (açılmadı). Slayt taslağı: output/slides/LCR_talk.pptx (scripts/65, 66).
+- 11:08: slaytlar (9) gözle denetlendi: output/slides/LCR_talk.pptx; sayılar testten sonra: 62 (argümansız) → 65 → 66. Çubuklar şekil (Keynote yerleşik grafiği göstermiyor). Sonraki arşivler (law, flickr, witness) için her birine YENİ Colab sekmesi.
+- 11:39: README ve AGENTS.md son sisteme göre yenilendi. Test: [exam law] sampled drafts 08:24 UTC'den beri. exam_coco.tgz makinede yenilendi (27 MB, 08:08 UTC, puanlı son hâli); bendeki 851b… puansız ilk hâli → yenisi yeni sekmeden inecek.
+- 12:26: coco+law arşivleri mühürlü (output/exam_sealed/sealed1.tar, f1a9b42e…). Sıra: flickr → v2 infill (dev, /content/dev/job) → witness (test). colab/run_dev_infill.sh.
+- 13:13: flickr testi bitti (10:06 UTC), arşivi mühürlü (cf9eab433320132f). v2 infill L4'te bellek taşırdı (48 örnek birden) → 12'lik gruplar; yeniden başladı, witness (test) arkasında, kaldığı yerden sürer.
+- 14:13: v2 infill: U 5,2 (T 3,0; +2,2 [0,4; 4,0]), doğru kaybı 70 → 44, CIDEr aynı. İkinci soru (again → infill+) L4'te; take2.tgz inecek → output/witness/v2/again_0.json → score.py auto → sheets (T, infill, infill+, rewrite) → kör hakem. Test witness adımı duraklatıldı, arkasından sürüyor.
+- 15:13: infill+ U 5,5; hakem turu final_v2_ours_view (100 cümle, T/infill/infill+/rewrite) → score.py read. Test witness adımı 12:11 UTC'den beri kesintisiz (doubt 6.997).
+- 15:17: v2 hakemi: infill/infill+/rewrite KALDI (protokol). Yeni sınav: union (tek havuz). GPU: validation-git + cocodev1 boşluk onarımı (colab/run_dev_infill2.sh) → ~/Downloads/v2_infill2.tgz → output/witness/v2/infill_0.json (birleşik) → score.py auto; score.py sheets v2b T union → iki yeni hakem (final_v2b_ours_view 17, final_v2b_git_view ≤100) → score.py read v2b. Test witness adımı duraklatıldı, arkasından kendiliğinden sürer (sekme 717389887 exam_witness.tgz bekliyor). Akşam: güçlü kartta teach.
+- 16:20: v2_infill2 indi (sayfa kopmuştu, makine sağ). COCO dev 2.000: union U 4,75 (T 3,35). Hakemler: final_v2b_ours_view (98) + final_v2b_git_view (36) → score.py read v2b. Colab: tek çalışma sekmesi 717390008 (terminal + dakikada bir yazan hücre); exam_witness.tgz için YENİ sekme gerek. 717389887 kopuk, kapanabilir.
+- 16:24: union GEÇTİ (58/22/54) → v2 adayı. Eğitim kodu CPU'da denendi. Colab gece sırası: test witness adımı → run_night.sh (teach, both; geliştirme verisi) → /content/dev/job/out/v2_teach.tgz, v2_both_dpo.tgz.
+- 17:08: exam_v2.py make/read yazıldı, uydurma etiketle prova edildi (silindi); score --rehearse aynı sayıları verdi; 62'ye V2 satırı eklendi. Test witness doubt 6.464/6.997 (14:06 UTC). v2_test.tgz output/exam_test içine açılmalı (output/witness/v2).
+- 17:50: 64_demo_chain.py ikinci onarım yolunu da gösteriyor (--first: v1); uydurma tanıkla uçtan uca denendi, gerçek tanıkla Colab'da denenecek. Test witness: write 1.202/1.370 (14:49 UTC), sırada believe + direct, sonra run_night.
+- 18:37: test witness: write bitti, believe 12.832/64.741 (15:35 UTC). Ara yedek MÜHÜRLÜ: output/exam_sealed/partial_witness.tgz (2ffb01eda589bdd6; output/witness/chain). Eğitim paketi v2d yenilendi (MOST 12). Pil %34, kullanıcıya bildirildi.
+- 20:28: KULLANICI: "dur", sonra "ikinci sürümde anlamlı gelişme varsa onu da bitir". v2 = union DONDURULDU (20:27, results/v2_frozen.json). Colab sırası: v1 tanık adımı (believe 48.832/64.741) → direct → run_night2.sh: v2 testi (dosyalar makinede doğrulandı) → job/out/v2_test.tgz. Tanıkla eğitim KOŞULMAYACAK. Yeni deneme yok. Sonra: iki arşivi indir (yeni sekme) → output/exam_test içine aç → BEKLEYEN_ISLER listesi + exam_v2.py score/make/read. Rapor, slayt ve ekip notu kullanıcının sözünü bekliyor.
+- 20:33: rapor, slaytlar, sunum planı son sisteme göre güncellendi; docs/EKIP_DEVIR.md yazıldı; bütün testler geçti. Kullanıcı isteğiyle GitHub'a (final/submission) yükleniyor; output/ (mühürlü test, fotoğraflar) dışarıda.

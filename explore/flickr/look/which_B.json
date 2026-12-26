@@ -1,0 +1,284 @@
+{
+ "phrases": 3789,
+ "skipped": {},
+ "one": {
+  "n": 3259,
+  "images": 1436,
+  "hit": {
+   "detector": 0.832,
+   "detector_phrase": 0.872,
+   "largest": 0.882,
+   "look_colour": 0.749,
+   "look_noun": 0.864,
+   "look_colour+det": 0.894,
+   "look_noun+det": 0.921,
+   "other": 0.471
+  },
+  "on_a_rival": {
+   "detector": 0.0,
+   "detector_phrase": 0.0,
+   "largest": 0.0,
+   "look_colour": 0.0,
+   "look_noun": 0.0,
+   "look_colour+det": 0.0,
+   "look_noun+det": 0.0,
+   "other": 0.0
+  },
+  "gap": {
+   "look_noun - detector": [
+    0.033,
+    0.014,
+    0.052
+   ],
+   "look_noun - detector_phrase": [
+    -0.008,
+    -0.025,
+    0.01
+   ],
+   "look_noun - largest": [
+    -0.018,
+    -0.035,
+    0.001
+   ],
+   "look_noun+det - detector": [
+    0.09,
+    0.075,
+    0.104
+   ],
+   "look_noun+det - detector_phrase": [
+    0.049,
+    0.037,
+    0.062
+   ],
+   "look_noun+det - largest": [
+    0.039,
+    0.028,
+    0.051
+   ]
+  }
+ },
+ "several": {
+  "n": 530,
+  "images": 178,
+  "hit": {
+   "detector": 0.54,
+   "detector_phrase": 0.745,
+   "largest": 0.526,
+   "look_colour": 0.543,
+   "look_noun": 0.753,
+   "look_colour+det": 0.628,
+   "look_noun+det": 0.764,
+   "other": 0.14
+  },
+  "on_a_rival": {
+   "detector": 0.368,
+   "detector_phrase": 0.158,
+   "largest": 0.394,
+   "look_colour": 0.204,
+   "look_noun": 0.108,
+   "look_colour+det": 0.281,
+   "look_noun+det": 0.153,
+   "other": 0.355
+  },
+  "gap": {
+   "look_noun - detector": [
+    0.213,
+    0.154,
+    0.272
+   ],
+   "look_noun - detector_phrase": [
+    0.008,
+    -0.038,
+    0.056
+   ],
+   "look_noun - largest": [
+    0.226,
+    0.176,
+    0.279
+   ],
+   "look_noun+det - detector": [
+    0.225,
+    0.174,
+    0.278
+   ],
+   "look_noun+det - detector_phrase": [
+    0.019,
+    -0.013,
+    0.056
+   ],
+   "look_noun+det - largest": [
+    0.238,
+    0.195,
+    0.283
+   ]
+  }
+ },
+ "several_wear": {
+  "n": 183,
+  "images": 78,
+  "hit": {
+   "detector": 0.503,
+   "detector_phrase": 0.672,
+   "largest": 0.492,
+   "look_colour": 0.328,
+   "look_noun": 0.645,
+   "look_colour+det": 0.563,
+   "look_noun+det": 0.672,
+   "other": 0.082
+  },
+  "on_a_rival": {
+   "detector": 0.257,
+   "detector_phrase": 0.115,
+   "largest": 0.333,
+   "look_colour": 0.12,
+   "look_noun": 0.06,
+   "look_colour+det": 0.235,
+   "look_noun+det": 0.153,
+   "other": 0.115
+  },
+  "gap": {
+   "look_noun - detector": [
+    0.142,
+    0.044,
+    0.238
+   ],
+   "look_noun - detector_phrase": [
+    -0.027,
+    -0.136,
+    0.073
+   ],
+   "look_noun - largest": [
+    0.153,
+    0.058,
+    0.246
+   ],
+   "look_noun+det - detector": [
+    0.169,
+    0.109,
+    0.235
+   ],
+   "look_noun+det - detector_phrase": [
+    0.0,
+    -0.061,
+    0.059
+   ],
+   "look_noun+det - largest": [
+    0.18,
+    0.104,
+    0.253
+   ]
+  }
+ },
+ "several_dog": {
+  "n": 347,
+  "images": 101,
+  "hit": {
+   "detector": 0.559,
+   "detector_phrase": 0.784,
+   "largest": 0.545,
+   "look_colour": 0.657,
+   "look_noun": 0.81,
+   "look_colour+det": 0.663,
+   "look_noun+det": 0.813,
+   "other": 0.17
+  },
+  "on_a_rival": {
+   "detector": 0.427,
+   "detector_phrase": 0.182,
+   "largest": 0.427,
+   "look_colour": 0.248,
+   "look_noun": 0.133,
+   "look_colour+det": 0.305,
+   "look_noun+det": 0.153,
+   "other": 0.481
+  },
+  "gap": {
+   "look_noun - detector": [
+    0.251,
+    0.171,
+    0.325
+   ],
+   "look_noun - detector_phrase": [
+    0.026,
+    -0.014,
+    0.066
+   ],
+   "look_noun - largest": [
+    0.265,
+    0.199,
+    0.327
+   ],
+   "look_noun+det - detector": [
+    0.254,
+    0.177,
+    0.325
+   ],
+   "look_noun+det - detector_phrase": [
+    0.029,
+    -0.009,
+    0.068
+   ],
+   "look_noun+det - largest": [
+    0.268,
+    0.202,
+    0.328
+   ]
+  }
+ },
+ "small": {
+  "n": 93,
+  "images": 59,
+  "hit": {
+   "detector": 0.301,
+   "detector_phrase": 0.43,
+   "largest": 0.0,
+   "look_colour": 0.226,
+   "look_noun": 0.548,
+   "look_colour+det": 0.312,
+   "look_noun+det": 0.452,
+   "other": 0.022
+  },
+  "on_a_rival": {
+   "detector": 0.355,
+   "detector_phrase": 0.215,
+   "largest": 0.656,
+   "look_colour": 0.172,
+   "look_noun": 0.108,
+   "look_colour+det": 0.376,
+   "look_noun+det": 0.247,
+   "other": 0.129
+  },
+  "gap": {
+   "look_noun - detector": [
+    0.247,
+    0.123,
+    0.372
+   ],
+   "look_noun - detector_phrase": [
+    0.118,
+    -0.02,
+    0.25
+   ],
+   "look_noun - largest": [
+    0.548,
+    0.447,
+    0.651
+   ],
+   "look_noun+det - detector": [
+    0.151,
+    0.064,
+    0.253
+   ],
+   "look_noun+det - detector_phrase": [
+    0.022,
+    -0.074,
+    0.115
+   ],
+   "look_noun+det - largest": [
+    0.452,
+    0.34,
+    0.573
+   ]
+  }
+ }
+}

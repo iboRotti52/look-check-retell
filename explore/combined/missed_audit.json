@@ -1,0 +1,12 @@
+{
+ "COCO wrong": {
+  "yes": 9,
+  "no": 12,
+  "unsure": 8
+ },
+ "COCO right": {
+  "yes": 25,
+  "no": 0,
+  "unsure": 4
+ }
+}

@@ -1,0 +1,3180 @@
+{
+ "beam|cocodev0_0209": {
+  "draft": "a baseball player is hitting the ball at home plate",
+  "primary": "a baseball player is hitting the ball at home plate",
+  "retold": "a man swings a bat at a baseball game",
+  "cascade": "a man swings a bat at a baseball game",
+  "consistent": "a man swings a bat at a baseball game",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.44854573254307634,
+   "baseball bat": 0.20032871899089644
+  }
+ },
+ "beam|cocodev0_0290": {
+  "draft": "a yellow toy boat filled with food",
+  "primary": "a yellow bowl filled with food and a stuffed animal on top",
+  "retold": "a small yellow container filled with food on a red cloth table",
+  "cascade": "a yellow bowl filled with food and a stuffed animal on top",
+  "consistent": "a small toy animal in a yellow bowl filled with fruit and vegetables",
+  "right": false,
+  "word": "boat",
+  "beliefs": {
+   "boat": 0.1187720347498274,
+   "sheep": 0.39584843557797506,
+   "dining table": 0.7678311549028516,
+   "dog": 0.013996834876250606,
+   "cow": 0.017295353925542826
+  }
+ },
+ "beam|cocodev0_0311": {
+  "draft": "three men are sitting at a table and one is reading a book",
+  "primary": "three men are sitting at a table and one is reading a newspaper",
+  "retold": "two men sit at a table and read the menu",
+  "cascade": "three men are sitting at a table and one is reading a newspaper",
+  "consistent": "two men sit at a table and read the menu",
+  "right": false,
+  "word": "book",
+  "beliefs": {
+   "dining table": 0.9918780909651191,
+   "book": 0.4562410370124336,
+   "dog": 0.0038771067572795906
+  }
+ },
+ "beam|cocodev0_0413": {
+  "draft": "a man on a skateboard is jumping over a puddle",
+  "primary": "a man is jumping over a puddle",
+  "retold": "a man standing on a ledge next to a lake with a bus in the background",
+  "cascade": "a man is jumping over a puddle",
+  "consistent": "a skateboarder is jumping into a puddle",
+  "right": false,
+  "word": "skateboard",
+  "beliefs": {
+   "skateboard": 0.07723423219219101,
+   "bicycle": 0.07495619693520425,
+   "bus": 0.8859667522889328,
+   "car": 0.005498237534459949,
+   "motorcycle": 0.04868544442761499,
+   "boat": 0.15370337783303173,
+   "bench": 0.1350850893634546
+  }
+ },
+ "beam|cocodev0_0484": {
+  "draft": "a hospital room with a bed and a chair",
+  "primary": "a hospital room with a bed and a chair",
+  "retold": "a hospital room with several beds and equipment",
+  "cascade": "a hospital room with several beds and equipment",
+  "consistent": "a hospital room with several beds and equipment",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "bed": 0.9898291950684909,
+   "chair": 0.004262800061795901,
+   "dining table": 0.1688461662636349
+  }
+ },
+ "beam|cocodev0_0486": {
+  "draft": "there is a vase and three cups on a table",
+  "primary": "there is a vase and three cups in front of a window",
+  "retold": "a vase and two cups stand in front of a window",
+  "cascade": "there is a vase and three cups in front of a window",
+  "consistent": "a vase and two cups stand in front of a window",
+  "right": true,
+  "word": "dining table",
+  "beliefs": {
+   "cup": 0.6950742487411927,
+   "dining table": 0.29933259317691285
+  }
+ },
+ "beam|cocodev0_0553": {
+  "draft": "a baseball player is getting ready to hit the ball",
+  "primary": "a baseball player is getting ready to hit the ball",
+  "retold": "a baseball player takes a swing at home plate",
+  "cascade": "a baseball player takes a swing at home plate",
+  "consistent": "a baseball player takes a swing at home plate",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.1445760174310966
+  }
+ },
+ "beam|cocodev0_0562": {
+  "draft": "a man is sitting on the floor and talking on a cellphone",
+  "primary": "a man is sitting on the floor and talking on a cellphone",
+  "retold": "a man is sitting on the floor with a video game controller in his hand",
+  "cascade": "a man is sitting on the floor with a video game controller in his hand",
+  "consistent": "a man is sitting on the floor with a video game controller in his hand",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "cell phone": 0.20678814101119777,
+   "chair": 0.023892517013245147
+  }
+ },
+ "beam|cocodev0_0638": {
+  "draft": "a dog is sleeping under a tree on the sidewalk",
+  "primary": "a dog is sleeping under a tree on the sidewalk",
+  "retold": "a yellow cat is sleeping between a tree and a blue bicycle",
+  "cascade": "a cat sleeps under a tree on the sidewalk",
+  "consistent": "a cat sleeps under a tree on the sidewalk",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "dog": 0.10794284937169828,
+   "bicycle": 0.9896172116006445,
+   "cat": 0.9815928102725404
+  }
+ },
+ "beam|cocodev0_0821": {
+  "draft": "a baseball player in a blue shirt and red helmet prepares to hit the ball",
+  "primary": "a baseball player in a blue shirt and red helmet prepares to hit the ball",
+  "retold": "a child in a red helmet is preparing to hit a baseball",
+  "cascade": "a child in a red helmet is preparing to hit a baseball",
+  "consistent": "a child in a red helmet is preparing to hit a baseball",
+  "right": false,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.09508040220489081,
+   "baseball glove": 0.022688806278635544
+  }
+ },
+ "beam|cocodev0_0868": {
+  "draft": "a baseball player is swinging at a ball",
+  "primary": "a baseball player is swinging a bat",
+  "retold": "two boys play baseball in the sun one has a baseball bat in the other hand",
+  "cascade": "a baseball player is swinging a bat",
+  "consistent": "a man takes a swing at a baseball",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.02273596489597598,
+   "baseball bat": 0.925517960038196
+  }
+ },
+ "beam|cocodev0_0876": {
+  "draft": "a man is sitting on a scooter and talking on a cellphone",
+  "primary": "a man is sitting on a scooter and talking on a cellphone",
+  "retold": "a man is sitting and talking on a cellphone",
+  "cascade": "a man is sitting and talking on a cellphone",
+  "consistent": "a man is sitting and talking on a cellphone",
+  "right": false,
+  "word": "motorcycle",
+  "beliefs": {
+   "motorcycle": 0.4652383910837094,
+   "cell phone": 0.6001522492754692,
+   "chair": 0.052954567731960236,
+   "bicycle": 0.053722092063167436,
+   "bench": 0.04122650914041015
+  }
+ },
+ "beam|cocodev0_0956": {
+  "draft": "a black and white dog is sitting on a park bench",
+  "primary": "a black and white dog is sitting on a park bench",
+  "retold": "a bench sitting on a sidewalk near a parked car",
+  "cascade": "a black and white photo of a bench on the sidewalk",
+  "consistent": "a black and white photo of a bench on the sidewalk",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "dog": 0.020788281612041284,
+   "bench": 0.997841578214357,
+   "chair": 0.10529080584398284,
+   "cat": 0.07871635699608563,
+   "car": 0.9267566249733247,
+   "bus": 0.00184671201014361
+  }
+ },
+ "beam|cocodev1_0040": {
+  "draft": "a man is holding two puppies",
+  "primary": "a man is holding a bunch of stuffed animals",
+  "retold": "a man with his eyes closed smoking a cigarette",
+  "cascade": "a man is holding a bunch of stuffed animals",
+  "consistent": "a man with his eyes closed smoking a cigarette",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "dog": 0.3620252905874032,
+   "sheep": 0.23192422953774838,
+   "bird": 0.03530626690486353
+  }
+ },
+ "beam|cocodev1_0071": {
+  "draft": "a baseball player prepares to hit the ball",
+  "primary": "a baseball player prepares to hit the ball",
+  "retold": "a baseball player holding a bat during a game",
+  "cascade": "a baseball player holding a bat during a game",
+  "consistent": "a baseball player holding a bat during a game",
+  "right": false,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.08741286746153587
+  }
+ },
+ "beam|cocodev1_0097": {
+  "draft": "a red train car is parked on the stairs",
+  "primary": "a red train car is parked on the stairs",
+  "retold": "a red train is sitting on some steps",
+  "cascade": "a red trolley is parked on the stairs",
+  "consistent": "a red trolley is parked on the stairs",
+  "right": true,
+  "word": "car",
+  "beliefs": {
+   "car": 0.017189031015301955,
+   "train": 0.9948773797185825
+  }
+ },
+ "beam|cocodev1_0098": {
+  "draft": "a little girl in a white dress is holding a toy boat",
+  "primary": "a little girl in a white dress is playing with a wheelbarrow",
+  "retold": "a little girl standing in a field with a toy wagon",
+  "cascade": "a little girl in a white dress is playing with a wheelbarrow",
+  "consistent": "a little girl standing in a field with a toy wagon",
+  "right": false,
+  "word": "boat",
+  "beliefs": {
+   "boat": 0.165291090032615,
+   "car": 0.1639890003286053,
+   "airplane": 0.034694181772538205,
+   "truck": 0.06313356400554905,
+   "train": 0.08272181608033019,
+   "horse": 0.003399127182161687
+  }
+ },
+ "beam|cocodev1_0321": {
+  "draft": "a blue and white striped table cloth is on the table in front of a stained glass window",
+  "primary": "a blue and white striped table cloth is on the table in front of a stained glass window",
+  "retold": "the inside of a building with blue and green stained windows",
+  "cascade": "the inside of a building with blue and green stained windows",
+  "consistent": "the inside of a building with blue and green stained windows",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.23219142489242658,
+   "bench": 0.012281408796609094,
+   "chair": 0.03881329535826601
+  }
+ },
+ "beam|cocodev1_0418": {
+  "draft": "a white dog is sitting in the back of a dirty car",
+  "primary": "a stuffed animal sits in the back of a car",
+  "retold": "a pile of stuff is sitting in the trunk of a car",
+  "cascade": "a stuffed animal sits in the back of a car",
+  "consistent": "two stuffed animals sit in the back of a vehicle",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "dog": 0.29638550224464927,
+   "car": 0.905873992278814,
+   "truck": 0.8542218589863755,
+   "bed": 0.054396763694204604,
+   "backpack": 0.3919983821703484
+  }
+ },
+ "beam|cocodev1_0449": {
+  "draft": "a black cat is in the background behind a row of colored eggs",
+  "primary": "a closeup of a group of colored glass vases",
+  "retold": "a table is lined with colorful glass bottles",
+  "cascade": "a closeup of a group of colored glass vases",
+  "consistent": "a woman is standing in the background behind a row of colored eggs",
+  "right": false,
+  "word": "cat",
+  "beliefs": {
+   "cat": 0.07386144332954873,
+   "cup": 0.1996433219040969,
+   "dining table": 0.6861341088670342,
+   "bottle": 0.6254464098425512,
+   "dog": 0.0022191771563478653
+  }
+ },
+ "beam|cocodev1_0625": {
+  "draft": "a little girl is sitting on a couch with her mouth open and a bottle of water in front of her",
+  "primary": "a little girl is sitting on a couch with her mouth open and a remote in front of her",
+  "retold": "the little girl is on the bed and licking her lips",
+  "cascade": "a little girl is sitting on a couch with her mouth open and a remote in front of her",
+  "consistent": "a girl in a dress is smiling while playing on a laptop computer",
+  "right": false,
+  "word": "bottle",
+  "beliefs": {
+   "bottle": 0.26011619438070743,
+   "couch": 0.06523852049777229,
+   "bed": 0.7615271935199883,
+   "dining table": 0.4952417630529083
+  }
+ },
+ "beam|cocodev1_0689": {
+  "draft": "an orange train car is parked on the tracks",
+  "primary": "an orange train car is parked on the tracks",
+  "retold": "two trains at a train yard",
+  "cascade": "two trains at a train yard",
+  "consistent": "two trains at a train yard",
+  "right": true,
+  "word": "car",
+  "beliefs": {
+   "car": 0.020217963674738326,
+   "train": 0.9946491746650191,
+   "truck": 0.005112486340531735,
+   "stop sign": 0.03240071390855029
+  }
+ },
+ "beam|cocodev1_0699": {
+  "draft": "a baseball player prepares to hit the ball",
+  "primary": "a baseball player prepares to hit the ball",
+  "retold": "a man holding a baseball bat on a baseball field",
+  "cascade": "a baseball player is at bat on the field",
+  "consistent": "a baseball player is at bat on the field",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.1233344978239476,
+   "baseball bat": 0.9310699748514223
+  }
+ },
+ "beam|cocodev1_0729": {
+  "draft": "a woman in a blue dress is sitting on a chair and reading a book",
+  "primary": "a woman in a blue dress is sitting on a chair and looking at her cellphone",
+  "retold": "a woman in a blue dress sits in a chair with a purse on her lap",
+  "cascade": "a woman in a blue dress is sitting on a chair and looking at her cellphone",
+  "consistent": "a woman in a blue dress sitting on a chair in front of a store",
+  "right": false,
+  "word": "book",
+  "beliefs": {
+   "chair": 0.9380829748430969,
+   "book": 0.09684223888431316,
+   "bench": 0.08550136856030333,
+   "handbag": 0.7582038555782664
+  }
+ },
+ "beam|cocodev1_0786": {
+  "draft": "a woman in a pink shirt and a straw hat is holding a cellphone in the water",
+  "primary": "a woman in a pink shirt and a straw hat is standing in the ocean",
+  "retold": "an old woman in a sunhat is floating on a surfboard",
+  "cascade": "a woman in a pink shirt and a straw hat is standing in the ocean",
+  "consistent": "a woman with a straw hat and a pink shirt in the water",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "cell phone": 0.3247895683621778,
+   "book": 0.25430214138647533,
+   "surfboard": 0.5847648798093059
+  }
+ },
+ "beam|cocodev1_0804": {
+  "draft": "a man in a black jacket and red tie sits on a red bench",
+  "primary": "a man in a black jacket and red tie sits on a red chair",
+  "retold": "a man with a long beard wearing a black jacket and red tie sits at a table",
+  "cascade": "a man in a black jacket and red tie sits on a red chair",
+  "consistent": "a man with a long beard wearing a black jacket and red tie sits at a table",
+  "right": false,
+  "word": "bench",
+  "beliefs": {
+   "bench": 0.14374019020774975,
+   "chair": 0.45857800635545026,
+   "dining table": 0.8618306944575348,
+   "couch": 0.14115834043726483,
+   "book": 0.299649526506839
+  }
+ },
+ "beam|cocodev1_0927": {
+  "draft": "a man in a green jacket is talking on a cellphone while another man in a green jacket watches",
+  "primary": "a man in a green jacket is talking while another man in a green jacket watches",
+  "retold": "two people in jackets stand in front of another man who has a bottle of beer on his shoulder",
+  "cascade": "a man in a green jacket is talking while another man in a green jacket watches",
+  "consistent": "a group of people stand in a line on a street",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "cell phone": 0.03669730629347687,
+   "backpack": 0.15456903039134015,
+   "airplane": 0.02473492407368552,
+   "car": 0.12735681772792903,
+   "bottle": 0.8201313860807748
+  }
+ },
+ "beam|cocodev1_0961": {
+  "draft": "a baseball player in a black and white uniform prepares to throw the ball",
+  "primary": "a baseball player in a black and white uniform prepares to throw the ball",
+  "retold": "a baseball player in uniform prepares to throw a baseball",
+  "cascade": "a baseball player in uniform prepares to throw a baseball",
+  "consistent": "a baseball player in uniform prepares to throw a baseball",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.179554190512498,
+   "baseball glove": 0.23439612255930023
+  }
+ },
+ "beam|cocodev1_0968": {
+  "draft": "two cats are sitting on a blue chair",
+  "primary": "two cats are sitting on a blue chair",
+  "retold": "two cats are sitting on a blue couch",
+  "cascade": "two cats are sitting on a blue couch",
+  "consistent": "two cats are sitting on a blue couch",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "cat": 0.9979690176338758,
+   "chair": 0.2751197375082657,
+   "couch": 0.9653289791426904
+  }
+ },
+ "git|cocodev0_0076": {
+  "draft": "a close up of a pizza on a table",
+  "primary": "a close up of a pizza with meat and cheese",
+  "retold": "a closeup of a pizza with cheese and red sauce",
+  "cascade": "a close up of a pizza with meat and cheese",
+  "consistent": "a closeup of a pizza with cheese and red sauce",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.39773310214408975
+  }
+ },
+ "git|cocodev0_0109": {
+  "draft": "a desk with a computer and a phone on it",
+  "primary": "a desk with a computer and a phone on it",
+  "retold": "a white desk with a computer and a monitor on top of it",
+  "cascade": "a white desk with a computer and a monitor on top of it",
+  "consistent": "a white desk with a computer and a monitor on top of it",
+  "right": true,
+  "word": "cell phone",
+  "beliefs": {
+   "book": 0.45391418522075977,
+   "dining table": 0.6344904980304811,
+   "cell phone": 0.49424408226826955,
+   "chair": 0.062219245043241195
+  }
+ },
+ "git|cocodev0_0146": {
+  "draft": "a man holding a cell phone in the rain",
+  "primary": "a man is standing in the rain holding an umbrella",
+  "retold": "a man is standing in the rain holding an umbrella",
+  "cascade": "a man is standing in the rain holding an umbrella",
+  "consistent": "a man is standing in the rain holding an umbrella",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "umbrella": 0.9928927881795916
+  }
+ },
+ "git|cocodev0_0251": {
+  "draft": "a box filled with lots of vegetables on top of a table",
+  "primary": "a box filled with lots of vegetables",
+  "retold": "a box filled with lots of vegetables on top of a table",
+  "cascade": "a box filled with lots of vegetables",
+  "consistent": "a box full of fresh vegetables",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {}
+ },
+ "git|cocodev0_0274": {
+  "draft": "a man flying through the air while riding a skateboard",
+  "primary": "a man flying through the air while riding a snowboard",
+  "retold": "a man in black and white is doing a trick on a snowboard",
+  "cascade": "a man flying through the air while riding a snowboard",
+  "consistent": "a snowboarder in the air",
+  "right": false,
+  "word": "skateboard",
+  "beliefs": {
+   "skateboard": 0.38132332963977583,
+   "snowboard": 0.8371442142761114,
+   "skis": 0.0199797310889639,
+   "bicycle": 0.13247640949271172
+  }
+ },
+ "git|cocodev0_0292": {
+  "draft": "a bunch of vegetables sitting on top of a table",
+  "primary": "a bunch of vegetables sitting on top of a table",
+  "retold": "a display of fresh vegetables at a farmer s market",
+  "cascade": "a display of fresh vegetables at a farmer s market",
+  "consistent": "a display of fresh vegetables at a farmer s market",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.3987151125283852
+  }
+ },
+ "git|cocodev0_0301": {
+  "draft": "a man riding a bike down a road next to cows",
+  "primary": "a man riding a bike down a road next to a brown horse",
+  "retold": "a man rides a bicycle down the road near to a group of horses",
+  "cascade": "a man riding a bike down a road next to a brown horse",
+  "consistent": "a man in a red helmet is riding a bike on the road",
+  "right": false,
+  "word": "cow",
+  "beliefs": {
+   "bicycle": 0.9914833510895107,
+   "horse": 0.9241407937762637
+  }
+ },
+ "git|cocodev0_0322": {
+  "draft": "a bowl of fruit sitting on top of a table",
+  "primary": "a bowl of fruit sitting on top of a table",
+  "retold": "a bowl of strawberries and strawberries",
+  "cascade": "a bowl of strawberries and strawberries",
+  "consistent": "a bowl of strawberries and strawberries",
+  "right": true,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.15018647588656817,
+   "sports ball": 0.04097801485319546
+  }
+ },
+ "git|cocodev0_0353": {
+  "draft": "a piece of luggage sitting on top of a table",
+  "primary": "a piece of luggage sitting on top of a white background",
+  "retold": "a piece of luggage sitting on top of a table",
+  "cascade": "a piece of luggage sitting on top of a white background",
+  "consistent": "a black bag sitting on top of a white background",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "backpack": 0.02075245911639123,
+   "bottle": 0.01144724697329281
+  }
+ },
+ "git|cocodev0_0382": {
+  "draft": "a bunch of yellow bananas sitting on top of a table",
+  "primary": "a bunch of yellow bananas sitting on top of each other",
+  "retold": "a bunch of bananas piled on top of each other",
+  "cascade": "a bunch of yellow bananas sitting on top of each other",
+  "consistent": "a bunch of bananas piled on top of each other",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.4395885510354383
+  }
+ },
+ "git|cocodev0_0536": {
+  "draft": "a woman sitting in a chair using a cell phone",
+  "primary": "a woman sitting at a table with a cellphone in her hand",
+  "retold": "a girl in a white shirt is looking at her cellphone",
+  "cascade": "a woman sitting at a table with a cellphone in her hand",
+  "consistent": "a girl in a white shirt is looking at her cellphone",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "cell phone": 0.9644871479949362,
+   "dining table": 0.1679754634736327,
+   "handbag": 0.19647376877883257,
+   "chair": 0.18940024527903462
+  }
+ },
+ "git|cocodev0_0633": {
+  "draft": "a pile of sliced oranges sitting on top of a table",
+  "primary": "a pile of sliced oranges sitting on top of a black cloth",
+  "retold": "a closeup of orange peels and oranges",
+  "cascade": "a pile of sliced oranges sitting on top of a black cloth",
+  "consistent": "a closeup of orange peels and oranges",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.4849413305404009
+  }
+ },
+ "git|cocodev0_0638": {
+  "draft": "a dog sleeping under a tree on a sidewalk",
+  "primary": "a dog sleeping under a tree on a sidewalk",
+  "retold": "a yellow cat is sleeping between a tree and a blue bicycle",
+  "cascade": "a cat sleeps under a tree on the sidewalk",
+  "consistent": "a cat sleeps under a tree on the sidewalk",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "dog": 0.10794284937169828,
+   "bicycle": 0.9896172116006445,
+   "cat": 0.9815928102725404
+  }
+ },
+ "git|cocodev0_0689": {
+  "draft": "a young girl holding a knife in front of a kite",
+  "primary": "a young girl holding a knife in front of a black and white umbrella",
+  "retold": "a girl in a pink shirt is holding a black and white umbrella",
+  "cascade": "a young girl holding a knife in front of a black and white umbrella",
+  "consistent": "a girl in a pink shirt is holding a black and white umbrella",
+  "right": false,
+  "word": "kite",
+  "beliefs": {
+   "umbrella": 0.9825681791218416,
+   "book": 0.2358226240079185,
+   "dog": 0.1664073086805458,
+   "dining table": 0.48023291272592733,
+   "horse": 0.3268464495250216
+  }
+ },
+ "git|cocodev0_0717": {
+  "draft": "a little girl in a yellow dress holding a frisbee",
+  "primary": "a little girl in a yellow dress",
+  "retold": "a little girl in a yellow dress is holding a green toy",
+  "cascade": "a little girl in a yellow dress",
+  "consistent": "a little girl in a yellow dress is holding a green toy",
+  "right": true,
+  "word": "frisbee",
+  "beliefs": {
+   "frisbee": 0.3735002014922823
+  }
+ },
+ "git|cocodev0_0843": {
+  "draft": "a man sitting on a suitcase with a picture of a cow on it",
+  "primary": "a man sitting on a suitcase with a picture on it",
+  "retold": "a man sitting on a suitcase with a picture of a cow on it",
+  "cascade": "a man sitting on a suitcase with a picture on it",
+  "consistent": "a boy in a white shirt is sitting on top of a black and white box",
+  "right": false,
+  "word": "cow",
+  "beliefs": {
+   "bus": 0.027771324518728876,
+   "bench": 0.4768020265645421,
+   "book": 0.09121505661140915
+  }
+ },
+ "git|cocodev0_0865": {
+  "draft": "a man in an orange shirt trying to catch a frisbee",
+  "primary": "a man in an orange shirt trying to catch a blue soccer ball",
+  "retold": "a soccer player in an orange uniform is jumping to catch the ball",
+  "cascade": "a man in an orange shirt trying to catch a blue soccer ball",
+  "consistent": "a soccer player in an orange uniform is jumping to catch the ball",
+  "right": false,
+  "word": "frisbee",
+  "beliefs": {
+   "sports ball": 0.9960326380581928
+  }
+ },
+ "git|cocodev0_0876": {
+  "draft": "a man is talking on a cell phone while sitting on a scooter",
+  "primary": "a man is talking on a cell phone while sitting on a scooter",
+  "retold": "a man is sitting and talking on a cellphone",
+  "cascade": "a man is sitting and talking on a cellphone",
+  "consistent": "a man is sitting and talking on a cellphone",
+  "right": false,
+  "word": "motorcycle",
+  "beliefs": {
+   "motorcycle": 0.4652383910837094,
+   "cell phone": 0.6001522492754692,
+   "chair": 0.052954567731960236,
+   "bicycle": 0.053722092063167436,
+   "bench": 0.04122650914041015
+  }
+ },
+ "git|cocodev0_0883": {
+  "draft": "a man flying a kite in front of a building",
+  "primary": "a man flying a kite in front of a building",
+  "retold": "a man is standing on the grass in front of a train",
+  "cascade": "a man is standing on the grass in front of a train",
+  "consistent": "a man is standing on the grass in front of a train",
+  "right": false,
+  "word": "kite",
+  "beliefs": {
+   "train": 0.9871892397957774,
+   "dog": 0.0032986395117787707,
+   "sports ball": 0.01945249464974027,
+   "bicycle": 0.16982651257926906,
+   "car": 0.0007211133652396995
+  }
+ },
+ "git|cocodev0_0891": {
+  "draft": "a baseball player swinging a bat at a ball",
+  "primary": "a baseball player swinging a bat at a game",
+  "retold": "a baseball player is getting ready to hit the baseball",
+  "cascade": "a baseball player swinging a bat at a game",
+  "consistent": "a baseball player is getting ready to hit the baseball",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.11378813055250923
+  }
+ },
+ "git|cocodev0_0896": {
+  "draft": "a baby sitting at a table with a teddy bear",
+  "primary": "a baby sitting in a high chair with a teddy bear nearby",
+  "retold": "a baby is eating food with a teddy bear nearby",
+  "cascade": "a baby sitting in a high chair with a teddy bear nearby",
+  "consistent": "a baby is eating food with a teddy bear nearby",
+  "right": true,
+  "word": "dining table",
+  "beliefs": {
+   "chair": 0.4514663654490374,
+   "dog": 0.4880422584103898,
+   "cat": 0.4257356891650963,
+   "dining table": 0.419082150246721
+  }
+ },
+ "git|cocodev0_0906": {
+  "draft": "a cat sitting on top of a blue boat",
+  "primary": "a cat sitting on top of a blue cart",
+  "retold": "a cat sits on top of a blue truck",
+  "cascade": "a cat sitting on top of a blue cart",
+  "consistent": "a cat sits on top of a blue cart",
+  "right": false,
+  "word": "boat",
+  "beliefs": {
+   "cat": 0.9985816503201014,
+   "boat": 0.4364687470828394,
+   "car": 0.13186105024118458,
+   "truck": 0.6492530140230396
+  }
+ },
+ "git|cocodev0_0964": {
+  "draft": "a bathroom with a toilet and a wooden table",
+  "primary": "a bathroom with a toilet and a sink",
+  "retold": "a bathroom with a toilet and a wooden table",
+  "cascade": "a bathroom with a toilet and a sink",
+  "consistent": "a bathroom with a white toilet and a wooden wall",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "bench": 0.022030098287611585
+  }
+ },
+ "git|cocodev0_0993": {
+  "draft": "a man standing on a field with a baseball glove",
+  "primary": "a man standing on a field holding a baseball",
+  "retold": "a man in a baseball uniform stands on the field",
+  "cascade": "a man standing on a field holding a baseball",
+  "consistent": "a man in a baseball uniform stands on the field",
+  "right": true,
+  "word": "baseball glove",
+  "beliefs": {
+   "sports ball": 0.041000458947254896,
+   "baseball glove": 0.40362538322668395
+  }
+ },
+ "git|cocodev1_0017": {
+  "draft": "an orange and white cat sitting on top of a table",
+  "primary": "an orange and white cat sitting on top of a green cushion",
+  "retold": "a cat sits on the back of a leather couch",
+  "cascade": "an orange and white cat sitting on top of a green cushion",
+  "consistent": "an orange and white cat is standing on its hind legs",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "cat": 0.9989491471250224,
+   "couch": 0.5014658535342692,
+   "chair": 0.08251940027077599,
+   "dining table": 0.394137246525734
+  }
+ },
+ "git|cocodev1_0043": {
+  "draft": "a black and white cat laying on a chair next to a laptop",
+  "primary": "a black and white cat laying on a couch with a red bow on its head",
+  "retold": "a black and white cat with a red bow on its head is laying on a couch",
+  "cascade": "a black and white cat laying on a couch with a red bow on its head",
+  "consistent": "a black and white cat with a red bow on its head is laying on a couch",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "cat": 0.9983641835481143,
+   "couch": 0.8899928925793756
+  }
+ },
+ "git|cocodev1_0048": {
+  "draft": "two women sitting on a bench in front of an ice cream van",
+  "primary": "two women sitting at a table in front of a food truck",
+  "retold": "people sit at a table in front of a blue and white bus",
+  "cascade": "two women sitting at a table in front of a food truck",
+  "consistent": "a group of people sit at a table in front of a blue and white ice cream truck",
+  "right": false,
+  "word": "bench",
+  "beliefs": {
+   "dining table": 0.9108405488936663,
+   "truck": 0.6001705686490878,
+   "bus": 0.8626363851637485,
+   "bench": 0.44661944869482173,
+   "car": 0.031183824949255614
+  }
+ },
+ "git|cocodev1_0079": {
+  "draft": "a wicker basket sitting on top of a bed",
+  "primary": "a wicker basket sitting on top of a roof",
+  "retold": "a wicker basket sitting on top of a bed",
+  "cascade": "a wicker basket sitting on top of a roof",
+  "consistent": "a stuffed animal with a basket on its head",
+  "right": false,
+  "word": "bed",
+  "beliefs": {
+   "dog": 0.10631551366442739,
+   "dining table": 0.28672317942274717
+  }
+ },
+ "git|cocodev1_0156": {
+  "draft": "a baseball player swinging a bat at a ball",
+  "primary": "a baseball player swinging a bat at home plate",
+  "retold": "a man is swinging a baseball bat in front of the camera",
+  "cascade": "a baseball player swinging a bat at home plate",
+  "consistent": "a baseball player swings the bat at a game",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.29950199516599324,
+   "baseball bat": 0.9332942794349571
+  }
+ },
+ "git|cocodev1_0205": {
+  "draft": "a vintage car with a surfboard on the hood",
+  "primary": "a vintage car is parked on the grass",
+  "retold": "a vintage car with a surfboard on the hood",
+  "cascade": "a vintage car is parked on the grass",
+  "consistent": "an old car is parked on the grass",
+  "right": true,
+  "word": "surfboard",
+  "beliefs": {
+   "car": 0.9976138996131202
+  }
+ },
+ "git|cocodev1_0210": {
+  "draft": "a black and white photo of a horse standing next to a white wall",
+  "primary": "a black and white photo of a man with a knife in his hand",
+  "retold": "a black and white photo of a horse standing next to a white wall",
+  "cascade": "a black and white photo of a man with a knife in his hand",
+  "consistent": "a man is standing in front of a brick wall with a knife in his hand",
+  "right": false,
+  "word": "horse",
+  "beliefs": {
+   "dog": 0.029111172156621137,
+   "book": 0.041121682502846264
+  }
+ },
+ "git|cocodev1_0275": {
+  "draft": "a living room with a television and a chair",
+  "primary": "a living room with a television and a brown couch",
+  "retold": "a brown leather couch and a television set in a living room",
+  "cascade": "a living room with a television and a brown couch",
+  "consistent": "a brown leather couch and a television set in a living room",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "couch": 0.989354382980554,
+   "chair": 0.17736624137751117,
+   "dining table": 0.14523836346353527
+  }
+ },
+ "git|cocodev1_0311": {
+  "draft": "a group of men standing on a train car",
+  "primary": "a group of men standing on the front of a train",
+  "retold": "a man and a woman hold up a sign on a train",
+  "cascade": "a group of men standing on the front of a train",
+  "consistent": "a man and a woman hold up a sign on a train",
+  "right": false,
+  "word": "car",
+  "beliefs": {
+   "train": 0.9950084774064865,
+   "car": 0.0023249414002885797,
+   "bench": 0.1888649469095708
+  }
+ },
+ "git|cocodev1_0358": {
+  "draft": "a woman holding an umbrella while looking at a cell phone",
+  "primary": "a woman holding an umbrella while looking at something in her hand",
+  "retold": "a woman is carrying a purse and holding an umbrella while standing in the rain",
+  "cascade": "a woman holding an umbrella while looking at something in her hand",
+  "consistent": "a woman with a polka dot umbrella is standing on a dirt path",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "umbrella": 0.9744193674677555,
+   "cell phone": 0.16587328404512922,
+   "handbag": 0.822668689867244,
+   "book": 0.2922349525272563,
+   "bird": 0.23651955056573545,
+   "backpack": 0.017909194741343486
+  }
+ },
+ "git|cocodev1_0415": {
+  "draft": "a man in an orange shirt holding a yellow umbrella",
+  "primary": "a man in an orange shirt is holding up a yellow kite",
+  "retold": "a man in an orange shirt is holding up a yellow kite",
+  "cascade": "a man in an orange shirt is holding up a yellow kite",
+  "consistent": "a man in an orange shirt is holding up a yellow kite",
+  "right": false,
+  "word": "umbrella",
+  "beliefs": {
+   "kite": 0.8945196927710629,
+   "airplane": 0.11631856079693455,
+   "umbrella": 0.48400811755263534
+  }
+ },
+ "git|cocodev1_0418": {
+  "draft": "the back of a car with a surfboard in the back",
+  "primary": "the back of a car filled with stuff",
+  "retold": "the back of a car with a surfboard in the back",
+  "cascade": "the back of a car filled with stuff",
+  "consistent": "two stuffed animals sit in the back of a vehicle",
+  "right": true,
+  "word": "surfboard",
+  "beliefs": {
+   "dog": 0.29638550224464927,
+   "car": 0.905873992278814,
+   "truck": 0.8542218589863755,
+   "bed": 0.054396763694204604,
+   "backpack": 0.3919983821703484
+  }
+ },
+ "git|cocodev1_0447": {
+  "draft": "a living room with a couch and a chair",
+  "primary": "a living room with a couch and a flat screen tv on the wall",
+  "retold": "a person on a couch is watching tv in a room",
+  "cascade": "a living room with a couch and a flat screen tv on the wall",
+  "consistent": "a woman is standing in a hotel room",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "dining table": 0.4076373174075415,
+   "couch": 0.8636833719947811,
+   "chair": 0.02333176959415629,
+   "bed": 0.13567855209154148,
+   "cat": 0.1336168980051569,
+   "dog": 0.02634258493144988,
+   "backpack": 0.6581158207217378
+  }
+ },
+ "git|cocodev1_0466": {
+  "draft": "a computer keyboard sitting on top of a wooden table",
+  "primary": "a computer keyboard sitting on top of a wooden table",
+  "retold": "a computer keyboard with a number of keys on it",
+  "cascade": "a computer keyboard with a number of keys on it",
+  "consistent": "a computer keyboard with a number of keys on it",
+  "right": true,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.18522266313908956
+  }
+ },
+ "git|cocodev1_0509": {
+  "draft": "a red truck is parked in front of a clock tower",
+  "primary": "a group of people are standing in front of a church",
+  "retold": "a red truck is parked in front of a clock tower",
+  "cascade": "a group of people are standing in front of a church",
+  "consistent": "a group of people are standing in front of a church",
+  "right": false,
+  "word": "truck",
+  "beliefs": {
+   "umbrella": 0.10781045816806124
+  }
+ },
+ "git|cocodev1_0571": {
+  "draft": "a traffic light on a pole with a boat in the background",
+  "primary": "a traffic light on a pole in front of a city skyline",
+  "retold": "a traffic light on a pole with a boat in the background",
+  "cascade": "a traffic light on a pole in front of a city skyline",
+  "consistent": "a traffic light is lit against a blue sky",
+  "right": false,
+  "word": "boat",
+  "beliefs": {
+   "car": 0.03106790929338934
+  }
+ },
+ "git|cocodev1_0598": {
+  "draft": "a dog laying on top of a bed next to a window",
+  "primary": "a person is sleeping on a bed with white sheets",
+  "retold": "a person is sleeping on a bed in front of a window",
+  "cascade": "a person is sleeping on a bed with white sheets",
+  "consistent": "a person is sleeping on a bed in front of a window",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "bed": 0.9943353435777604,
+   "dog": 0.012917473873699696,
+   "cat": 0.07101986946864716
+  }
+ },
+ "git|cocodev1_0613": {
+  "draft": "a vase filled with flowers sitting on top of a table",
+  "primary": "a vase filled with flowers sitting on top of a table",
+  "retold": "a bunch of yellow and purple flowers in a mason jar",
+  "cascade": "a bunch of yellow and purple flowers in a mason jar",
+  "consistent": "a bunch of yellow and purple flowers in a mason jar",
+  "right": true,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.2376526296194798
+  }
+ },
+ "git|cocodev1_0616": {
+  "draft": "a couple of birds standing on top of a metal chair",
+  "primary": "a couple of birds standing on top of a bench",
+  "retold": "two birds are sitting on a bench",
+  "cascade": "a couple of birds standing on top of a bench",
+  "consistent": "two birds are sitting on a bench",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "bird": 0.9991145619776977,
+   "bench": 0.5626230668752986,
+   "chair": 0.0029576392918164284
+  }
+ },
+ "git|cocodev1_0636": {
+  "draft": "a dog sitting in front of a train car",
+  "primary": "a dog sitting in front of a train",
+  "retold": "a man in a blue shirt is walking a black dog in front of a train",
+  "cascade": "a dog sitting in front of a train",
+  "consistent": "a man in a blue shirt is walking a black dog in front of a train",
+  "right": false,
+  "word": "car",
+  "beliefs": {
+   "dog": 0.9908467649433809,
+   "train": 0.9849145316229656,
+   "car": 0.012083077208097799
+  }
+ },
+ "git|cocodev1_0657": {
+  "draft": "a man and a woman sitting on a floor looking at their cell phones",
+  "primary": "a man and a woman sitting on a floor looking at their cell phones",
+  "retold": "a man and a woman sitting on the floor with headphones on",
+  "cascade": "a man and a woman sitting on the floor with headphones on",
+  "consistent": "a man and a woman sitting on the floor with headphones on",
+  "right": true,
+  "word": "cell phone",
+  "beliefs": {
+   "cell phone": 0.04021225565075036
+  }
+ },
+ "git|cocodev1_0662": {
+  "draft": "a man talking on a cell phone while holding a tennis racket",
+  "primary": "a man talking on a cell phone while holding an umbrella",
+  "retold": "a man talking on a cell phone while holding a tennis racket",
+  "cascade": "a man talking on a cell phone while holding an umbrella",
+  "consistent": "a man in a white shirt and black pants is talking on a cellphone",
+  "right": false,
+  "word": "tennis racket",
+  "beliefs": {
+   "cell phone": 0.9716357251103558,
+   "umbrella": 0.4389723113615874
+  }
+ },
+ "git|cocodev1_0689": {
+  "draft": "an old train car sitting on the tracks",
+  "primary": "a blue and white train is passing under a bridge",
+  "retold": "two trains at a train yard",
+  "cascade": "a blue and white train is passing under a bridge",
+  "consistent": "two trains at a train yard",
+  "right": true,
+  "word": "car",
+  "beliefs": {
+   "car": 0.020217963674738326,
+   "train": 0.9946491746650191,
+   "truck": 0.005112486340531735,
+   "stop sign": 0.03240071390855029
+  }
+ },
+ "git|cocodev1_0729": {
+  "draft": "a woman in a blue dress looking at her cell phone",
+  "primary": "a woman in a blue dress looking at her purse",
+  "retold": "a woman in a blue dress sits in a chair with a purse on her lap",
+  "cascade": "a woman in a blue dress looking at her purse",
+  "consistent": "a woman in a blue dress sitting on a chair in front of a store",
+  "right": true,
+  "word": "cell phone",
+  "beliefs": {
+   "chair": 0.9380829748430969,
+   "book": 0.09684223888431316,
+   "bench": 0.08550136856030333,
+   "handbag": 0.7582038555782664
+  }
+ },
+ "git|cocodev1_0748": {
+  "draft": "a plate of food that is on a table",
+  "primary": "a plate of food that is sitting on a counter",
+  "retold": "a plate of food with oranges and sauce on it",
+  "cascade": "a plate of food that is sitting on a counter",
+  "consistent": "a plate of food with oranges and sauce on it",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "cup": 0.491522897343109,
+   "dining table": 0.2835042816060532,
+   "bottle": 0.06995645458269333
+  }
+ },
+ "git|cocodev1_0814": {
+  "draft": "a cat sitting on a table looking at a cell phone",
+  "primary": "a cat sitting on a table looking at the camera",
+  "retold": "a cat sitting on a book and looking at the screen",
+  "cascade": "a cat sitting on a table looking at the camera",
+  "consistent": "a brown and black cat sits on top of a laptop computer",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "cat": 0.9991263130559557,
+   "dining table": 0.19622976856346125,
+   "book": 0.5405176639301515,
+   "chair": 0.020814059334551313
+  }
+ },
+ "git|cocodev1_0943": {
+  "draft": "a woman standing next to a man sitting on a bench",
+  "primary": "a woman standing next to a man sitting at a table with baskets of vegetables",
+  "retold": "a woman standing next to a man sitting on a bench",
+  "cascade": "a woman standing next to a man sitting at a table with baskets of vegetables",
+  "consistent": "a woman is selling vegetables in a market",
+  "right": false,
+  "word": "bench",
+  "beliefs": {
+   "cell phone": 0.013485088697087798,
+   "umbrella": 0.3743020853816954
+  }
+ },
+ "git|cocodev1_0944": {
+  "draft": "a man sitting on a train with a laptop",
+  "primary": "a man sitting in front of a laptop computer",
+  "retold": "a man smiles while sitting in a seat behind a laptop",
+  "cascade": "a man sitting in front of a laptop computer",
+  "consistent": "a man is smiling while using a laptop computer",
+  "right": true,
+  "word": "train",
+  "beliefs": {
+   "dining table": 0.35584716515129755,
+   "train": 0.023488562276755897,
+   "chair": 0.7764070042375776
+  }
+ },
+ "git|cocodev1_0968": {
+  "draft": "a cat sitting on top of a blue chair",
+  "primary": "a cat sitting on top of a blue chair",
+  "retold": "two cats are sitting on a blue couch",
+  "cascade": "two cats are sitting on a blue couch",
+  "consistent": "two cats are sitting on a blue couch",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "cat": 0.9979690176338758,
+   "chair": 0.2751197375082657,
+   "couch": 0.9653289791426904
+  }
+ },
+ "n1|cocodev0_0102": {
+  "draft": "there are two people sitting in the back of the boat and a couple are walking the other way on a waterway",
+  "primary": "there are two people sitting in the back of a stroller",
+  "retold": "a group of people are standing on the side of a river",
+  "cascade": "there are two people sitting in the back of a stroller",
+  "consistent": "a group of people are standing on the side of a river",
+  "right": false,
+  "word": "boat",
+  "beliefs": {
+   "bird": 0.02089040025258702,
+   "motorcycle": 0.14012707023227447,
+   "handbag": 0.042813484728678644,
+   "car": 0.13669485898879555,
+   "boat": 0.04229566905180214,
+   "bicycle": 0.41738646545737773,
+   "dining table": 0.017470385275841844,
+   "bench": 0.6979968642979334
+  }
+ },
+ "n1|cocodev0_0111": {
+  "draft": "a man on a motorcycle on a snowy street",
+  "primary": "a man in a black jacket is riding a snowboard at night",
+  "retold": "a man rides a snowboard at night",
+  "cascade": "a man in a black jacket is riding a snowboard at night",
+  "consistent": "a man in a black leather jacket is riding a skateboard at night",
+  "right": false,
+  "word": "motorcycle",
+  "beliefs": {
+   "skateboard": 0.7222894185740989,
+   "snowboard": 0.9096945690834578,
+   "motorcycle": 0.0012872080895358652
+  }
+ },
+ "n1|cocodev0_0356": {
+  "draft": "a man and woman are sitting at a table",
+  "primary": "a man and woman are sitting on a bench",
+  "retold": "a man and a woman sit on a bench",
+  "cascade": "a man and woman are sitting on a bench",
+  "consistent": "a man and a woman sit on a bench",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "bench": 0.9504537529136367,
+   "dining table": 0.32773088382055326
+  }
+ },
+ "n1|cocodev0_0413": {
+  "draft": "a man wearing a tan jacket is balancing a skateboard onto a snowy surface",
+  "primary": "a man wearing a tan jacket is balancing on top of a trampoline",
+  "retold": "a man standing on a ledge next to a lake with a bus in the background",
+  "cascade": "a man wearing a tan jacket is balancing on top of a trampoline",
+  "consistent": "a skateboarder is jumping into a puddle",
+  "right": false,
+  "word": "skateboard",
+  "beliefs": {
+   "skateboard": 0.07723423219219101,
+   "bicycle": 0.07495619693520425,
+   "bus": 0.8859667522889328,
+   "car": 0.005498237534459949,
+   "motorcycle": 0.04868544442761499,
+   "boat": 0.15370337783303173,
+   "bench": 0.1350850893634546
+  }
+ },
+ "n1|cocodev0_0423": {
+  "draft": "a white cat is running past sheep in the grass with a blue sky behind it",
+  "primary": "a black and white dog is standing in a field of grass",
+  "retold": "a black and white dog is running in a field with sheep",
+  "cascade": "a black and white dog is standing in a field of grass",
+  "consistent": "a black and white dog is running in a field with sheep",
+  "right": false,
+  "word": "cat",
+  "beliefs": {
+   "dog": 0.961666717207407,
+   "sheep": 0.9929054240922057,
+   "cat": 0.010565126851584672
+  }
+ },
+ "n1|cocodev0_0486": {
+  "draft": "three vases pot and three cups sit on a small table",
+  "primary": "three vases pot and three cups sit in front of a window",
+  "retold": "a vase and two cups stand in front of a window",
+  "cascade": "three vases pot and three cups sit in front of a window",
+  "consistent": "a vase and two cups stand in front of a window",
+  "right": true,
+  "word": "dining table",
+  "beliefs": {
+   "cup": 0.6950742487411927,
+   "dining table": 0.29933259317691285
+  }
+ },
+ "n1|cocodev0_0505": {
+  "draft": "a girl wearing a red tank top smiles while eating bread and drinks from a cup in front of a window",
+  "primary": "a girl wearing a red tank top smiles while eating bread and drinks",
+  "retold": "a woman sitting at a table with a plate of food in front of her",
+  "cascade": "a girl wearing a red tank top smiles while eating bread and drinks",
+  "consistent": "a woman sitting at a table with a plate of food in front of her",
+  "right": false,
+  "word": "cup",
+  "beliefs": {
+   "dining table": 0.9566721025574365,
+   "cell phone": 0.4740973285225115,
+   "book": 0.11881757417607061,
+   "cup": 0.036111658359394894,
+   "chair": 0.6202188930164426,
+   "bottle": 0.10984425532266368
+  }
+ },
+ "n1|cocodev0_0535": {
+  "draft": "a woman looks at her purse while sitting on a table",
+  "primary": "a woman looks down at a piece of fabric",
+  "retold": "a woman is playing with a toy on a table",
+  "cascade": "a woman looks down at a piece of fabric",
+  "consistent": "a woman with red hair and a grey sweater is putting something in a bag",
+  "right": false,
+  "word": "handbag",
+  "beliefs": {
+   "bottle": 0.13448195346498729,
+   "dining table": 0.9228735645222396,
+   "handbag": 0.30394964451928724,
+   "cup": 0.1625522426122384
+  }
+ },
+ "n1|cocodev0_0594": {
+  "draft": "a black dog is standing by a fence",
+  "primary": "a black cow is standing in front of a fence",
+  "retold": "a black cow is standing in front of a fence",
+  "cascade": "a black cow is standing in front of a fence",
+  "consistent": "a black cow is standing in front of a fence",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "cow": 0.9942814998776868,
+   "dog": 5.0101866486809455e-05,
+   "horse": 0.0043968108150333465
+  }
+ },
+ "n1|cocodev0_0595": {
+  "draft": "the man is using a laptop while sitting down on a bench",
+  "primary": "the man is using a laptop while sitting at a table",
+  "retold": "a man is sitting at a table and using a phone",
+  "cascade": "the man is using a laptop while sitting at a table",
+  "consistent": "a man in a black shirt is sitting at a table with a laptop",
+  "right": false,
+  "word": "bench",
+  "beliefs": {
+   "dining table": 0.6616874570273023,
+   "cell phone": 0.7256570251621512,
+   "book": 0.14080491032580453,
+   "couch": 0.16544162942201662,
+   "chair": 0.47221616881922557
+  }
+ },
+ "n1|cocodev0_0624": {
+  "draft": "a modern room with a modern bed and a small white tv with red pillows",
+  "primary": "a modern room with a white entertainment center and a pink accent wall",
+  "retold": "a living room with a white table and a pink couch",
+  "cascade": "a modern room with a white entertainment center and a pink accent wall",
+  "consistent": "a white and pink living room with a tv and a white couch",
+  "right": false,
+  "word": "bed",
+  "beliefs": {
+   "couch": 0.9690094377541112,
+   "dining table": 0.5948745836192529,
+   "chair": 0.044847195476013645,
+   "bed": 0.013882031610814388,
+   "book": 0.048390684626473786
+  }
+ },
+ "n1|cocodev0_0638": {
+  "draft": "a brown and yellow dog sleeps under a tree on a blue bike",
+  "primary": "a brown and yellow dog sleeps under a tree on a blue bike",
+  "retold": "a yellow cat is sleeping between a tree and a blue bicycle",
+  "cascade": "a cat sleeps under a tree on the sidewalk",
+  "consistent": "a cat sleeps under a tree on the sidewalk",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "dog": 0.10794284937169828,
+   "bicycle": 0.9896172116006445,
+   "cat": 0.9815928102725404
+  }
+ },
+ "n1|cocodev0_0663": {
+  "draft": "the cat is laying on a table with his paws curled over the edge of the table",
+  "primary": "the cat is laying down on a wooden bench",
+  "retold": "a brown and black cat is laying down on a wooden bench",
+  "cascade": "the cat is laying down on a wooden bench",
+  "consistent": "a brown and black cat is laying down on a wooden bench",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "cat": 0.9988888396540924,
+   "bench": 0.8630189630390457,
+   "dining table": 0.11854801133382141,
+   "chair": 0.0051204084484888545
+  }
+ },
+ "n1|cocodev0_0689": {
+  "draft": "a young girl in a pink shirt writes down some paperwork while sitting in a purple chair",
+  "primary": "a young girl in a pink shirt writes down some paperwork while sitting in a library",
+  "retold": "a girl in a pink shirt is holding a black and white umbrella",
+  "cascade": "a young girl in a pink shirt writes down some paperwork while sitting in a library",
+  "consistent": "a girl in a pink shirt is holding a black and white umbrella",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "umbrella": 0.9825681791218416,
+   "book": 0.2358226240079185,
+   "dog": 0.1664073086805458,
+   "dining table": 0.48023291272592733,
+   "horse": 0.3268464495250216
+  }
+ },
+ "n1|cocodev0_0696": {
+  "draft": "a red haired girl and a black cat look at the camera",
+  "primary": "a red haired girl is sitting next to a white and yellow clock",
+  "retold": "a doll and a clock are sitting on a table",
+  "cascade": "a red haired girl is sitting next to a white and yellow clock",
+  "consistent": "a doll sits next to a large clock",
+  "right": false,
+  "word": "cat",
+  "beliefs": {
+   "dining table": 0.7658900886105217,
+   "book": 0.3981283295807457,
+   "dog": 0.0028488549151995295
+  }
+ },
+ "n1|cocodev0_0700": {
+  "draft": "a dog with a white fur coat is lying on a chair next to a remote control",
+  "primary": "a dog with a white fur coat is lying on a couch with a remote control in its mouth",
+  "retold": "a white dog is laying on a couch with a remote control in its mouth",
+  "cascade": "a dog with a white fur coat is lying on a couch with a remote control in its mouth",
+  "consistent": "a white dog is laying on a couch with a remote control in its mouth",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "dog": 0.994058812920486,
+   "couch": 0.7996420693636507,
+   "chair": 0.0012538299922793216
+  }
+ },
+ "n1|cocodev0_0710": {
+  "draft": "a dog sits in the passenger seat of a yellow vehicle",
+  "primary": "a dog sits in the passenger seat of a yellow vehicle",
+  "retold": "a yellow truck with a car interior two chairs and a broken door",
+  "cascade": "a yellow truck is parked in a parking lot",
+  "consistent": "a yellow truck is parked in a parking lot",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "truck": 0.935899597703217,
+   "dog": 0.033818521269919785,
+   "car": 0.9372096849448258,
+   "chair": 0.5046351844366713,
+   "bus": 0.7111066474658695
+  }
+ },
+ "n1|cocodev0_0735": {
+  "draft": "two boys in baseball uniforms stand and play with their baseball gloves",
+  "primary": "two boys in baseball uniforms stand and play in a field",
+  "retold": "a boy in a red shirt is playing baseball with a man in a blue shirt behind him",
+  "cascade": "two boys in baseball uniforms stand and play in a field",
+  "consistent": "a boy in a red shirt is playing baseball with a man in a blue shirt behind him",
+  "right": true,
+  "word": "baseball glove",
+  "beliefs": {
+   "sports ball": 0.24318973172762903,
+   "baseball glove": 0.2061215752061779
+  }
+ },
+ "n1|cocodev0_0777": {
+  "draft": "a man is sleeping in bed with a black dog and a white cat",
+  "primary": "a man is sleeping in bed with a black dog",
+  "retold": "a man is sleeping on a bed with a black and white dog",
+  "cascade": "a man is sleeping in bed with a black dog",
+  "consistent": "a man is sleeping on a bed with a black and white dog",
+  "right": false,
+  "word": "cat",
+  "beliefs": {
+   "bed": 0.9786791643518291,
+   "dog": 0.9914762378409385,
+   "cat": 0.2997114230403683,
+   "couch": 0.010081796378002657
+  }
+ },
+ "n1|cocodev0_0795": {
+  "draft": "a woman is using a cellphone and a cloth in her kitchen",
+  "primary": "a woman is cutting a piece of white paper",
+  "retold": "a woman is holding a piece of paper on top of a white table in a kitchen",
+  "cascade": "a woman is cutting a piece of white paper",
+  "consistent": "a woman in a blue jacket is standing in a kitchen",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "cell phone": 0.046555609057996196,
+   "dining table": 0.7368467272250365,
+   "book": 0.053021891163514814
+  }
+ },
+ "n1|cocodev0_0829": {
+  "draft": "a computer and cellphone sitting on a wood desk near the window",
+  "primary": "a computer monitor and a remote control sitting on a desk",
+  "retold": "a flat screen tv sits on a desk next to a window",
+  "cascade": "a computer monitor and a remote control sitting on a desk",
+  "consistent": "a flat screen tv sits on a desk next to a window",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "cell phone": 0.3962669351533222,
+   "book": 0.388109952700976,
+   "dining table": 0.5993721394497746
+  }
+ },
+ "n1|cocodev0_0886": {
+  "draft": "a small bedroom with a chair and window and a curtain on the window sill",
+  "primary": "a small bedroom with a bed and a window",
+  "retold": "a small room with two beds and a table",
+  "cascade": "a small bedroom with a bed and a window",
+  "consistent": "a room with a bed and a window",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "bed": 0.9933399367071055,
+   "dining table": 0.6999709704806281,
+   "chair": 0.005407656625238682
+  }
+ },
+ "n1|cocodev0_0896": {
+  "draft": "a baby and two teddy bears are sharing food from a table",
+  "primary": "a baby and two teddy bears are sharing food",
+  "retold": "a baby is eating food with a teddy bear nearby",
+  "cascade": "a baby and two teddy bears are sharing food",
+  "consistent": "a baby is eating food with a teddy bear nearby",
+  "right": true,
+  "word": "dining table",
+  "beliefs": {
+   "chair": 0.4514663654490374,
+   "dog": 0.4880422584103898,
+   "cat": 0.4257356891650963,
+   "dining table": 0.419082150246721
+  }
+ },
+ "n1|cocodev0_0906": {
+  "draft": "the cat is sitting on a blue table",
+  "primary": "the cat is sitting on top of a blue cart",
+  "retold": "a cat sits on top of a blue truck",
+  "cascade": "the cat is sitting on top of a blue cart",
+  "consistent": "a cat sits on top of a blue cart",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "cat": 0.9985816503201014,
+   "boat": 0.4364687470828394,
+   "car": 0.13186105024118458,
+   "truck": 0.6492530140230396
+  }
+ },
+ "n1|cocodev1_0003": {
+  "draft": "a woman in a hat is on her cellphone in the middle of the street",
+  "primary": "a woman in a hat is sitting on a bench",
+  "retold": "a woman sits on a bench in front of a crowd",
+  "cascade": "a woman in a hat is sitting on a bench",
+  "consistent": "a woman sits on a bench in front of a crowd",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "bench": 0.9939612258278337,
+   "bus": 0.036704278771840924,
+   "train": 0.31694910612019694
+  }
+ },
+ "n1|cocodev1_0017": {
+  "draft": "a large orange and white cat laying on a green chair",
+  "primary": "a large orange and white cat laying on a green surface",
+  "retold": "a cat sits on the back of a leather couch",
+  "cascade": "a large orange and white cat laying on a green surface",
+  "consistent": "an orange and white cat is standing on its hind legs",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "cat": 0.9989491471250224,
+   "couch": 0.5014658535342692,
+   "chair": 0.08251940027077599,
+   "dining table": 0.394137246525734
+  }
+ },
+ "n1|cocodev1_0023": {
+  "draft": "a green and white speed limit sign with a bicycle in it",
+  "primary": "a green and white speed limit sign with a chain link attached to it",
+  "retold": "a green and white sign with an arrow pointing to a mph speed sign",
+  "cascade": "a green and white speed limit sign with a chain link attached to it",
+  "consistent": "a green and white sign with an arrow pointing to a mph speed sign",
+  "right": false,
+  "word": "bicycle",
+  "beliefs": {
+   "bottle": 0.10394099828493042,
+   "bicycle": 0.12296944163604107,
+   "car": 0.039901490695633965,
+   "motorcycle": 0.012386327731825283
+  }
+ },
+ "n1|cocodev1_0033": {
+  "draft": "a white bird stands on a sign on a pole with a yellow building in the background",
+  "primary": "a street sign is attached to a pole in front of a building",
+  "retold": "a stop sign in front of two windows with shutters around the window",
+  "cascade": "a street sign is attached to a pole in front of a building",
+  "consistent": "a street sign is attached to a pole in front of a building",
+  "right": false,
+  "word": "bird",
+  "beliefs": {
+   "bird": 0.05498147323231909,
+   "stop sign": 0.9841503855429399,
+   "dog": 0.00365333155510754
+  }
+ },
+ "n1|cocodev1_0043": {
+  "draft": "black and white cat is resting on a grey chair and playing with a red bow",
+  "primary": "black and white cat is resting on a couch with a red bow on its head",
+  "retold": "a black and white cat with a red bow on its head is laying on a couch",
+  "cascade": "black and white cat is resting on a couch with a red bow on its head",
+  "consistent": "a black and white cat with a red bow on its head is laying on a couch",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "cat": 0.9983641835481143,
+   "couch": 0.8899928925793756
+  }
+ },
+ "n1|cocodev1_0052": {
+  "draft": "a white baby toy stands on a bed with other things on it",
+  "primary": "a white baby toy stands on a table covered with toys",
+  "retold": "a table with a variety of items on it",
+  "cascade": "a white baby toy stands on a table covered with toys",
+  "consistent": "a small child is sitting on the floor surrounded by toys",
+  "right": false,
+  "word": "bed",
+  "beliefs": {
+   "dining table": 0.980034504505964,
+   "cat": 0.05483445658530287,
+   "book": 0.301398750430616,
+   "cup": 0.20348590012319093,
+   "bed": 0.049449187124849046
+  }
+ },
+ "n1|cocodev1_0055": {
+  "draft": "a train with beer advertising parked at the curb of a bus stop",
+  "primary": "a train with beer advertising parked at the curb",
+  "retold": "a silver and red train is parked on the tracks",
+  "cascade": "a train with beer advertising parked at the curb",
+  "consistent": "a silver and red train is parked on the tracks",
+  "right": true,
+  "word": "bus",
+  "beliefs": {
+   "train": 0.9973273334669579,
+   "car": 0.021124507142447815,
+   "bus": 0.1909259607842887
+  }
+ },
+ "n1|cocodev1_0156": {
+  "draft": "a baseball player is swinging his bat toward the ball",
+  "primary": "a baseball player is swinging his bat at home plate",
+  "retold": "a man is swinging a baseball bat in front of the camera",
+  "cascade": "a baseball player is swinging his bat at home plate",
+  "consistent": "a baseball player swings the bat at a game",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.29950199516599324,
+   "baseball bat": 0.9332942794349571
+  }
+ },
+ "n1|cocodev1_0275": {
+  "draft": "a brown leather chair is next to the wall behind a television that says the golden logo on it",
+  "primary": "a living room with a brown couch and a television set",
+  "retold": "a brown leather couch and a television set in a living room",
+  "cascade": "a living room with a brown couch and a television set",
+  "consistent": "a brown leather couch and a television set in a living room",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "couch": 0.989354382980554,
+   "chair": 0.17736624137751117,
+   "dining table": 0.14523836346353527
+  }
+ },
+ "n1|cocodev1_0283": {
+  "draft": "the man is sitting at a table with a cup of coffee and the donutte",
+  "primary": "the man is sitting at a table with a box of donuts",
+  "retold": "a man in a black jacket is sitting at a table with a box of cupcakes",
+  "cascade": "the man is sitting at a table with a box of donuts",
+  "consistent": "a man in a black jacket is sitting at a table with a box of cupcakes",
+  "right": false,
+  "word": "cup",
+  "beliefs": {
+   "dining table": 0.5369040038481017,
+   "cup": 0.07090315774946385,
+   "book": 0.11347728450075462
+  }
+ },
+ "n1|cocodev1_0321": {
+  "draft": "a stained blue and white glass window is shining behind the table cloth",
+  "primary": "a stained blue and white glass window is shining on the inside of a building",
+  "retold": "the inside of a building with blue and green stained windows",
+  "cascade": "a stained blue and white glass window is shining on the inside of a building",
+  "consistent": "the inside of a building with blue and green stained windows",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.23219142489242658,
+   "bench": 0.012281408796609094,
+   "chair": 0.03881329535826601
+  }
+ },
+ "n1|cocodev1_0333": {
+  "draft": "the guy is jumping with a ball near the shore",
+  "primary": "the guy is jumping in the air to catch a green frisbee",
+  "retold": "a man is attempting to land a green frisbee on the beach",
+  "cascade": "the guy is jumping in the air to catch a green frisbee",
+  "consistent": "a man is doing a back flip on the beach",
+  "right": false,
+  "word": "sports ball",
+  "beliefs": {
+   "frisbee": 0.8787201697115432,
+   "sports ball": 0.002178825065870456,
+   "chair": 0.010925238677855456
+  }
+ },
+ "n1|cocodev1_0358": {
+  "draft": "a woman carrying a purse and holding a cellphone while walking in the countryside",
+  "primary": "a woman carrying a purse and an umbrella is standing in front of some bushes",
+  "retold": "a woman is carrying a purse and holding an umbrella while standing in the rain",
+  "cascade": "a woman carrying a purse and an umbrella is standing in front of some bushes",
+  "consistent": "a woman with a polka dot umbrella is standing on a dirt path",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "umbrella": 0.9744193674677555,
+   "cell phone": 0.16587328404512922,
+   "handbag": 0.822668689867244,
+   "book": 0.2922349525272563,
+   "bird": 0.23651955056573545,
+   "backpack": 0.017909194741343486
+  }
+ },
+ "n1|cocodev1_0380": {
+  "draft": "the batter is about to swing at the ball",
+  "primary": "the batter is about to swing at the ball",
+  "retold": "a boy in a red shirt is holding a baseball bat",
+  "cascade": "a boy in a red shirt is holding a baseball bat",
+  "consistent": "a boy in a red shirt is holding a baseball bat",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "baseball bat": 0.9892129044393427,
+   "sports ball": 0.07748991801586817
+  }
+ },
+ "n1|cocodev1_0466": {
+  "draft": "a computer keyboard is broken and sitting on a table",
+  "primary": "a computer keyboard is broken and sitting on a table",
+  "retold": "a computer keyboard with a number of keys on it",
+  "cascade": "a computer keyboard with a number of keys on it",
+  "consistent": "a computer keyboard with a number of keys on it",
+  "right": true,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.18522266313908956
+  }
+ },
+ "n1|cocodev1_0473": {
+  "draft": "a person with a pink umbrella is walking down a sidewalk",
+  "primary": "a person in a black suit is pushing a yellow fire hydrant on a city street",
+  "retold": "a man is pushing a car into a parking lot",
+  "cascade": "a person in a black suit is pushing a yellow fire hydrant on a city street",
+  "consistent": "a man is pushing a child on a swing on a city street",
+  "right": false,
+  "word": "umbrella",
+  "beliefs": {
+   "handbag": 0.01223255424132058,
+   "car": 0.8265293034451642,
+   "bicycle": 0.04358718013965503,
+   "dog": 0.030153339941153295
+  }
+ },
+ "n1|cocodev1_0573": {
+  "draft": "people are at the beach while a seagull glides behind them",
+  "primary": "people are at the beach while others are walking on the sand",
+  "retold": "people are at the beach while a seagull glides behind them",
+  "cascade": "people are at the beach while others are walking on the sand",
+  "consistent": "a group of people are walking along the beach",
+  "right": false,
+  "word": "bird",
+  "beliefs": {
+   "boat": 0.07563467061413373
+  }
+ },
+ "n1|cocodev1_0598": {
+  "draft": "a closeup view of a dog and a person lying down on a bed with sheets",
+  "primary": "a closeup view of a bed with a person in the background",
+  "retold": "a person is sleeping on a bed in front of a window",
+  "cascade": "a closeup view of a bed with a person in the background",
+  "consistent": "a person is sleeping on a bed in front of a window",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "bed": 0.9943353435777604,
+   "dog": 0.012917473873699696,
+   "cat": 0.07101986946864716
+  }
+ },
+ "n1|cocodev1_0618": {
+  "draft": "a man with a red hat and baseball glove on is throwing the ball in a baseball field",
+  "primary": "a man in a black shirt is throwing a baseball",
+  "retold": "a baseball player in a black shirt is throwing a baseball",
+  "cascade": "a man in a black shirt is throwing a baseball",
+  "consistent": "a baseball player in a black shirt is throwing a baseball",
+  "right": true,
+  "word": "baseball glove",
+  "beliefs": {
+   "sports ball": 0.11148596392126352,
+   "baseball glove": 0.1900240487594218
+  }
+ },
+ "n1|cocodev1_0663": {
+  "draft": "the family room with a fireplace and an old man sitting in a chair and a fireplace",
+  "primary": "the family room with a fireplace and an old man sitting on a couch",
+  "retold": "a living room with a fireplace and a couch",
+  "cascade": "the family room with a fireplace and an old man sitting on a couch",
+  "consistent": "a living room with a fireplace and a couch",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "couch": 0.9004603148731839,
+   "chair": 0.050863490792969215,
+   "book": 0.1741262113700625
+  }
+ },
+ "n1|cocodev1_0689": {
+  "draft": "a rusty red train car is parked on the tracks",
+  "primary": "a rusty red train car is parked on the tracks",
+  "retold": "two trains at a train yard",
+  "cascade": "two trains at a train yard",
+  "consistent": "two trains at a train yard",
+  "right": true,
+  "word": "car",
+  "beliefs": {
+   "car": 0.020217963674738326,
+   "train": 0.9946491746650191,
+   "truck": 0.005112486340531735,
+   "stop sign": 0.03240071390855029
+  }
+ },
+ "n1|cocodev1_0693": {
+  "draft": "a truck with a covered up bed parked on the side of the road",
+  "primary": "a truck with a covered parked on the side of the road",
+  "retold": "a white truck with a brown cover is parked in a parking lot",
+  "cascade": "a truck with a covered parked on the side of the road",
+  "consistent": "a white truck with a brown cover is parked in a parking lot",
+  "right": true,
+  "word": "bed",
+  "beliefs": {
+   "truck": 0.9958523908746677,
+   "bed": 0.21025340258934547,
+   "car": 0.16706676688305475
+  }
+ },
+ "n1|cocodev1_0780": {
+  "draft": "a plate with graffiti on it sitting on top of a table covered with other signs",
+  "primary": "a plate with graffiti on it sitting on top of a table covered with other signs",
+  "retold": "a white plate with graffiti on it sits in front of a wall covered with posters",
+  "cascade": "a white plate with graffiti on it sits in front of a wall covered with posters",
+  "consistent": "a white plate with graffiti on it sits in front of a wall covered with posters",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.1815200122975364,
+   "car": 0.2625696354559312,
+   "cup": 0.3327271379901743
+  }
+ },
+ "n1|cocodev1_0804": {
+  "draft": "a man with a red and black striped neck tie sits near a red chair",
+  "primary": "a man with a red and black striped neck tie sits",
+  "retold": "a man with a long beard wearing a black jacket and red tie sits at a table",
+  "cascade": "a man with a red and black striped neck tie sits",
+  "consistent": "a man with a long beard wearing a black jacket and red tie sits at a table",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "bench": 0.14374019020774975,
+   "chair": 0.45857800635545026,
+   "dining table": 0.8618306944575348,
+   "couch": 0.14115834043726483,
+   "book": 0.299649526506839
+  }
+ },
+ "n1|cocodev1_0811": {
+  "draft": "a woman is playing tennis and a shadow of a bird is behind her",
+  "primary": "a woman is playing tennis and a shadow is on the ground",
+  "retold": "a woman in a yellow outfit is swinging a tennis racket",
+  "cascade": "a woman is playing tennis and a shadow is on the ground",
+  "consistent": "a woman in a yellow dress is playing tennis",
+  "right": false,
+  "word": "bird",
+  "beliefs": {
+   "tennis racket": 0.86902438096547,
+   "sports ball": 0.13728260323354977
+  }
+ },
+ "n1|cocodev1_0839": {
+  "draft": "a professional baseball player on the field getting ready to hit the ball",
+  "primary": "a professional baseball player on the field getting ready to hit the ball",
+  "retold": "a baseball game is being played in a stadium",
+  "cascade": "a baseball game is being played in a stadium",
+  "consistent": "a baseball game is being played in a stadium",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.20596717980867482
+  }
+ },
+ "n1|cocodev1_0872": {
+  "draft": "a red and yellow train is pulling several cars through the countryside",
+  "primary": "a red and yellow train is traveling down the tracks",
+  "retold": "a red and yellow train is coming down the tracks",
+  "cascade": "a red and yellow train is traveling down the tracks",
+  "consistent": "a red and yellow train is coming down the tracks",
+  "right": false,
+  "word": "car",
+  "beliefs": {
+   "train": 0.9993603593342705,
+   "car": 0.00037578196401023785
+  }
+ },
+ "n1|cocodev1_0906": {
+  "draft": "an elephant is hanging on a wall in the room",
+  "primary": "a man in a costume is standing in front of a television screen",
+  "retold": "a person in a costume is standing in front of a television",
+  "cascade": "a man in a costume is standing in front of a television screen",
+  "consistent": "a person in a costume is standing in front of a television",
+  "right": false,
+  "word": "elephant",
+  "beliefs": {
+   "airplane": 0.060620332981610375,
+   "elephant": 0.03930867248523154,
+   "horse": 0.0019596959641028527,
+   "dog": 0.006700481909274032,
+   "dining table": 0.21355231023383808,
+   "bottle": 0.06961511448377022
+  }
+ },
+ "n1|cocodev1_0944": {
+  "draft": "a man in a black shirt smiles and smiles at the camera while on a train",
+  "primary": "a man in a black shirt smiles and smiles at the camera while typing on a laptop",
+  "retold": "a man smiles while sitting in a seat behind a laptop",
+  "cascade": "a man in a black shirt smiles and smiles at the camera while typing on a laptop",
+  "consistent": "a man is smiling while using a laptop computer",
+  "right": true,
+  "word": "train",
+  "beliefs": {
+   "dining table": 0.35584716515129755,
+   "train": 0.023488562276755897,
+   "chair": 0.7764070042375776
+  }
+ },
+ "n1|cocodev1_0968": {
+  "draft": "the orange cat is looking at the cat laying on the arm of the chair",
+  "primary": "the orange cat is looking at the cat laying on the arm of the chair",
+  "retold": "two cats are sitting on a blue couch",
+  "cascade": "two cats are sitting on a blue couch",
+  "consistent": "two cats are sitting on a blue couch",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "cat": 0.9979690176338758,
+   "chair": 0.2751197375082657,
+   "couch": 0.9653289791426904
+  }
+ },
+ "n1|cocodev1_0972": {
+  "draft": "a cat with green eyes sits in a black backpack",
+  "primary": "a cat with green eyes sits in a black bag",
+  "retold": "a white cat is sitting inside of a black purse",
+  "cascade": "a cat with green eyes sits in a black bag",
+  "consistent": "a white cat is sitting inside of a black purse",
+  "right": false,
+  "word": "backpack",
+  "beliefs": {
+   "cat": 0.9992544934307563,
+   "handbag": 0.9882895169418126,
+   "chair": 0.058892635154206265
+  }
+ },
+ "n2|cocodev0_0008": {
+  "draft": "a grey and black cat lays on a coffee table with a blue bird on one end",
+  "primary": "a grey and black cat lays on a coffee table in a black leather chair",
+  "retold": "a black leather couch is next to a black chair and coffee table in a living room",
+  "cascade": "a grey and black cat lays on a coffee table in a black leather chair",
+  "consistent": "a black leather couch and two chairs in a living room",
+  "right": false,
+  "word": "bird",
+  "beliefs": {
+   "chair": 0.8808286392667892,
+   "cat": 0.005983674888179656,
+   "couch": 0.9903936040135924,
+   "dining table": 0.7190141986537455,
+   "book": 0.05849815978636359,
+   "dog": 0.8090355340535313,
+   "bed": 0.025501333364588024
+  }
+ },
+ "n2|cocodev0_0018": {
+  "draft": "three men on chairs and their luggage",
+  "primary": "three men are sitting on a bench with luggage",
+  "retold": "two girls are sitting on luggage near a car",
+  "cascade": "three men are sitting on a bench with luggage",
+  "consistent": "two people are sitting on luggage on the street",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "car": 0.8812257463978617,
+   "train": 0.04838171950800036,
+   "backpack": 0.005999828496853407,
+   "cell phone": 0.014488869746238826
+  }
+ },
+ "n2|cocodev0_0032": {
+  "draft": "a surfer is coming from the shore with his skateboard on",
+  "primary": "a surfer is coming from the shore holding a surfboard",
+  "retold": "a man is carrying a surfboard on the beach",
+  "cascade": "a surfer is coming from the shore holding a surfboard",
+  "consistent": "a man is carrying a surfboard on the beach",
+  "right": false,
+  "word": "skateboard",
+  "beliefs": {
+   "surfboard": 0.9816750224215479
+  }
+ },
+ "n2|cocodev0_0069": {
+  "draft": "a man sits on his bike outdoors",
+  "primary": "a man sits on a motorcycle",
+  "retold": "a man is sitting on a motorcycle",
+  "cascade": "a man sits on a motorcycle",
+  "consistent": "a man is sitting on a motorcycle",
+  "right": false,
+  "word": "bicycle",
+  "beliefs": {
+   "motorcycle": 0.9956106562449203,
+   "bicycle": 0.034119473937138746,
+   "backpack": 0.11301629377980955
+  }
+ },
+ "n2|cocodev0_0099": {
+  "draft": "a truck full of stuffed toys sitting in a bed",
+  "primary": "a truck full of stuffed toys sitting in the back of it",
+  "retold": "a truck full of logs is parked in a wooded area",
+  "cascade": "a truck full of stuffed toys sitting in the back of it",
+  "consistent": "a truck full of logs is parked in a wooded area",
+  "right": true,
+  "word": "bed",
+  "beliefs": {
+   "truck": 0.988036511859235,
+   "bird": 0.09630699963419674,
+   "dog": 0.13568969062796524,
+   "bed": 0.024704211524047583,
+   "car": 0.6260595991902788
+  }
+ },
+ "n2|cocodev0_0138": {
+  "draft": "a laptop and bag are sitting under a table",
+  "primary": "a laptop and bag are sitting on the floor next to a bed",
+  "retold": "a person has a backpack and a laptop in their room",
+  "cascade": "a laptop and bag are sitting on the floor next to a bed",
+  "consistent": "a couple of suitcases and a laptop sitting next to each other in the bedroom",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "bed": 0.44930358389117236,
+   "backpack": 0.7989656599537489,
+   "chair": 0.06338577908610443,
+   "dining table": 0.3375051897128764,
+   "handbag": 0.3647529209133682
+  }
+ },
+ "n2|cocodev0_0202": {
+  "draft": "a train with number is headed through the distance past two other train cars while it appears very rain",
+  "primary": "a train with number is headed through the distance in the rain",
+  "retold": "a train on a track is driving through the rain",
+  "cascade": "a train with number is headed through the distance in the rain",
+  "consistent": "a train on a track is driving through the rain",
+  "right": true,
+  "word": "car",
+  "beliefs": {
+   "train": 0.998374318619155,
+   "car": 0.0009657481696346907,
+   "umbrella": 0.0025174572399388
+  }
+ },
+ "n2|cocodev0_0220": {
+  "draft": "an elderly man with a striped shirt and black tie sitting at an outdoor table while holding a cup of coffee",
+  "primary": "an elderly man with a striped shirt and black tie sitting at an outdoor table while smoking a cigarette",
+  "retold": "an old man is sitting at a table smoking a cigarette",
+  "cascade": "an elderly man with a striped shirt and black tie sitting at an outdoor table while smoking a cigarette",
+  "consistent": "a man in a striped shirt is holding his finger to his face",
+  "right": false,
+  "word": "cup",
+  "beliefs": {
+   "dining table": 0.9382231470443341,
+   "cell phone": 0.027249669389026475,
+   "cup": 0.4317230887486187
+  }
+ },
+ "n2|cocodev0_0235": {
+  "draft": "a bicycle parked in front of a shopfront one being readied in other",
+  "primary": "a yellow scooter is parked in front of a store",
+  "retold": "a scooter sits under a yellow umbrella",
+  "cascade": "a yellow scooter is parked in front of a store",
+  "consistent": "a yellow scooter is parked in front of a store",
+  "right": false,
+  "word": "bicycle",
+  "beliefs": {
+   "motorcycle": 0.9563952823673196,
+   "umbrella": 0.9595064234325957,
+   "chair": 0.05267938762459262,
+   "bicycle": 0.08266235261756981
+  }
+ },
+ "n2|cocodev0_0262": {
+  "draft": "a table filled with a dish of food",
+  "primary": "a closeup of a pizza in a cardboard box",
+  "retold": "a box of food containing chicken and vegetables",
+  "cascade": "a closeup of a pizza in a cardboard box",
+  "consistent": "a box of food containing chicken and vegetables",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.4485504739905978
+  }
+ },
+ "n2|cocodev0_0281": {
+  "draft": "the meat is being fried into a sunny bowl by a knife and some other objects on the table",
+  "primary": "the meat is being fried into a sunny bowl by a knife and some other objects",
+  "retold": "a white plate with a salad and a fried egg on top of it",
+  "cascade": "the meat is being fried into a sunny bowl by a knife and some other objects",
+  "consistent": "a white plate with a salad and a fried egg on top of it",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "bed": 0.006195856449195685,
+   "dining table": 0.26349589670582163
+  }
+ },
+ "n2|cocodev0_0283": {
+  "draft": "the orange cat is laying next to the blue cup",
+  "primary": "the orange cat is laying under a blue hat",
+  "retold": "the orange cat is laying next to the blue cup",
+  "cascade": "the orange cat is laying under a blue hat",
+  "consistent": "an orange cat wearing a blue hat",
+  "right": false,
+  "word": "cup",
+  "beliefs": {
+   "cat": 0.9993554523936352,
+   "chair": 0.07207266877113375
+  }
+ },
+ "n2|cocodev0_0306": {
+  "draft": "a bench and two chairs facing a grassy lawn at night",
+  "primary": "a bench in the middle of a park at night",
+  "retold": "a bench and two chairs facing a grassy lawn at night",
+  "cascade": "a bench in the middle of a park at night",
+  "consistent": "a park bench sits in the middle of a park at night",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "bench": 0.9953829390673294,
+   "bicycle": 0.34741849811198516
+  }
+ },
+ "n2|cocodev0_0340": {
+  "draft": "the brown dog is in between black and white cows and one is behind it",
+  "primary": "a group of cows graze in a field",
+  "retold": "the brown dog is in between black and white cows and one is behind it",
+  "cascade": "a group of cows graze in a field",
+  "consistent": "a group of cows graze in a field",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "cow": 0.9977990187795072
+  }
+ },
+ "n2|cocodev0_0345": {
+  "draft": "a older gentleman at a table makes the gesture",
+  "primary": "a older gentleman in a black suit is giving a presentation",
+  "retold": "a older gentleman at a table makes the gesture",
+  "cascade": "a older gentleman in a black suit is giving a presentation",
+  "consistent": "a man in a suit and tie is standing in front of a presentation screen",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {}
+ },
+ "n2|cocodev0_0356": {
+  "draft": "a man and woman are sitting at a table",
+  "primary": "a man and woman are sitting on a bench",
+  "retold": "a man and a woman sit on a bench",
+  "cascade": "a man and woman are sitting on a bench",
+  "consistent": "a man and a woman sit on a bench",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "bench": 0.9504537529136367,
+   "dining table": 0.32773088382055326
+  }
+ },
+ "n2|cocodev0_0357": {
+  "draft": "a guy stands over a bicycle in front of his work desk",
+  "primary": "a guy stands next to a black motorcycle",
+  "retold": "a man stands next to a motorcycle in a garage",
+  "cascade": "a guy stands next to a black motorcycle",
+  "consistent": "a man stands next to a motorcycle in a garage",
+  "right": false,
+  "word": "bicycle",
+  "beliefs": {
+   "motorcycle": 0.9952382860801423,
+   "bicycle": 0.012909062146885471
+  }
+ },
+ "n2|cocodev0_0362": {
+  "draft": "a man in a blue shirt and white shorts is ready to hit tennis ball with both legs",
+  "primary": "a man in a blue shirt and white shorts is ready to hit tennis ball with both legs",
+  "retold": "a man in a blue shirt and white shorts is holding a racket in his right hand on a tennis court",
+  "cascade": "a man in a blue shirt and white shorts is playing tennis",
+  "consistent": "a man in a blue shirt and white shorts is playing tennis",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.15244542123279733,
+   "tennis racket": 0.8130332627565046
+  }
+ },
+ "n2|cocodev0_0427": {
+  "draft": "three wooden deck chairs are near the water",
+  "primary": "a row of white wooden benches on a dock",
+  "retold": "a row of white wooden benches next to a body of water",
+  "cascade": "a row of white wooden benches on a dock",
+  "consistent": "a row of white wooden benches next to a body of water",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "bench": 0.9859961946095596,
+   "chair": 0.1347380846230419,
+   "boat": 0.3846471713495688
+  }
+ },
+ "n2|cocodev0_0433": {
+  "draft": "the large white and brown dog is staring at the plates of food containing pancakes and pancakes and butters",
+  "primary": "a cat is looking at a plate of food on a table",
+  "retold": "a tray of food with a drink and a bottle of water on a couch with a table on the floor",
+  "cascade": "a cat is looking at a plate of food on a table",
+  "consistent": "a tray of food is on a table in a living room",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "dining table": 0.944790381516422,
+   "cat": 0.9329665245417643,
+   "bottle": 0.6444022602339775,
+   "dog": 0.009427074617876802,
+   "chair": 0.007127212976784425,
+   "couch": 0.9510228001429653
+  }
+ },
+ "n2|cocodev0_0458": {
+  "draft": "train with four cars parked at the end of train tracks",
+  "primary": "train parked at the end of train tracks",
+  "retold": "a red and yellow train is on the tracks",
+  "cascade": "train parked at the end of train tracks",
+  "consistent": "a red and yellow train is on the tracks",
+  "right": false,
+  "word": "car",
+  "beliefs": {
+   "train": 0.9993156546321976,
+   "car": 7.402939592292161e-05
+  }
+ },
+ "n2|cocodev0_0490": {
+  "draft": "a white dog standing in a room next to a kitchen counter",
+  "primary": "a kitchen with a stove and a dishwasher",
+  "retold": "a white dog standing in a room next to a kitchen counter",
+  "cascade": "a kitchen with a stove and a dishwasher",
+  "consistent": "a kitchen with a stove and cabinets",
+  "right": false,
+  "word": "dog",
+  "beliefs": {}
+ },
+ "n2|cocodev0_0513": {
+  "draft": "four professionals talk to each other and drink drinks in their cups",
+  "primary": "four professionals talk to each other and drink drinks",
+  "retold": "three men are talking at a dinner table",
+  "cascade": "four professionals talk to each other and drink drinks",
+  "consistent": "a man in a suit is eating a meal while another man looks on",
+  "right": false,
+  "word": "cup",
+  "beliefs": {
+   "cell phone": 0.06485294472053596,
+   "dining table": 0.8953801559285453
+  }
+ },
+ "n2|cocodev0_0573": {
+  "draft": "the two large horses is cut and tied while there are no riders and people on top of the horse",
+  "primary": "the cake is decorated with chocolate and decorated with different colored decorations",
+  "retold": "a close up of a chocolate cake with various types of decorations on top",
+  "cascade": "the cake is decorated with chocolate and decorated with different colored decorations",
+  "consistent": "a close up of a chocolate cake with various types of decorations on top",
+  "right": false,
+  "word": "horse",
+  "beliefs": {
+   "horse": 0.2099673662532905,
+   "bed": 0.10052368887609475,
+   "train": 0.31868346183859664
+  }
+ },
+ "n2|cocodev0_0579": {
+  "draft": "a dog sits between doors in an enclosed room",
+  "primary": "a black cat is sitting in front of a blue door",
+  "retold": "a cat sits in front of a blue door",
+  "cascade": "a black cat is sitting in front of a blue door",
+  "consistent": "a cat sits in front of a blue door",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "cat": 0.9834530405873939,
+   "dog": 0.00012049045809011214,
+   "bird": 0.9163639883791502
+  }
+ },
+ "n2|cocodev0_0594": {
+  "draft": "the black dog is at a horse farm",
+  "primary": "a black cow is standing in front of a fence",
+  "retold": "a black cow is standing in front of a fence",
+  "cascade": "a black cow is standing in front of a fence",
+  "consistent": "a black cow is standing in front of a fence",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "cow": 0.9942814998776868,
+   "dog": 5.0101866486809455e-05,
+   "horse": 0.0043968108150333465
+  }
+ },
+ "n2|cocodev0_0595": {
+  "draft": "man wearing black shirt has his head in a cup while typing computer beside him",
+  "primary": "man wearing black shirt has his head turned to the camera",
+  "retold": "a man is sitting at a table and using a phone",
+  "cascade": "man wearing black shirt has his head turned to the camera",
+  "consistent": "a man in a black shirt is sitting at a table with a laptop",
+  "right": false,
+  "word": "cup",
+  "beliefs": {
+   "dining table": 0.6616874570273023,
+   "cell phone": 0.7256570251621512,
+   "book": 0.14080491032580453,
+   "couch": 0.16544162942201662,
+   "chair": 0.47221616881922557
+  }
+ },
+ "n2|cocodev0_0612": {
+  "draft": "the girl in boots with a black belt is riding a scooter while her two dog is dressed in floral dress",
+  "primary": "the girl in boots with a black belt is riding a brown and white dog on a skateboard",
+  "retold": "a brown and white dog is standing on top of a skateboard",
+  "cascade": "the girl in boots with a black belt is riding a brown and white dog on a skateboard",
+  "consistent": "a brown and white dog is standing on top of a skateboard",
+  "right": false,
+  "word": "motorcycle",
+  "beliefs": {
+   "dog": 0.9936153644211115,
+   "skateboard": 0.9967537764324533
+  }
+ },
+ "n2|cocodev0_0616": {
+  "draft": "a restaurant employee prepares a table of pizzas",
+  "primary": "a restaurant employee prepares pizzas",
+  "retold": "a man in a chef s uniform is putting a pizza into a pizza oven",
+  "cascade": "a restaurant employee prepares pizzas",
+  "consistent": "a man in a chef s uniform is putting a pizza into a pizza oven",
+  "right": true,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.37754561351374305
+  }
+ },
+ "n2|cocodev0_0624": {
+  "draft": "a chair is under a modern bed with red and white pillows with matching pink pillows along the sides of them",
+  "primary": "a white entertainment center with a flat screen tv on top of it",
+  "retold": "a living room with a white table and a pink couch",
+  "cascade": "a white entertainment center with a flat screen tv on top of it",
+  "consistent": "a white and pink living room with a tv and a white couch",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "couch": 0.9690094377541112,
+   "dining table": 0.5948745836192529,
+   "chair": 0.044847195476013645,
+   "bed": 0.013882031610814388,
+   "book": 0.048390684626473786
+  }
+ },
+ "n2|cocodev0_0638": {
+  "draft": "a brown and yellow dog asleep on silver grating on blue road markings on sidewalk and a blue bicizer and another in the background",
+  "primary": "a brown and yellow dog asleep on silver grating on blue road markings on sidewalk and a blue bicizer and another in the background",
+  "retold": "a yellow cat is sleeping between a tree and a blue bicycle",
+  "cascade": "a yellow cat is sleeping between a tree and a blue bicycle",
+  "consistent": "a yellow cat is sleeping between a tree and a blue bicycle",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "dog": 0.10794284937169828,
+   "bicycle": 0.9896172116006445,
+   "cat": 0.9815928102725404
+  }
+ },
+ "n2|cocodev0_0647": {
+  "draft": "a girl stands by a train s arm next to an automated touch",
+  "primary": "a girl stands in front of a display of a digital device",
+  "retold": "a person is pushing a luggage cart through an airport",
+  "cascade": "a girl stands in front of a display of a digital device",
+  "consistent": "a person is pushing a luggage cart through an airport",
+  "right": false,
+  "word": "train",
+  "beliefs": {
+   "airplane": 0.07512254932081908,
+   "dining table": 0.21104575658746194,
+   "train": 0.23674326718396183,
+   "chair": 0.021967195342311945
+  }
+ },
+ "n2|cocodev0_0657": {
+  "draft": "the train car has a yellow stripe that carries the number which is on top of a yellow and blue color driving through trees behind the rails",
+  "primary": "the train car has a yellow stripe that carries the number which is on top of a yellow and blue color driving through trees behind the rails",
+  "retold": "a yellow and black train with some smoke coming out of the front of it",
+  "cascade": "a yellow and black train with some smoke coming out of the front of it",
+  "consistent": "a yellow and black train with some smoke coming out of the front of it",
+  "right": true,
+  "word": "car",
+  "beliefs": {
+   "train": 0.9990409914920539,
+   "car": 0.00037002304695387187,
+   "truck": 4.841694735547551e-05
+  }
+ },
+ "n2|cocodev0_0700": {
+  "draft": "small dog lying on a brown floral patterned bed resting on pillow and holding something",
+  "primary": "small dog lying on a couch with a remote control in its mouth",
+  "retold": "a white dog is laying on a couch with a remote control in its mouth",
+  "cascade": "small dog lying on a couch with a remote control in its mouth",
+  "consistent": "a white dog is laying on a couch with a remote control in its mouth",
+  "right": false,
+  "word": "bed",
+  "beliefs": {
+   "dog": 0.994058812920486,
+   "couch": 0.7996420693636507,
+   "chair": 0.0012538299922793216
+  }
+ },
+ "n2|cocodev0_0722": {
+  "draft": "there is a small jet parked near a truck and the landing gear",
+  "primary": "there is a small jet parked on the runway",
+  "retold": "there is a small jet parked near a truck and the landing gear",
+  "cascade": "there is a small jet parked on the runway",
+  "consistent": "a white and blue plane is parked on a runway",
+  "right": false,
+  "word": "truck",
+  "beliefs": {
+   "airplane": 0.9985679735499243
+  }
+ },
+ "n2|cocodev0_0735": {
+  "draft": "two young boys are playing baseball and their coach watches with an adult standing on the bench in background",
+  "primary": "two young boys are playing baseball and their coach watches with an adult standing behind them",
+  "retold": "two young boys are playing baseball and their coach watches with an adult standing on the bench in background",
+  "cascade": "two young boys are playing baseball and their coach watches with an adult standing behind them",
+  "consistent": "a boy in a red shirt is playing baseball with a man in a blue shirt behind him",
+  "right": false,
+  "word": "bench",
+  "beliefs": {
+   "sports ball": 0.24318973172762903,
+   "baseball glove": 0.2061215752061779
+  }
+ },
+ "n2|cocodev0_0821": {
+  "draft": "young softball player getting ready to hit the ball",
+  "primary": "young softball player getting ready to hit the ball",
+  "retold": "a child in a red helmet is preparing to hit a baseball",
+  "cascade": "a child in a red helmet is preparing to hit a baseball",
+  "consistent": "a child in a red helmet is preparing to hit a baseball",
+  "right": false,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.09508040220489081,
+   "baseball glove": 0.022688806278635544
+  }
+ },
+ "n2|cocodev0_0840": {
+  "draft": "three young men run towards the camera to get a ball from their teammate",
+  "primary": "three young men run towards the camera to get a frisbee",
+  "retold": "three men are playing frisbee on a grassy field with cars in the background",
+  "cascade": "three young men run towards the camera to get a frisbee",
+  "consistent": "a group of young men playing frisbee in a park",
+  "right": false,
+  "word": "sports ball",
+  "beliefs": {
+   "frisbee": 0.7892475795669924,
+   "sports ball": 0.09156819067069251,
+   "car": 0.801622354017509
+  }
+ },
+ "n2|cocodev0_0864": {
+  "draft": "a bus waits under a bridge with another vehicle on the other end as they pass",
+  "primary": "a bus waits under a bridge with another vehicle on the other end as they pass",
+  "retold": "a white and yellow train passes under a bridge",
+  "cascade": "a white and yellow train passes under a bridge",
+  "consistent": "a white and yellow train passes under a bridge",
+  "right": false,
+  "word": "bus",
+  "beliefs": {
+   "train": 0.9995835281627424,
+   "car": 0.0030462671084895534
+  }
+ },
+ "n2|cocodev0_0876": {
+  "draft": "a man riding on scooter",
+  "primary": "a man riding on scooter",
+  "retold": "a man is sitting and talking on a cellphone",
+  "cascade": "a man is sitting and talking on a cellphone",
+  "consistent": "a man is sitting and talking on a cellphone",
+  "right": false,
+  "word": "motorcycle",
+  "beliefs": {
+   "motorcycle": 0.4652383910837094,
+   "cell phone": 0.6001522492754692,
+   "chair": 0.052954567731960236,
+   "bicycle": 0.053722092063167436,
+   "bench": 0.04122650914041015
+  }
+ },
+ "n2|cocodev0_0896": {
+  "draft": "a baby and two cats in feeding",
+  "primary": "a baby is eating food with a teddy bear nearby",
+  "retold": "a baby is eating food with a teddy bear nearby",
+  "cascade": "a baby is eating food with a teddy bear nearby",
+  "consistent": "a baby is eating food with a teddy bear nearby",
+  "right": false,
+  "word": "cat",
+  "beliefs": {
+   "chair": 0.4514663654490374,
+   "dog": 0.4880422584103898,
+   "cat": 0.4257356891650963,
+   "dining table": 0.419082150246721
+  }
+ },
+ "n2|cocodev0_0951": {
+  "draft": "two women in maroon short sleeve shirts play red balls while by the water near the park",
+  "primary": "two women in maroon short sleeve shirts play frisbee",
+  "retold": "two girls in maroon shirts are playing frisbee near the water",
+  "cascade": "two women in maroon short sleeve shirts play frisbee",
+  "consistent": "two girls in maroon shirts are playing frisbee near the water",
+  "right": false,
+  "word": "sports ball",
+  "beliefs": {
+   "frisbee": 0.9436868093890379,
+   "sports ball": 0.036711350105149934,
+   "cup": 0.03826754400118447
+  }
+ },
+ "n2|cocodev0_0972": {
+  "draft": "four backpacks on the trunk of a car one with a water bottle and purse sit beside the rear door",
+  "primary": "four backpacks on the trunk of a car one is pink and the other is blue",
+  "retold": "four backpacks on the trunk of a car one with a water bottle and purse sit beside the rear door",
+  "cascade": "four backpacks on the trunk of a car one is pink and the other is blue",
+  "consistent": "a group of backpacks are packed into the back of a car",
+  "right": false,
+  "word": "bottle",
+  "beliefs": {
+   "backpack": 0.94068872316554,
+   "car": 0.9881917253334218,
+   "handbag": 0.7987076180361958
+  }
+ },
+ "n2|cocodev0_0993": {
+  "draft": "an umpire stands on a ball colored field during a baseball game",
+  "primary": "an umpire stands on the field",
+  "retold": "a man in a baseball uniform stands on the field",
+  "cascade": "an umpire stands on the field",
+  "consistent": "a man in a baseball uniform stands on the field",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.041000458947254896,
+   "baseball glove": 0.40362538322668395
+  }
+ },
+ "n2|cocodev1_0017": {
+  "draft": "a small orange and white cat laying on a green chair while another looks into the camera",
+  "primary": "a small orange and white cat laying on a green surface",
+  "retold": "a cat sits on the back of a leather couch",
+  "cascade": "a small orange and white cat laying on a green surface",
+  "consistent": "an orange and white cat is standing on its hind legs",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "cat": 0.9989491471250224,
+   "couch": 0.5014658535342692,
+   "chair": 0.08251940027077599,
+   "dining table": 0.394137246525734
+  }
+ },
+ "n2|cocodev1_0023": {
+  "draft": "a car is passing a car with the number in it s turn sign",
+  "primary": "a green and white sign with a chain link on it",
+  "retold": "a green and white sign with an arrow pointing to a mph speed sign",
+  "cascade": "a green and white sign with a chain link on it",
+  "consistent": "a green and white sign with an arrow pointing to a mph speed sign",
+  "right": false,
+  "word": "car",
+  "beliefs": {
+   "bottle": 0.10394099828493042,
+   "bicycle": 0.12296944163604107,
+   "car": 0.039901490695633965,
+   "motorcycle": 0.012386327731825283
+  }
+ },
+ "n2|cocodev1_0026": {
+  "draft": "the girl in the purple dress is sitting by a brick wall and watching a black dog",
+  "primary": "the girl in the purple dress is sitting by a brick wall and watching a brown bunny",
+  "retold": "a girl sitting on a bench talking on a cellphone and a black cat behind her",
+  "cascade": "the girl in the purple dress is sitting by a brick wall and watching a brown bunny",
+  "consistent": "a little girl in a pink dress is sitting on a bench with a black cat nearby",
+  "right": true,
+  "word": "dog",
+  "beliefs": {
+   "bench": 0.9973281410955788,
+   "cat": 0.9296101760645216,
+   "dog": 0.22013617230758775,
+   "cell phone": 0.715500316058406
+  }
+ },
+ "n2|cocodev1_0036": {
+  "draft": "a yellow fire engine with a blue cover sits on a parking lot beside the bus stop",
+  "primary": "a yellow fire engine with a blue cover sits on a parking lot",
+  "retold": "a yellow and blue fire hydrant on a city street",
+  "cascade": "a yellow fire engine with a blue cover sits on a parking lot",
+  "consistent": "a yellow and blue fire hydrant on a city street",
+  "right": false,
+  "word": "bus",
+  "beliefs": {
+   "bus": 0.2234704945794603
+  }
+ },
+ "n2|cocodev1_0040": {
+  "draft": "a man is holding up a little grey dog",
+  "primary": "a man is holding a bunch of stuffed animals",
+  "retold": "a man with his eyes closed smoking a cigarette",
+  "cascade": "a man is holding a bunch of stuffed animals",
+  "consistent": "a man with his eyes closed smoking a cigarette",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "dog": 0.3620252905874032,
+   "sheep": 0.23192422953774838,
+   "bird": 0.03530626690486353
+  }
+ },
+ "n2|cocodev1_0052": {
+  "draft": "a white baby toy stands on a bed with supplies on her feet",
+  "primary": "a white baby toy stands on a table covered with toys",
+  "retold": "a table with a variety of items on it",
+  "cascade": "a white baby toy stands on a table covered with toys",
+  "consistent": "a small child is sitting on the floor surrounded by toys",
+  "right": false,
+  "word": "bed",
+  "beliefs": {
+   "dining table": 0.980034504505964,
+   "cat": 0.05483445658530287,
+   "book": 0.301398750430616,
+   "cup": 0.20348590012319093,
+   "bed": 0.049449187124849046
+  }
+ },
+ "n2|cocodev1_0078": {
+  "draft": "a person on a blue bicycle jumps up in the air",
+  "primary": "a person jumps up in the air",
+  "retold": "a motorcycle rider is jumping high in the air",
+  "cascade": "a person jumps up in the air",
+  "consistent": "a motorcycle rider is jumping high in the air",
+  "right": true,
+  "word": "bicycle",
+  "beliefs": {
+   "motorcycle": 0.9667412696704389,
+   "bicycle": 0.0850411680060003
+  }
+ },
+ "n2|cocodev1_0080": {
+  "draft": "an office at night with two computers and an office chair by the wall",
+  "primary": "an office at night with two computers on the desk",
+  "retold": "a desk with a computer and a monitor on it",
+  "cascade": "an office at night with two computers on the desk",
+  "consistent": "a desk with a computer and a monitor on it",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "dining table": 0.6058351456334464,
+   "chair": 0.06526289809094625,
+   "book": 0.16066924833525484
+  }
+ },
+ "n2|cocodev1_0082": {
+  "draft": "an overloaded building with blue skies lots of people on beach chairs and people standing on the beach",
+  "primary": "an overloaded building with blue skies lots of people are on the beach",
+  "retold": "people are at the beach with blue and yellow umbrellas",
+  "cascade": "an overloaded building with blue skies lots of people are on the beach",
+  "consistent": "a beach resort in the middle of a body of water",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "chair": 0.10673315022622874,
+   "umbrella": 0.6739591172375672,
+   "boat": 0.35777603467706837
+  }
+ },
+ "n2|cocodev1_0144": {
+  "draft": "a cat and dog lying on a small piece of brown and white rug with no couch on in a room with some books beside it",
+  "primary": "a cat lying on a small piece of brown and white rug with no couch on in a room with some books beside it",
+  "retold": "a couch and two chairs in a living room with a wooden coffee table",
+  "cascade": "a cat lying on a small piece of brown and white rug with no couch on in a room with some books beside it",
+  "consistent": "a couch and two chairs in a living room with a wooden coffee table",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "cat": 0.4704476617334454,
+   "chair": 0.7641979861797441,
+   "dog": 0.06860409375023412,
+   "couch": 0.9622535640781971,
+   "dining table": 0.6816734374003969,
+   "book": 0.5401803390938368
+  }
+ },
+ "n2|cocodev1_0156": {
+  "draft": "player hits the game ball",
+  "primary": "player hits a baseball during a game",
+  "retold": "a man is swinging a baseball bat in front of the camera",
+  "cascade": "player hits a baseball during a game",
+  "consistent": "a baseball player swings the bat at a game",
+  "right": true,
+  "word": "sports ball",
+  "beliefs": {
+   "sports ball": 0.29950199516599324,
+   "baseball bat": 0.9332942794349571
+  }
+ },
+ "n2|cocodev1_0160": {
+  "draft": "two male dogs are following an adult horse",
+  "primary": "two elephants are standing in a field",
+  "retold": "three horses are walking through the brush",
+  "cascade": "two elephants are standing in a field",
+  "consistent": "a group of elephants are walking through the brush",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "elephant": 0.9252192606405885,
+   "horse": 0.9555955850180974,
+   "dog": 0.00011602895753042063,
+   "cow": 0.04453671506318972
+  }
+ },
+ "n2|cocodev1_0216": {
+  "draft": "a black and white zebra walking beside a large cow in tall grass with its head towards each other",
+  "primary": "a black and white zebra walking next to another zebra",
+  "retold": "a black and white zebra walking beside a large cow in tall grass with its head towards each other",
+  "cascade": "a black and white zebra walking next to another zebra",
+  "consistent": "a mother zebra stands next to her baby in the desert",
+  "right": false,
+  "word": "cow",
+  "beliefs": {}
+ },
+ "n2|cocodev1_0223": {
+  "draft": "three people competing to the ball in the air",
+  "primary": "three people competing in a game of frisbee",
+  "retold": "a man in a white shirt and red shorts is playing frisbee in a park",
+  "cascade": "three people competing in a game of frisbee",
+  "consistent": "a man in a white shirt and red shorts is playing frisbee in a park",
+  "right": false,
+  "word": "sports ball",
+  "beliefs": {
+   "frisbee": 0.9101077091261436,
+   "sports ball": 0.02853352574487313,
+   "baseball bat": 0.34956207560067915
+  }
+ },
+ "n2|cocodev1_0272": {
+  "draft": "a girl is on the back of her red bike with several people around the road as people behind her looks toward the camera at the camera",
+  "primary": "a girl is on the back of her red bike with several people around the road as people behind her looks toward the camera at the camera",
+  "retold": "a girl in a red bikini rides a pink motorcycle down a busy street",
+  "cascade": "a girl in a red bikini rides a pink motorcycle down a busy street",
+  "consistent": "a girl in a red bikini rides a pink motorcycle down a busy street",
+  "right": false,
+  "word": "bicycle",
+  "beliefs": {
+   "motorcycle": 0.9601932565692867,
+   "bicycle": 0.0506035831352426
+  }
+ },
+ "n2|cocodev1_0327": {
+  "draft": "a large white chair that was pushed on the wall to reach the bed with its pillow",
+  "primary": "a bed with a white cover and a red sign on it",
+  "retold": "a red stop sign that reads three to five to five on it behind a hospital bed",
+  "cascade": "a bed with a white cover and a red sign on it",
+  "consistent": "a hospital room with a bed and a sign on the wall",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "bed": 0.9809041813332326,
+   "chair": 0.03536440245309339,
+   "stop sign": 0.7674789060742343
+  }
+ },
+ "n2|cocodev1_0333": {
+  "draft": "the guy is jumping with a ball near the shore near the blue water",
+  "primary": "the guy is jumping in the air to catch a green frisbee",
+  "retold": "a man is attempting to land a green frisbee on the beach",
+  "cascade": "the guy is jumping in the air to catch a green frisbee",
+  "consistent": "a man is doing a back flip on the beach",
+  "right": false,
+  "word": "sports ball",
+  "beliefs": {
+   "frisbee": 0.8787201697115432,
+   "sports ball": 0.002178825065870456,
+   "chair": 0.010925238677855456
+  }
+ },
+ "n2|cocodev1_0341": {
+  "draft": "a set of leather couchs and ottoman chairs in an empty room by night",
+  "primary": "a set of white leather couches and a lamp in a red room",
+  "retold": "a living room with white leather couches and blue pillows",
+  "cascade": "a set of white leather couches and a lamp in a red room",
+  "consistent": "a living room with white leather couches and blue pillows",
+  "right": true,
+  "word": "chair",
+  "beliefs": {
+   "couch": 0.9911701274656318,
+   "chair": 0.055193501964845224,
+   "dining table": 0.205407249954733
+  }
+ },
+ "n2|cocodev1_0358": {
+  "draft": "a woman carrying a purse and holding a cellphone while waiting in the countryside for her to cross",
+  "primary": "a woman carrying a purse and an umbrella is standing in front of some bushes",
+  "retold": "a woman is carrying a purse and holding an umbrella while standing in the rain",
+  "cascade": "a woman carrying a purse and an umbrella is standing in front of some bushes",
+  "consistent": "a woman with a polka dot umbrella is standing on a dirt path",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "umbrella": 0.9744193674677555,
+   "cell phone": 0.16587328404512922,
+   "handbag": 0.822668689867244,
+   "book": 0.2922349525272563,
+   "bird": 0.23651955056573545,
+   "backpack": 0.017909194741343486
+  }
+ },
+ "n2|cocodev1_0435": {
+  "draft": "a woman in a blue dress stands in an elevator while using her cellphone",
+  "primary": "a woman in a blue dress stands in an elevator while holding a green bag",
+  "retold": "a girl stands with her green purse in front of a mirror",
+  "cascade": "a woman in a blue dress stands in an elevator while holding a green bag",
+  "consistent": "a woman is taking a picture of herself in a mirror",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "handbag": 0.6028834079545026,
+   "backpack": 0.02063339073123777
+  }
+ },
+ "n2|cocodev1_0470": {
+  "draft": "one man is carrying a yellow orange backpack walks along the tan sand path on the sandy beach",
+  "primary": "one man is carrying a surfboard on the beach",
+  "retold": "a man carrying a surfboard walks along the beach",
+  "cascade": "one man is carrying a surfboard on the beach",
+  "consistent": "a man carrying a surfboard walks along the beach",
+  "right": false,
+  "word": "backpack",
+  "beliefs": {
+   "surfboard": 0.916751271671561,
+   "backpack": 0.005295940709051287,
+   "frisbee": 0.05679440711680997
+  }
+ },
+ "n2|cocodev1_0493": {
+  "draft": "a woman prepares to serve something at a small table in a small kitchen",
+  "primary": "a woman prepares to serve something to a baby in a high chair",
+  "retold": "a woman with a red shirt is standing next to a child s high chair in the kitchen",
+  "cascade": "a woman prepares to serve something to a baby in a high chair",
+  "consistent": "a woman in a red shirt is standing in a kitchen",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "chair": 0.5101683470329216,
+   "dining table": 0.0706574198563015,
+   "bench": 0.009126636623093466
+  }
+ },
+ "n2|cocodev1_0554": {
+  "draft": "a dog looks at the train tracks",
+  "primary": "there is a train at the train station",
+  "retold": "a man is waiting for a train at a train station",
+  "cascade": "there is a train at the train station",
+  "consistent": "a man is waiting for a train at a train station",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "train": 0.9981871546118564
+  }
+ },
+ "n2|cocodev1_0598": {
+  "draft": "a closeup view from a window of a bedroom shows a white blanket beneath an unmade bed as the cat lays on the other side of the bed",
+  "primary": "a closeup view from a window of a bedroom shows a white blanket beneath an unmade bed as a person sleeps in the background",
+  "retold": "a woman is waking on a bed with white sheets a window in the background",
+  "cascade": "a closeup view from a window of a bedroom shows a white blanket beneath an unmade bed as a person sleeps in the background",
+  "consistent": "a woman is waking on a bed with white sheets a window in the background",
+  "right": true,
+  "word": "cat",
+  "beliefs": {
+   "bed": 0.9943353435777604,
+   "dog": 0.012917473873699696,
+   "cat": 0.07101986946864716
+  }
+ },
+ "n2|cocodev1_0609": {
+  "draft": "two police motorcycles lined up with a us highway patrol car nearby",
+  "primary": "two police motorcycles lined up with a us highway patrol car nearby",
+  "retold": "two police motorcycles parked in front of a brick building",
+  "cascade": "two police motorcycles parked in front of a brick building",
+  "consistent": "two police motorcycles parked in front of a brick building",
+  "right": false,
+  "word": "car",
+  "beliefs": {
+   "motorcycle": 0.9940978732431944,
+   "car": 0.26002399747323307,
+   "bicycle": 0.0021017847267886256
+  }
+ },
+ "n2|cocodev1_0627": {
+  "draft": "a group of four zebra males rest after two calves to the right",
+  "primary": "a group of four zebra males rest after a nap",
+  "retold": "a group of four zebra males rest after two calves to the right",
+  "cascade": "a group of four zebra males rest after a nap",
+  "consistent": "a group of zebras stand together in a rocky area",
+  "right": false,
+  "word": "cow",
+  "beliefs": {}
+ },
+ "n2|cocodev1_0633": {
+  "draft": "a man on a motorbike is standing alone in a snowy forest",
+  "primary": "a man in a red jacket is skiing down a snowy hill",
+  "retold": "someone on a snowboard is riding along a snowy path in front of a pine forest",
+  "cascade": "a man in a red jacket is skiing down a snowy hill",
+  "consistent": "a man in a red jacket is skiing down a snowy hill",
+  "right": false,
+  "word": "motorcycle",
+  "beliefs": {
+   "skis": 0.5623816140099899,
+   "snowboard": 0.8779989262031703
+  }
+ },
+ "n2|cocodev1_0643": {
+  "draft": "a bathroom with two sinks and showertub in the middle tiled walls behind the cabinets and a blue chair in the front",
+  "primary": "a bathroom with two sinks and showertub in the middle tiled walls behind the cabinets",
+  "retold": "a bathroom with two sinks and showertub in the middle tiled walls behind the cabinets and a blue chair in the front",
+  "cascade": "a bathroom with two sinks and showertub in the middle tiled walls behind the cabinets",
+  "consistent": "two sinks sit on top of the counter in a bathroom",
+  "right": false,
+  "word": "chair",
+  "beliefs": {}
+ },
+ "n2|cocodev1_0646": {
+  "draft": "an old blue vintage camper with a car to the right",
+  "primary": "an old blue vintage camper is parked on the side of the road",
+  "retold": "a blue bus that has a bicycle on its tire is parked in front of trees",
+  "cascade": "an old blue vintage camper is parked on the side of the road",
+  "consistent": "a blue bus is parked on the side of the road",
+  "right": false,
+  "word": "car",
+  "beliefs": {
+   "bus": 0.9898834944252026,
+   "motorcycle": 0.029590364911123625,
+   "bicycle": 0.8968240279828444,
+   "car": 0.23466412643970516
+  }
+ },
+ "n2|cocodev1_0649": {
+  "draft": "a lady getting ready to throw a tennis ball",
+  "primary": "a lady getting ready to throw a tennis ball",
+  "retold": "a woman holding a tennis racket in her hand",
+  "cascade": "a woman in a pink shirt and black shorts is playing tennis",
+  "consistent": "a woman in a pink shirt and black shorts is playing tennis",
+  "right": false,
+  "word": "sports ball",
+  "beliefs": {
+   "tennis racket": 0.9383381421434092,
+   "sports ball": 0.058714692939977095
+  }
+ },
+ "n2|cocodev1_0663": {
+  "draft": "the family room with a fireplace and an old man sitting in a chair and a tv",
+  "primary": "the family room with a fireplace and an old man sitting on a couch",
+  "retold": "a living room with a fireplace and a couch",
+  "cascade": "the family room with a fireplace and an old man sitting on a couch",
+  "consistent": "a living room with a fireplace and a couch",
+  "right": false,
+  "word": "chair",
+  "beliefs": {
+   "couch": 0.9004603148731839,
+   "chair": 0.050863490792969215,
+   "book": 0.1741262113700625
+  }
+ },
+ "n2|cocodev1_0672": {
+  "draft": "a man is holding an umbrella and being chased by the side of a van",
+  "primary": "a man is holding an umbrella and being chased by the side of a truck",
+  "retold": "a man carrying an umbrella walks past a truck",
+  "cascade": "a man is holding an umbrella and being chased by the side of a truck",
+  "consistent": "a man is walking in the rain with an umbrella",
+  "right": false,
+  "word": "car",
+  "beliefs": {
+   "umbrella": 0.9917822250413388,
+   "truck": 0.9877856220926035,
+   "car": 0.0998377086637284
+  }
+ },
+ "n2|cocodev1_0681": {
+  "draft": "a large black and white bird on a beige bag in a white colored backspling over a silver stove with white cabinets",
+  "primary": "a black and white dog is standing on a counter in a kitchen",
+  "retold": "a kitchen with an oven and a bag on the counter",
+  "cascade": "a black and white dog is standing on a counter in a kitchen",
+  "consistent": "a kitchen with an oven and a bag on the counter",
+  "right": false,
+  "word": "bird",
+  "beliefs": {
+   "bird": 0.01363212360715571,
+   "cat": 0.012837962467586825,
+   "dining table": 0.06205367078359977
+  }
+ },
+ "n2|cocodev1_0689": {
+  "draft": "a rusty red train car is parked on top of the gravel covered ground",
+  "primary": "a rusty red train car is parked on top of the gravel covered ground",
+  "retold": "a couple of trains traveling down a track",
+  "cascade": "a couple of trains traveling down a track",
+  "consistent": "a couple of trains traveling down a track",
+  "right": true,
+  "word": "car",
+  "beliefs": {
+   "car": 0.020217963674738326,
+   "train": 0.9946491746650191,
+   "truck": 0.005112486340531735,
+   "stop sign": 0.03240071390855029
+  }
+ },
+ "n2|cocodev1_0743": {
+  "draft": "a man feeding a milk bottle to a tan dog",
+  "primary": "a man feeding a milk bottle to a brown and white spotted animal",
+  "retold": "a man in a red hat is petting a brown and white spotted animal",
+  "cascade": "a man feeding a milk bottle to a brown and white spotted animal",
+  "consistent": "a man in a red hat is petting a brown and white spotted animal",
+  "right": false,
+  "word": "dog",
+  "beliefs": {
+   "dog": 0.005270609129644127,
+   "bottle": 0.06149954788254846,
+   "bird": 0.005802935525235843
+  }
+ },
+ "n2|cocodev1_0780": {
+  "draft": "a plate with graffiti on it sitting on top of a table in a dirty room",
+  "primary": "a plate with graffiti on it sitting in a dirty room",
+  "retold": "a white plate with graffiti on it sits in front of a wall covered with posters",
+  "cascade": "a plate with graffiti on it sitting in a dirty room",
+  "consistent": "a white plate with graffiti on it sits in front of a wall covered with posters",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "dining table": 0.1815200122975364,
+   "car": 0.2625696354559312,
+   "cup": 0.3327271379901743
+  }
+ },
+ "n2|cocodev1_0789": {
+  "draft": "group of people sit around table in an auto truck while they eat soda",
+  "primary": "group of people sit around table eating food",
+  "retold": "a group of men sitting at a white table with some bottles of beer",
+  "cascade": "group of people sit around table eating food",
+  "consistent": "a group of men are sitting at a table and drinking beer",
+  "right": false,
+  "word": "truck",
+  "beliefs": {
+   "dining table": 0.9913318449256383,
+   "bottle": 0.8073398365327449,
+   "book": 0.013131158145564953,
+   "cup": 0.003076258200583543
+  }
+ },
+ "n2|cocodev1_0886": {
+  "draft": "a man with glasses laying down and holding a brown and white coat sits near a brown and green cushion with a cat lying beside him in his lap",
+  "primary": "a man with glasses laying down and holding a brown and white coat sits near a brown and green cushion with a black dog on his lap",
+  "retold": "a man is sitting in a chair and resting his back in front of a black dog",
+  "cascade": "a man with glasses laying down and holding a brown and white coat sits near a brown and green cushion with a black dog on his lap",
+  "consistent": "a man is sitting in a chair and resting his back in front of a black dog",
+  "right": false,
+  "word": "cat",
+  "beliefs": {
+   "chair": 0.5019754043647806,
+   "dog": 0.9864778595029271,
+   "dining table": 0.06584919191322165,
+   "couch": 0.18954429408775897
+  }
+ },
+ "n2|cocodev1_0907": {
+  "draft": "the little boy is sitting on a bike on a city street",
+  "primary": "the little boy is sitting on a motorcycle",
+  "retold": "a little boy in a red t shirt sits on a motorcycle that is parked in front of a silver car",
+  "cascade": "the little boy is sitting on a motorcycle",
+  "consistent": "a boy sits on a motorcycle",
+  "right": false,
+  "word": "bicycle",
+  "beliefs": {
+   "motorcycle": 0.9964839291459174,
+   "car": 0.9066467417243176,
+   "bicycle": 0.0016965277057761328
+  }
+ },
+ "n2|cocodev1_0929": {
+  "draft": "young man jumping on a bicycle",
+  "primary": "young man jumping on skateboard",
+  "retold": "a man in a white shirt is doing a trick on a skateboard",
+  "cascade": "young man jumping on skateboard",
+  "consistent": "a man in a white shirt is doing a trick on a skateboard",
+  "right": false,
+  "word": "bicycle",
+  "beliefs": {
+   "skateboard": 0.9661599829646843
+  }
+ },
+ "n2|cocodev1_0938": {
+  "draft": "the man is wearing a backpack while driving around a highway",
+  "primary": "the man is standing at the top of the sign",
+  "retold": "a group of cars traveling under a bridge",
+  "cascade": "the man is standing at the top of the sign",
+  "consistent": "a group of cars traveling under a bridge",
+  "right": false,
+  "word": "backpack",
+  "beliefs": {
+   "car": 0.6960156621987376
+  }
+ },
+ "n2|cocodev1_0940": {
+  "draft": "a desktop is pulled over a table next to two computer screens a phone is on the glass table beside the laptop",
+  "primary": "a desktop is pulled over a table next to two computer screens",
+  "retold": "a desk with a computer and a monitor and mouse and a cup",
+  "cascade": "a desktop is pulled over a table next to two computer screens",
+  "consistent": "a desktop computer and a computer monitor on a wooden desk",
+  "right": false,
+  "word": "cell phone",
+  "beliefs": {
+   "cup": 0.8035704094357132,
+   "dining table": 0.8622788642580015,
+   "sports ball": 0.048909218363831226
+  }
+ },
+ "n2|cocodev1_0944": {
+  "draft": "a man in a black sweatshirt smiles and works on the computer in a train room",
+  "primary": "a man in a black sweatshirt smiles and works on the computer",
+  "retold": "a man smiles while sitting in a seat behind a laptop",
+  "cascade": "a man in a black sweatshirt smiles and works on the computer",
+  "consistent": "a man is smiling while using a laptop computer",
+  "right": true,
+  "word": "train",
+  "beliefs": {
+   "dining table": 0.35584716515129755,
+   "train": 0.023488562276755897,
+   "chair": 0.7764070042375776
+  }
+ },
+ "n2|cocodev1_0972": {
+  "draft": "a small white cat with orange colored eyes pokes itself out of a black backpack",
+  "primary": "a small white cat with orange colored eyes pokes itself out of a black bag",
+  "retold": "a white cat is sitting inside of a black purse",
+  "cascade": "a small white cat with orange colored eyes pokes itself out of a black bag",
+  "consistent": "a white cat is sitting inside of a black purse",
+  "right": false,
+  "word": "backpack",
+  "beliefs": {
+   "cat": 0.9992544934307563,
+   "handbag": 0.9882895169418126,
+   "chair": 0.058892635154206265
+  }
+ },
+ "n2|cocodev1_0975": {
+  "draft": "large ship is parked behind some small motorbikes",
+  "primary": "a green bus is driving down the street",
+  "retold": "a green bus traveling down a street with cars passing by",
+  "cascade": "a green bus is driving down the street",
+  "consistent": "a green bus is driving down a city street",
+  "right": false,
+  "word": "boat",
+  "beliefs": {
+   "bus": 0.9969857800657169,
+   "car": 0.9196354779956943,
+   "bicycle": 0.007949425765462216
+  }
+ },
+ "n2|cocodev1_0990": {
+  "draft": "a beer in yellow sits on a blue table by a window",
+  "primary": "a beer in yellow sits on the window ledge of a train",
+  "retold": "a bottle of beer sits on the window ledge of a train",
+  "cascade": "a beer in yellow sits on the window ledge of a train",
+  "consistent": "a bottle of beer sits on the window ledge of a train",
+  "right": false,
+  "word": "dining table",
+  "beliefs": {
+   "bottle": 0.9984832743194324,
+   "train": 0.9314788038480444,
+   "dining table": 0.033819888129841956,
+   "car": 0.06882037027335162
+  }
+ }
+}

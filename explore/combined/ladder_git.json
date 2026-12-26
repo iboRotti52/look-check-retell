@@ -1,0 +1,134 @@
+{
+ "split": "git",
+ "ceiling": 3.7,
+ "real/cut": {
+  "U": 0.35,
+  "ci95": [
+   -0.0,
+   0.75
+  ],
+  "edits": 46,
+  "wrong_claims": 30,
+  "repaired": 11,
+  "unchanged": 19,
+  "removed": [
+   11,
+   4
+  ],
+  "added": [
+   0,
+   0
+  ],
+  "CHAIR_i": 3.10641110376735
+ },
+ "real/untrained": {
+  "U": 1.4,
+  "ci95": [
+   0.6,
+   2.3
+  ],
+  "edits": 46,
+  "wrong_claims": 30,
+  "repaired": 25,
+  "unchanged": 2,
+  "removed": [
+   29,
+   11
+  ],
+  "added": [
+   5,
+   15
+  ],
+  "CHAIR_i": 2.6812313803376364
+ },
+ "real/CEM+": {
+  "U": 0.7,
+  "ci95": [
+   -0.05,
+   1.5
+  ],
+  "edits": 46,
+  "wrong_claims": 30,
+  "repaired": 27,
+  "unchanged": 2,
+  "removed": [
+   29,
+   20
+  ],
+  "added": [
+   2,
+   7
+  ],
+  "CHAIR_i": 2.598267821452365
+ },
+ "perfect/cut": {
+  "U": 0.95,
+  "ci95": [
+   0.55,
+   1.4
+  ],
+  "edits": 73,
+  "wrong_claims": 73,
+  "repaired": 19,
+  "unchanged": 54,
+  "removed": [
+   19,
+   0
+  ],
+  "added": [
+   0,
+   0
+  ],
+  "CHAIR_i": 2.845797485109199
+ },
+ "perfect/untrained": {
+  "U": 3.2,
+  "ci95": [
+   2.2,
+   4.3
+  ],
+  "edits": 73,
+  "wrong_claims": 73,
+  "repaired": 42,
+  "unchanged": 26,
+  "removed": [
+   47,
+   3
+  ],
+  "added": [
+   4,
+   24
+  ],
+  "CHAIR_i": 2.0536601523683338
+ },
+ "perfect/CEM+": {
+  "U": 3.25,
+  "ci95": [
+   2.4,
+   4.2
+  ],
+  "edits": 73,
+  "wrong_claims": 73,
+  "repaired": 59,
+  "unchanged": 13,
+  "removed": [
+   61,
+   6
+  ],
+  "added": [
+   1,
+   11
+  ],
+  "CHAIR_i": 1.507032819825854
+ },
+ "real: CEM+ - untrained": [
+  -0.7,
+  -1.15,
+  -0.3
+ ],
+ "perfect: CEM+ - untrained": [
+  0.05,
+  -0.6,
+  0.7
+ ]
+}

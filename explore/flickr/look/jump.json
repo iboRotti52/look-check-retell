@@ -1,0 +1,83 @@
+{
+ "swap_B": {
+  "n": 708,
+  "wrong": 354,
+  "auc": [
+   0.689,
+   0.64,
+   0.738
+  ]
+ },
+ "drafts_all_B": {
+  "n": 1072,
+  "wrong": 58,
+  "auc": [
+   0.592,
+   0.512,
+   0.675
+  ]
+ },
+ "drafts_wear_B": {
+  "n": 489,
+  "wrong": 36,
+  "auc": [
+   0.596,
+   0.501,
+   0.687
+  ]
+ },
+ "drafts_wear_several_B": {
+  "n": 184,
+  "wrong": 17,
+  "auc": [
+   0.593,
+   0.475,
+   0.709
+  ]
+ },
+ "read_B": {
+  "n": 153,
+  "wrong": 14,
+  "auc": [
+   0.509,
+   0.331,
+   0.698
+  ]
+ },
+ "swap_validation": {
+  "n": 214,
+  "wrong": 107,
+  "auc": [
+   0.694,
+   0.618,
+   0.765
+  ]
+ },
+ "drafts_all_validation": {
+  "n": 332,
+  "wrong": 18,
+  "auc": [
+   0.489,
+   0.322,
+   0.661
+  ]
+ },
+ "drafts_wear_validation": {
+  "n": 150,
+  "wrong": 11,
+  "auc": [
+   0.495,
+   0.269,
+   0.691
+  ]
+ },
+ "drafts_wear_several_validation": {
+  "n": 60,
+  "wrong": 7,
+  "auc": [
+   0.704,
+   0.535,
+   0.855
+  ]
+ }
+}

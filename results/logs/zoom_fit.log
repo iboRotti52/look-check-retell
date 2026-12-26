@@ -1,0 +1,16 @@
+witness right 1566 wrong 89 
+  AUROC {'base': '+0.935 [+0.911, +0.957]', 'look': '+0.935 [+0.910, +0.957]', 'ctrl': '+0.935 [+0.910, +0.956]', 'det': '+0.936 [+0.910, +0.957]', 'gone': '+0.934 [+0.909, +0.956]'} 
+  gain {'look - base': '-0.000 [-0.001, +0.000]', 'look - ctrl': '-0.000 [-0.002, +0.002]', 'look - det': '-0.001 [-0.004, +0.002]', 'det - base': '+0.001 [-0.003, +0.004]', 'ctrl - base': '-0.000 [-0.002, +0.001]', 'gone - look': '-0.001 [-0.003, +0.000]'}
+witness_small_boxes right 651 wrong 49 
+  AUROC {'base': '+0.931 [+0.886, +0.967]', 'look': '+0.930 [+0.885, +0.966]', 'ctrl': '+0.932 [+0.887, +0.967]', 'det': '+0.932 [+0.885, +0.967]', 'gone': '+0.930 [+0.884, +0.966]'} 
+  gain {'look - base': '-0.001 [-0.003, +0.001]', 'look - ctrl': '-0.002 [-0.004, +0.001]', 'look - det': '-0.001 [-0.006, +0.004]', 'det - base': '+0.000 [-0.006, +0.006]', 'ctrl - base': '+0.001 [-0.001, +0.003]', 'gone - look': '-0.000 [-0.003, +0.002]'}
+Z-base    changed   18 (twin 18) removed wrong/right [13.0, 5.0] added wrong/right [0.0, 0.0] U +0.267 [-0.033, +0.567] minus twin +0.800 [+0.433, +1.200]
+Z-cut     changed   18 (twin 18) removed wrong/right [13.0, 5.0] added wrong/right [0.0, 0.0] U +0.267 [-0.033, +0.567] minus twin +0.800 [+0.433, +1.200]
+Z-re      changed   31 (twin 31) removed wrong/right [24.0, 8.0] added wrong/right [0.0, 10.0] U +0.867 [+0.367, +1.433] minus twin +1.633 [+1.000, +2.300]
+Z-rectrl  changed   28 (twin 28) removed wrong/right [20.0, 8.0] added wrong/right [2.0, 4.0] U +0.467 [+0.100, +0.867] minus twin +1.300 [+0.767, +1.867]
+Z-redet   changed   31 (twin 31) removed wrong/right [25.0, 7.0] added wrong/right [1.0, 12.0] U +0.967 [+0.400, +1.567] minus twin +1.833 [+1.167, +2.533]
+Z-in      changed   27 (twin 27) removed wrong/right [19.0, 8.0] added wrong/right [0.0, 8.0] U +0.633 [+0.200, +1.100] minus twin +1.400 [+0.867, +1.967]
+Z-inctrl  changed   25 (twin 25) removed wrong/right [18.0, 7.0] added wrong/right [0.0, 5.0] U +0.533 [+0.133, +0.967] minus twin +1.233 [+0.733, +1.767]
+Z-indet   changed   27 (twin 27) removed wrong/right [20.0, 7.0] added wrong/right [1.0, 8.0] U +0.667 [+0.200, +1.167] minus twin +1.400 [+0.833, +2.001]
+U differences {'Z-re - Z-rectrl': '+0.400 [+0.067, +0.800]', 'Z-re - Z-redet': '-0.100 [-0.333, +0.100]', 'Z-re - Z-cut': '+0.600 [+0.200, +1.067]', 'Z-cut - Z-base': '+0.000 [+0.000, +0.000]', 'Z-re - Z-base': '+0.600 [+0.200, +1.067]', 'Z-in - Z-inctrl': '+0.100 [-0.067, +0.333]', 'Z-in - Z-indet': '-0.033 [-0.200, +0.100]', 'Z-in - Z-cut': '+0.367 [+0.067, +0.733]', 'Z-in - Z-re': '-0.233 [-0.500, -0.033]', 'Z-in - Z-base': '+0.367 [+0.067, +0.733]'}
+main arm: Z-re | dev run: True

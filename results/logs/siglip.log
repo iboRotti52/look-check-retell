@@ -1,0 +1,22 @@
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:01,  2.71it/s]Fetching 5 files:  40%|████      | 2/5 [00:02<00:04,  1.45s/it]Fetching 5 files:  60%|██████    | 3/5 [00:02<00:01,  1.12it/s]Fetching 5 files:  80%|████████  | 4/5 [00:03<00:00,  1.04it/s]Fetching 5 files: 100%|██████████| 5/5 [00:04<00:00,  1.38it/s]Fetching 5 files: 100%|██████████| 5/5 [00:04<00:00,  1.19it/s]
+/usr/local/lib/python3.13/dist-packages/nltk/downloader.py:1554: UserWarning: NLTK will not authorize the non-private download directory '/content/job/data/nltk': it (or an ancestor) is world- or group-writable, so another local user could plant files there. Choose a private location such as ~/nltk_data.
+  for msg in self.incr_download(
+/usr/local/lib/python3.13/dist-packages/nltk/downloader.py:980: UserWarning: NLTK will not authorize the non-private download directory '/content/job/data/nltk': it (or an ancestor) is world- or group-writable, so another local user could plant files there. Choose a private location such as ~/nltk_data.
+  for msg in self.incr_download(info_or_id, download_dir, force, (), extract):
+flickr8k + nltk ready under /content/job/data
+fit 3000 images; 1289 also in Visual Genome; 685 in LVIS v1 validation; 392 outside VG and in LVIS validation; 31 without instance annotations
+3000 images ready in /content/job/data/coco/val2014
+dev 2000 images; 837 also in Visual Genome; 459 in LVIS v1 validation; 277 outside VG and in LVIS validation; 21 without instance annotations
+2000 images ready in /content/job/data/coco/val2014
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 244/888 [00:00<00:00, 2407.72it/s]Loading weights:  55%|█████▌    | 492/888 [00:00<00:00, 2448.68it/s]Loading weights:  85%|████████▍ | 753/888 [00:00<00:00, 2521.88it/s]Loading weights: 100%|██████████| 888/888 [00:00<00:00, 2476.37it/s]
+A_cocofit0_lcr4 1000 images 995 crops
+A_cocofit1_lcr4 1000 images 985 crops
+A_cocofit2_lcr4 1000 images 1018 crops
+A_cocodev0_lcr4 1000 images 1007 crops
+A_cocodev1_lcr4 1000 images 994 crops
+A_cocodev0-git_lcr4 1000 images 890 crops
+A_cocodev1-git_lcr4 1000 images 872 crops

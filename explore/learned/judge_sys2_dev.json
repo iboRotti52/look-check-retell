@@ -1,0 +1,47 @@
+{
+ "draft": {
+  "absent": 43,
+  "broken": 12,
+  "score": 3.09
+ },
+ "old": {
+  "absent": 10,
+  "broken": 14,
+  "score": 3.7
+ },
+ "system": {
+  "absent": 11,
+  "broken": 2,
+  "score": 4.07
+ },
+ "old vs draft": {
+  "better": 49,
+  "worse": 4,
+  "tie": 69,
+  "mean": 0.607,
+  "ci95": [
+   0.443,
+   0.779
+  ]
+ },
+ "system vs draft": {
+  "better": 87,
+  "worse": 13,
+  "tie": 22,
+  "mean": 0.975,
+  "ci95": [
+   0.77,
+   1.189
+  ]
+ },
+ "system vs old": {
+  "better": 54,
+  "worse": 21,
+  "tie": 47,
+  "mean": 0.369,
+  "ci95": [
+   0.156,
+   0.582
+  ]
+ }
+}

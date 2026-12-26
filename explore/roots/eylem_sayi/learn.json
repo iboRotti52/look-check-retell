@@ -1,0 +1,95 @@
+{
+ "numbers learned from eye boxes: P(stated)": {
+  "n": 255,
+  "wrong": 29,
+  "auroc": 0.919,
+  "ci95": [
+   0.881,
+   0.955
+  ]
+ },
+ "numbers, eye boxes: P(stated) < 0.1": {
+  "flagged_wrong": 5,
+  "flagged_right": 5,
+  "wrong": 29,
+  "right": 227
+ },
+ "numbers, eye boxes: P(stated) < 0.2": {
+  "flagged_wrong": 12,
+  "flagged_right": 11,
+  "wrong": 29,
+  "right": 227
+ },
+ "numbers, eye boxes: P(stated) < 0.3": {
+  "flagged_wrong": 20,
+  "flagged_right": 15,
+  "wrong": 29,
+  "right": 227
+ },
+ "numbers, eye boxes: P(stated) < 0.5": {
+  "flagged_wrong": 24,
+  "flagged_right": 29,
+  "wrong": 29,
+  "right": 227
+ },
+ "numbers learned from human boxes: P(stated)": {
+  "n": 240,
+  "wrong": 29,
+  "auroc": 0.93,
+  "ci95": [
+   0.881,
+   0.968
+  ]
+ },
+ "numbers, human boxes: P(stated) < 0.1": {
+  "flagged_wrong": 10,
+  "flagged_right": 4,
+  "wrong": 29,
+  "right": 227
+ },
+ "numbers, human boxes: P(stated) < 0.2": {
+  "flagged_wrong": 18,
+  "flagged_right": 10,
+  "wrong": 29,
+  "right": 227
+ },
+ "numbers, human boxes: P(stated) < 0.3": {
+  "flagged_wrong": 21,
+  "flagged_right": 15,
+  "wrong": 29,
+  "right": 227
+ },
+ "numbers, human boxes: P(stated) < 0.5": {
+  "flagged_wrong": 23,
+  "flagged_right": 26,
+  "wrong": 29,
+  "right": 227
+ },
+ "verb from objects: presence": {
+  "n": 123,
+  "wrong": 22,
+  "auroc": 0.685,
+  "ci95": [
+   0.555,
+   0.809
+  ]
+ },
+ "verb from objects: presence over its usual rate": {
+  "n": 123,
+  "wrong": 22,
+  "auroc": 0.614,
+  "ci95": [
+   0.455,
+   0.76
+  ]
+ },
+ "verb from objects: against the best rival verb": {
+  "n": 123,
+  "wrong": 22,
+  "auroc": 0.696,
+  "ci95": [
+   0.569,
+   0.807
+  ]
+ }
+}

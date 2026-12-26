@@ -1,0 +1,477 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figures/}{../progress1/figures/}}
+
+% CS415 final report. Build: `make` in this folder. Limit: 5 pages including references and appendix.
+% Every number is a macro written by a script; each generated file names its sources in comments.
+%   ../generated/*.tex     scripts 01, 08, 50, 51 and look_close_report.py (existing macros)
+%   generated/*.tex        scripts/56_final_report_numbers.py (settled results, final Retell results, qualitative rows)
+% Pilot size 304: report/progress1_pilot/README.md. ``Most clean swaps are dog'': docs/CALISMA_GUNLUGU.md (S3 review notes).
+% Constants typed in the text are settings, not results: Section III (method) from lcr/config.py, lcr/evidence.py,
+% lcr/guided.py, lcr/trust.py and docs/RETELL_S4_PROTOKOL.md; dataset sizes from results/data_stats.json.
+% \missing ("--") means that the result file does not exist yet. \todo marks text the team must finish.
+\input{../generated/data_macros}
+\input{../generated/result_macros}
+\input{../generated/check_s4_macros}
+\input{../generated/look_macros}
+\input{../generated/lcr_numbers}
+\input{generated/settled}
+\input{generated/retell}
+
+\newcommand{\missing}{\mbox{-{}-}}  % also what the script writes for a missing value
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\makeatletter\newcommand{\rowinput}[1]{\@@input #1 }\makeatother % \input is not allowed before \bottomrule
+\newcommand{\relu}[1]{\bigl[#1\bigr]_{+}}
+
+\begin{document}
+
+\title{Look--Check--Retell: Using Visual Verification Feedback for Faithful Image Captioning}
+
+\author{\IEEEauthorblockN{%
+\.{I}brahim G\"{o}zl\"{u}kaya (34528), Metin Caner Ayd\i{}n (34541), \.{I}brahim Billurcu (34264),\\
+Zeynep Bahar Deniz (34194), Damla Kemal (34392)}
+\IEEEauthorblockA{Faculty of Engineering and Natural Sciences, Saban\c{c}\i{} University, Istanbul, Turkey}}
+
+\maketitle
+
+\begin{abstract}
+Image captioning models sometimes name objects that are not in the image. Look--Check--Retell (LCR) is a two-pass
+captioner that tries to find and repair such words. A frozen BLIP model writes a draft. \emph{Look} uses the
+captioner's own cross-attention to find the region behind each object word, \emph{Check} asks a separate frozen
+detector whether the object is there, and \emph{Retell} writes a new caption from this evidence. On Flickr8k,
+correcting the attention maps raises region accuracy against human boxes from \FLRaw\% to \FLFinal\%, and a
+rival-aware, class-specific Check lowers false alarms on correct \emph{thing} words from \CSTwoFcrThing\% to
+\CSFcrThing\% (automatic proxy). Our first trained Retell reacted to the presence of evidence but not to its content.
+We therefore study four ways to make evidence count: a counterfactual training loss, detector-guided decoding,
+a small model that decides when Check should be trusted, and an editor that only takes doubted phrases out.
+% One sentence with the final Retell result goes here.
+\todo{one sentence with the final Retell result}
+\end{abstract}
+
+% =====================================================================
+\section{Introduction}
+Modern captioners are fluent, but fluent is not the same as correct. A dog with a frisbee becomes ``a dog
+playing with a ball''. This error is called \emph{object hallucination}~\cite{rohrbach2018object}. It follows word
+statistics more than pixels, and it can grow while caption scores improve. It matters most for readers who
+cannot see the image, because nothing in the sentence says which word to doubt.
+
+\textbf{Problem.} An \emph{object claim} is a concrete noun of a caption that belongs to a fixed vocabulary.
+A claim is wrong if the object is not visible, or if a different object received its name. Given an image and
+a draft caption, we want a new caption with fewer wrong claims that keeps the correct claims and the
+caption quality.
+
+\textbf{Challenges.} (i)~Most claims are correct, so a careless correction breaks more than it repairs.
+(ii)~Attention does not directly show where a word comes from. (iii)~The verifier also makes mistakes.
+(iv)~The decoder already sees the image, so it can learn to ignore added evidence.
+
+\textbf{Contributions.} We (1)~turn BLIP's cross-attention into usable regions; (2)~design a Check with
+rival-aware scores, one threshold per class and five actions; (3)~show with evidence interventions that a
+standard gated pathway ignored what the evidence said; and (4)~propose and compare a counterfactual evidence
+margin, guided decoding with re-checking, an arbiter that weighs the detector against the captioner, and a
+subtract-only editor, each against a matched control.
+
+% =====================================================================
+\section{Related Work}
+\textbf{Measuring hallucination.} CIDEr~\cite{vedantam2015cider} and BLEU~\cite{papineni2002bleu} do not count
+wrong objects. CHAIR~\cite{rohrbach2018object} counts generated objects that are missing from
+COCO~\cite{lin2014microsoft} annotations, and ALOHa~\cite{petryk2024aloha} extends it to an open vocabulary.
+Flickr8k~\cite{hodosh2013framing} has no complete object labels, which limits automatic evaluation there.
+
+\textbf{Correction with detectors.} CRN~\cite{feng2020cascaded} learns to swap words for detected objects,
+ReFrame~\cite{adhikary2024reframe} uses rules, Woodpecker~\cite{yin2024woodpecker} lets a language model rewrite
+the text, and HALC~\cite{chen2024halc} changes decoding with an open-vocabulary detector.
+Biten \emph{et al.}~\cite{biten2022let} feed image-level object labels, which do not verify individual words.
+
+\textbf{Learned revision and decoding.} LURE~\cite{zhou2024analyzing} trains a revisor on corrupted captions and
+VOLCANO~\cite{lee2024volcano} uses self-written feedback; neither uses an external check of each object.
+OPERA~\cite{huang2024opera} and visual contrastive decoding~\cite{leng2024mitigating} change token selection
+without training. SENTINEL~\cite{peng2025mitigating} and REVERSE~\cite{wu2025generate} verify while generating and write a rejected part again;
+our LCR-G is a small-captioner version of this idea. See or Guess~\cite{cao2024see} already trains BLIP so that a word becomes less
+likely when its region is masked. Our CEM moves this counterfactual from the image to the verifier's record of one claim.
+
+\textbf{When to trust the evidence.} Language models must also choose between their own prior and an external
+source~\cite{wu2024clasheval,huang2025trust}, and token confidence alone can rank captions~\cite{petryk2024simple}. We apply this to a
+fallible object detector and ask whether a correction should be made at all.
+
+\textbf{Attention and gates.} Attention is not automatically an explanation~\cite{jain2019attention}, and
+Transformers collect attention on uninformative tokens~\cite{darcet2024vision,xiao2024efficient}. Still,
+multimodal models often look at the right place when the answer is wrong~\cite{zhang2025mllms}. Our evidence
+pathway follows Flamingo's zero-initialised gates~\cite{alayrac2022flamingo}. In the work we reviewed, no method
+combines regions from the captioner's own attention with claim-level external evidence to regenerate a caption.
+
+% =====================================================================
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  font=\footnotesize, >={Stealth[length=1.6mm]},
+  box/.style={draw=black!55, rounded corners=1.5pt, align=center, inner sep=3pt, minimum height=15mm},
+  frozen/.style={box, fill=black!7}, ours/.style={box, fill=blue!9}, opt/.style={box, fill=orange!16, minimum height=6.4mm,
+  text width=43mm, align=left, inner sep=2.5pt},
+  lab/.style={font=\scriptsize, align=center, text=black!75}]
+\node[frozen, text width=20mm] (blip) {\textbf{BLIP}\\encoder +\\decoder (B0)};
+\node[ours, right=12.5mm of blip, text width=25mm] (look) {\textbf{Look}\\sink-corrected\\attention $\to$ 3 boxes};
+\node[ours, right=6mm of look, text width=24mm] (check) {\textbf{Check}\\frozen OWLv2,\\rival-aware, $\tau_c$};
+\node[opt, right=14.5mm of check] (cem) {\textbf{LCR-T, +CEM}: gated pathway};
+\node[opt, above=1.2mm of cem] (g) {\textbf{LCR-G}: guided decoding + re-check};
+\node[opt, below=1.2mm of cem] (a) {\textbf{LCR-A, A+}: arbiter, then LCR-G};
+\node[opt, below=1.2mm of a] (sub) {\textbf{LCR-S}: cut the phrase out};
+\node[lab, left=3mm of blip] (img) {image};
+\node[lab, right=4mm of cem] (out) {new\\caption};
+\draw[->] (img) -- (blip);
+\draw[->] (blip) -- node[lab, above] {draft} node[lab, below] {``\ldots with\\a \emph{ball}''} (look);
+\draw[->] (look) -- (check);
+\draw[->] (check) -- node[lab, above, xshift=-1mm] {record} node[lab, below, xshift=-1mm] {\emph{ball}:\\replace by\\\emph{frisbee}} (cem.west);
+\coordinate (s) at ($(cem.west)+(-3mm,0)$);
+\draw[->] (s) |- (g.west); \draw[->] (s) |- (a.west); \draw[->] (s) |- (sub.west);
+\coordinate (e) at ($(cem.east)+(2.2mm,0)$);
+\draw (g.east) -| (e); \draw (a.east) -| (e); \draw (sub.east) -| (e); \draw[->] (cem.east) -- (out);
+\draw[->, dashed, black!60] (blip.south) -- ++(0,-12mm) -| node[lab, pos=.25, above] {captioner confidence (log-probability, image gain, entropy)} ($(sub.south)+(0,0)$);
+\end{tikzpicture}
+\caption{Look--Check--Retell with an illustrative example. Grey: frozen captioner. Blue: evidence, no gradient
+training. Orange: the Retell variants compared here. Only the LCR-T pathway is trained by gradient descent; the arbiter is
+a five-parameter logistic model.}
+\label{fig:pipeline}
+\end{figure*}
+
+\section{Proposed Approach}
+\label{sec:method}
+\subsection{Data and Drafts}
+The 6{,}000 Flickr8k training images are split into halves A and B. We fine-tune the text decoder of
+BLIP-base~\cite{li2022blip} on A and freeze it; this is the draft captioner B0. It writes drafts for B, which it has
+not seen, so its errors there are more realistic. B is divided again into B\textsubscript{fit} (\FSImages{}
+images, for training) and B\textsubscript{cal} (\LCRCalImages{}, for development).
+The vocabulary has \NumClasses{} classes of three kinds: person, thing and stuff (\emph{water}, \emph{snow}).
+All person words form one class; we do not check gender or age.
+
+\subsection{Look: Which Region Does the Word Refer To?}
+Let $A_t$ be the cross-attention map at the step that predicts claim $t$, averaged over four heads that were chosen
+without labels. Raw maps share the same background patches for all words, so we subtract the caption mean and
+rank OWLv2's 100 proposals $b$:
+\begin{equation}
+\tilde A_t \propto \relu{A_t - \bar A},\qquad
+r(b)=\frac{\sum_{i\in b}\tilde A_t(i)}{a(b)^{\alpha}}\;o(b)^{\gamma},
+\label{eq:look}
+\end{equation}
+with box area $a$, objectness $o$ and $\alpha{=}0.5$. Look keeps the top three boxes. Person boxes are refined with
+SAM~\cite{kirillov2023segment}. The detector's score for the claimed word is never used here.
+
+\subsection{Check: Is the Object There?}
+OWLv2~\cite{minderer2023scaling} gives a logit $\ell_p(c)$ for box $p$ and class $c$. Wrong words often name
+something similar, so we subtract the lead of the best rival in $S(c)$, a small hand-made set of mutually
+exclusive names:
+\begin{equation}
+v_p(c)=\ell_p(c)-2\,\relu{\max_{j\in S(c)}\ell_p(j)-\ell_p(c)}.
+\label{eq:rival}
+\end{equation}
+Let $R_c$ and $X_c$ be the best $v_p(c)$ over Look's boxes and over the whole image. The action is
+\begin{equation*}
+\begin{cases}
+\text{keep} & R_c\ge\tau_c\\
+\text{keep elsewhere} & R_c<\tau_c\le X_c\\
+\text{replace by } j & X_c<\tau_c,\ \text{rival } j \text{ passes}\\
+\text{remove} & X_c<\tau_c,\ \text{no rival passes,}
+\end{cases}
+\end{equation*}
+and \emph{skip} for idioms and classes without a threshold. A rival passes if, on Look's top box, it clears its own threshold and beats the claim; if several pass, we take the one furthest above its own typical score. Absence is thus judged on the whole image, while
+Look's box says which object the word meant. Each class has its own threshold
+\begin{equation}
+\tau_c=\arg\max_\tau\,[F_u(\tau)-\lambda F_p(\tau)],\quad \lambda=\CSLambda,
+\label{eq:tau}
+\end{equation}
+where $F_p$ and $F_u$ are the score distributions of images whose references mention $c$ at least twice or never.
+We call this version S4; S2 and S3 are its predecessors.
+
+\subsection{Retell by a Gated Pathway (LCR-T)}
+Each checked box becomes a token that encodes the claim, the alternative, the region feature, scores and
+geometry, and Check's action and substitute. A learned null token is always present. Before each of the
+upper six decoder layers we insert
+\begin{equation}
+\begin{aligned}
+h&\leftarrow h+\tanh(\alpha_1)\,\mathrm{CrossAttn}(\mathrm{LN}(h),T),\\
+h&\leftarrow h+\tanh(\alpha_2)\,\mathrm{FF}(\mathrm{LN}(h)),
+\end{aligned}
+\end{equation}
+with evidence tokens $T$ and $\alpha_1{=}\alpha_2{=}0$ at the start, so training begins exactly at B0. In 15\% of the
+eligible training claims we swap in a wrong label and recompute its record, because real errors are rare.
+\textbf{B0+} is the matched control: same pathway, data and updates, but only the null token.
+
+\subsection{Counterfactual Evidence Margin (CEM)}
+Cross-entropy does not reward the use of evidence if the image already explains the target. CEM asks for
+it directly. For a target word $y_t$ of class $c$, let $E$ be the real evidence and $E^-$ the same evidence with only
+the record of $c$ changed. The loss is
+\begin{equation}
+\mathcal L=\mathrm{CE}(E)+\beta\,\operatorname*{mean}_t\relu{m\kappa-\log\tfrac{p(y_t|E)}{p(y_t|E^-)}},
+\label{eq:cem}
+\end{equation}
+with $\kappa=\min(1,|R_c-\tau_c|/2)$, $m{=}1$ and $\beta{=}0.5$.
+$E^-$ is made in two ways. \emph{Withdraw} mirrors the scores of a kept claim around $\tau_c$, which gives a
+consistent \emph{remove} record. \emph{Mislead} applies to synthetic errors whose substitute is correct and
+replaces that substitute with a class no reference mentions. The weight $\kappa$ asks for little when the detector was unsure.
+
+\subsection{Guided and Arbitrated Retell (LCR-G, LCR-A)}
+\textbf{LCR-G} needs no training. It keeps the draft up to the first contradicted word. For \emph{replace} it writes
+the substitute; for \emph{remove} it bans all forms of the class. B0 then finishes the sentence. The result goes
+through Look and Check again and is accepted only if Check contradicts none of its claims; otherwise the draft stays.
+
+\textbf{LCR-A} first asks whether Check should be believed:
+\begin{equation}
+P(\text{supported})=\sigma\bigl(w_0+\mathbf w^{\top}[X_c-\tau_c,\ \log p(y_t),\ g_t,\ H_t]\bigr),
+\label{eq:trust}
+\end{equation}
+where $g_t$ is the gain in $\log p(y_t)$ over an average image and $H_t$ the entropy of the next-word
+distribution. The weights are fitted on B\textsubscript{fit} with reference mentions as labels. LCR-A acts on a
+contradicted claim only if $P<0.5$, which is the best choice when a repair and a loss count equally. \textbf{LCR-A+} also acts on claims that Check kept but
+the arbiter doubts, by banning the word. Both use the same re-check.
+
+\subsection{Subtract-Only Retell (LCR-S)}
+A banned word leaves an open slot, and B0 often fills it with another wrong object. LCR-S never writes a new word (deleting unverified objects is also a step of~\cite{lee2025generating}, where a language model rewrites). It lists the
+captions $Y$ that remain when the whole phrase around the doubted word is cut out, and lets B0 choose:
+\begin{equation}
+\hat y=\arg\max_{y\in Y}\ \tfrac{1}{|y|}\textstyle\sum_t\log p(y_t\mid y_{<t},I).
+\label{eq:subtract}
+\end{equation}
+Among cuts within 0.25 nats of the best we take the one that keeps the most other claims, then the shortest cut. The draft stays if no
+whole phrase can leave the sentence, if less than half of it would remain, or if $\hat y$ scores 0.5 nats below the draft. We test several rules for
+what to doubt; each has a \emph{random twin} that applies the same operator to equally many captions, to a random claim of the same word group.
+
+% =====================================================================
+\section{Results and Discussion}
+\subsection{Questions and Setup}
+\textbf{Q1.} Does Look find the right region? \textbf{Q2.} Does Check separate correct from wrong words?
+\textbf{Q3.} Does Retell use the content of the evidence? \textbf{Q4.} Does it repair more claims than it breaks
+without losing caption quality? \textbf{Q5.} Does this hold for human object labels on COCO?
+
+\textbf{Data.} Flickr8k has 6{,}000/1{,}000/1{,}000 images with five captions each. Settings are chosen on B and results are
+reported on validation; the test split is reserved for one final run. Human boxes from Flickr30k
+Entities~\cite{plummer2015flickr30k} are used to measure Look and for a few choices on B. COCO uses the Karpathy test
+split~\cite{karpathy2015deep} without further training.
+
+\textbf{Training.} The pathway (\ParamsM\,M parameters) is trained on B\textsubscript{fit} for three epochs with batch size
+32, learning rate $10^{-4}$ and seed 415. We use the last epoch; no epoch is selected. The protocol was written before any
+Retell result with S4 records was seen.
+
+\textbf{Measures.} \emph{RUOR} is the share of claims that no reference mentions. We also follow every non-person draft claim into the
+new caption. \emph{Repaired} is the share of reference-unsupported claims that disappear, \emph{lost} the share
+of supported claims that disappear, and \emph{net} is repaired minus lost as a share of all these draft claims. These are
+\emph{automatic proxies}: a real object can be missing from five captions. Intervals are 95\% and,
+unless stated, from a paired bootstrap over images.
+
+\subsection{Draft Captioner}
+Fine-tuning raises validation CIDEr from \ZsCIDEr{} to \FtCIDEr{}, but RUOR does not fall (\ZsRUOR\% to
+\FtRUOR\%). B0's epoch was chosen by validation CIDEr, which makes B0 slightly optimistic there.
+
+\subsection{Q1: Look}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{look_check}
+\caption{(a)~Look region accuracy on validation (IoU $\ge0.5$, \LookGtClaims{} claims with human boxes); each bar adds one change.
+Dashed: the detector's best box, which uses the class score. (b)~Check on half B, out of fold. The curve
+sweeps $\lambda$ in \eqref{eq:tau}.}
+\label{fig:lookcheck}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.92\columnwidth]{fig5_overlays}
+\caption{Raw (top) and sink-corrected (bottom) attention on validation, with the first region rule. Cyan: chosen box. White:
+the detector's best box. The raw map selects the background.}
+\label{fig:overlays}
+\end{figure}
+
+Raw attention points inside the object for only \FLPointRaw\% of claims, below the chance level of
+\FLPointChance\%. The sink correction raises this to \FLPointSink\%. With all changes, region accuracy goes from
+\FLRaw\% to \FLFinal\% (Figs.~\ref{fig:lookcheck}a and~\ref{fig:overlays}); the last step (head selection, SAM for persons) adds \FLGain{} points, \FLGainCI. The
+detector reaches \FLDet\%, but it is told the class. These values use an older rule that drops very small boxes.
+Without that filter, the top three boxes on B\textsubscript{fit} reach \FSSmallAfter\% of \FSSmallN{} small objects instead of \FSSmallBefore\%.
+
+What if the word is wrong? On \FWn{} synthetic swaps, Look's top box hits the true object in \FWLook\% of cases \FWLookCI, and
+the detector's box for the wrong word in \FWDet\% \FWDetCI. This favours reading the substitute from Look's box, but it is
+partly built in: the map is read before the swapped word enters the decoder. One step later the rate is \FWRead\%. Attention also does not reveal
+invented objects (AUROC \FWAurocLo--\FWAurocHi), so absence is left to Check.
+
+\subsection{Q2: Check}
+\begin{table}[t]
+\caption{Check on half B (five-fold, out of fold; automatic proxies, \%). \emph{False alarms}: supported claims that are
+contradicted. \emph{Caught}: synthetic label swaps contradicted (clean: \CSCleanSwaps{} swaps to an exclusive name; all: \CSSwaps). \emph{Subst.}: replacements
+that name the true class.}
+\label{tab:check}
+\centering\footnotesize\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{False alarms $\downarrow$} & \multicolumn{2}{c}{Caught $\uparrow$} & Subst. \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Version & thing & clothing & stuff & clean & all & $\uparrow$ \\
+\midrule
+S2: shared threshold & \CSTwoFcrThing & \CSTwoFcrClothing & \textbf{\CSTwoFcrStuff} & \CSTwoCleanDetect & \textbf{\CSTwoAllDetect} & \CSTwoSubPrec \\
+S3: positives only & \FCThreeThing & \FCThreeCloth & \FCThreeStuff & \FCThreeClean & \FCThreeAll & \FCThreeSub \\
+S4 (used) & \CSFcrThing & \textbf{\CSFcrClothing} & \CSFcrStuff & \textbf{\CSCleanDetect} & \CSAllDetect & \CSSubPrec \\
+\midrule
+S4, no rival term & \textbf{\FCNoRivalThing} & \FCNoRivalCloth & \FCNoRivalStuff & \FCNoRivalClean & \FCNoRivalAll & \textbf{\FCNoRivalSub} \\
+S4, uncentred subst. & \FCNoCentreThing & \FCNoCentreCloth & \FCNoCentreStuff & \FCNoCentreClean & \FCNoCentreAll & \FCNoCentreSub \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Partial human pilot on half B: one annotator, \FPImages{} of 304 images. Claim-level Wilson 95\% intervals (\%), which
+ignore clustering within images.}
+\label{tab:pilot}
+\centering\footnotesize
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Stratum & Measure & Count & 95\% CI \\
+\midrule
+Random claims & claim is wrong & \FPRandom & \FPRandomCI \\
+S4 replace & claim is wrong & \FPReplace & \FPReplaceCI \\
+ & substitute right, if misnamed & \FPSub & \FPSubCI \\
+S4 remove & claim is wrong & \FPRemove & \FPRemoveCI \\
+ & word has a real referent & \FPHarm & \FPHarmCI \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\caption{Retell systems on Flickr8k \RSplit{} (\RImages{} images) and COCO Karpathy test (\ChImages{} images). Repaired, lost,
+net and RUOR are automatic reference proxies (\%). Net: repaired minus lost over all non-person draft claims, with paired
+95\% interval against B0. Masked, false: captions (\%) that change under the evidence intervention. CHAIR (\%) uses human object labels. ``\missing'': no
+result yet; blank: not applicable.}
+\label{tab:retell}
+\centering\footnotesize\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{@{}llcccccccccccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{Quality $\uparrow$} & & \multicolumn{4}{c}{Draft claims} & & \multicolumn{2}{c}{Evidence test} & \multicolumn{2}{c}{COCO $\downarrow$}\\
+\cmidrule(lr){3-4}\cmidrule(lr){6-9}\cmidrule(lr){11-12}\cmidrule(l){13-14}
+System & Evidence & BLEU-4 & CIDEr & Changed & Repaired $\uparrow$ & Lost $\downarrow$ & \multicolumn{2}{c}{Net $\uparrow$ [95\% CI]} & RUOR $\downarrow$ & Masked & False & CHAIR$_i$ & CHAIR$_s$ \\
+\midrule
+B0 (draft) & none & \RBzBleu & \RBzCider & & & & \multicolumn{2}{c}{} & \RBzRuor & & & \ChBzI & \ChBzS \\
+B1 (word swap) & S4 rule & \RBoBleu & \RBoCider & \RBoChg & \RBoRep & \RBoLost & \multicolumn{2}{c}{\RBoNetCI} & \RBoRuor & & & \ChBoI & \ChBoS \\
+B0+ & null token & \RBpBleu & \RBpCider & \RBpChg & \RBpRep & \RBpLost & \multicolumn{2}{c}{\RBpNetCI} & \RBpRuor & & & \ChBpI & \ChBpS \\
+\midrule
+LCR-T & S4, trained & \RTBleu & \RTCider & \RTChg & \RTRep & \RTLost & \multicolumn{2}{c}{\RTNetCI} & \RTRuor & \RTMask & \RTFalse & \ChTI & \ChTS \\
+LCR-T+CEM & S4, trained & \RMBleu & \RMCider & \RMChg & \RMRep & \RMLost & \multicolumn{2}{c}{\RMNetCI} & \RMRuor & \RMMask & \RMFalse & \ChMI & \ChMS \\
+LCR-G & S4, guided & \RGBleu & \RGCider & \RGChg & \RGRep & \RGLost & \multicolumn{2}{c}{\RGNetCI} & \RGRuor & & & \ChGI & \ChGS \\
+LCR-A & S4 + arbiter & \RABleu & \RACider & \RAChg & \RARep & \RALost & \multicolumn{2}{c}{\RANetCI} & \RARuor & & & \ChAI & \ChAS \\
+LCR-A+ & S4 + arbiter & \RApBleu & \RApCider & \RApChg & \RApRep & \RApLost & \multicolumn{2}{c}{\RApNetCI} & \RApRuor & & & \ChApI & \ChApS \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+S4 has far fewer false alarms than S2 on things and clothing and catches more clean swaps
+(Table~\ref{tab:check}, Fig.~\ref{fig:lookcheck}b). The rival term accounts for much of the gain on clean swaps. The cost is
+more false alarms on stuff, where the detector separates mentioned from unmentioned claims poorly (AUROC \AurocStuff, against \AurocThing{} for things).
+S4 was designed on the same half, and most clean swaps come from one easy class, \emph{dog}.
+
+\textbf{Partial human pilot.} One team member labelled \FPImages{} of 304 selected images from B without seeing S4's
+decisions (Table~\ref{tab:pilot}). In the random stratum, \FPRandom{} claims were wrong. S4 looks weaker on real drafts than on
+synthetic swaps: \FPRemove{} judged removals hit a wrong claim, and in \FPHarm{} the word had a real referent. No judged stuff
+removal was right (\FPStuff). When a replaced word was truly misnamed, the
+substitute was right in \FPSub{} cases. There is no second annotator, no agreement score and very few
+cases, so we did not tune on these labels. They motivated LCR-A: the open question is \emph{when} to intervene.
+
+
+
+\subsection{Q3: Does Retell Read the Evidence?}
+\textbf{First run.} We trained the pathway and its controls once before Look and Check were fixed (epoch chosen on validation). All systems reached almost the same
+validation CIDEr (\FOCiderLo--\FOCiderHi), including B0+. For LCR with sink-corrected attention, masking all evidence
+changed \FOMasked\% of captions, but false alternatives changed \FOFalse\%. The adoption of the suggested word was \FOAdoptReal\% with evidence
+and \FOAdoptMasked\% without. The model noticed that evidence was present and ignored what it said. The records were noisy (\FOSupported\% supported in training)
+and did not yet carry Check's action, so both the evidence and the objective had to change.
+
+\textbf{Final run.} The two right-most Flickr8k columns of Table~\ref{tab:retell} repeat this test. ``Masked'' removes all evidence; ``false'' replaces the
+suggested class with an absent one. A system that ignores the content does not react to ``false''.
+\todo{state what the masked and false columns show for LCR-T and LCR-T+CEM}
+
+\subsection{Q4 and Q5: Repair, Quality and COCO}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{retell_net}
+\caption{Net repair against B0 (automatic proxy) with paired 95\% intervals. ``\missing'': no result yet.}
+\label{fig:net}
+\end{figure}
+
+\begin{table}[t]
+\caption{Ablations on B\textsubscript{cal} (\DImages{} images; \%, automatic proxies). S4 was calibrated on all of B, so this
+split is for development only.}
+\label{tab:ablation}
+\centering\footnotesize\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+System & CIDEr & Repaired & Lost & Net & False \\
+\midrule
+B0 & \DBzCider & & & & \\
+LCR-T & \DTCider & \DTRep & \DTLost & \DTNet & \DTFalse \\
+\quad with patch dropout & \DTdCider & \DTdRep & \DTdLost & \DTdNet & \DTdFalse \\
+LCR-T+CEM & \DMCider & \DMRep & \DMLost & \DMNet & \DMFalse \\
+\quad $\kappa=1$ & \DMkCider & \DMkRep & \DMkLost & \DMkNet & \DMkFalse \\
+\quad withdraw only & \DMwCider & \DMwRep & \DMwLost & \DMwNet & \DMwFalse \\
+LCR-G & \DGCider & \DGRep & \DGLost & \DGNet & \\
+\quad no re-check & \DGnCider & \DGnRep & \DGnLost & \DGnNet & \\
+LCR-A & \DACider & \DARep & \DALost & \DANet & \\
+LCR-A+ & \DApCider & \DApRep & \DApLost & \DApNet & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:retell} and Fig.~\ref{fig:net} compare all systems. B0+ is the fair reference for the trained variants, because it had the same extra
+data. Against B0+, net repair changes by \RTNetBp{} for LCR-T and \RMNetBp{} for LCR-T+CEM. Against B0, CIDEr changes by
+\RGCiderCI{} for LCR-G and \RACiderCI{} for LCR-A. Table~\ref{tab:ablation} tests the parts of each method.
+\todo{interpret: which system repairs more than it breaks, at what CIDEr cost, and whether COCO CHAIR agrees}
+
+\textbf{Examples.} Table~\ref{tab:qual} shows proxy repairs and losses, taken in a fixed random order and not
+hand-picked. \todo{check them against the images and explain one success and one failure}
+
+\begin{table}[t]
+\caption{LCR-A on validation: first cases in a seeded order.}
+\label{tab:qual}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{3.3cm}@{}}
+\toprule
+Proxy & Draft & New caption \\
+\midrule
+\rowinput{generated/qualitative.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Limitations.} Reference mentions are not truth, and captioner confidence may predict what annotators mention rather than what is
+visible; COCO labels are the stronger test of LCR-A. S4's thresholds also come from references. The human labels are
+partial, and we make no claim about the human-verified error rate.
+
+% =====================================================================
+\section{Conclusion}
+LCR checks a caption word by word and feeds the result back to the captioner. Three findings do not depend on the final Retell runs. Cross-attention
+becomes a useful pointer only after its shared background is removed. Class-specific thresholds and
+rival scores improve verification on automatic tests, but a partial human pilot suggests that these tests are too optimistic for real drafts. A gated pathway trained with
+cross-entropy can ignore what the evidence says, so evidence use must be tested by intervention.
+\todo{one or two sentences on the final Retell and COCO results}
+Future work should finish the two-annotator study, repeat the experiment with halves A and B exchanged, and test other captioners and detectors.
+
+% =====================================================================
+\appendix[Member Contributions]
+% Roles: "Team and Responsibilities" in the accepted proposal (Look_Check_Retell_.pdf).
+% Completed work: git history and GitHub pull requests 1-7. Do not turn a planned role into completed work without the member's confirmation.
+\textbf{\.{I}.~G\"{o}zl\"{u}kaya} (role: captioner fine-tuning, drafts, Retell training, coordination): initial code base and runs,
+integration of all parts, preparation of the S4 Retell experiments, report revision.
+\textbf{D.~Kemal} (role: human-evaluation protocol): pilot protocol and annotation tools, wrong-word tests of Look, evidence-box fix in
+Check, action and substitute inputs of Retell (PRs~1--4).
+\textbf{Z.~B.~Deniz} (role: metrics, interventions, statistics): labels for the \FPImages{} pilot images, pilot scoring and its report section (PR~5).
+\textbf{M.~C.~Ayd\i{}n} (role: claim extraction, Look, OWLv2 verification, B1 and B3): \todo{confirm completed work}.
+\textbf{\.{I}.~Billurcu} (role: evidence encoder, gated layers, B2, second split run): \todo{confirm completed work}.
+\textbf{All} (role: literature, annotation, analysis, writing): \todo{confirm; add final-phase work, demo and video}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{../refs,../refs_new}
+
+\end{document}

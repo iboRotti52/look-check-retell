@@ -1,0 +1,16 @@
+{
+ "drafts": {
+  "captions": 2000,
+  "wrong_object": 102,
+  "doubted": 738,
+  "caught": 85,
+  "auroc": 0.817
+ },
+ "LCR": {
+  "captions": 2000,
+  "wrong_object": 33,
+  "doubted": 662,
+  "caught": 19,
+  "auroc": 0.631
+ }
+}

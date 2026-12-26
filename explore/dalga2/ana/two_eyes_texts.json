@@ -1,0 +1,1232 @@
+{
+ "validation|validation_0009": {
+  "B0": "a woman in a green dress is sitting on the steps and reading a book",
+  "v1": "a woman in a green dress is sitting on the steps",
+  "v2": "a woman in a green dress is sitting on the steps and reading a book"
+ },
+ "validation|validation_0010": {
+  "B0": "a man is spraying water on himself",
+  "v1": "a man is spraying water on himself",
+  "v2": "a child plays with a sprinkler in a green field"
+ },
+ "validation|validation_0057": {
+  "B0": "a man in a white helmet is climbing a pole",
+  "v1": "a man in a white helmet is climbing a pole",
+  "v2": "an electrical worker is working on a telephone pole"
+ },
+ "validation|validation_0091": {
+  "B0": "a man wearing red sunglasses stands in front of a red car",
+  "v1": "a man wearing red sunglasses stands in front of a red car",
+  "v2": "a woman in glasses and a gray jacket is standing on the street near a red car"
+ },
+ "validation|validation_0094": {
+  "B0": "a little girl in a blue shirt is playing with a colorful toy",
+  "v1": "a little girl in a blue shirt is playing with a colorful toy",
+  "v2": "a child plays with a colorful toy at a playground"
+ },
+ "validation|validation_0098": {
+  "B0": "a woman is playing with a dog on the floor",
+  "v1": "a woman is playing with a dog on the floor",
+  "v2": "a man in a blue and orange striped shirt is petting a dog"
+ },
+ "validation|validation_0117": {
+  "B0": "a boy in a brown shirt is playing with a yellow and blue ball",
+  "v1": "a boy in a brown shirt is playing with a yellow and blue ball",
+  "v2": "a child in a brown shirt is throwing a ball"
+ },
+ "validation|validation_0124": {
+  "B0": "a man in a white shirt and black hat is doing a handstand on a skateboard",
+  "v1": "a man in a white shirt and black hat is doing a handstand",
+  "v2": "a man in a white shirt and black hat is doing a handstand on a skateboard"
+ },
+ "validation|validation_0127": {
+  "B0": "a woman is talking on a cellphone while two other people stand nearby",
+  "v1": "three girls in front of a stone wall with their backs to the camera",
+  "v2": "a woman is talking on a cellphone while two other people stand nearby"
+ },
+ "validation|validation_0131": {
+  "B0": "a man in a black ninja suit is jumping high in the air",
+  "v1": "a man in a black ninja suit is jumping high in the air",
+  "v2": "a person in black and red jumps through the air"
+ },
+ "validation|validation_0138": {
+  "B0": "a man in a red shirt is playing a video game",
+  "v1": "a man in a red shirt is playing a video game",
+  "v2": "two children are playing video games in a room with a large green and blue rug"
+ },
+ "validation|validation_0146": {
+  "B0": "a woman in a red jacket is sitting on a rock and talking on a cellphone",
+  "v1": "a woman in a red jacket is sitting on a rock and talking",
+  "v2": "a woman in a red jacket is sitting on a rock and talking on a cellphone"
+ },
+ "validation|validation_0163": {
+  "B0": "a person is riding a skateboard on a red rim",
+  "v1": "the wheels of a skateboarder in midair",
+  "v2": "a person is riding a skateboard on a red rim"
+ },
+ "validation|validation_0174": {
+  "B0": "a woman is swimming with a black dog in the ocean",
+  "v1": "a woman is swimming with a black dog in the ocean",
+  "v2": "a person is swimming with a dog in the water"
+ },
+ "validation|validation_0199": {
+  "B0": "a man and a little girl are playing in the sand at the beach",
+  "v1": "a man and a little girl are playing in the sand at the beach",
+  "v2": "a little girl in a yellow hat is playing in the sand at the beach"
+ },
+ "validation|validation_0217": {
+  "B0": "a brown dog is jumping in the air to catch a white frisbee",
+  "v1": "a brown dog is jumping in the air to catch a tennis ball",
+  "v2": "a brown dog is jumping in the air to catch a white frisbee"
+ },
+ "validation|validation_0242": {
+  "B0": "a little girl is playing with a video game controller",
+  "v1": "a little girl is playing with a video game controller",
+  "v2": "a baby is playing with a video game controller"
+ },
+ "validation|validation_0247": {
+  "B0": "a little girl in a red tank top and blue shorts is running on the sidewalk",
+  "v1": "a little girl in a red tank top and blue shorts is running on the sidewalk",
+  "v2": "a little boy plays in the middle of a plaza"
+ },
+ "validation|validation_0253": {
+  "B0": "a man in a green jacket and a boy in a blue shirt walk down the street",
+  "v1": "a man in a green jacket and a boy in a blue shirt walk down the street",
+  "v2": "a man and a child are standing on a street near a traffic light"
+ },
+ "validation|validation_0266": {
+  "B0": "two dogs are standing next to a red fire hydrant",
+  "v1": "a white dog is next to a brown and black dog wearing muzzles",
+  "v2": "two dogs are standing next to a red fire hydrant"
+ },
+ "validation|validation_0282": {
+  "B0": "a man is jumping off of a sand dune into the ocean",
+  "v1": "a man is jumping off of a sand dune into the ocean",
+  "v2": "two people are jumping in the air on a sandy beach"
+ },
+ "validation|validation_0284": {
+  "B0": "a woman in a red dress is running past a stop sign",
+  "v1": "a woman in a red dress is running",
+  "v2": "a woman in a red dress is running past a stop sign"
+ },
+ "validation|validation_0316": {
+  "B0": "a girl in an orange sweater is petting a white dog",
+  "v1": "a little girl with a ponytail is petting a white cat",
+  "v2": "a girl in an orange sweater is petting a white dog"
+ },
+ "validation|validation_0317": {
+  "B0": "a boy and a girl are jumping in the air on the beach",
+  "v1": "a boy and a girl are jumping in the air on the beach",
+  "v2": "a boy is jumping in the air on the beach"
+ },
+ "validation|validation_0324": {
+  "B0": "a man in a brown jacket is standing in front of a group of children",
+  "v1": "a man in a brown jacket is standing in front of a group of children",
+  "v2": "a group of people gathered in a park"
+ },
+ "validation|validation_0338": {
+  "B0": "a woman in a black jacket is looking at her cellphone",
+  "v1": "a woman standing on a snowy street",
+  "v2": "a woman in a black jacket is looking at her cellphone"
+ },
+ "validation|validation_0360": {
+  "B0": "a man and a woman pose for a picture in front of a waterfall",
+  "v1": "a man and a woman pose for a picture in front of a waterfall",
+  "v2": "a man and a boy pose for a picture in front of a waterfall"
+ },
+ "validation|validation_0361": {
+  "B0": "a group of people standing around a motorcycle",
+  "v1": "a group of people standing around a bike",
+  "v2": "a group of people standing around a motorcycle"
+ },
+ "validation|validation_0411": {
+  "B0": "a man and a woman are in a swimming pool",
+  "v1": "a man and a woman are in a swimming pool",
+  "v2": "two people are playing in a swimming pool"
+ },
+ "validation|validation_0432": {
+  "B0": "a white dog and a yellow cat are playing on a bed",
+  "v1": "two dogs are playing with a cat",
+  "v2": "a white dog and a yellow cat are playing on a bed"
+ },
+ "validation|validation_0440": {
+  "B0": "a man is walking a brown dog on a leash",
+  "v1": "a man is walking a brown dog on a leash",
+  "v2": "a woman in a black shirt and blue jeans is walking a brown dog on a leash"
+ },
+ "validation|validation_0456": {
+  "B0": "a boy in a black jacket and a black beanie is walking in the snow",
+  "v1": "a boy in a black jacket and a black beanie is walking in the snow",
+  "v2": "a man with a black hat and a black jacket is walking in the snow"
+ },
+ "validation|validation_0459": {
+  "B0": "a man in a black shirt is jumping in the air",
+  "v1": "a man in a black shirt is jumping in the air",
+  "v2": "a boy is jumping in the air"
+ },
+ "validation|validation_0463": {
+  "B0": "a white and brown dog is laying on a couch with its tongue hanging out",
+  "v1": "a white and brown puppy is biting on a brown dog s tongue",
+  "v2": "a white and brown dog is laying on a couch with its tongue hanging out"
+ },
+ "validation|validation_0475": {
+  "B0": "a group of people waving and waving on top of a bus",
+  "v1": "a group of people are waving and waving in a parade",
+  "v2": "a group of people waving and waving on top of a bus"
+ },
+ "validation|validation_0483": {
+  "B0": "a girl in a blue shirt and a boy in a yellow shirt pose for a picture",
+  "v1": "a girl in a blue shirt and a boy in a yellow shirt pose for a picture",
+  "v2": "two people in blue shirts and jeans pose for the camera"
+ },
+ "validation|validation_0487": {
+  "B0": "a woman in a black shirt is helping a young boy in a yellow shirt into a bag",
+  "v1": "a woman in a black shirt is helping a young boy in a yellow shirt into a bag",
+  "v2": "a woman in a black shirt is helping a little girl in a yellow shirt to put on her shoes"
+ },
+ "validation|validation_0505": {
+  "B0": "two children are sitting on a wooden table",
+  "v1": "a boy and girl pose for the camera",
+  "v2": "two children are sitting on a wooden table"
+ },
+ "validation|validation_0508": {
+  "B0": "a woman is sitting on a red couch with a stuffed animal in front of her",
+  "v1": "a woman is sitting on a red couch with a stuffed animal in front of her",
+  "v2": "a child is sitting on a red couch next to a brown teddy bear"
+ },
+ "validation|validation_0522": {
+  "B0": "a man in a black shirt and blue shorts is riding a bike in the woods",
+  "v1": "a man in a black shirt and blue shorts is riding a bike in the woods",
+  "v2": "a woman is riding a bicycle in the woods"
+ },
+ "validation|validation_0527": {
+  "B0": "a man with a beard and a black jacket is sleeping on a chair",
+  "v1": "a man with a beard and a black jacket is sleeping",
+  "v2": "a man with a beard and a black jacket is sleeping on a chair"
+ },
+ "validation|validation_0528": {
+  "B0": "a woman in a red sweater is talking on a cellphone",
+  "v1": "a woman in a burgundy sweater is putting a ring on her finger",
+  "v2": "a woman in a red sweater is talking on a cellphone"
+ },
+ "validation|validation_0530": {
+  "B0": "a man in a black coat and a white headdress is sitting on a blue bench",
+  "v1": "a man in a black coat and a white headdress is sitting",
+  "v2": "a group of people sitting on a blue bench"
+ },
+ "validation|validation_0537": {
+  "B0": "a woman in a brown shirt is playing baseball while a boy in a red shirt watches",
+  "v1": "a woman in a brown shirt is playing baseball while a boy in a red shirt watches",
+  "v2": "a girl takes a swing at a baseball game"
+ },
+ "validation|validation_0556": {
+  "B0": "a man and a woman are sitting on the ground in front of a house",
+  "v1": "a man and a woman are sitting on the ground in front of a house",
+  "v2": "two women sit on the ground and talk"
+ },
+ "validation|validation_0568": {
+  "B0": "a shirtless man is doing a trick on a trampoline",
+  "v1": "a shirtless man is doing a trick on a trampoline",
+  "v2": "a boy is falling off a green trampoline"
+ },
+ "validation|validation_0569": {
+  "B0": "a woman is riding a bike in front of a tall building",
+  "v1": "a woman is riding a bike in front of a tall building",
+  "v2": "a man is riding a bike on a city street"
+ },
+ "validation|validation_0570": {
+  "B0": "a woman sits on a bench in front of a store",
+  "v1": "a woman sits on a bench in front of a store",
+  "v2": "two people sitting on a bench in front of a building"
+ },
+ "validation|validation_0574": {
+  "B0": "a man in red pants and a black jacket is skiing down a snowy hill",
+  "v1": "a man in red pants and a black jacket is skiing down a snowy hill",
+  "v2": "a person in a red and white outfit is skiing down a snowy hill"
+ },
+ "validation|validation_0575": {
+  "B0": "a man is sitting on a rock in the middle of a river",
+  "v1": "a man is sitting on a rock in the middle of a river",
+  "v2": "a boy is sitting on a rock in the middle of a river"
+ },
+ "validation|validation_0576": {
+  "B0": "a man plays the saxophone next to a yellow fire hydrant",
+  "v1": "a man is playing a saxophone in front of a wall",
+  "v2": "a man plays the saxophone next to a yellow fire hydrant"
+ },
+ "validation|validation_0582": {
+  "B0": "a boy in a red hat is eating a donut",
+  "v1": "a boy in a red hat is eating a snack",
+  "v2": "a boy in a red hat is eating a donut"
+ },
+ "validation|validation_0592": {
+  "B0": "a woman is sitting on a park bench reading a book",
+  "v1": "a woman is sitting on a park bench reading a paper",
+  "v2": "a woman is sitting on a park bench reading a book"
+ },
+ "validation|validation_0600": {
+  "B0": "a man is walking across a rope bridge",
+  "v1": "a man is walking across a rope bridge",
+  "v2": "a group of people on a rope bridge"
+ },
+ "validation|validation_0603": {
+  "B0": "a woman in a blue and black shirt is sitting at a table with a sewing machine",
+  "v1": "a woman in a blue and black shirt is sitting at a sewing machine",
+  "v2": "a woman in a blue and black shirt is sitting at a table with a sewing machine"
+ },
+ "validation|validation_0623": {
+  "B0": "a girl in a white shirt is playing soccer",
+  "v1": "a girl in a white shirt is playing soccer",
+  "v2": "a boy on a soccer field is about to kick the ball"
+ },
+ "validation|validation_0641": {
+  "B0": "a man and a woman are standing in the mud near the water",
+  "v1": "a man and a woman are standing in the mud near the water",
+  "v2": "two people are playing in the sand at the beach"
+ },
+ "validation|validation_0648": {
+  "B0": "a girl is holding a knife and a knife in her hand",
+  "v1": "a girl is making a funny face at night",
+  "v2": "a girl is holding a knife and a knife in her hand"
+ },
+ "validation|validation_0696": {
+  "B0": "an old woman and a young girl are sitting on a bench",
+  "v1": "an old woman is sitting next to a young girl with her hand on her face",
+  "v2": "an old woman and a young girl are sitting on a bench"
+ },
+ "validation|validation_0698": {
+  "B0": "a girl in a green dress is running down a stone path",
+  "v1": "a girl in a green dress is running down a stone path",
+  "v2": "a boy in a green shirt is sitting on a stone wall"
+ },
+ "validation|validation_0725": {
+  "B0": "a little girl is laying on a blue and black inflatable bed",
+  "v1": "a girl in a red shirt laying on a blue inflatable slide",
+  "v2": "a little girl is laying on a blue and black inflatable bed"
+ },
+ "validation|validation_0743": {
+  "B0": "a man in a brown jacket is standing next to a woman in a white shirt",
+  "v1": "a man in a brown jacket is standing next to a woman in a white shirt",
+  "v2": "a couple posing for a picture in front of a building"
+ },
+ "validation|validation_0745": {
+  "B0": "a football player in a white uniform is running with the ball",
+  "v1": "a football player in a white uniform is running",
+  "v2": "a football player in a white uniform is running with the ball"
+ },
+ "validation|validation_0756": {
+  "B0": "three people sit at a table in a room with a tv on the wall",
+  "v1": "three people are sitting at a table in a room",
+  "v2": "three people sit at a table in a room with a tv on the wall"
+ },
+ "validation|validation_0780": {
+  "B0": "a woman with a tattoo on her back is sitting on a bench in front of a group of people",
+  "v1": "a woman with a tattoo on her back is sitting in front of a group of people",
+  "v2": "a woman with a tattoo on her back is sitting on a bench in front of a group of people"
+ },
+ "validation|validation_0792": {
+  "B0": "a man sits in the driver s seat of a red truck",
+  "v1": "a man in a blue shirt is driving a red truck",
+  "v2": "a man sits in the driver s seat of a red truck"
+ },
+ "validation|validation_0802": {
+  "B0": "a girl sits at a picnic table with a man behind her",
+  "v1": "a girl sits at a picnic table with a man behind her",
+  "v2": "a girl sits at a picnic table and drinks from a white cup"
+ },
+ "validation|validation_0814": {
+  "B0": "a boy is covered in seaweed on the beach",
+  "v1": "a boy is covered in seaweed on the beach",
+  "v2": "a woman is covered in mud and mud"
+ },
+ "validation|validation_0818": {
+  "B0": "two girls in costumes sit on a bench",
+  "v1": "the girl is sitting down with a stuffed tiger on her lap",
+  "v2": "two girls in costumes sit on a bench"
+ },
+ "validation|validation_0825": {
+  "B0": "two men sitting at a table with beer and cellphones",
+  "v1": "two men sitting at a table with beer",
+  "v2": "two men sitting at a table with beer and cellphones"
+ },
+ "validation|validation_0829": {
+  "B0": "a girl in a red tank top and black shorts is jumping on a skateboard",
+  "v1": "a girl in a red tank top and black shorts is jumping",
+  "v2": "a girl in a red tank top and black shorts is jumping on a skateboard"
+ },
+ "validation|validation_0833": {
+  "B0": "a man is running with a white dog in a field",
+  "v1": "a man is running with a white dog in a field",
+  "v2": "a boy is running with a white and brown dog"
+ },
+ "validation|validation_0848": {
+  "B0": "a girl in a blue shirt is jumping on a bench",
+  "v1": "a girl in a blue shirt is jumping",
+  "v2": "a girl in a blue shirt is jumping on a bench"
+ },
+ "validation|validation_0886": {
+  "B0": "a woman is handing a plate of food to a man at a table",
+  "v1": "a woman is handing a plate of food to a man",
+  "v2": "a woman is handing a plate of food to a man at a table"
+ },
+ "validation|validation_0893": {
+  "B0": "a woman in a red jacket is looking at her cellphone",
+  "v1": "a man in a red jacket is looking off into the distance",
+  "v2": "a woman in a red jacket is looking at her cellphone"
+ },
+ "validation|validation_0898": {
+  "B0": "a man is holding a fish while a young boy watches",
+  "v1": "a man is holding a fish while a young boy watches",
+  "v2": "a man holds a large fish while a child watches"
+ },
+ "validation|validation_0906": {
+  "B0": "a brown dog is playing with a tennis ball",
+  "v1": "a brown dog is playing with an orange toy",
+  "v2": "a brown dog is playing with a tennis ball"
+ },
+ "validation|validation_0931": {
+  "B0": "a man stands on a rocky outcropping",
+  "v1": "a man stands on a rocky outcropping",
+  "v2": "a woman is standing on top of a rock with a view of mountains"
+ },
+ "validation|validation_0933": {
+  "B0": "a group of children play with a white kite",
+  "v1": "a group of people holding a blue and white object in their hands",
+  "v2": "a group of children play with a white kite"
+ },
+ "validation|validation_0937": {
+  "B0": "three people dressed in green costumes stand in front of a car",
+  "v1": "three people in costumes stand in a parking lot",
+  "v2": "three people dressed in green costumes stand in front of a car"
+ },
+ "validation|validation_0943": {
+  "B0": "two people sitting on a train one reading a book",
+  "v1": "three people are sitting on a train",
+  "v2": "two people sitting on a train one reading a book"
+ },
+ "validation|validation_0948": {
+  "B0": "a black bird is sitting on top of a white sheep s head",
+  "v1": "a black and white dog is standing between a group of white sheep",
+  "v2": "a black bird is sitting on top of a white sheep s head"
+ },
+ "validation|validation_0949": {
+  "B0": "a man is pushing a woman in a cart down the street",
+  "v1": "a man is pushing a woman in a cart down the street",
+  "v2": "a man is pushing another man in a cart down the street"
+ },
+ "validation|validation_0962": {
+  "B0": "three white and black puppies are eating food from a white bowl",
+  "v1": "three white and black puppies are eating food out of a plastic bag",
+  "v2": "three white and black puppies are eating food from a white bowl"
+ },
+ "validation|validation_0985": {
+  "B0": "a woman in a white shirt and blue shorts is suspended on a rope",
+  "v1": "a woman in a white shirt and blue shorts is suspended on a rope",
+  "v2": "a girl in a white shirt is suspended from a pole"
+ },
+ "validation-git|validation_0005": {
+  "B0": "a young boy in a bath with a yellow toothbrush in his mouth",
+  "v1": "a young boy in a bathtub with a flower in his mouth",
+  "v2": "a young boy in a bath with a yellow toothbrush in his mouth"
+ },
+ "validation-git|validation_0007": {
+  "B0": "a group of young people playing a game of frisbee",
+  "v1": "a group of young people playing a game in the grass",
+  "v2": "a group of young people playing a game of frisbee"
+ },
+ "validation-git|validation_0010": {
+  "B0": "a man playing with a toy gun in a field",
+  "v1": "a man playing with a toy gun in a field",
+  "v2": "a child plays with a sprinkler in a green field"
+ },
+ "validation-git|validation_0013": {
+  "B0": "a young boy throwing a frisbee in a stream",
+  "v1": "a young boy is throwing rocks into the water",
+  "v2": "a young boy throwing a frisbee in a stream"
+ },
+ "validation-git|validation_0017": {
+  "B0": "a dog playing in the water with a frisbee in its mouth",
+  "v1": "a dog playing in the water with a toy in its mouth",
+  "v2": "a dog playing in the water with a frisbee in its mouth"
+ },
+ "validation-git|validation_0028": {
+  "B0": "a black poodle holding two wooden bowls in its mouth",
+  "v1": "a black poodle is playing with a wooden toy",
+  "v2": "a black poodle holding two wooden bowls in its mouth"
+ },
+ "validation-git|validation_0040": {
+  "B0": "a young boy smiles while playing with a remote",
+  "v1": "a young boy smiles while wearing a blue shirt",
+  "v2": "a young boy smiles while playing with a remote"
+ },
+ "validation-git|validation_0045": {
+  "B0": "a man riding a skateboard on top of a yellow rail",
+  "v1": "a man in a white beanie is skateboarding on a yellow rail",
+  "v2": "a man riding a skateboard on top of a yellow rail"
+ },
+ "validation-git|validation_0060": {
+  "B0": "a dog with a frisbee in its mouth in the ocean",
+  "v1": "a dog is running through the water with a red toy in its mouth",
+  "v2": "a dog with a frisbee in its mouth in the ocean"
+ },
+ "validation-git|validation_0062": {
+  "B0": "a man is sitting on a chair and writing on a red rug",
+  "v1": "a man is sitting on the ground and writing on paper",
+  "v2": "a man is sitting on a chair and writing on a red rug"
+ },
+ "validation-git|validation_0066": {
+  "B0": "a dog playing with a frisbee on a beach",
+  "v1": "a dog is running on the beach",
+  "v2": "a dog playing with a frisbee on a beach"
+ },
+ "validation-git|validation_0070": {
+  "B0": "a man riding a skateboard on a ramp",
+  "v1": "a man in a blue shirt is riding a bicycle",
+  "v2": "a man riding a skateboard on a ramp"
+ },
+ "validation-git|validation_0079": {
+  "B0": "a dog holding a blue frisbee in its mouth",
+  "v1": "a dog carries a toy in its mouth",
+  "v2": "a dog holding a blue frisbee in its mouth"
+ },
+ "validation-git|validation_0088": {
+  "B0": "three dogs playing in the snow with a frisbee",
+  "v1": "three dogs playing in the snow",
+  "v2": "three dogs playing in the snow with a frisbee"
+ },
+ "validation-git|validation_0091": {
+  "B0": "a man with a camera and a camera around his neck",
+  "v1": "a man with a camera and a camera around his neck",
+  "v2": "a woman in glasses and a gray jacket is standing on the street near a red car"
+ },
+ "validation-git|validation_0092": {
+  "B0": "two men sitting on a bench looking at something",
+  "v1": "a group of people sitting on a ledge near water",
+  "v2": "two men sitting on a bench looking at something"
+ },
+ "validation-git|validation_0094": {
+  "B0": "little girl playing with a toy",
+  "v1": "little girl playing with a toy",
+  "v2": "a child plays with a colorful toy at a playground"
+ },
+ "validation-git|validation_0097": {
+  "B0": "a sculpture of a bull on a chain",
+  "v1": "a sculpture of a dog jumping through a chain fence",
+  "v2": "a sculpture of a bull on a chain"
+ },
+ "validation-git|validation_0106": {
+  "B0": "a group of people holding umbrellas in a protest",
+  "v1": "a group of people holding up signs in a crowded street",
+  "v2": "a group of people holding umbrellas in a protest"
+ },
+ "validation-git|validation_0110": {
+  "B0": "a boy jumping into a pool with a surfboard",
+  "v1": "a boy jumping into a pool with an inflatable toy",
+  "v2": "a boy jumping into a pool with a surfboard"
+ },
+ "validation-git|validation_0113": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "v1": "a man flying through the air while riding a bike",
+  "v2": "a man flying through the air while riding a skateboard"
+ },
+ "validation-git|validation_0114": {
+  "B0": "a little boy flying a kite next to a lake",
+  "v1": "a man in a black shirt is standing in front of a body of water",
+  "v2": "a little boy flying a kite next to a lake"
+ },
+ "validation-git|validation_0118": {
+  "B0": "a dog playing with a frisbee in the snow",
+  "v1": "a dog is running through the snow",
+  "v2": "a dog playing with a frisbee in the snow"
+ },
+ "validation-git|validation_0126": {
+  "B0": "a brown and white dog playing with a frisbee",
+  "v1": "a brown and white dog is running through the grass",
+  "v2": "a brown and white dog playing with a frisbee"
+ },
+ "validation-git|validation_0129": {
+  "B0": "a dog running in the grass with a frisbee",
+  "v1": "a dog running in the grass with a man in the background",
+  "v2": "a dog running in the grass with a frisbee"
+ },
+ "validation-git|validation_0134": {
+  "B0": "a train track with a small boat on it",
+  "v1": "a train track with two people standing on it",
+  "v2": "a train track with a small boat on it"
+ },
+ "validation-git|validation_0137": {
+  "B0": "a man standing in the water with a fishing net in his hand",
+  "v1": "a man standing in the water with a fishing net in his hand",
+  "v2": "a woman in a red shirt and hat is standing at the edge of a lake with a fishing net in her hand"
+ },
+ "validation-git|validation_0138": {
+  "B0": "a man playing a video game on a bed",
+  "v1": "a man playing a video game on a bed",
+  "v2": "two children are playing video games in a room with a large green and blue rug"
+ },
+ "validation-git|validation_0152": {
+  "B0": "a man holding a frisbee while standing next to a dog",
+  "v1": "a man is shooting a gun at a dog",
+  "v2": "a man holding a frisbee while standing next to a dog"
+ },
+ "validation-git|validation_0174": {
+  "B0": "a man and a woman floating on a surfboard in the ocean",
+  "v1": "a man and a woman floating in the ocean",
+  "v2": "a black dog is swimming in the ocean"
+ },
+ "validation-git|validation_0178": {
+  "B0": "a woman doing a trick on a skateboard near a body of water",
+  "v1": "a woman doing a trick in front of a sunset",
+  "v2": "a woman doing a trick on a skateboard near a body of water"
+ },
+ "validation-git|validation_0209": {
+  "B0": "a person riding a skateboard on a ramp",
+  "v1": "a person is riding a bike down a ramp",
+  "v2": "a person riding a skateboard on a ramp"
+ },
+ "validation-git|validation_0215": {
+  "B0": "a man standing next to a horse holding a bucket",
+  "v1": "a man standing next to a horse holding a bucket",
+  "v2": "a boy is holding a bucket and a horse is standing next to him"
+ },
+ "validation-git|validation_0217": {
+  "B0": "a dog jumping in the air to catch a frisbee",
+  "v1": "a dog jumping in the air to catch a tennis ball",
+  "v2": "a dog jumping in the air to catch a frisbee"
+ },
+ "validation-git|validation_0218": {
+  "B0": "a man riding a snowboard down a snow covered slope",
+  "v1": "a man in a red jacket is snowboarding down a snowy hill",
+  "v2": "a man riding a snowboard down a snow covered slope"
+ },
+ "validation-git|validation_0229": {
+  "B0": "a person on a water ski in the air",
+  "v1": "a person is being pulled through the air by a rope",
+  "v2": "a person on a water ski in the air"
+ },
+ "validation-git|validation_0237": {
+  "B0": "a person riding skis on top of a snow covered slope",
+  "v1": "a person is skiing down a snowy mountain",
+  "v2": "a person riding skis on top of a snow covered slope"
+ },
+ "validation-git|validation_0240": {
+  "B0": "a group of young men jumping in the air",
+  "v1": "a group of young men jumping in the air",
+  "v2": "a group of children jumping in the air"
+ },
+ "validation-git|validation_0241": {
+  "B0": "a dog catching a frisbee on a beach",
+  "v1": "a dog is running on the beach with a tennis ball in its mouth",
+  "v2": "a dog catching a frisbee on a beach"
+ },
+ "validation-git|validation_0246": {
+  "B0": "two people sitting on steps looking at a cell phone",
+  "v1": "a man and a woman sitting on steps",
+  "v2": "two people sitting on steps looking at a cell phone"
+ },
+ "validation-git|validation_0249": {
+  "B0": "two young boys standing next to a fire hydrant",
+  "v1": "two young boys standing next to each other",
+  "v2": "two young boys standing next to a fire hydrant"
+ },
+ "validation-git|validation_0266": {
+  "B0": "a couple of dogs standing next to a fire hydrant",
+  "v1": "a white dog is next to a brown and black dog wearing muzzles",
+  "v2": "a couple of dogs standing next to a fire hydrant"
+ },
+ "validation-git|validation_0267": {
+  "B0": "a little girl on skis in the snow",
+  "v1": "a little girl on skis in the snow",
+  "v2": "a child in a purple jacket is skiing down a snowy hill"
+ },
+ "validation-git|validation_0268": {
+  "B0": "a man flying through the air while holding onto a skateboard",
+  "v1": "a man flying through the air while onlookers watch",
+  "v2": "a man flying through the air while holding onto a skateboard"
+ },
+ "validation-git|validation_0278": {
+  "B0": "two children playing with a frisbee in the sand",
+  "v1": "two children play in the sand",
+  "v2": "two children playing with a frisbee in the sand"
+ },
+ "validation-git|validation_0286": {
+  "B0": "a boy jumping in the air with a red couch",
+  "v1": "a boy jumping in the air with a red couch",
+  "v2": "a girl is jumping on a red couch"
+ },
+ "validation-git|validation_0293": {
+  "B0": "a wet dog with a frisbee in it s mouth",
+  "v1": "a wet dog with a tennis ball in its mouth is swimming in the water",
+  "v2": "a wet dog with a frisbee in it s mouth"
+ },
+ "validation-git|validation_0301": {
+  "B0": "a man riding a skateboard on top of a wooden ramp",
+  "v1": "a man on a bike is doing a trick in the air",
+  "v2": "a man riding a skateboard on top of a wooden ramp"
+ },
+ "validation-git|validation_0305": {
+  "B0": "a dog jumping into the water to catch a frisbee",
+  "v1": "a brown and white dog is jumping into the water",
+  "v2": "a dog jumping into the water to catch a frisbee"
+ },
+ "validation-git|validation_0308": {
+  "B0": "a yellow chair in a tree",
+  "v1": "a young boy is climbing a yellow slide",
+  "v2": "a yellow chair in a tree"
+ },
+ "validation-git|validation_0316": {
+  "B0": "a little girl petting a small white dog",
+  "v1": "a little girl with a ponytail is petting a white cat",
+  "v2": "a little girl petting a small white dog"
+ },
+ "validation-git|validation_0327": {
+  "B0": "a little girl riding a pink bike down a street",
+  "v1": "a girl in a pink helmet rides a pink scooter",
+  "v2": "a little girl riding a pink bike down a street"
+ },
+ "validation-git|validation_0335": {
+  "B0": "two young men riding skateboards down a sidewalk",
+  "v1": "two young men rollerblading down a sidewalk",
+  "v2": "two young men riding skateboards down a sidewalk"
+ },
+ "validation-git|validation_0337": {
+  "B0": "a boy sitting on the ground with a cell phone in his hands",
+  "v1": "a boy sitting on the ground looking through binoculars",
+  "v2": "a boy sitting on the ground with a cell phone in his hands"
+ },
+ "validation-git|validation_0338": {
+  "B0": "a woman is texting on her cell phone",
+  "v1": "a woman is texting",
+  "v2": "a woman is texting on her cell phone"
+ },
+ "validation-git|validation_0339": {
+  "B0": "a man and woman sitting next to each other on a bench",
+  "v1": "a man and woman sitting next to each other at a table in front of a store",
+  "v2": "a man and woman sitting next to each other on a bench"
+ },
+ "validation-git|validation_0341": {
+  "B0": "a dog chasing a bull in the sand",
+  "v1": "a dog is running on the sand with trees in the background",
+  "v2": "a dog chasing a bull in the sand"
+ },
+ "validation-git|validation_0342": {
+  "B0": "a man petting a dog in a black shirt",
+  "v1": "a man petting a dog in a black shirt",
+  "v2": "a boy in a black shirt is petting a brown and white dog"
+ },
+ "validation-git|validation_0346": {
+  "B0": "a person riding a snowboard down a snow covered slope",
+  "v1": "a person in a red jacket is skiing down a snowy mountain",
+  "v2": "a person riding a snowboard down a snow covered slope"
+ },
+ "validation-git|validation_0363": {
+  "B0": "a man flying through the air while riding a snowboard",
+  "v1": "a snowboarder is doing a trick off of a ramp",
+  "v2": "a man flying through the air while riding a snowboard"
+ },
+ "validation-git|validation_0366": {
+  "B0": "a man flying through the air while riding a snowboard",
+  "v1": "a man flying through the air while riding a bike",
+  "v2": "a man flying through the air while riding a snowboard"
+ },
+ "validation-git|validation_0375": {
+  "B0": "a man in a military uniform sitting on a couch",
+  "v1": "a man in a military uniform sitting on the floor reading a paper",
+  "v2": "a man in a military uniform sitting on a couch"
+ },
+ "validation-git|validation_0388": {
+  "B0": "a man standing on top of a field holding a baseball glove",
+  "v1": "a man standing on top of a field",
+  "v2": "a man standing on top of a field holding a baseball glove"
+ },
+ "validation-git|validation_0390": {
+  "B0": "a woman swinging a baseball bat at a game",
+  "v1": "a woman in a white shirt and black pants is practicing martial arts",
+  "v2": "a woman swinging a baseball bat at a game"
+ },
+ "validation-git|validation_0391": {
+  "B0": "a group of people playing a game of frisbee",
+  "v1": "a group of people playing a game of basketball",
+  "v2": "a group of people playing a game of frisbee"
+ },
+ "validation-git|validation_0399": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "v1": "a man flying through the air while jumping off of a dock",
+  "v2": "a man flying through the air while riding a skateboard"
+ },
+ "validation-git|validation_0408": {
+  "B0": "a close up of a traffic light on a pole",
+  "v1": "a closeup of a yellow and black roller coaster ride",
+  "v2": "a close up of a traffic light on a pole"
+ },
+ "validation-git|validation_0412": {
+  "B0": "two dogs playing in the snow with a frisbee",
+  "v1": "two dogs playing in the snow",
+  "v2": "two dogs playing in the snow with a frisbee"
+ },
+ "validation-git|validation_0420": {
+  "B0": "the boy is eating a sandwich",
+  "v1": "a boy is eating a snack",
+  "v2": "the boy is eating a sandwich"
+ },
+ "validation-git|validation_0424": {
+  "B0": "a young girl in a pink dress playing with a blue frisbee",
+  "v1": "a young girl in a pink dress is playing with a blue hula hoop",
+  "v2": "a young girl in a pink dress playing with a blue frisbee"
+ },
+ "validation-git|validation_0425": {
+  "B0": "two dogs playing in the snow with a frisbee",
+  "v1": "two dogs playing in the snow",
+  "v2": "two dogs playing in the snow with a frisbee"
+ },
+ "validation-git|validation_0428": {
+  "B0": "a man in a suit and tie sitting on a bus",
+  "v1": "a man in a suit and tie sitting by a window",
+  "v2": "a man in a suit and tie sitting on a bus"
+ },
+ "validation-git|validation_0432": {
+  "B0": "a cat and a dog laying on a bed",
+  "v1": "two dogs are playing with a cat",
+  "v2": "a cat and a dog laying on a bed"
+ },
+ "validation-git|validation_0435": {
+  "B0": "a group of children playing a game of frisbee",
+  "v1": "a group of children playing a game in a park",
+  "v2": "a group of children playing a game of frisbee"
+ },
+ "validation-git|validation_0445": {
+  "B0": "a man standing on a platform looking at a cell phone",
+  "v1": "a man standing on a platform looking at something in the distance",
+  "v2": "a man standing on a platform looking at a cell phone"
+ },
+ "validation-git|validation_0456": {
+  "B0": "a young man walking down a street holding a skateboard",
+  "v1": "a young man walking down a street wearing a black jacket and a black beanie",
+  "v2": "a young man walking down a street holding a skateboard"
+ },
+ "validation-git|validation_0459": {
+  "B0": "a young man doing a trick on a skateboard",
+  "v1": "a young man doing a trick on a dirt road at sunset",
+  "v2": "a boy is jumping in the air"
+ },
+ "validation-git|validation_0463": {
+  "B0": "two puppies sleeping on a couch next to a bottle of milk",
+  "v1": "a white and brown puppy is biting on a brown dog s tongue",
+  "v2": "two puppies sleeping on a couch next to a bottle of milk"
+ },
+ "validation-git|validation_0471": {
+  "B0": "a man walking down a sidewalk while talking on a cell phone",
+  "v1": "a woman in a brown jacket is walking with a red object in her hand",
+  "v2": "a woman with headphones is walking on the pavement"
+ },
+ "validation-git|validation_0473": {
+  "B0": "a boy and a girl swimming underwater in a swimming pool",
+  "v1": "a boy and a girl swimming underwater in a swimming pool",
+  "v2": "two children play underwater in a swimming pool"
+ },
+ "validation-git|validation_0475": {
+  "B0": "a double decker bus filled with people waving from the side",
+  "v1": "a group of people are waving and waving in a parade",
+  "v2": "a double decker bus filled with people waving from the side"
+ },
+ "validation-git|validation_0478": {
+  "B0": "man drives automobile model during an event",
+  "v1": "a blue car is driving down a dirt road",
+  "v2": "man drives automobile model during an event"
+ },
+ "validation-git|validation_0483": {
+  "B0": "a woman standing next to a man in a blue shirt",
+  "v1": "a woman standing next to a man in a blue shirt",
+  "v2": "two people in jeans pose for a picture"
+ },
+ "validation-git|validation_0488": {
+  "B0": "a cable car going up a mountain in the winter",
+  "v1": "a person is climbing a snowy mountain",
+  "v2": "a cable car going up a mountain in the winter"
+ },
+ "validation-git|validation_0505": {
+  "B0": "two young girls sitting on a table outside a restaurant in a small town in the south of the island of phnom penh",
+  "v1": "two young girls sitting outside a restaurant in a small town in the south of the island of the sun",
+  "v2": "two young girls sitting on a table outside a restaurant in a small town in the south of the island of the sun"
+ },
+ "validation-git|validation_0508": {
+  "B0": "a boy sitting on a couch with a stuffed animal in the background",
+  "v1": "a boy sitting on a couch with a stuffed animal in the background",
+  "v2": "a child is sitting on a red couch next to a brown teddy bear"
+ },
+ "validation-git|validation_0515": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "v1": "a man flying through the air while riding a bike",
+  "v2": "a man flying through the air while riding a skateboard"
+ },
+ "validation-git|validation_0518": {
+  "B0": "a man with a mustache sitting on a bus",
+  "v1": "a man in a black tshirt is sitting on a train",
+  "v2": "a man with a mustache sitting on a bus"
+ },
+ "validation-git|validation_0520": {
+  "B0": "a sculpture made of black plastic balls",
+  "v1": "a sculpture made of black balloons stands on a rocky surface",
+  "v2": "a sculpture made of black plastic balls"
+ },
+ "validation-git|validation_0523": {
+  "B0": "actor on the set of tv teen drama",
+  "v1": "a woman in a black coat is holding a drink",
+  "v2": "actor on the set of tv teen drama"
+ },
+ "validation-git|validation_0525": {
+  "B0": "a person standing on a beach holding a surfboard",
+  "v1": "a person standing on a beach near the ocean",
+  "v2": "a person standing on a beach holding a surfboard"
+ },
+ "validation-git|validation_0526": {
+  "B0": "a dog jumping in the air with a frisbee in its mouth",
+  "v1": "a dog jumping in the air with a toy in its mouth",
+  "v2": "a dog jumping in the air with a frisbee in its mouth"
+ },
+ "validation-git|validation_0527": {
+  "B0": "a man sleeping on a chair in a train station",
+  "v1": "a man with a black jacket has his eyes closed",
+  "v2": "a man sleeping on a chair in a train station"
+ },
+ "validation-git|validation_0528": {
+  "B0": "a woman talking on a cell phone next to a man",
+  "v1": "a woman in a burgundy sweater is putting a ring on her finger",
+  "v2": "a woman talking on a cell phone next to a man"
+ },
+ "validation-git|validation_0530": {
+  "B0": "a group of people stand in a hospital bed",
+  "v1": "a group of people stand on a blue railing",
+  "v2": "a group of people stand in a hospital bed"
+ },
+ "validation-git|validation_0539": {
+  "B0": "a group of people riding skateboards in a building",
+  "v1": "a group of people rollerblading",
+  "v2": "a group of people riding skateboards in a building"
+ },
+ "validation-git|validation_0542": {
+  "B0": "a young man doing a handstand on a grass field",
+  "v1": "a young man doing a handstand on a grass field",
+  "v2": "a person doing a handstand on the grass"
+ },
+ "validation-git|validation_0558": {
+  "B0": "a young man squats in a flooded field",
+  "v1": "a young man squats in a flooded field",
+  "v2": "a boy is playing in the mud"
+ },
+ "validation-git|validation_0568": {
+  "B0": "a man doing a trick on a skateboard in a park",
+  "v1": "a man doing a trick on a trampoline",
+  "v2": "a boy is falling off a green trampoline"
+ },
+ "validation-git|validation_0574": {
+  "B0": "a man is skiing down a hill on a sunny day",
+  "v1": "a man is skiing down a hill on a sunny day",
+  "v2": "a person in a red and white outfit is skiing down a snowy hill"
+ },
+ "validation-git|validation_0576": {
+  "B0": "a man playing a saxophone next to a fire hydrant",
+  "v1": "a man playing a saxophone",
+  "v2": "a man playing a saxophone next to a fire hydrant"
+ },
+ "validation-git|validation_0580": {
+  "B0": "a dog jumping up to catch a frisbee",
+  "v1": "a dog jumping up to catch a green toy",
+  "v2": "a dog jumping up to catch a frisbee"
+ },
+ "validation-git|validation_0581": {
+  "B0": "a man riding a skateboard down a set of stairs",
+  "v1": "a man is riding a bike down a ramp",
+  "v2": "a man riding a skateboard down a set of stairs"
+ },
+ "validation-git|validation_0589": {
+  "B0": "a young man plays his guitar in a field of dry grass",
+  "v1": "a young man plays his guitar in a field of dry grass",
+  "v2": "a woman in a red shirt is playing a yellow guitar"
+ },
+ "validation-git|validation_0603": {
+  "B0": "a woman smiles while sitting at a table with a napkin in her hand",
+  "v1": "a woman smiles while sitting at a sewing machine",
+  "v2": "a woman smiles while sitting at a table with a napkin in her hand"
+ },
+ "validation-git|validation_0604": {
+  "B0": "person celebrates winning the gold medal in the women s race",
+  "v1": "person celebrates winning the gold medal in the women s race",
+  "v2": "person celebrates winning the gold medal on a motorcycle"
+ },
+ "validation-git|validation_0609": {
+  "B0": "a woman playing a violin on a stage",
+  "v1": "a woman playing a violin on a stage",
+  "v2": "a man plays the violin while another man stands behind him"
+ },
+ "validation-git|validation_0612": {
+  "B0": "a man and a woman playing an electric guitar on stage",
+  "v1": "a man and a woman playing an electric guitar on stage",
+  "v2": "a man playing an electric guitar on stage"
+ },
+ "validation-git|validation_0619": {
+  "B0": "a boy running into the ocean on a surfboard",
+  "v1": "a boy running into the ocean",
+  "v2": "a boy running into the ocean on a surfboard"
+ },
+ "validation-git|validation_0641": {
+  "B0": "a boy standing on a beach holding a frisbee",
+  "v1": "a boy standing on a beach with an orange object in his hand",
+  "v2": "a boy standing on a beach holding a frisbee"
+ },
+ "validation-git|validation_0646": {
+  "B0": "a man sitting in a tent in the snow",
+  "v1": "a man sitting in a tent in the snow",
+  "v2": "a woman in a purple and green tent is sitting in the snow"
+ },
+ "validation-git|validation_0658": {
+  "B0": "a man sitting on a bench with other people in the background",
+  "v1": "a man sitting on the ground wearing a black shirt and black pants",
+  "v2": "a man sitting on a bench with other people in the background"
+ },
+ "validation-git|validation_0671": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "v1": "a man flying through the air while riding a bicycle",
+  "v2": "a man flying through the air while riding a skateboard"
+ },
+ "validation-git|validation_0675": {
+  "B0": "a man riding a surfboard on a rock in the ocean",
+  "v1": "a man is standing on a rock in the middle of a river",
+  "v2": "a man riding a surfboard on a rock in the ocean"
+ },
+ "validation-git|validation_0686": {
+  "B0": "a black and white photo of a woman s torso",
+  "v1": "a black and white photo of a woman s torso",
+  "v2": "a black and white photo of a naked man on a wall"
+ },
+ "validation-git|validation_0694": {
+  "B0": "a woman standing in front of a bus",
+  "v1": "a woman in a white tshirt is standing in the middle of a busy street",
+  "v2": "a woman standing in front of a bus"
+ },
+ "validation-git|validation_0696": {
+  "B0": "an older woman and a little girl sitting on a bench",
+  "v1": "an old woman is sitting next to a young girl with her hand on her face",
+  "v2": "an older woman and a little girl sitting on a bench"
+ },
+ "validation-git|validation_0698": {
+  "B0": "a young boy plays with a water bottle in a rural village",
+  "v1": "a young boy plays in the dirt",
+  "v2": "a young boy plays with a water bottle in a rural village"
+ },
+ "validation-git|validation_0703": {
+  "B0": "a dog with a frisbee in its mouth",
+  "v1": "a dog is playing with a toy in its mouth",
+  "v2": "a dog with a frisbee in its mouth"
+ },
+ "validation-git|validation_0716": {
+  "B0": "a woman standing on a train track next to a train station",
+  "v1": "a woman standing on a train track",
+  "v2": "a woman standing on a train track next to a train station"
+ },
+ "validation-git|validation_0724": {
+  "B0": "a dog carrying a frisbee in its mouth",
+  "v1": "a dog is running with a ball in its mouth",
+  "v2": "a dog carrying a frisbee in its mouth"
+ },
+ "validation-git|validation_0742": {
+  "B0": "a dog holding a frisbee in its mouth",
+  "v1": "a dog is carrying a toy in its mouth",
+  "v2": "a dog holding a frisbee in its mouth"
+ },
+ "validation-git|validation_0745": {
+  "B0": "american football player carries the ball during a game against american football team",
+  "v1": "a football player is running on the field",
+  "v2": "american football player carries the ball during a game against american football team"
+ },
+ "validation-git|validation_0746": {
+  "B0": "two dogs playing in a park with a bench",
+  "v1": "two dogs playing in a park",
+  "v2": "two dogs playing in a park with a bench"
+ },
+ "validation-git|validation_0750": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "v1": "a man flying through the air while wearing blue pants",
+  "v2": "a man flying through the air while riding a skateboard"
+ },
+ "validation-git|validation_0763": {
+  "B0": "a dog jumping in the air to catch a frisbee",
+  "v1": "a brown dog is running on the beach",
+  "v2": "a dog jumping in the air to catch a frisbee"
+ },
+ "validation-git|validation_0769": {
+  "B0": "a dog jumping in the air with a frisbee in its mouth",
+  "v1": "a dog jumping in the air",
+  "v2": "a dog jumping in the air with a frisbee in its mouth"
+ },
+ "validation-git|validation_0770": {
+  "B0": "actor and person share a kiss on the set of tv teen drama",
+  "v1": "a man and a woman kissing in front of a building",
+  "v2": "actor and person share a kiss on the set of tv teen drama"
+ },
+ "validation-git|validation_0808": {
+  "B0": "a young boy on a swing at the park",
+  "v1": "a young boy on a swing at the park",
+  "v2": "a little girl in a red shirt is swinging on a swing"
+ },
+ "validation-git|validation_0809": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "v1": "a skateboarder is doing a trick off of a ramp",
+  "v2": "a man flying through the air while riding a skateboard"
+ },
+ "validation-git|validation_0814": {
+  "B0": "this is a photo of me in a beach chair",
+  "v1": "this is a photo of me covered in seaweed on the beach",
+  "v2": "this is a photo of me in a beach chair"
+ },
+ "validation-git|validation_0818": {
+  "B0": "a woman sitting on a bench with a tiger on her back",
+  "v1": "a woman sitting with a tiger on her back",
+  "v2": "a woman sitting on a bench with a tiger on her back"
+ },
+ "validation-git|validation_0823": {
+  "B0": "two black dogs fighting over a frisbee in a grassy field",
+  "v1": "two black dogs fighting in a grassy field",
+  "v2": "two black dogs fighting over a frisbee in a grassy field"
+ },
+ "validation-git|validation_0825": {
+  "B0": "two men sitting at a table with bottles of beer",
+  "v1": "two men sit at a table and talk",
+  "v2": "two men sitting at a table with bottles of beer"
+ },
+ "validation-git|validation_0828": {
+  "B0": "a man in a yellow jacket is holding a skateboard",
+  "v1": "a man in a yellow jacket is holding a multi colored beaded bracelet",
+  "v2": "a man in a yellow jacket is holding a skateboard"
+ },
+ "validation-git|validation_0829": {
+  "B0": "a girl jumps on a skateboard in front of a fountain",
+  "v1": "a girl jumps in front of a fountain",
+  "v2": "a girl jumps on a skateboard in front of a fountain"
+ },
+ "validation-git|validation_0839": {
+  "B0": "a woman running along the beach",
+  "v1": "a woman running along the beach",
+  "v2": "a little girl in a red shirt is running on the beach"
+ },
+ "validation-git|validation_0844": {
+  "B0": "a man falling off a surfboard into the water",
+  "v1": "a man falling off of a boat into the water",
+  "v2": "a man falling off a surfboard into the water"
+ },
+ "validation-git|validation_0845": {
+  "B0": "a little girl in a red kimono holding a kite",
+  "v1": "a little girl in a red kimono is holding a yellow balloon",
+  "v2": "a little girl in a red kimono holding a kite"
+ },
+ "validation-git|validation_0847": {
+  "B0": "a man in an orange safety vest working on a fire hydrant",
+  "v1": "a man in an orange safety vest working on a roof",
+  "v2": "a man in an orange safety vest working on a fire hydrant"
+ },
+ "validation-git|validation_0848": {
+  "B0": "a young man is standing on the bleachers with his hands in the air",
+  "v1": "a young man is standing on the bleachers with his hands in the air",
+  "v2": "a girl in a blue shirt is jumping on a bench"
+ },
+ "validation-git|validation_0859": {
+  "B0": "a man playing frisbee with a dog on a field",
+  "v1": "a man is playing with a dog in a fenced area",
+  "v2": "a man playing frisbee with a dog on a field"
+ },
+ "validation-git|validation_0868": {
+  "B0": "a boy and a girl playing in the water",
+  "v1": "a boy and a girl playing in the water",
+  "v2": "two children play in a sprinkler"
+ },
+ "validation-git|validation_0879": {
+  "B0": "a group of sheep standing on top of a lush green field",
+  "v1": "a black dog and a white dog are running in a grassy field",
+  "v2": "a group of sheep standing on top of a lush green field"
+ },
+ "validation-git|validation_0892": {
+  "B0": "a dog jumping in the air to catch a frisbee",
+  "v1": "a dog jumping in the air to catch a toy",
+  "v2": "a dog jumping in the air to catch a frisbee"
+ },
+ "validation-git|validation_0893": {
+  "B0": "a man in a red and yellow jacket pointing at something",
+  "v1": "a man in a red and yellow jacket pointing at something",
+  "v2": "a woman in a red jacket is looking at her cellphone"
+ },
+ "validation-git|validation_0906": {
+  "B0": "a dog with its mouth open and a frisbee in the air",
+  "v1": "a dog with its mouth open in the air",
+  "v2": "a dog with its mouth open and a frisbee in the air"
+ },
+ "validation-git|validation_0913": {
+  "B0": "a man and a woman sit on a truck in the desert",
+  "v1": "a man and a woman sit in front of a yellow vehicle",
+  "v2": "a group of people are filling water into a well"
+ },
+ "validation-git|validation_0924": {
+  "B0": "a woman playing frisbee with her dog in the woods",
+  "v1": "a woman in a red jacket is throwing a stick at a black dog",
+  "v2": "a woman playing frisbee with her dog in the woods"
+ },
+ "validation-git|validation_0925": {
+  "B0": "a group of women playing a game of frisbee",
+  "v1": "a group of women playing a game on the beach",
+  "v2": "a group of women playing a game of frisbee"
+ },
+ "validation-git|validation_0929": {
+  "B0": "a woman in a cowboy hat stands in front of a crowd",
+  "v1": "a woman in a cowboy hat stands in front of a crowd",
+  "v2": "a woman wearing a straw hat looks off to the left"
+ },
+ "validation-git|validation_0933": {
+  "B0": "a group of people holding up a kite",
+  "v1": "a group of people holding a blue and white object in their hands",
+  "v2": "a group of people holding up a kite"
+ },
+ "validation-git|validation_0937": {
+  "B0": "a couple of women standing next to a car",
+  "v1": "three people in costumes stand in a parking lot",
+  "v2": "a couple of women standing next to a car"
+ },
+ "validation-git|validation_0943": {
+  "B0": "a young boy sitting on a seat in a subway",
+  "v1": "a young boy sitting in a subway",
+  "v2": "a young boy sitting on a seat in a subway"
+ },
+ "validation-git|validation_0951": {
+  "B0": "a group of people jumping in the air to catch a frisbee",
+  "v1": "a group of people jumping in the air to catch a ball",
+  "v2": "a group of people jumping in the air to catch a frisbee"
+ },
+ "validation-git|validation_0962": {
+  "B0": "two small dogs are playing with a water bowl",
+  "v1": "two small dogs are playing with a plastic bag",
+  "v2": "two small dogs are playing with a water bowl"
+ },
+ "validation-git|validation_0968": {
+  "B0": "two dogs playing with a frisbee in a puddle",
+  "v1": "two dogs play with a blue toy",
+  "v2": "two dogs playing with a frisbee in a puddle"
+ },
+ "validation-git|validation_0979": {
+  "B0": "a man riding a skateboard on a city street",
+  "v1": "a man in a brown coat is doing a handstand on the street",
+  "v2": "a man riding a skateboard on a city street"
+ },
+ "validation-git|validation_0981": {
+  "B0": "a man riding a surfboard on top of a body of water",
+  "v1": "a man is parasailing in the ocean",
+  "v2": "a man riding a surfboard on top of a body of water"
+ },
+ "validation-git|validation_0990": {
+  "B0": "a dog running with a frisbee in its mouth",
+  "v1": "a dog running with a stick in its mouth",
+  "v2": "a dog running with a frisbee in its mouth"
+ },
+ "validation-git|validation_0994": {
+  "B0": "a man riding a kite board on top of a body of water",
+  "v1": "a person is windsurfing in the ocean",
+  "v2": "a man riding a kite board on top of a body of water"
+ }
+}

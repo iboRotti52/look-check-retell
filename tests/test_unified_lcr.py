@@ -96,7 +96,27 @@ def test_false_evidence_reaches_actual_region_tokens_without_mutation(setup):
     saved = copy.deepcopy(rec)
     swapped = evidence.false_evidence([rec], ["cat"], np.random.default_rng(1))[0]
     assert rec == saved
-    assert all(r["alt"] == "cat" for r in swapped["regions"] if r["verdict"] == "contradicted")
+    assert rec["verdict"] == "contradicted" and swapped["regions"] and all(r["alt"] == "cat" for r in swapped["regions"])
+
+
+def test_interventions_change_what_the_pathway_reads_in_s4_shaped_records():
+    """S4 region tokens carry 'supported'/'uncertain', never 'contradicted': the old test filter was empty there."""
+    region = dict(claim="ball", alt="frisbee", s_claim=-1., s_alt=2., s_image=0., excess=0., box=[0, 0, 1, 1], region=0, verdict="uncertain",
+                  thresholds=dict(support=None), score_scale="raw_logit")
+    prop = dict(embeds=np.zeros((1, 512)))
+    tokens = lambda rec: [(t.claim, t.alt, t.type_id, t.action, t.substitute, *t.scalars.tolist()) for t in evidence.features(
+        dict(claims=[]), "ours", {}, prop, None, override=[rec])[0]]
+    for action in ("remove", "replace"):
+        rec = dict(region, check="lcr", tau_claim=0., verdict="contradicted", action=action, substitute="frisbee" * (action == "replace"),
+                   regions=[region, dict(region)])
+        false = evidence.false_evidence([rec], ["cat"], np.random.default_rng(1))[0]
+        assert all(a != b for a, b in zip(tokens(rec), tokens(false)))
+        back = evidence.reverse_evidence([rec])[0]
+        assert back["action"] == "keep" and back["s_claim"] == 1. and all(a != b for a, b in zip(tokens(rec), tokens(back)))
+    keep = dict(rec, action="keep", verdict="supported", s_claim=1., substitute="")
+    gone = evidence.reverse_evidence([keep])[0]
+    assert gone["action"] == "remove" and gone["s_claim"] == -1.
+    assert evidence.reverse_evidence([dict(keep, tau_claim=None)])[0]["action"] == "keep"
 
 
 def test_live_path_uses_shared_checker_and_requests_no_references(setup, monkeypatch):
@@ -134,10 +154,26 @@ def test_gates_biases_and_norms_are_not_decayed():
     assert len(decay | no_decay) == len(list(module.parameters()))
 
 
-def test_main_retell_training_is_blocked_before_loading_a_model(monkeypatch):
+@pytest.mark.parametrize("mode", ["ours", "b0plus"])
+def test_main_retell_training_refuses_unverified_records_before_loading_a_model(monkeypatch, mode):
+    """With verified records on disk this command really trains, so the test must make them unverified itself."""
+    from lcr import captioner, config, record_migration
+    def no_model(*args, **kwargs):
+        raise AssertionError("a model was loaded before the record check")
+    monkeypatch.syspath_prepend(str(config.ROOT / "scripts"))
+    monkeypatch.setattr(captioner, "Captioner", no_model)
+    monkeypatch.setattr(record_migration, "verified_s4", lambda *args: False)
+    monkeypatch.setattr(sys, "argv", ["06_train_retell.py", "--mode", mode])
+    # FileNotFoundError: a clone without data/cache stops one step earlier
+    with pytest.raises((ValueError, FileNotFoundError), match="verified migrated S4|Missing automatic inputs"):
+        runpy.run_path(str(config.ROOT / "scripts/06_train_retell.py"), run_name="__main__")
+
+
+@pytest.mark.parametrize("mode", ["b2", "b3"])
+def test_main_retell_training_blocks_controls_without_s4_evidence(monkeypatch, mode):
     from lcr import config
     monkeypatch.syspath_prepend(str(config.ROOT / "scripts"))
-    monkeypatch.setattr(sys, "argv", ["06_train_retell.py", "--mode", "ours"])
+    monkeypatch.setattr(sys, "argv", ["06_train_retell.py", "--mode", mode])
     with pytest.raises(SystemExit) as exc:
         runpy.run_path(str(config.ROOT / "scripts/06_train_retell.py"), run_name="__main__")
     assert exc.value.code == 2

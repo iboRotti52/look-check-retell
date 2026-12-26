@@ -1,0 +1,262 @@
+{
+ "one_look vs LCR": {
+  "action": {
+   "better": 14,
+   "worse": 9,
+   "tie": 17,
+   "mean": 0.2,
+   "absent": {
+    "LCR": 1,
+    "one_look": 2
+   },
+   "broken": {
+    "LCR": 1,
+    "one_look": 0
+   }
+  },
+  "object": {
+   "better": 12,
+   "worse": 6,
+   "tie": 22,
+   "mean": 0.2,
+   "absent": {
+    "LCR": 6,
+    "one_look": 4
+   },
+   "broken": {
+    "LCR": 0,
+    "one_look": 0
+   }
+  },
+  "word": {
+   "better": 12,
+   "worse": 15,
+   "tie": 13,
+   "mean": -0.05,
+   "absent": {
+    "LCR": 3,
+    "one_look": 1
+   },
+   "broken": {
+    "LCR": 1,
+    "one_look": 1
+   }
+  },
+  "weighted": {
+   "mean": 0.15,
+   "ci95": [
+    -0.062,
+    0.358
+   ],
+   "worse_minus_better": -0.096
+  }
+ },
+ "one vs LCR": {
+  "action": {
+   "better": 14,
+   "worse": 9,
+   "tie": 17,
+   "mean": 0.2,
+   "absent": {
+    "LCR": 1,
+    "one": 2
+   },
+   "broken": {
+    "LCR": 1,
+    "one": 0
+   }
+  },
+  "object": {
+   "better": 12,
+   "worse": 6,
+   "tie": 22,
+   "mean": 0.2,
+   "absent": {
+    "LCR": 6,
+    "one": 4
+   },
+   "broken": {
+    "LCR": 0,
+    "one": 0
+   }
+  },
+  "word": {
+   "better": 12,
+   "worse": 15,
+   "tie": 13,
+   "mean": -0.05,
+   "absent": {
+    "LCR": 3,
+    "one": 1
+   },
+   "broken": {
+    "LCR": 1,
+    "one": 1
+   }
+  },
+  "weighted": {
+   "mean": 0.149,
+   "ci95": [
+    -0.064,
+    0.358
+   ],
+   "worse_minus_better": -0.096
+  }
+ },
+ "one vs one_look": {
+  "action": {
+   "better": 0,
+   "worse": 0,
+   "tie": 40,
+   "mean": 0.0,
+   "absent": {
+    "one_look": 2,
+    "one": 2
+   },
+   "broken": {
+    "one_look": 0,
+    "one": 0
+   }
+  },
+  "object": {
+   "better": 0,
+   "worse": 0,
+   "tie": 40,
+   "mean": 0.0,
+   "absent": {
+    "one_look": 4,
+    "one": 4
+   },
+   "broken": {
+    "one_look": 0,
+    "one": 0
+   }
+  },
+  "word": {
+   "better": 0,
+   "worse": 0,
+   "tie": 40,
+   "mean": 0.0,
+   "absent": {
+    "one_look": 1,
+    "one": 1
+   },
+   "broken": {
+    "one_look": 1,
+    "one": 1
+   }
+  },
+  "weighted": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "worse_minus_better": 0.0
+  }
+ },
+ "one_look vs B0": {
+  "action": {
+   "better": 22,
+   "worse": 10,
+   "tie": 8,
+   "mean": 0.6,
+   "absent": {
+    "B0": 2,
+    "one_look": 2
+   },
+   "broken": {
+    "B0": 0,
+    "one_look": 0
+   }
+  },
+  "object": {
+   "better": 30,
+   "worse": 3,
+   "tie": 7,
+   "mean": 1.2,
+   "absent": {
+    "B0": 26,
+    "one_look": 4
+   },
+   "broken": {
+    "B0": 0,
+    "one_look": 0
+   }
+  },
+  "word": {
+   "better": 25,
+   "worse": 4,
+   "tie": 11,
+   "mean": 0.95,
+   "absent": {
+    "B0": 1,
+    "one_look": 1
+   },
+   "broken": {
+    "B0": 9,
+    "one_look": 1
+   }
+  },
+  "weighted": {
+   "mean": 0.94,
+   "ci95": [
+    0.727,
+    1.15
+   ],
+   "worse_minus_better": -0.514
+  }
+ },
+ "LCR vs B0": {
+  "action": {
+   "better": 18,
+   "worse": 8,
+   "tie": 14,
+   "mean": 0.4,
+   "absent": {
+    "B0": 2,
+    "LCR": 1
+   },
+   "broken": {
+    "B0": 0,
+    "LCR": 1
+   }
+  },
+  "object": {
+   "better": 27,
+   "worse": 4,
+   "tie": 9,
+   "mean": 1.0,
+   "absent": {
+    "B0": 26,
+    "LCR": 6
+   },
+   "broken": {
+    "B0": 0,
+    "LCR": 0
+   }
+  },
+  "word": {
+   "better": 30,
+   "worse": 2,
+   "tie": 8,
+   "mean": 1.0,
+   "absent": {
+    "B0": 1,
+    "LCR": 3
+   },
+   "broken": {
+    "B0": 9,
+    "LCR": 1
+   }
+  },
+  "weighted": {
+   "mean": 0.793,
+   "ci95": [
+    0.585,
+    1.004
+   ],
+   "worse_minus_better": -0.487
+  }
+ }
+}

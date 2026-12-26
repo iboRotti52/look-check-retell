@@ -1,0 +1,82 @@
+{
+ "E threshold .636, all (decides)": {
+  "n": 37,
+  "better": 15,
+  "worse": 8,
+  "tie": 14,
+  "mean": 0.24,
+  "ci95": [
+   -0.14,
+   0.61
+  ],
+  "absent": [
+   9,
+   1
+  ],
+  "passes": false
+ },
+ "E, our captioner": {
+  "n": 16,
+  "better": 9,
+  "worse": 1,
+  "tie": 6,
+  "mean": 0.62,
+  "ci95": [
+   0.12,
+   1.12
+  ],
+  "absent": [
+   4,
+   0
+  ],
+  "passes": true
+ },
+ "C third eye, cut": {
+  "n": 11,
+  "better": 5,
+  "worse": 3,
+  "tie": 3,
+  "mean": 0.27,
+  "ci95": [
+   -0.27,
+   0.82
+  ],
+  "absent": [
+   6,
+   1
+  ],
+  "passes": false
+ },
+ "C third eye, go": {
+  "n": 28,
+  "better": 8,
+  "worse": 13,
+  "tie": 7,
+  "mean": -0.1,
+  "ci95": [
+   -0.58,
+   0.42
+  ],
+  "absent": [
+   9,
+   7
+  ],
+  "passes": false
+ },
+ "C third eye, own": {
+  "n": 33,
+  "better": 10,
+  "worse": 11,
+  "tie": 12,
+  "mean": -0.07,
+  "ci95": [
+   -0.54,
+   0.36
+  ],
+  "absent": [
+   11,
+   6
+  ],
+  "passes": false
+ }
+}

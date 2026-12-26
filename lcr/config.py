@@ -56,3 +56,12 @@ def device() -> torch.device:
     if torch.backends.mps.is_available():
         return torch.device("mps")
     return torch.device("cpu")
+
+
+def require_frozen(*names: str) -> None:
+    """Test data (Flickr8k test, COCO shards coco0..4) is read once, after results/retell_frozen.json exists.
+    names: split names or record stems such as 'A_coco3_lcr4'."""
+    import re
+    test = [n for n in names if re.search(r"(^|_)(test|coco\d+)(_|-|$)", n)]
+    if test and not (RESULTS / "retell_frozen.json").exists():
+        raise SystemExit(f"{', '.join(test)}: test data is read once, after the method is frozen in {RESULTS / 'retell_frozen.json'}")

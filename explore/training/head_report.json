@@ -1,0 +1,105 @@
+{
+ "note": "automatic reference proxy; net_ceiling assumes every decision is executed exactly",
+ "features": [
+  "det_margin",
+  "lp",
+  "vis_gain",
+  "entropy",
+  "lp_margin",
+  "rel_pos",
+  "owl_max",
+  "prior",
+  "probe",
+  "stuff",
+  "skip",
+  "s4_contradicted"
+ ],
+ "weights": [
+  1.736886884004063,
+  0.05246776673660931,
+  0.2632495600846047,
+  -0.23922248225759876,
+  -0.07779130698933852,
+  0.09481686200169043,
+  -0.04539549926051206,
+  0.309974613842719,
+  -0.5970347309719394,
+  1.4666459859696943,
+  -0.052785714086938045,
+  -0.0017955604352325875,
+  -0.0879957905649281
+ ],
+ "sub_features": [
+  "owl_max",
+  "prior",
+  "probe",
+  "s4_substitute"
+ ],
+ "sub_weights": [
+  -5.353976768603064,
+  0.9477687068046122,
+  -0.03924106942472352,
+  1.1981702670325036,
+  0.06388873317868148
+ ],
+ "report": {
+  "B_fit_out_of_fold": {
+   "claims": 3601,
+   "unsupported": 863,
+   "auroc": 0.837161548507889,
+   "s4": {
+    "acts": 169,
+    "repairs": 106,
+    "losses": 63,
+    "net_ceiling": 1.1941127464593169,
+    "substitutes": 15,
+    "substitutes_in_references": 11
+   },
+   "strict": {
+    "acts": 127,
+    "repairs": 96,
+    "losses": 31,
+    "net_ceiling": 1.8050541516245486,
+    "substitutes": 12,
+    "substitutes_in_references": 9
+   },
+   "head": {
+    "acts": 526,
+    "repairs": 338,
+    "losses": 188,
+    "net_ceiling": 4.165509580672036,
+    "substitutes": 17,
+    "substitutes_in_references": 13
+   }
+  },
+  "B_cal": {
+   "claims": 993,
+   "unsupported": 237,
+   "auroc": 0.8467952581876632,
+   "s4": {
+    "acts": 50,
+    "repairs": 33,
+    "losses": 17,
+    "net_ceiling": 1.6112789526686808,
+    "substitutes": 2,
+    "substitutes_in_references": 1
+   },
+   "strict": {
+    "acts": 33,
+    "repairs": 29,
+    "losses": 4,
+    "net_ceiling": 2.5176233635448138,
+    "substitutes": 1,
+    "substitutes_in_references": 0
+   },
+   "head": {
+    "acts": 155,
+    "repairs": 105,
+    "losses": 50,
+    "net_ceiling": 5.53877139979859,
+    "substitutes": 1,
+    "substitutes_in_references": 0
+   }
+  }
+ }
+}

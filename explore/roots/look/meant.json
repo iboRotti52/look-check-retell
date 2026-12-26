@@ -1,0 +1,366 @@
+{
+ "humans name an unnamed sibling": {
+  "words": 124,
+  "pictures": 90,
+  "beam": 31,
+  "look": 0.863,
+  "look_eye": 0.927,
+  "look_kin": 0.903,
+  "look_eye_kin": 0.968,
+  "det": 0.71,
+  "eye": 0.806,
+  "eye_kin": 0.984,
+  "eye_big": 0.855,
+  "elsewhere": 0.202,
+  "look - det": [
+   0.153,
+   0.062,
+   0.246
+  ],
+  "look - eye": [
+   0.056,
+   -0.035,
+   0.147
+  ],
+  "look - eye_kin": [
+   -0.121,
+   -0.185,
+   -0.067
+  ],
+  "look_eye - eye": [
+   0.121,
+   0.04,
+   0.21
+  ],
+  "look_eye - eye_kin": [
+   -0.056,
+   -0.102,
+   -0.018
+  ],
+  "look_kin - eye_kin": [
+   -0.081,
+   -0.132,
+   -0.038
+  ],
+  "look_eye_kin - eye_kin": [
+   -0.016,
+   -0.041,
+   0.0
+  ],
+  "look - elsewhere": [
+   0.661,
+   0.551,
+   0.762
+  ]
+ },
+ "sibling, and the eye believes two or more unnamed siblings": {
+  "words": 25,
+  "pictures": 20,
+  "beam": 7,
+  "look": 0.76,
+  "look_eye": 0.84,
+  "look_kin": 0.84,
+  "look_eye_kin": 0.88,
+  "det": 0.52,
+  "eye": 0.76,
+  "eye_kin": 0.92,
+  "eye_big": 0.8,
+  "elsewhere": 0.24,
+  "look - det": [
+   0.24,
+   0.033,
+   0.5
+  ],
+  "look - eye": [
+   0.0,
+   -0.227,
+   0.217
+  ],
+  "look - eye_kin": [
+   -0.16,
+   -0.333,
+   -0.036
+  ],
+  "look_eye - eye": [
+   0.08,
+   -0.087,
+   0.28
+  ],
+  "look_eye - eye_kin": [
+   -0.08,
+   -0.208,
+   0.0
+  ],
+  "look_kin - eye_kin": [
+   -0.08,
+   -0.208,
+   0.0
+  ],
+  "look_eye_kin - eye_kin": [
+   -0.04,
+   -0.13,
+   0.0
+  ],
+  "look - elsewhere": [
+   0.52,
+   0.24,
+   0.759
+  ]
+ },
+ "humans name an unnamed object": {
+  "words": 326,
+  "pictures": 232,
+  "beam": 68,
+  "look": 0.644,
+  "look_eye": 0.776,
+  "look_kin": 0.353,
+  "look_eye_kin": 0.377,
+  "det": 0.42,
+  "eye": 0.865,
+  "eye_kin": 0.383,
+  "eye_big": 0.804,
+  "elsewhere": 0.245,
+  "look - det": [
+   0.224,
+   0.15,
+   0.294
+  ],
+  "look - eye": [
+   -0.221,
+   -0.292,
+   -0.151
+  ],
+  "look - eye_kin": [
+   0.261,
+   0.198,
+   0.326
+  ],
+  "look_eye - eye": [
+   -0.089,
+   -0.158,
+   -0.027
+  ],
+  "look_eye - eye_kin": [
+   0.393,
+   0.325,
+   0.459
+  ],
+  "look_kin - eye_kin": [
+   -0.031,
+   -0.05,
+   -0.014
+  ],
+  "look_eye_kin - eye_kin": [
+   -0.006,
+   -0.016,
+   0.0
+  ],
+  "look - elsewhere": [
+   0.399,
+   0.32,
+   0.476
+  ]
+ },
+ "selection": {
+  "doubted": 725,
+  "used": {
+   "look": 260,
+   "look_eye": 332,
+   "look_kin": 129,
+   "look_eye_kin": 139,
+   "det": 180,
+   "eye": 358,
+   "eye_kin": 141,
+   "eye_big": 355,
+   "elsewhere": 104
+  },
+  "U_points": {
+   "look": 9.956,
+   "look_eye": 10.3,
+   "look_kin": 9.322,
+   "look_eye_kin": 9.367,
+   "det": 9.633,
+   "eye": 10.611,
+   "eye_kin": 9.422,
+   "eye_big": 10.5,
+   "elsewhere": 9.456,
+   "loop": 8.711,
+   "rank": 8.911
+  },
+  "removed_wrong_right_added_wrong_right": {
+   "look": [
+    678,
+    203,
+    21,
+    442
+   ],
+   "look_eye": [
+    678,
+    203,
+    25,
+    477
+   ],
+   "look_kin": [
+    677,
+    200,
+    19,
+    381
+   ],
+   "look_eye_kin": [
+    677,
+    199,
+    21,
+    386
+   ],
+   "det": [
+    677,
+    201,
+    23,
+    414
+   ],
+   "eye": [
+    677,
+    210,
+    26,
+    514
+   ],
+   "eye_kin": [
+    677,
+    199,
+    19,
+    389
+   ],
+   "eye_big": [
+    677,
+    215,
+    23,
+    506
+   ],
+   "elsewhere": [
+    677,
+    200,
+    18,
+    392
+   ],
+   "loop": [
+    677,
+    166,
+    14,
+    287
+   ],
+   "rank": [
+    677,
+    195,
+    14,
+    334
+   ]
+  },
+  "CIDEr_of_doubted": {
+   "look": 1.014,
+   "look_eye": 0.9969,
+   "look_kin": 1.0205,
+   "look_eye_kin": 1.0194,
+   "det": 0.9987,
+   "eye": 0.9816,
+   "eye_kin": 1.0175,
+   "eye_big": 0.9814,
+   "elsewhere": 0.9982,
+   "loop": 0.8458,
+   "rank": 1.021
+  },
+  "gaps": {
+   "look - loop": [
+    1.244,
+    0.878,
+    1.611
+   ],
+   "look - rank": [
+    1.044,
+    0.767,
+    1.322
+   ],
+   "look - det": [
+    0.322,
+    0.078,
+    0.578
+   ],
+   "look - eye": [
+    -0.656,
+    -0.978,
+    -0.322
+   ],
+   "look - eye_kin": [
+    0.533,
+    0.311,
+    0.778
+   ],
+   "look - elsewhere": [
+    0.5,
+    0.222,
+    0.778
+   ],
+   "look_eye - eye": [
+    -0.311,
+    -0.6,
+    -0.033
+   ],
+   "look_eye - eye_kin": [
+    0.878,
+    0.589,
+    1.189
+   ],
+   "eye - rank": [
+    1.7,
+    1.3,
+    2.089
+   ],
+   "eye - loop": [
+    1.9,
+    1.422,
+    2.389
+   ]
+  },
+  "CIDEr_gaps": {
+   "look - rank": [
+    -0.007,
+    -0.031,
+    0.017
+   ],
+   "eye - rank": [
+    -0.039,
+    -0.076,
+    -0.006
+   ],
+   "rank - loop": [
+    0.175,
+    0.133,
+    0.218
+   ],
+   "look - eye": [
+    0.032,
+    0.006,
+    0.058
+   ]
+  },
+  "by_source": {
+   "beam": {
+    "look - rank": 0.57,
+    "eye - rank": 1.07,
+    "det - rank": 0.47,
+    "elsewhere - rank": 0.17
+   },
+   "n1": {
+    "look - rank": 0.83,
+    "eye - rank": 1.37,
+    "det - rank": 0.43,
+    "elsewhere - rank": 0.63
+   },
+   "n2": {
+    "look - rank": 1.73,
+    "eye - rank": 2.67,
+    "det - rank": 1.27,
+    "elsewhere - rank": 0.83
+   }
+  }
+ }
+}

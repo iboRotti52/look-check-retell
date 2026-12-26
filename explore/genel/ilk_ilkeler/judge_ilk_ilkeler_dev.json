@@ -1,0 +1,47 @@
+{
+ "B0": {
+  "absent": 23,
+  "broken": 1,
+  "score": 3.87
+ },
+ "LCR": {
+  "absent": 14,
+  "broken": 3,
+  "score": 4.06
+ },
+ "say": {
+  "absent": 7,
+  "broken": 1,
+  "score": 4.19
+ },
+ "LCR vs B0": {
+  "better": 12,
+  "worse": 5,
+  "tie": 83,
+  "mean": 0.19,
+  "ci95": [
+   0.05,
+   0.35
+  ]
+ },
+ "say vs B0": {
+  "better": 38,
+  "worse": 24,
+  "tie": 38,
+  "mean": 0.32,
+  "ci95": [
+   0.04,
+   0.58
+  ]
+ },
+ "say vs LCR": {
+  "better": 33,
+  "worse": 29,
+  "tie": 38,
+  "mean": 0.13,
+  "ci95": [
+   -0.13,
+   0.39
+  ]
+ }
+}

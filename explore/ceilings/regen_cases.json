@@ -1,0 +1,444 @@
+[
+{
+"id": "train_0116",
+"draft": "a bearded man wearing a red and white hat and scarf.",
+"new": "a bearded man wearing a red and white bandanna around his head.",
+"accepted": true,
+"bad": [
+"hat"
+]
+},
+{
+"id": "train_0128",
+"draft": "a black dog is standing in the grass and holding a stick in its mouth.",
+"new": "a black dog is standing in the grass and holding a bone in its mouth.",
+"accepted": true,
+"bad": [
+"stick"
+]
+},
+{
+"id": "train_0143",
+"draft": "two children play in a pool.",
+"new": "two children play in a water sprinkler.",
+"accepted": false,
+"bad": [
+"pool"
+]
+},
+{
+"id": "train_0144",
+"draft": "a black dog is running on the grass.",
+"new": "a black dog is running on the sand.",
+"accepted": true,
+"bad": [
+"grass"
+]
+},
+{
+"id": "train_0200",
+"draft": "a brown dog is running through the water.",
+"new": "a brown cow is running through the water.",
+"accepted": true,
+"bad": [
+"dog"
+]
+},
+{
+"id": "train_0276",
+"draft": "a football player is being hugged by another player on the field.",
+"new": "a football player is being hugged by another player on the sidelines.",
+"accepted": true,
+"bad": [
+"field"
+]
+},
+{
+"id": "train_0295",
+"draft": "a man in a black shirt is sitting on a wall and eating a snack.",
+"new": "a man in a black shirt is sitting on a railing eating a snack.",
+"accepted": true,
+"bad": [
+"wall"
+]
+},
+{
+"id": "train_0601",
+"draft": "a girl in a helmet and knee pads sits on a bench.",
+"new": "a girl in a helmet and knee pads sits on a cement wall.",
+"accepted": false,
+"bad": [
+"bench"
+]
+},
+{
+"id": "train_0723",
+"draft": "a woman in a black and red costume is smiling.",
+"new": "a woman in a black and red dress is smiling at the camera.",
+"accepted": true,
+"bad": [
+"costume"
+]
+},
+{
+"id": "train_1023",
+"draft": "a man in a plaid shirt is sitting on the steps.",
+"new": "a man in a plaid shirt is sitting on the ground next to a red fire hydrant.",
+"accepted": false,
+"bad": [
+"stairs"
+]
+},
+{
+"id": "train_1097",
+"draft": "a boy in a blue shirt is riding a scooter.",
+"new": "a boy in a blue shirt is riding an unicycle.",
+"accepted": true,
+"bad": [
+"scooter"
+]
+},
+{
+"id": "train_1151",
+"draft": "a man in a red uniform is running after a soccer ball.",
+"new": "a man in a red uniform is running after a soccer player in a red uniform.",
+"accepted": true,
+"bad": [
+"ball"
+]
+},
+{
+"id": "train_1168",
+"draft": "a white dog shaking off water.",
+"new": "a white dog shaking off a stream.",
+"accepted": true,
+"bad": [
+"water"
+]
+},
+{
+"id": "train_1242",
+"draft": "a little girl in a pink shirt and white skirt is running down a set of stairs.",
+"new": "a little girl in a pink jacket is walking down a set of stairs.",
+"accepted": true,
+"bad": [
+"shirt",
+"skirt"
+]
+},
+{
+"id": "train_1372",
+"draft": "a brown dog is running through a field with a toy in its mouth.",
+"new": "a brown dog is running through a field with a stick in its mouth.",
+"accepted": false,
+"bad": [
+"toy"
+]
+},
+{
+"id": "train_1433",
+"draft": "a black dog is running on the beach.",
+"new": "a black dog is running on the sand.",
+"accepted": true,
+"bad": [
+"beach"
+]
+},
+{
+"id": "train_1450",
+"draft": "a dog is swimming with a stick in its mouth.",
+"new": "a dog is swimming with a frisbee in its mouth.",
+"accepted": true,
+"bad": [
+"stick"
+]
+},
+{
+"id": "train_1666",
+"draft": "a brown and white dog with a purple collar is standing in a field.",
+"new": "a brown and white dog with a purple collar is standing in a grassy area.",
+"accepted": true,
+"bad": [
+"field"
+]
+},
+{
+"id": "train_1720",
+"draft": "two racing horses race on a track.",
+"new": "two racing dogs racing on a track.",
+"accepted": true,
+"bad": [
+"horse"
+]
+},
+{
+"id": "train_1880",
+"draft": "a man sits on a rock and looks at the sky.",
+"new": "a man sits on a rock and looks at the horizon.",
+"accepted": true,
+"bad": [
+"sky"
+]
+},
+{
+"id": "train_1937",
+"draft": "a girl in a blue dress is walking past a group of people in front of a tree.",
+"new": "a girl in a blue dress is walking past a group of people in front of a building.",
+"accepted": true,
+"bad": [
+"tree"
+]
+},
+{
+"id": "train_1965",
+"draft": "a man with a fishing pole stands on top of a rock wall.",
+"new": "a man with a fishing pole stands on top of a rock and looks off into the distance.",
+"accepted": true,
+"bad": [
+"wall"
+]
+},
+{
+"id": "train_2237",
+"draft": "two little girls with pink backpacks pose for a picture.",
+"new": "two little girls with pink bags pose for a picture.",
+"accepted": true,
+"bad": [
+"backpack"
+]
+},
+{
+"id": "train_2273",
+"draft": "a man is holding a sleeping baby in a chair.",
+"new": "a man is holding a sleeping baby in a couch.",
+"accepted": true,
+"bad": [
+"chair"
+]
+},
+{
+"id": "train_2341",
+"draft": "a little girl is playing in a sprinkler.",
+"new": "a little girl is playing in a water fountain.",
+"accepted": false,
+"bad": [
+"sprinkler"
+]
+},
+{
+"id": "train_2893",
+"draft": "a football player is running with the ball in his hand.",
+"new": "a football player is running with the football in his hand.",
+"accepted": true,
+"bad": [
+"ball"
+]
+},
+{
+"id": "train_2903",
+"draft": "two dogs playing in a field.",
+"new": "two dogs playing in a grassy area.",
+"accepted": true,
+"bad": [
+"field"
+]
+},
+{
+"id": "train_3069",
+"draft": "a woman and a child are running on a grassy hill.",
+"new": "a woman and a child are running on a grassy field.",
+"accepted": true,
+"bad": [
+"mountain"
+]
+},
+{
+"id": "train_3104",
+"draft": "a black and brown dog wearing a red collar is playing with a shoe on the carpet.",
+"new": "a black and brown dog wearing a red tie is sniffing a shoe on the carpet.",
+"accepted": true,
+"bad": [
+"collar"
+]
+},
+{
+"id": "train_3581",
+"draft": "a man in a white shirt is falling off a blue raft into the water.",
+"new": "a man in a white tank top is falling off a blue raft into the water.",
+"accepted": true,
+"bad": [
+"shirt"
+]
+},
+{
+"id": "train_3861",
+"draft": "a man and a woman sitting on a rock next to a row of boats.",
+"new": "a man and a woman sitting on a wall next to boats.",
+"accepted": false,
+"bad": [
+"rock"
+]
+},
+{
+"id": "train_3869",
+"draft": "a black and white dog is jumping into a pool of water.",
+"new": "a black and white dog is jumping into a pool of liquid while people look on.",
+"accepted": true,
+"bad": [
+"water"
+]
+},
+{
+"id": "train_3906",
+"draft": "a brown dog is running in the snow.",
+"new": "a brown dog is running in the middle of a snowy field.",
+"accepted": false,
+"bad": [
+"snow"
+]
+},
+{
+"id": "train_4164",
+"draft": "a black dog is looking at a group of sheep in a field.",
+"new": "a black cow is standing in a field with sheep.",
+"accepted": true,
+"bad": [
+"dog"
+]
+},
+{
+"id": "train_4181",
+"draft": "a man is sitting in a window reading a book.",
+"new": "a man is sitting in a window reading a newspaper.",
+"accepted": true,
+"bad": [
+"book"
+]
+},
+{
+"id": "train_4185",
+"draft": "a group of people are sitting under a tree in a park.",
+"new": "a group of people are sitting under a large shade of green leaves.",
+"accepted": false,
+"bad": [
+"tree"
+]
+},
+{
+"id": "train_4200",
+"draft": "a brown dog is carrying a white object in its mouth in the snow.",
+"new": "a brown cow is running through the snow with a white object in its mouth.",
+"accepted": true,
+"bad": [
+"dog"
+]
+},
+{
+"id": "train_4267",
+"draft": "a woman with blue hair is talking on a cellphone while a young boy walks behind her.",
+"new": "a woman with blue hair is talking on a mobile while a young boy walks behind her.",
+"accepted": true,
+"bad": [
+"phone"
+]
+},
+{
+"id": "train_4323",
+"draft": "a little girl in a pink shirt and brown shorts is pushing a red gym bag on the grass.",
+"new": "a little girl in a pink shirt and brown shorts is pushing a red gym equipment onto the grass.",
+"accepted": true,
+"bad": [
+"bag"
+]
+},
+{
+"id": "train_4343",
+"draft": "a black dog is in the water with a toy in its mouth.",
+"new": "a black dog is in the water with a ball in its mouth.",
+"accepted": true,
+"bad": [
+"toy"
+]
+},
+{
+"id": "train_4443",
+"draft": "a girl in a red hoodie is standing next to another girl in a red hoodie.",
+"new": "a girl in a red shirt is standing next to another girl in a red shirt.",
+"accepted": true,
+"bad": [
+"sweater"
+]
+},
+{
+"id": "train_4551",
+"draft": "a man in a black wetsuit rides a wave.",
+"new": "a man in a black suit rides a wave on a surfboard.",
+"accepted": true,
+"bad": [
+"swimsuit"
+]
+},
+{
+"id": "train_4625",
+"draft": "a boy in a blue shirt is rollerblading on a blue floor.",
+"new": "a boy in a blue shirt is rollerblading on a blue surface.",
+"accepted": true,
+"bad": [
+"floor"
+]
+},
+{
+"id": "train_4963",
+"draft": "a white dog is playing with a blue toy in the grass.",
+"new": "a white dog is playing with a blue ball in the grass.",
+"accepted": true,
+"bad": [
+"toy"
+]
+},
+{
+"id": "train_5078",
+"draft": "a boy in a swimming pool.",
+"new": "a boy in a swimming suit smiles at the camera.",
+"accepted": true,
+"bad": [
+"pool"
+]
+},
+{
+"id": "train_5125",
+"draft": "a man in an orange hat is playing a guitar.",
+"new": "a man in an orange helmet is playing a guitar on a stage.",
+"accepted": false,
+"bad": [
+"hat"
+]
+},
+{
+"id": "train_5809",
+"draft": "a woman in a red vest and blue pants stands on a rocky mountain.",
+"new": "a woman in a red jacket and blue pants stands on top of a mountain.",
+"accepted": true,
+"bad": [
+"vest"
+]
+},
+{
+"id": "train_5919",
+"draft": "a man in a red shirt throwing a football into a field of pumpkins.",
+"new": "a man in a red shirt throwing a football into a group of pumpkins.",
+"accepted": true,
+"bad": [
+"field"
+]
+},
+{
+"id": "train_5921",
+"draft": "a young boy wearing a helmet and goggles.",
+"new": "a young boy wearing a hat and goggles is standing in front of a boat.",
+"accepted": false,
+"bad": [
+"helmet"
+]
+}
+]

@@ -1,0 +1,68 @@
+{
+ "the rewrite alone, U points per caption": {
+  "captions": 348,
+  "look": 82.18,
+  "det": 82.47,
+  "full": 76.72,
+  "elsewhere": 72.99,
+  "CIDEr": {
+   "look": 0.805,
+   "det": 0.774,
+   "full": 0.815,
+   "elsewhere": 0.763
+  },
+  "look - det": [
+   -0.287,
+   -8.239,
+   7.471
+  ],
+  "look - full": [
+   5.46,
+   -2.293,
+   13.388
+  ],
+  "look - elsewhere": [
+   9.195,
+   1.983,
+   16.573
+  ],
+  "beam": {
+   "look - det": 0.267,
+   "look - full": 0.867,
+   "look - elsewhere": 0.4
+  }
+ },
+ "the whole system, U points per 100 captions": {
+  "captions": 348,
+  "look": 4.29,
+  "det": 4.32,
+  "full": 4.22,
+  "elsewhere": 4.11,
+  "CIDEr": {
+   "look": 0.874,
+   "det": 0.892,
+   "full": 0.895,
+   "elsewhere": 0.89
+  },
+  "look - det": [
+   -0.033,
+   -0.184,
+   0.109
+  ],
+  "look - full": [
+   0.067,
+   -0.115,
+   0.242
+  ],
+  "look - elsewhere": [
+   0.178,
+   0.022,
+   0.341
+  ],
+  "beam": {
+   "look - det": 0.0,
+   "look - full": 0.233,
+   "look - elsewhere": 0.233
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "flags": {
+  "claims": 1033,
+  "wrong": 41,
+  "caught": 9.85,
+  "false": 6.55,
+  "auroc": 0.9269767899291896
+ },
+ "fit/re_look": {
+  "U": 0.0,
+  "ci95": [
+   -0.2,
+   0.167
+  ],
+  "doubted": 17,
+  "doubted_wrong": 10,
+  "removed": [
+   5,
+   6
+  ],
+  "added": [
+   0,
+   1
+  ],
+  "CHAIR_i": 3.9579043697094485
+ },
+ "fit/re_ctrl": {
+  "U": 0.0,
+  "ci95": [
+   -0.2,
+   0.2
+  ],
+  "doubted": 17,
+  "doubted_wrong": 10,
+  "removed": [
+   5,
+   5
+  ],
+  "added": [
+   0,
+   0
+  ],
+  "CHAIR_i": 3.9579043697094485
+ },
+ "dev/re_look": {
+  "U": -0.1,
+  "ci95": [
+   -0.3,
+   0.1
+  ],
+  "doubted": 9,
+  "doubted_wrong": 2,
+  "removed": [
+   2,
+   4
+  ],
+  "added": [
+   0,
+   0
+  ],
+  "CHAIR_i": 4.087287842050571
+ },
+ "dev/re_ctrl": {
+  "U": 0.0,
+  "ci95": [
+   -0.15,
+   0.15
+  ],
+  "doubted": 9,
+  "doubted_wrong": 2,
+  "removed": [
+   2,
+   3
+  ],
+  "added": [
+   0,
+   1
+  ],
+  "CHAIR_i": 4.084458290065767
+ },
+ "git/re_look": {
+  "U": 0.3,
+  "ci95": [
+   -0.2,
+   0.9
+  ],
+  "doubted": 18,
+  "doubted_wrong": 9,
+  "removed": [
+   10,
+   8
+  ],
+  "added": [
+   1,
+   5
+  ],
+  "CHAIR_i": 3.1693628260151865
+ },
+ "git/re_ctrl": {
+  "U": 0.1,
+  "ci95": [
+   -0.45,
+   0.65
+  ],
+  "doubted": 18,
+  "doubted_wrong": 9,
+  "removed": [
+   10,
+   8
+  ],
+  "added": [
+   2,
+   2
+  ],
+  "CHAIR_i": 3.204492897258011
+ },
+ "adopted": false,
+ "dev+git U": 0.1
+}

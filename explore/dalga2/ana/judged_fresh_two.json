@@ -1,0 +1,83 @@
+{
+ "new pictures": {
+  "n": 64,
+  "better": 51,
+  "worse": 5,
+  "tie": 8,
+  "mean": 1.19,
+  "ci95": [
+   0.92,
+   1.44
+  ],
+  "absent": [
+   5,
+   5
+  ],
+  "pass": true
+ },
+ "first round": {
+  "n": 58,
+  "better": 36,
+  "worse": 10,
+  "tie": 12,
+  "mean": 0.83,
+  "ci95": [
+   0.52,
+   1.12
+  ],
+  "absent": [
+   8,
+   9
+  ],
+  "pass": true
+ },
+ "both rounds": {
+  "n": 122,
+  "better": 87,
+  "worse": 15,
+  "tie": 20,
+  "mean": 1.02,
+  "ci95": [
+   0.81,
+   1.22
+  ],
+  "absent": [
+   13,
+   14
+  ],
+  "pass": true
+ },
+ "new, ours": {
+  "n": 31,
+  "better": 25,
+  "worse": 4,
+  "tie": 2,
+  "mean": 1.16,
+  "ci95": [
+   0.71,
+   1.55
+  ],
+  "absent": [
+   2,
+   2
+  ],
+  "pass": true
+ },
+ "new, git": {
+  "n": 33,
+  "better": 26,
+  "worse": 1,
+  "tie": 6,
+  "mean": 1.21,
+  "ci95": [
+   0.94,
+   1.48
+  ],
+  "absent": [
+   3,
+   3
+  ],
+  "pass": true
+ },
+ "gate": true
+}

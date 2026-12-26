@@ -1,0 +1,196 @@
+{
+ "positives": {
+  "0-5, 1000 images": {
+   "objects": 3,
+   "auroc_images_median": 0.947,
+   "lowest_tenth": 0.841
+  },
+  "0-5": {
+   "objects": 3,
+   "auroc_images_median": 0.947,
+   "lowest_tenth": 0.841
+  },
+  "5-10, 1000 images": {
+   "objects": 9,
+   "auroc_images_median": 0.959,
+   "lowest_tenth": 0.918
+  },
+  "5-10": {
+   "objects": 9,
+   "auroc_images_median": 0.959,
+   "lowest_tenth": 0.918
+  },
+  "10-20, 1000 images": {
+   "objects": 60,
+   "auroc_images_median": 0.991,
+   "lowest_tenth": 0.971
+  },
+  "10-20, 4000 images": {
+   "objects": 3,
+   "auroc_images_median": 0.981,
+   "lowest_tenth": 0.977
+  },
+  "10-20": {
+   "objects": 63,
+   "auroc_images_median": 0.99,
+   "lowest_tenth": 0.971
+  },
+  "20-50, 1000 images": {
+   "objects": 135,
+   "auroc_images_median": 0.982,
+   "lowest_tenth": 0.947
+  },
+  "20-50, 4000 images": {
+   "objects": 21,
+   "auroc_images_median": 0.991,
+   "lowest_tenth": 0.973
+  },
+  "20-50": {
+   "objects": 156,
+   "auroc_images_median": 0.982,
+   "lowest_tenth": 0.95
+  },
+  "50-100, 1000 images": {
+   "objects": 18,
+   "auroc_images_median": 0.941,
+   "lowest_tenth": 0.924
+  },
+  "50-100, 4000 images": {
+   "objects": 75,
+   "auroc_images_median": 0.995,
+   "lowest_tenth": 0.987
+  },
+  "50-100": {
+   "objects": 94,
+   "auroc_images_median": 0.994,
+   "lowest_tenth": 0.944
+  },
+  "100-200, 1000 images": {
+   "objects": 9,
+   "auroc_images_median": 0.96,
+   "lowest_tenth": 0.951
+  },
+  "100-200, 4000 images": {
+   "objects": 108,
+   "auroc_images_median": 0.989,
+   "lowest_tenth": 0.964
+  },
+  "100-200": {
+   "objects": 124,
+   "auroc_images_median": 0.988,
+   "lowest_tenth": 0.962
+  },
+  "200-500, 4000 images": {
+   "objects": 24,
+   "auroc_images_median": 0.976,
+   "lowest_tenth": 0.957
+  },
+  "200-500": {
+   "objects": 63,
+   "auroc_images_median": 0.991,
+   "lowest_tenth": 0.961
+  },
+  "500-1000000, 1000 images": {
+   "objects": 3,
+   "auroc_images_median": 0.975,
+   "lowest_tenth": 0.975
+  },
+  "500-1000000, 4000 images": {
+   "objects": 6,
+   "auroc_images_median": 0.979,
+   "lowest_tenth": 0.972
+  },
+  "500-1000000": {
+   "objects": 120,
+   "auroc_images_median": 0.993,
+   "lowest_tenth": 0.976
+  }
+ },
+ "base": {
+  "zero": {
+   "claims": 9695,
+   "wrong": 356,
+   "as_it_is": 0.8386,
+   "base_out": 0.743,
+   "half": 0.8003
+  },
+  "n1000": {
+   "claims": 9695,
+   "wrong": 356,
+   "as_it_is": 0.9455,
+   "base_out": 0.9461,
+   "half": 0.9492
+  },
+  "n1000s1": {
+   "claims": 9695,
+   "wrong": 356,
+   "as_it_is": 0.9287,
+   "base_out": 0.9277,
+   "half": 0.9314
+  },
+  "n1000s2": {
+   "claims": 9695,
+   "wrong": 356,
+   "as_it_is": 0.9467,
+   "base_out": 0.9459,
+   "half": 0.9501
+  },
+  "n4000": {
+   "claims": 9695,
+   "wrong": 356,
+   "as_it_is": 0.9746,
+   "base_out": 0.9725,
+   "half": 0.9759
+  },
+  "n4000s1": {
+   "claims": 9695,
+   "wrong": 356,
+   "as_it_is": 0.9702,
+   "base_out": 0.9693,
+   "half": 0.9722
+  },
+  "n4000s2": {
+   "claims": 9695,
+   "wrong": 356,
+   "as_it_is": 0.9773,
+   "base_out": 0.9757,
+   "half": 0.9785
+  },
+  "n16000": {
+   "claims": 9695,
+   "wrong": 356,
+   "as_it_is": 0.9893,
+   "base_out": 0.984,
+   "half": 0.9885
+  },
+  "all": {
+   "claims": 9695,
+   "wrong": 356,
+   "as_it_is": 0.9931,
+   "base_out": 0.9897,
+   "half": 0.9921
+  }
+ },
+ "Flickr8k": {
+  "said by two or more in at least 20 pictures": {
+   "things": 83,
+   "of": 96,
+   "share_of_our_claims": 0.984
+  },
+  "said by two or more in at least 50 pictures": {
+   "things": 64,
+   "of": 96,
+   "share_of_our_claims": 0.941
+  },
+  "said by two or more in at least 100 pictures": {
+   "things": 31,
+   "of": 96,
+   "share_of_our_claims": 0.779
+  },
+  "said by two or more in at least 200 pictures": {
+   "things": 15,
+   "of": 96,
+   "share_of_our_claims": 0.631
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "n1": {
+  "captions": 47,
+  "absent": [
+   35,
+   8
+  ],
+  "broken": [
+   5,
+   3
+  ],
+  "absent_difference": [
+   -0.574468085106383,
+   -0.723,
+   -0.426
+  ],
+  "better": 39,
+  "worse": 6,
+  "tie": 2,
+  "net_per_100_images": 1.65,
+  "confirmed": true
+ },
+ "n2": {
+  "captions": 80,
+  "absent": [
+   62,
+   20
+  ],
+  "broken": [
+   29,
+   9
+  ],
+  "absent_difference": [
+   -0.525,
+   -0.638,
+   -0.4
+  ],
+  "better": 68,
+  "worse": 8,
+  "tie": 4,
+  "net_per_100_images": 3.0,
+  "confirmed": true
+ },
+ "direction": true
+}

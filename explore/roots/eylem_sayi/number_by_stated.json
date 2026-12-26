@@ -1,0 +1,150 @@
+{
+ "'a': five humans": {
+  "n": 163,
+  "wrong": 9,
+  "auroc": 0.981,
+  "ci95": [
+   0.943,
+   1.0
+  ]
+ },
+ "'a': boxes and the statement": {
+  "n": 180,
+  "wrong": 11,
+  "auroc": 0.953,
+  "ci95": [
+   0.921,
+   0.982
+  ]
+ },
+ "'a' beam wrong": [
+  7,
+  99
+ ],
+ "'a' n1 wrong": [
+  4,
+  82
+ ],
+ "'two': five humans": {
+  "n": 33,
+  "wrong": 12,
+  "auroc": 0.736,
+  "ci95": [
+   0.549,
+   0.906
+  ]
+ },
+ "'two': boxes and the statement": {
+  "n": 33,
+  "wrong": 12,
+  "auroc": 0.754,
+  "ci95": [
+   0.541,
+   0.917
+  ]
+ },
+ "'two' beam wrong": [
+  3,
+  14
+ ],
+ "'two' n1 wrong": [
+  9,
+  19
+ ],
+ "'many / plural': five humans": {
+  "n": 39,
+  "wrong": 4,
+  "auroc": 0.857,
+  "ci95": [
+   0.566,
+   1.0
+  ]
+ },
+ "'many / plural': boxes and the statement": {
+  "n": 39,
+  "wrong": 4,
+  "auroc": 0.9,
+  "ci95": [
+   0.768,
+   1.0
+  ]
+ },
+ "'many / plural' beam wrong": [
+  0,
+  16
+ ],
+ "'many / plural' n1 wrong": [
+  4,
+  23
+ ],
+ "two raised, K=0.5": {
+  "beam": [
+   82,
+   385
+  ],
+  "n1": [
+   92,
+   406
+  ]
+ },
+ "two raised, K=1": {
+  "beam": [
+   60,
+   385
+  ],
+  "n1": [
+   67,
+   406
+  ]
+ },
+ "two raised, K=2": {
+  "beam": [
+   37,
+   385
+  ],
+  "n1": [
+   42,
+   406
+  ]
+ },
+ "two raised, K=3": {
+  "beam": [
+   30,
+   385
+  ],
+  "n1": [
+   33,
+   406
+  ]
+ },
+ "exam: 'two' and more is 0.25 times likelier": {
+  "flagged_wrong": 9,
+  "flagged_right": 7,
+  "wrong": 12,
+  "right": 21
+ },
+ "exam: 'two' and more is 0.5 times likelier": {
+  "flagged_wrong": 9,
+  "flagged_right": 4,
+  "wrong": 12,
+  "right": 21
+ },
+ "exam: 'two' and more is 1 times likelier": {
+  "flagged_wrong": 7,
+  "flagged_right": 1,
+  "wrong": 12,
+  "right": 21
+ },
+ "exam: 'two' and more is 2 times likelier": {
+  "flagged_wrong": 7,
+  "flagged_right": 0,
+  "wrong": 12,
+  "right": 21
+ },
+ "exam: 'two' and more is 3 times likelier": {
+  "flagged_wrong": 6,
+  "flagged_right": 0,
+  "wrong": 12,
+  "right": 21
+ }
+}

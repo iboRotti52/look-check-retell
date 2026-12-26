@@ -1,0 +1,108 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 12857.79it/s]
+B_cal S-s4 flagged images 36 changed 17 twin 17
+B_cal S-arb flagged images 23 changed 13 twin 13
+B_cal S-s4bel flagged images 26 changed 13 twin 13
+B_cal S-bel flagged images 122 changed 73 twin 73
+B_cal S-share flagged images 100 changed 63 twin 63
+B_cal S-s4 changed 17 of 635
+B_cal S-s4@rand changed 17 of 635
+B_cal S-arb changed 13 of 635
+B_cal S-arb+rep changed 17 of 635
+B_cal S-arb@rand changed 13 of 635
+B_cal S-s4bel changed 13 of 635
+B_cal S-s4bel@rand changed 13 of 635
+B_cal S-bel changed 73 of 635
+B_cal S-bel@rand changed 73 of 635
+B_cal S-share changed 63 of 635
+B_cal S-share@rand changed 63 of 635
+[S-bel] train_0015 a woman in a green jacket is walking down a dirt path.  =>  a woman is walking down a dirt path
+[S-bel] train_0075 a man in a black jacket is playing with fire.  =>  a man is playing with fire
+[S-s4] train_0128 a black dog is standing in the grass and holding a stick in its mouth.  =>  a black dog is standing in the grass
+[S-bel] train_0128 a black dog is standing in the grass and holding a stick in its mouth.  =>  a black dog is standing in the grass
+[S-bel] train_0213 a hockey player in a blue uniform is watching a game.  =>  a hockey player is watching a game
+[S-bel] train_0267 a football player in a red uniform is running with the ball.  =>  a football player in a red uniform is running
+[S-bel] train_0269 a man in a white t - shirt is doing a trick on a skateboard.  =>  a man is doing a trick on a skateboard
+[S-s4] train_0295 a man in a black shirt is sitting on a wall and eating a snack.  =>  a man in a black shirt is sitting and eating a snack
+[S-bel] train_0295 a man in a black shirt is sitting on a wall and eating a snack.  =>  a man in a black shirt is sitting and eating a snack
+[S-bel] train_0437 a boy in a red shirt is jumping on a bed.  =>  a boy is jumping on a bed
+[S-bel] train_0460 a boy in a blue shirt is swinging a baseball bat.  =>  a boy is swinging a baseball bat
+[S-bel] train_0505 three boys in green shirts and khaki pants are sitting on a slide.  =>  three boys are sitting on a slide
+[S-bel] train_0528 a man in a black shirt and a woman in a black dress are laughing.  =>  a man in a black shirt and a woman are laughing
+[S-bel] train_0635 a man in a brown jacket is hugging a woman in a black shawr.  =>  a man is hugging a woman in a black shawr
+[S-bel] train_0648 a woman in a blue shirt is standing in the middle of a group of children.  =>  a woman is standing in the middle of a group of children
+[S-bel] train_0780 a woman in a blue shirt and red pants is riding a skateboard on a bridge.  =>  a woman in a blue shirt and red pants is riding a skateboard
+[S-bel] train_0797 a woman in an orange dress is playing tennis.  =>  a woman is playing tennis
+[S-bel] train_0827 a man in a red jacket is standing on a bench in the snow.  =>  a man in a red jacket is standing in the snow
+[S-bel] train_0844 a baby in a brown shirt is smiling at the camera.  =>  a baby is smiling at the camera
+[S-bel] train_0916 a woman in a black shirt is singing into a microphone.  =>  a woman is singing into a microphone
+[S-bel] train_1043 two girls in school uniforms are climbing a tree.  =>  two girls are climbing a tree
+[S-bel] train_1062 a woman in a black shirt and skirt is holding a drink.  =>  a woman in a black shirt is holding a drink
+[S-bel] train_1081 a man in a black jersey is holding a basketball while two other men in black shorts stand behind him.  =>  a man is holding a basketball while two other men stand behind him
+[S-s4] train_1242 a little girl in a pink shirt and white skirt is running down a set of stairs.  =>  a little girl is running down a set of stairs
+[S-bel] train_1351 a crowded beach with people in the water and a palm tree in the background.  =>  a crowded beach with people in the water in the background
+[S-s4] train_1372 a brown dog is running through a field with a toy in its mouth.  =>  a brown dog is running through a field
+[S-bel] train_1372 a brown dog is running through a field with a toy in its mouth.  =>  a brown dog is running through a field
+[S-bel] train_1478 a man wearing a red helmet is standing in front of a group of people.  =>  a man is standing in front of a group of people
+[S-bel] train_1875 a man in a white helmet is standing in front of a waterfall.  =>  a man is standing in front of a waterfall
+[S-s4] train_1937 a girl in a blue dress is walking past a group of people in front of a tree.  =>  a girl in a blue dress is walking past a group of people
+[S-bel] train_1965 a man with a fishing pole stands on top of a rock wall.  =>  a man stands on top of a rock wall
+[S-bel] train_2061 a man and a woman sitting in chairs in front of a tent.  =>  a man and a woman sitting in chairs
+[S-bel] train_2146 a woman sits on a bench waiting for a train.  =>  a woman sits waiting for a train
+[S-s4] train_2237 two little girls with pink backpacks pose for a picture.  =>  two little girls pose for a picture
+[S-bel] train_2255 a man in a red shirt is doing a trick on a bike.  =>  a man is doing a trick on a bike
+[S-s4] train_2273 a man is holding a sleeping baby in a chair.  =>  a man is holding a sleeping baby
+[S-bel] train_2273 a man is holding a sleeping baby in a chair.  =>  a man is holding a sleeping baby
+[S-bel] train_2279 a group of people in brown shirts row a boat.  =>  a group of people row a boat
+[S-bel] train_2333 a man in a white t - shirt is kicking another man in black shorts.  =>  a man is kicking another man
+[S-bel] train_2348 a man in a blue helmet is helping another man in a yellow vest to put something on the top of a building.  =>  a man is helping another man in a yellow vest to put something on the top of a building
+[S-bel] train_2481 a woman in a pink shirt is riding a bike down the street.  =>  a woman is riding a bike down the street
+[S-bel] train_2765 a black poodle is jumping in the air with a stick in its mouth.  =>  a black poodle is jumping in the air
+[S-bel] train_2778 a man in a black shirt and white shorts is playing tennis.  =>  a man is playing tennis
+[S-bel] train_2818 a little girl in a red shirt is running away from a white swan.  =>  a little girl is running away from a white swan
+[S-s4] train_3104 a black and brown dog wearing a red collar is playing with a shoe on the carpet.  =>  a black and brown dog is playing with a shoe on the carpet
+[S-bel] train_3104 a black and brown dog wearing a red collar is playing with a shoe on the carpet.  =>  a black and brown dog is playing with a shoe on the carpet
+[S-bel] train_3435 a man in a black wetsuit is being pulled through the air by a red and yellow parasail.  =>  a man is being pulled through the air by a red and yellow parasail
+[S-bel] train_3446 a dog is sitting on a bench in front of a cafe.  =>  a dog is sitting in front of a cafe
+[S-bel] train_3484 a little girl in a green shirt is playing with a large red object.  =>  a little girl is playing with a large red object
+[S-s4] train_3581 a man in a white shirt is falling off a blue raft into the water.  =>  a man is falling off a blue raft into the water
+[S-bel] train_3581 a man in a white shirt is falling off a blue raft into the water.  =>  a man is falling off a blue raft into the water
+[S-bel] train_3721 a boy in a red shirt is playing in the water.  =>  a boy is playing in the water
+[S-bel] train_3851 a man in a red shirt is climbing a rock.  =>  a man is climbing a rock
+[S-bel] train_3929 a man in a white shirt is handing something to a group of people.  =>  a man is handing something to a group of people
+[S-bel] train_3970 a little girl in a green shirt is running on the grass.  =>  a little girl is running on the grass
+[S-bel] train_3977 a man in a white shirt is surfing on a white surfboard.  =>  a man is surfing on a white surfboard
+[S-s4] train_4181 a man is sitting in a window reading a book.  =>  a man is sitting in a window
+[S-bel] train_4181 a man is sitting in a window reading a book.  =>  a man is sitting in a window
+[S-s4] train_4185 a group of people are sitting under a tree in a park.  =>  a group of people are sitting in a park
+[S-bel] train_4185 a group of people are sitting under a tree in a park.  =>  a group of people are sitting in a park
+[S-bel] train_4236 a group of women in swimsuits are holding onto a rope in the water.  =>  a group of women are holding onto a rope in the water
+[S-bel] train_4323 a little girl in a pink shirt and brown shorts is pushing a red gym bag on the grass.  =>  a little girl is pushing a red gym bag on the grass
+[S-bel] train_4340 a person in an orange jacket is snowboarding down a snowy hill.  =>  a person is snowboarding down a snowy hill
+[S-s4] train_4343 a black dog is in the water with a toy in its mouth.  =>  a black dog is in the water
+[S-bel] train_4343 a black dog is in the water with a toy in its mouth.  =>  a black dog is in the water
+[S-bel] train_4410 a boy with a blue shirt and a white hat is wearing a blue birthday hat.  =>  a boy with a white hat is wearing a blue birthday hat
+[S-bel] train_4544 a little boy in a white shirt is looking at a fish in a tank.  =>  a little boy in a white shirt is looking in a tank
+[S-bel] train_4545 a girl with a wet face is submerged in a blue pool.  =>  a girl with a wet face is submerged
+[S-bel] train_4547 a man in a white shirt is playing cricket.  =>  a man is playing cricket
+[S-s4] train_4551 a man in a black wetsuit rides a wave.  =>  a man rides a wave
+[S-bel] train_4551 a man in a black wetsuit rides a wave.  =>  a man rides a wave
+[S-bel] train_4625 a boy in a blue shirt is rollerblading on a blue floor.  =>  a boy is rollerblading on a blue floor
+[S-s4] train_4963 a white dog is playing with a blue toy in the grass.  =>  a white dog is playing in the grass
+[S-bel] train_4963 a white dog is playing with a blue toy in the grass.  =>  a white dog is playing in the grass
+[S-bel] train_5049 a man is speaking into a microphone in front of a crowd.  =>  a man is speaking in front of a crowd
+[S-bel] train_5114 a man with a backpack stands in front of a stream.  =>  a man stands in front of a stream
+[S-s4] train_5125 a man in an orange hat is playing a guitar.  =>  a man is playing a guitar
+[S-bel] train_5132 a man in a white shirt is talking to a referee.  =>  a man is talking to a referee
+[S-bel] train_5325 two people wearing backpacks are climbing a snowy mountain.  =>  two people are climbing a snowy mountain
+[S-bel] train_5340 a skateboarder is doing a trick on a ramp.  =>  a skateboarder is doing a trick
+[S-bel] train_5705 a vase of red roses sits on a table in a store.  =>  a vase of red roses sits in a store
+[S-bel] train_5744 a young girl in a yellow shirt is carrying a bag on the beach.  =>  a young girl is carrying a bag on the beach
+[S-bel] train_5789 a baby in a red plaid shirt is being held high in the air.  =>  a baby is being held high in the air
+[S-s4] train_5809 a woman in a red vest and blue pants stands on a rocky mountain.  =>  a woman in blue pants stands on a rocky mountain
+[S-bel] train_5809 a woman in a red vest and blue pants stands on a rocky mountain.  =>  a woman in blue pants stands on a rocky mountain
+[S-bel] train_5919 a man in a red shirt throwing a football into a field of pumpkins.  =>  a man throwing a football into a field of pumpkins
+[S-s4] train_5921 a young boy wearing a helmet and goggles.  =>  a young boy wearing goggles
+[S-bel] train_5921 a young boy wearing a helmet and goggles.  =>  a young boy wearing goggles
+[S-bel] train_5934 a girl in a blue bathing suit is falling into a swimming pool.  =>  a girl is falling into a swimming pool
+[S-bel] train_5986 a man in a red shirt is walking a white dog down a sidewalk.  =>  a man is walking a white dog down a sidewalk

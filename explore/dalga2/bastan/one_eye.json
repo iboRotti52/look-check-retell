@@ -1,0 +1,48 @@
+{
+ "belief": [
+  1.1804048667333518,
+  4.76699417011315
+ ],
+ "cocofit": {
+  "claims": 4093,
+  "wrong": 154,
+  "auroc_word_eye": 0.9749,
+  "auroc_object_eye": 0.9937,
+  "doubted_word": [
+   107,
+   87
+  ],
+  "doubted_object": [
+   135,
+   112
+  ]
+ },
+ "cocodev": {
+  "claims": 2708,
+  "wrong": 103,
+  "auroc_word_eye": 0.9683,
+  "auroc_object_eye": 0.9927,
+  "doubted_word": [
+   71,
+   59
+  ],
+  "doubted_object": [
+   89,
+   71
+  ]
+ },
+ "cocodev-git": {
+  "claims": 2894,
+  "wrong": 99,
+  "auroc_word_eye": 0.9658,
+  "auroc_object_eye": 0.9925,
+  "doubted_word": [
+   53,
+   39
+  ],
+  "doubted_object": [
+   80,
+   63
+  ]
+ }
+}

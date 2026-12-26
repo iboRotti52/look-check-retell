@@ -252,3 +252,15 @@ def load_pathway_state(pathway: "RetellPathway", state: dict):
 def null_only(batch_size: int) -> EvidenceBatch:
     """Evidence batch with no records: the pathway sees only the learned null token."""
     return collate([[] for _ in range(batch_size)])
+
+
+def margin_loss(logits, cf_logits, ids, positions, kappa, m: float = 1.0):
+    """Counterfactual evidence margin: the target word must lose at least m * kappa nats when only its own
+    evidence is changed. positions[b] is the token index of the word's first piece; step position - 1 predicts it."""
+    b = torch.arange(len(positions), device=logits.device)
+    pos = torch.as_tensor(positions, device=logits.device)
+    tok = ids[b, pos]
+    real = torch.log_softmax(logits[b, pos - 1].float(), -1)[b, tok]
+    cf = torch.log_softmax(cf_logits[b, pos - 1].float(), -1)[b, tok]
+    need = m * torch.as_tensor(kappa, device=logits.device, dtype=real.dtype)
+    return torch.relu(need - (real - cf)).mean(), (real - cf).detach().mean()

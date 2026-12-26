@@ -1,0 +1,1961 @@
+{
+ "B": {
+  "images": 3000,
+  "claims": 6537,
+  "answers": {
+   "said": 5334,
+   "near": 439,
+   "silent": 579,
+   "rival": 185
+  },
+  "unsaid_in_COCO_80": 334,
+  "unsaid": 1203,
+  "rival_in_COCO_80": 141,
+  "per_thing": {
+   "man": {
+    "said": 709,
+    "near": 43,
+    "rival": 55,
+    "silent": 2
+   },
+   "woman": {
+    "said": 336,
+    "near": 34,
+    "rival": 28,
+    "silent": 1
+   },
+   "boy": {
+    "said": 257,
+    "near": 6,
+    "rival": 15
+   },
+   "girl": {
+    "said": 255,
+    "near": 14,
+    "rival": 11
+   },
+   "dog": {
+    "said": 740,
+    "rival": 1,
+    "silent": 3
+   },
+   "cat": {
+    "said": 2,
+    "silent": 2,
+    "rival": 1
+   },
+   "horse": {
+    "said": 23,
+    "rival": 3,
+    "silent": 2
+   },
+   "cow": {
+    "said": 7
+   },
+   "sheep": {
+    "said": 4
+   },
+   "bird": {
+    "said": 26,
+    "silent": 2,
+    "rival": 1
+   },
+   "grass": {
+    "said": 157,
+    "near": 13,
+    "silent": 12,
+    "rival": 1
+   },
+   "snow": {
+    "near": 8,
+    "said": 154,
+    "silent": 2
+   },
+   "beach": {
+    "said": 94,
+    "rival": 1,
+    "near": 3,
+    "silent": 3
+   },
+   "street": {
+    "said": 123,
+    "near": 6,
+    "silent": 25,
+    "rival": 1
+   },
+   "dirt": {
+    "near": 16,
+    "said": 53,
+    "silent": 5,
+    "rival": 4
+   },
+   "floor": {
+    "said": 10,
+    "rival": 3,
+    "near": 2,
+    "silent": 2
+   },
+   "pool": {
+    "said": 43,
+    "near": 3,
+    "rival": 2,
+    "silent": 1
+   },
+   "ocean": {
+    "said": 25,
+    "near": 6,
+    "silent": 1
+   },
+   "lake": {
+    "near": 2,
+    "said": 15,
+    "rival": 1
+   },
+   "river": {
+    "said": 24,
+    "near": 7,
+    "rival": 2,
+    "silent": 1
+   },
+   "fountain": {
+    "said": 25,
+    "near": 4
+   },
+   "field": {
+    "near": 14,
+    "said": 94,
+    "silent": 9
+   },
+   "woods": {
+    "said": 34,
+    "near": 2,
+    "silent": 3
+   },
+   "mountain": {
+    "said": 61,
+    "near": 6,
+    "silent": 2
+   },
+   "hill": {
+    "said": 29,
+    "silent": 10,
+    "near": 4
+   },
+   "building": {
+    "silent": 9,
+    "said": 28,
+    "near": 8
+   },
+   "park": {
+    "said": 29,
+    "near": 10,
+    "silent": 3
+   },
+   "bicycle": {
+    "said": 98
+   },
+   "motorcycle": {
+    "said": 45,
+    "rival": 5
+   },
+   "skateboard": {
+    "said": 88,
+    "near": 5,
+    "rival": 5,
+    "silent": 7
+   },
+   "scooter": {
+    "rival": 1,
+    "silent": 2,
+    "said": 3
+   },
+   "car": {
+    "said": 36
+   },
+   "truck": {
+    "said": 4
+   },
+   "bus": {
+    "said": 6
+   },
+   "train": {
+    "said": 11,
+    "silent": 3,
+    "rival": 1
+   },
+   "surfboard": {
+    "near": 5,
+    "rival": 1,
+    "said": 29,
+    "silent": 3
+   },
+   "snowboard": {
+    "said": 36,
+    "rival": 6
+   },
+   "ski": {
+    "said": 22,
+    "silent": 1,
+    "rival": 1
+   },
+   "sled": {
+    "said": 6,
+    "near": 1
+   },
+   "boat": {
+    "said": 39,
+    "near": 4
+   },
+   "soccer": {
+    "said": 25,
+    "silent": 1
+   },
+   "football": {
+    "said": 39
+   },
+   "basketball": {
+    "said": 26
+   },
+   "baseball": {
+    "silent": 1,
+    "said": 25,
+    "near": 1
+   },
+   "tennis": {
+    "said": 13
+   },
+   "hockey": {
+    "said": 17
+   },
+   "ball": {
+    "silent": 6,
+    "said": 161,
+    "near": 4,
+    "rival": 2
+   },
+   "frisbee": {
+    "said": 18,
+    "silent": 2,
+    "rival": 1
+   },
+   "stick": {
+    "said": 25,
+    "silent": 5,
+    "near": 2,
+    "rival": 1
+   },
+   "rope": {
+    "said": 15,
+    "silent": 5
+   },
+   "toy": {
+    "silent": 25,
+    "said": 39,
+    "near": 21
+   },
+   "shirt": {
+    "said": 240,
+    "silent": 131,
+    "near": 28,
+    "rival": 9
+   },
+   "jacket": {
+    "said": 92,
+    "silent": 37,
+    "near": 14,
+    "rival": 1
+   },
+   "sweater": {
+    "silent": 5,
+    "said": 13,
+    "near": 3,
+    "rival": 1
+   },
+   "vest": {
+    "said": 7,
+    "silent": 7,
+    "near": 4
+   },
+   "dress": {
+    "rival": 8,
+    "said": 52,
+    "silent": 13,
+    "near": 13
+   },
+   "suit": {
+    "silent": 7,
+    "near": 3,
+    "said": 12
+   },
+   "uniform": {
+    "said": 45,
+    "near": 25,
+    "silent": 6,
+    "rival": 3
+   },
+   "costume": {
+    "said": 12,
+    "rival": 3,
+    "near": 1,
+    "silent": 1
+   },
+   "swimsuit": {
+    "said": 30,
+    "near": 11,
+    "silent": 7
+   },
+   "wetsuit": {
+    "silent": 2,
+    "said": 12,
+    "near": 5
+   },
+   "shorts": {
+    "silent": 24,
+    "said": 18,
+    "near": 3
+   },
+   "pants": {
+    "said": 14,
+    "near": 6,
+    "silent": 21
+   },
+   "hat": {
+    "said": 65,
+    "silent": 18,
+    "near": 1
+   },
+   "helmet": {
+    "said": 23,
+    "silent": 7,
+    "near": 8
+   },
+   "glasses": {
+    "said": 29,
+    "silent": 3
+   },
+   "bench": {
+    "said": 29,
+    "near": 8,
+    "silent": 6,
+    "rival": 1
+   },
+   "chair": {
+    "said": 16,
+    "near": 3,
+    "silent": 4,
+    "rival": 1
+   },
+   "couch": {
+    "rival": 4,
+    "silent": 2,
+    "said": 5
+   },
+   "bed": {
+    "said": 11,
+    "silent": 3
+   },
+   "table": {
+    "said": 20,
+    "silent": 9,
+    "near": 1
+   },
+   "ramp": {
+    "near": 20,
+    "said": 34,
+    "silent": 5
+   },
+   "rail": {
+    "said": 8,
+    "near": 1,
+    "silent": 2
+   },
+   "stairs": {
+    "said": 8,
+    "silent": 2
+   },
+   "bag": {
+    "said": 16,
+    "silent": 8
+   },
+   "phone": {
+    "silent": 8,
+    "said": 10
+   },
+   "camera": {
+    "said": 7,
+    "near": 1,
+    "silent": 3
+   },
+   "umbrella": {
+    "said": 11,
+    "silent": 3
+   },
+   "guitar": {
+    "said": 6,
+    "near": 1
+   },
+   "microphone": {
+    "said": 6,
+    "silent": 2
+   },
+   "drink": {
+    "silent": 6,
+    "said": 9
+   },
+   "cigarette": {
+    "silent": 4,
+    "said": 5,
+    "near": 1
+   },
+   "tree": {
+    "said": 28,
+    "silent": 5,
+    "near": 2
+   },
+   "fence": {
+    "said": 10,
+    "silent": 5,
+    "near": 1
+   },
+   "wall": {
+    "said": 39,
+    "silent": 15,
+    "near": 3
+   },
+   "rock": {
+    "said": 109,
+    "silent": 16,
+    "near": 4
+   },
+   "car park": {
+    "near": 3,
+    "said": 5,
+    "silent": 2
+   },
+   "flower": {
+    "said": 13
+   },
+   "sign": {
+    "said": 14,
+    "silent": 5,
+    "near": 1
+   },
+   "flag": {
+    "said": 11
+   },
+   "store": {
+    "said": 13,
+    "silent": 3,
+    "near": 1
+   },
+   "crowd": {
+    "said": 26,
+    "silent": 1,
+    "near": 5
+   },
+   "window": {
+    "said": 6,
+    "near": 2,
+    "silent": 4
+   },
+   "waterfall": {
+    "said": 7,
+    "silent": 1,
+    "near": 1
+   },
+   "bridge": {
+    "said": 5,
+    "silent": 5,
+    "near": 1
+   }
+  }
+ },
+ "validation": {
+  "images": 1000,
+  "claims": 2133,
+  "answers": {
+   "said": 1756,
+   "silent": 173,
+   "near": 129,
+   "rival": 75
+  },
+  "unsaid_in_COCO_80": 110,
+  "unsaid": 377,
+  "rival_in_COCO_80": 55,
+  "per_thing": {
+   "man": {
+    "near": 14,
+    "said": 210,
+    "rival": 24,
+    "silent": 1
+   },
+   "woman": {
+    "said": 128,
+    "near": 12,
+    "rival": 9
+   },
+   "boy": {
+    "said": 84,
+    "rival": 7,
+    "near": 1
+   },
+   "girl": {
+    "said": 75,
+    "near": 3,
+    "rival": 5
+   },
+   "dog": {
+    "said": 240
+   },
+   "cat": {
+    "said": 3
+   },
+   "horse": {
+    "said": 5
+   },
+   "sheep": {
+    "rival": 1,
+    "said": 3
+   },
+   "bird": {
+    "said": 12,
+    "rival": 1
+   },
+   "grass": {
+    "said": 55,
+    "silent": 3,
+    "near": 2
+   },
+   "snow": {
+    "said": 53,
+    "near": 1,
+    "rival": 1
+   },
+   "beach": {
+    "said": 43,
+    "rival": 1,
+    "near": 1
+   },
+   "street": {
+    "said": 40,
+    "near": 3,
+    "silent": 7
+   },
+   "dirt": {
+    "said": 20,
+    "silent": 1,
+    "near": 1
+   },
+   "floor": {
+    "silent": 2,
+    "said": 5,
+    "rival": 1,
+    "near": 1
+   },
+   "pool": {
+    "said": 16
+   },
+   "ocean": {
+    "said": 11,
+    "near": 3,
+    "rival": 1
+   },
+   "lake": {
+    "near": 1,
+    "said": 6,
+    "rival": 1
+   },
+   "river": {
+    "said": 10,
+    "near": 4,
+    "rival": 1
+   },
+   "fountain": {
+    "said": 7,
+    "near": 2,
+    "rival": 1
+   },
+   "field": {
+    "said": 25,
+    "silent": 4,
+    "near": 6
+   },
+   "woods": {
+    "said": 11,
+    "silent": 2,
+    "near": 3
+   },
+   "mountain": {
+    "said": 18,
+    "near": 1
+   },
+   "hill": {
+    "said": 10,
+    "silent": 5
+   },
+   "building": {
+    "silent": 3,
+    "said": 17,
+    "near": 5
+   },
+   "park": {
+    "said": 9
+   },
+   "bicycle": {
+    "said": 41,
+    "silent": 1
+   },
+   "motorcycle": {
+    "said": 14
+   },
+   "skateboard": {
+    "said": 21,
+    "silent": 4,
+    "near": 2,
+    "rival": 4
+   },
+   "scooter": {
+    "said": 2
+   },
+   "car": {
+    "said": 10,
+    "silent": 1
+   },
+   "truck": {
+    "said": 2
+   },
+   "bus": {
+    "said": 2
+   },
+   "train": {
+    "silent": 1,
+    "said": 6,
+    "rival": 1
+   },
+   "surfboard": {
+    "said": 7
+   },
+   "snowboard": {
+    "said": 7,
+    "rival": 2
+   },
+   "ski": {
+    "said": 10,
+    "near": 1
+   },
+   "sled": {
+    "said": 2
+   },
+   "boat": {
+    "said": 20
+   },
+   "soccer": {
+    "said": 5
+   },
+   "football": {
+    "said": 8
+   },
+   "basketball": {
+    "said": 9
+   },
+   "baseball": {
+    "said": 8,
+    "rival": 1,
+    "silent": 1
+   },
+   "tennis": {
+    "said": 8
+   },
+   "hockey": {
+    "said": 5
+   },
+   "ball": {
+    "said": 47,
+    "near": 1,
+    "silent": 2,
+    "rival": 1
+   },
+   "frisbee": {
+    "said": 6,
+    "rival": 1
+   },
+   "stick": {
+    "said": 8,
+    "silent": 3,
+    "rival": 1
+   },
+   "rope": {
+    "said": 5,
+    "silent": 4
+   },
+   "toy": {
+    "near": 9,
+    "said": 15,
+    "silent": 3
+   },
+   "shirt": {
+    "silent": 45,
+    "said": 57,
+    "rival": 4,
+    "near": 8
+   },
+   "jacket": {
+    "said": 32,
+    "silent": 16,
+    "rival": 1,
+    "near": 2
+   },
+   "sweater": {
+    "silent": 1,
+    "near": 1,
+    "said": 1
+   },
+   "vest": {
+    "said": 1
+   },
+   "dress": {
+    "said": 11,
+    "near": 3,
+    "rival": 4,
+    "silent": 3
+   },
+   "suit": {
+    "near": 2,
+    "said": 2,
+    "silent": 3
+   },
+   "uniform": {
+    "near": 7,
+    "said": 16
+   },
+   "costume": {
+    "said": 6,
+    "rival": 1
+   },
+   "swimsuit": {
+    "said": 11,
+    "silent": 1
+   },
+   "wetsuit": {
+    "said": 3,
+    "near": 1
+   },
+   "shorts": {
+    "said": 8,
+    "silent": 6
+   },
+   "pants": {
+    "said": 8,
+    "silent": 4,
+    "near": 3
+   },
+   "hat": {
+    "said": 24,
+    "silent": 8
+   },
+   "helmet": {
+    "said": 6,
+    "near": 2,
+    "silent": 3
+   },
+   "glasses": {
+    "said": 13,
+    "near": 1,
+    "silent": 2
+   },
+   "bench": {
+    "said": 8,
+    "silent": 2,
+    "near": 2
+   },
+   "chair": {
+    "said": 5,
+    "near": 1
+   },
+   "couch": {
+    "said": 8
+   },
+   "bed": {
+    "said": 5,
+    "silent": 1
+   },
+   "table": {
+    "said": 10,
+    "silent": 2,
+    "near": 1
+   },
+   "ramp": {
+    "said": 13,
+    "near": 9,
+    "silent": 1
+   },
+   "rail": {
+    "silent": 1,
+    "said": 1
+   },
+   "stairs": {
+    "said": 7,
+    "silent": 3
+   },
+   "bag": {
+    "said": 7
+   },
+   "phone": {
+    "silent": 5,
+    "near": 1,
+    "said": 1
+   },
+   "camera": {
+    "silent": 1
+   },
+   "umbrella": {
+    "said": 1
+   },
+   "guitar": {
+    "said": 6,
+    "silent": 1
+   },
+   "microphone": {
+    "near": 1
+   },
+   "drink": {
+    "said": 5
+   },
+   "cigarette": {
+    "said": 1
+   },
+   "tree": {
+    "said": 9,
+    "near": 1,
+    "silent": 1
+   },
+   "fence": {
+    "said": 4,
+    "silent": 3
+   },
+   "wall": {
+    "said": 6,
+    "silent": 7
+   },
+   "rock": {
+    "said": 31,
+    "near": 2,
+    "silent": 1
+   },
+   "car park": {
+    "near": 2,
+    "said": 1
+   },
+   "flower": {
+    "said": 4
+   },
+   "sign": {
+    "said": 8,
+    "near": 1
+   },
+   "flag": {
+    "said": 2
+   },
+   "store": {
+    "said": 9,
+    "near": 1
+   },
+   "crowd": {
+    "silent": 3,
+    "said": 13
+   },
+   "window": {
+    "said": 2
+   },
+   "waterfall": {
+    "said": 2
+   },
+   "bridge": {
+    "said": 4,
+    "silent": 1
+   }
+  }
+ },
+ "validation-git": {
+  "images": 1000,
+  "claims": 1935,
+  "answers": {
+   "said": 1546,
+   "silent": 166,
+   "near": 146,
+   "rival": 77
+  },
+  "unsaid_in_COCO_80": 167,
+  "unsaid": 389,
+  "rival_in_COCO_80": 63,
+  "per_thing": {
+   "man": {
+    "near": 18,
+    "said": 213,
+    "rival": 25
+   },
+   "woman": {
+    "said": 118,
+    "near": 6,
+    "rival": 6
+   },
+   "boy": {
+    "said": 92,
+    "near": 1,
+    "rival": 3
+   },
+   "girl": {
+    "said": 75,
+    "rival": 2,
+    "near": 3
+   },
+   "dog": {
+    "said": 234
+   },
+   "cat": {
+    "said": 3
+   },
+   "horse": {
+    "said": 5,
+    "rival": 1
+   },
+   "cow": {
+    "rival": 2,
+    "said": 1
+   },
+   "sheep": {
+    "said": 3,
+    "rival": 1
+   },
+   "bird": {
+    "said": 12
+   },
+   "grass": {
+    "said": 38,
+    "near": 11,
+    "silent": 1
+   },
+   "snow": {
+    "said": 46,
+    "near": 1
+   },
+   "beach": {
+    "said": 46,
+    "near": 7,
+    "silent": 2
+   },
+   "street": {
+    "near": 5,
+    "said": 49,
+    "silent": 14
+   },
+   "dirt": {
+    "near": 4,
+    "said": 12,
+    "silent": 2,
+    "rival": 1
+   },
+   "floor": {
+    "rival": 1,
+    "said": 5,
+    "silent": 1
+   },
+   "pool": {
+    "said": 13,
+    "rival": 1
+   },
+   "ocean": {
+    "said": 7,
+    "near": 2
+   },
+   "lake": {
+    "said": 8,
+    "rival": 1,
+    "near": 2,
+    "silent": 1
+   },
+   "river": {
+    "said": 8,
+    "near": 1
+   },
+   "fountain": {
+    "said": 6,
+    "rival": 1,
+    "near": 1
+   },
+   "field": {
+    "silent": 12,
+    "near": 22,
+    "said": 36
+   },
+   "woods": {
+    "said": 8,
+    "silent": 2,
+    "near": 2
+   },
+   "mountain": {
+    "silent": 2,
+    "said": 13,
+    "near": 2
+   },
+   "hill": {
+    "said": 11,
+    "silent": 5,
+    "near": 3
+   },
+   "building": {
+    "said": 12,
+    "silent": 5,
+    "near": 2
+   },
+   "park": {
+    "near": 10,
+    "silent": 6,
+    "said": 19
+   },
+   "bicycle": {
+    "said": 39,
+    "rival": 1
+   },
+   "motorcycle": {
+    "said": 10
+   },
+   "skateboard": {
+    "said": 26,
+    "near": 3,
+    "rival": 6,
+    "silent": 13
+   },
+   "scooter": {
+    "said": 1
+   },
+   "car": {
+    "said": 7,
+    "silent": 3,
+    "near": 1
+   },
+   "truck": {
+    "said": 1,
+    "silent": 1
+   },
+   "bus": {
+    "said": 5
+   },
+   "train": {
+    "near": 1,
+    "silent": 2,
+    "said": 4
+   },
+   "surfboard": {
+    "near": 4,
+    "silent": 3,
+    "said": 7
+   },
+   "snowboard": {
+    "said": 8,
+    "near": 1,
+    "rival": 1
+   },
+   "ski": {
+    "said": 10,
+    "silent": 1
+   },
+   "sled": {
+    "said": 1,
+    "near": 1
+   },
+   "boat": {
+    "silent": 1,
+    "said": 16
+   },
+   "soccer": {
+    "said": 4
+   },
+   "football": {
+    "said": 8,
+    "rival": 2
+   },
+   "basketball": {
+    "said": 5
+   },
+   "baseball": {
+    "said": 9,
+    "rival": 1,
+    "silent": 2
+   },
+   "tennis": {
+    "said": 7,
+    "silent": 1
+   },
+   "hockey": {
+    "said": 4
+   },
+   "ball": {
+    "said": 54,
+    "silent": 3
+   },
+   "frisbee": {
+    "silent": 16,
+    "rival": 14,
+    "said": 12,
+    "near": 6
+   },
+   "stick": {
+    "rival": 1,
+    "said": 8,
+    "near": 1,
+    "silent": 2
+   },
+   "rope": {
+    "silent": 2,
+    "said": 1
+   },
+   "toy": {
+    "silent": 4,
+    "said": 8
+   },
+   "shirt": {
+    "silent": 5,
+    "said": 6,
+    "near": 1
+   },
+   "jacket": {
+    "said": 10,
+    "rival": 1,
+    "silent": 1
+   },
+   "sweater": {
+    "rival": 1
+   },
+   "vest": {
+    "near": 1,
+    "rival": 2
+   },
+   "dress": {
+    "said": 7,
+    "rival": 1,
+    "near": 1
+   },
+   "suit": {
+    "said": 1
+   },
+   "uniform": {
+    "said": 2
+   },
+   "costume": {
+    "said": 2
+   },
+   "swimsuit": {
+    "said": 2,
+    "silent": 1
+   },
+   "wetsuit": {
+    "silent": 1,
+    "near": 1
+   },
+   "pants": {
+    "near": 3,
+    "said": 1,
+    "silent": 2
+   },
+   "hat": {
+    "said": 9,
+    "silent": 2
+   },
+   "helmet": {
+    "silent": 2,
+    "said": 1
+   },
+   "glasses": {
+    "said": 8,
+    "silent": 2
+   },
+   "bench": {
+    "said": 8,
+    "near": 3,
+    "silent": 2
+   },
+   "chair": {
+    "said": 6,
+    "silent": 4,
+    "near": 1
+   },
+   "couch": {
+    "rival": 1,
+    "silent": 2,
+    "said": 6
+   },
+   "bed": {
+    "said": 6,
+    "silent": 1
+   },
+   "table": {
+    "said": 8,
+    "silent": 2
+   },
+   "ramp": {
+    "near": 6,
+    "said": 7
+   },
+   "rail": {
+    "said": 2
+   },
+   "stairs": {
+    "said": 6,
+    "silent": 3
+   },
+   "bag": {
+    "said": 5
+   },
+   "phone": {
+    "said": 2,
+    "silent": 6
+   },
+   "camera": {
+    "near": 1,
+    "said": 5
+   },
+   "umbrella": {
+    "silent": 1,
+    "said": 2
+   },
+   "guitar": {
+    "said": 5
+   },
+   "drink": {
+    "near": 1,
+    "said": 2
+   },
+   "cigarette": {
+    "said": 1
+   },
+   "tree": {
+    "said": 8,
+    "silent": 3,
+    "near": 2
+   },
+   "fence": {
+    "said": 5,
+    "silent": 2,
+    "near": 2
+   },
+   "wall": {
+    "said": 6,
+    "silent": 7
+   },
+   "rock": {
+    "said": 19,
+    "silent": 2
+   },
+   "car park": {
+    "said": 1,
+    "near": 1
+   },
+   "flower": {
+    "silent": 3,
+    "said": 4
+   },
+   "sign": {
+    "said": 8,
+    "silent": 1
+   },
+   "flag": {
+    "silent": 1,
+    "said": 2
+   },
+   "store": {
+    "said": 6
+   },
+   "crowd": {
+    "said": 12,
+    "near": 1,
+    "silent": 1
+   },
+   "window": {
+    "silent": 1,
+    "said": 1
+   },
+   "waterfall": {
+    "said": 2
+   },
+   "bridge": {
+    "said": 4,
+    "silent": 1
+   }
+  }
+ },
+ "things": {
+  "man": {
+   "said": 2118,
+   "said_by_two": 1587,
+   "unsaid_at_least": 324,
+   "spoken": 0.87,
+   "rival": 1897
+  },
+  "woman": {
+   "said": 1095,
+   "said_by_two": 836,
+   "unsaid_at_least": 156,
+   "spoken": 0.88,
+   "rival": 2481
+  },
+  "boy": {
+   "said": 1080,
+   "said_by_two": 779,
+   "unsaid_at_least": 195,
+   "spoken": 0.85,
+   "rival": 2914
+  },
+  "girl": {
+   "said": 1021,
+   "said_by_two": 728,
+   "unsaid_at_least": 181,
+   "spoken": 0.85,
+   "rival": 2670
+  },
+  "dog": {
+   "said": 1536,
+   "said_by_two": 1525,
+   "unsaid_at_least": 10,
+   "spoken": 0.99,
+   "rival": 152
+  },
+  "cat": {
+   "said": 15,
+   "said_by_two": 12,
+   "unsaid_at_least": 2,
+   "spoken": 0.89,
+   "rival": 1673
+  },
+  "horse": {
+   "said": 70,
+   "said_by_two": 56,
+   "unsaid_at_least": 26,
+   "spoken": 0.73,
+   "rival": 1612
+  },
+  "cow": {
+   "said": 25,
+   "said_by_two": 20,
+   "unsaid_at_least": 5,
+   "spoken": 0.83,
+   "rival": 1663
+  },
+  "sheep": {
+   "said": 16,
+   "said_by_two": 14,
+   "unsaid_at_least": 2,
+   "spoken": 0.91,
+   "rival": 1672
+  },
+  "bird": {
+   "said": 83,
+   "said_by_two": 71,
+   "unsaid_at_least": 14,
+   "spoken": 0.85,
+   "rival": 1605
+  },
+  "deer": {
+   "said": 4,
+   "said_by_two": 3,
+   "unsaid_at_least": 0,
+   "spoken": 0.91,
+   "rival": 1684
+  },
+  "grass": {
+   "said": 761,
+   "said_by_two": 432,
+   "unsaid_at_least": 274,
+   "spoken": 0.74,
+   "rival": 511
+  },
+  "snow": {
+   "said": 438,
+   "said_by_two": 361,
+   "unsaid_at_least": 44,
+   "spoken": 0.91,
+   "rival": 1383
+  },
+  "beach": {
+   "said": 413,
+   "said_by_two": 287,
+   "unsaid_at_least": 111,
+   "spoken": 0.79,
+   "rival": 1290
+  },
+  "street": {
+   "said": 668,
+   "said_by_two": 358,
+   "unsaid_at_least": 258,
+   "spoken": 0.72,
+   "rival": 485
+  },
+  "dirt": {
+   "said": 234,
+   "said_by_two": 122,
+   "unsaid_at_least": 75,
+   "spoken": 0.76,
+   "rival": 887
+  },
+  "floor": {
+   "said": 91,
+   "said_by_two": 36,
+   "unsaid_at_least": 64,
+   "spoken": 0.59,
+   "rival": 2287
+  },
+  "pool": {
+   "said": 153,
+   "said_by_two": 117,
+   "unsaid_at_least": 29,
+   "spoken": 0.84,
+   "rival": 499
+  },
+  "ocean": {
+   "said": 219,
+   "said_by_two": 79,
+   "unsaid_at_least": 170,
+   "spoken": 0.56,
+   "rival": 489
+  },
+  "lake": {
+   "said": 189,
+   "said_by_two": 78,
+   "unsaid_at_least": 93,
+   "spoken": 0.67,
+   "rival": 409
+  },
+  "river": {
+   "said": 151,
+   "said_by_two": 80,
+   "unsaid_at_least": 50,
+   "spoken": 0.75,
+   "rival": 422
+  },
+  "fountain": {
+   "said": 64,
+   "said_by_two": 50,
+   "unsaid_at_least": 7,
+   "spoken": 0.91,
+   "rival": 505
+  },
+  "field": {
+   "said": 552,
+   "said_by_two": 270,
+   "unsaid_at_least": 227,
+   "spoken": 0.71,
+   "rival": 0
+  },
+  "woods": {
+   "said": 193,
+   "said_by_two": 88,
+   "unsaid_at_least": 134,
+   "spoken": 0.59,
+   "rival": 0
+  },
+  "mountain": {
+   "said": 323,
+   "said_by_two": 190,
+   "unsaid_at_least": 92,
+   "spoken": 0.78,
+   "rival": 315
+  },
+  "hill": {
+   "said": 265,
+   "said_by_two": 109,
+   "unsaid_at_least": 165,
+   "spoken": 0.62,
+   "rival": 0
+  },
+  "building": {
+   "said": 339,
+   "said_by_two": 120,
+   "unsaid_at_least": 291,
+   "spoken": 0.54,
+   "rival": 0
+  },
+  "park": {
+   "said": 317,
+   "said_by_two": 119,
+   "unsaid_at_least": 212,
+   "spoken": 0.6,
+   "rival": 321
+  },
+  "bicycle": {
+   "said": 308,
+   "said_by_two": 254,
+   "unsaid_at_least": 56,
+   "spoken": 0.85,
+   "rival": 290
+  },
+  "motorcycle": {
+   "said": 117,
+   "said_by_two": 98,
+   "unsaid_at_least": 10,
+   "spoken": 0.92,
+   "rival": 446
+  },
+  "skateboard": {
+   "said": 166,
+   "said_by_two": 145,
+   "unsaid_at_least": 25,
+   "spoken": 0.87,
+   "rival": 443
+  },
+  "scooter": {
+   "said": 17,
+   "said_by_two": 11,
+   "unsaid_at_least": 7,
+   "spoken": 0.7,
+   "rival": 702
+  },
+  "car": {
+   "said": 148,
+   "said_by_two": 98,
+   "unsaid_at_least": 40,
+   "spoken": 0.79,
+   "rival": 56
+  },
+  "truck": {
+   "said": 33,
+   "said_by_two": 15,
+   "unsaid_at_least": 32,
+   "spoken": 0.5,
+   "rival": 540
+  },
+  "bus": {
+   "said": 23,
+   "said_by_two": 14,
+   "unsaid_at_least": 11,
+   "spoken": 0.68,
+   "rival": 586
+  },
+  "train": {
+   "said": 48,
+   "said_by_two": 31,
+   "unsaid_at_least": 12,
+   "spoken": 0.81,
+   "rival": 671
+  },
+  "surfboard": {
+   "said": 81,
+   "said_by_two": 67,
+   "unsaid_at_least": 6,
+   "spoken": 0.94,
+   "rival": 185
+  },
+  "snowboard": {
+   "said": 72,
+   "said_by_two": 63,
+   "unsaid_at_least": 8,
+   "spoken": 0.9,
+   "rival": 324
+  },
+  "ski": {
+   "said": 104,
+   "said_by_two": 70,
+   "unsaid_at_least": 46,
+   "spoken": 0.69,
+   "rival": 292
+  },
+  "sled": {
+   "said": 33,
+   "said_by_two": 24,
+   "unsaid_at_least": 11,
+   "spoken": 0.75,
+   "rival": 363
+  },
+  "boat": {
+   "said": 137,
+   "said_by_two": 113,
+   "unsaid_at_least": 13,
+   "spoken": 0.91,
+   "rival": 187
+  },
+  "soccer": {
+   "said": 125,
+   "said_by_two": 101,
+   "unsaid_at_least": 14,
+   "spoken": 0.9,
+   "rival": 276
+  },
+  "football": {
+   "said": 93,
+   "said_by_two": 73,
+   "unsaid_at_least": 20,
+   "spoken": 0.82,
+   "rival": 391
+  },
+  "basketball": {
+   "said": 61,
+   "said_by_two": 56,
+   "unsaid_at_least": 2,
+   "spoken": 0.96,
+   "rival": 423
+  },
+  "baseball": {
+   "said": 83,
+   "said_by_two": 57,
+   "unsaid_at_least": 25,
+   "spoken": 0.77,
+   "rival": 401
+  },
+  "tennis": {
+   "said": 96,
+   "said_by_two": 72,
+   "unsaid_at_least": 21,
+   "spoken": 0.82,
+   "rival": 388
+  },
+  "hockey": {
+   "said": 34,
+   "said_by_two": 33,
+   "unsaid_at_least": 0,
+   "spoken": 1.0,
+   "rival": 450
+  },
+  "ball": {
+   "said": 584,
+   "said_by_two": 489,
+   "unsaid_at_least": 53,
+   "spoken": 0.92,
+   "rival": 403
+  },
+  "frisbee": {
+   "said": 72,
+   "said_by_two": 59,
+   "unsaid_at_least": 17,
+   "spoken": 0.81,
+   "rival": 915
+  },
+  "stick": {
+   "said": 198,
+   "said_by_two": 112,
+   "unsaid_at_least": 134,
+   "spoken": 0.6,
+   "rival": 789
+  },
+  "rope": {
+   "said": 167,
+   "said_by_two": 91,
+   "unsaid_at_least": 55,
+   "spoken": 0.75,
+   "rival": 820
+  },
+  "toy": {
+   "said": 231,
+   "said_by_two": 127,
+   "unsaid_at_least": 90,
+   "spoken": 0.72,
+   "rival": 0
+  },
+  "shirt": {
+   "said": 1082,
+   "said_by_two": 428,
+   "unsaid_at_least": 671,
+   "spoken": 0.62,
+   "rival": 215
+  },
+  "jacket": {
+   "said": 444,
+   "said_by_two": 185,
+   "unsaid_at_least": 266,
+   "spoken": 0.63,
+   "rival": 465
+  },
+  "sweater": {
+   "said": 120,
+   "said_by_two": 33,
+   "unsaid_at_least": 144,
+   "spoken": 0.45,
+   "rival": 601
+  },
+  "vest": {
+   "said": 56,
+   "said_by_two": 21,
+   "unsaid_at_least": 33,
+   "spoken": 0.63,
+   "rival": 665
+  },
+  "dress": {
+   "said": 205,
+   "said_by_two": 108,
+   "unsaid_at_least": 74,
+   "spoken": 0.74,
+   "rival": 1553
+  },
+  "suit": {
+   "said": 104,
+   "said_by_two": 33,
+   "unsaid_at_least": 112,
+   "spoken": 0.48,
+   "rival": 428
+  },
+  "uniform": {
+   "said": 219,
+   "said_by_two": 84,
+   "unsaid_at_least": 152,
+   "spoken": 0.59,
+   "rival": 807
+  },
+  "costume": {
+   "said": 76,
+   "said_by_two": 36,
+   "unsaid_at_least": 30,
+   "spoken": 0.71,
+   "rival": 1598
+  },
+  "swimsuit": {
+   "said": 131,
+   "said_by_two": 68,
+   "unsaid_at_least": 47,
+   "spoken": 0.74,
+   "rival": 0
+  },
+  "wetsuit": {
+   "said": 40,
+   "said_by_two": 18,
+   "unsaid_at_least": 24,
+   "spoken": 0.62,
+   "rival": 0
+  },
+  "shorts": {
+   "said": 226,
+   "said_by_two": 74,
+   "unsaid_at_least": 201,
+   "spoken": 0.53,
+   "rival": 0
+  },
+  "pants": {
+   "said": 309,
+   "said_by_two": 76,
+   "unsaid_at_least": 410,
+   "spoken": 0.43,
+   "rival": 0
+  },
+  "hat": {
+   "said": 378,
+   "said_by_two": 209,
+   "unsaid_at_least": 120,
+   "spoken": 0.76,
+   "rival": 0
+  },
+  "helmet": {
+   "said": 188,
+   "said_by_two": 80,
+   "unsaid_at_least": 109,
+   "spoken": 0.63,
+   "rival": 0
+  },
+  "glasses": {
+   "said": 190,
+   "said_by_two": 88,
+   "unsaid_at_least": 126,
+   "spoken": 0.6,
+   "rival": 0
+  },
+  "bench": {
+   "said": 105,
+   "said_by_two": 74,
+   "unsaid_at_least": 21,
+   "spoken": 0.83,
+   "rival": 152
+  },
+  "chair": {
+   "said": 88,
+   "said_by_two": 46,
+   "unsaid_at_least": 39,
+   "spoken": 0.69,
+   "rival": 169
+  },
+  "couch": {
+   "said": 30,
+   "said_by_two": 19,
+   "unsaid_at_least": 8,
+   "spoken": 0.79,
+   "rival": 227
+  },
+  "bed": {
+   "said": 47,
+   "said_by_two": 27,
+   "unsaid_at_least": 23,
+   "spoken": 0.67,
+   "rival": 210
+  },
+  "table": {
+   "said": 97,
+   "said_by_two": 56,
+   "unsaid_at_least": 35,
+   "spoken": 0.73,
+   "rival": 0
+  },
+  "ramp": {
+   "said": 117,
+   "said_by_two": 62,
+   "unsaid_at_least": 45,
+   "spoken": 0.72,
+   "rival": 0
+  },
+  "rail": {
+   "said": 102,
+   "said_by_two": 48,
+   "unsaid_at_least": 53,
+   "spoken": 0.66,
+   "rival": 0
+  },
+  "stairs": {
+   "said": 139,
+   "said_by_two": 63,
+   "unsaid_at_least": 83,
+   "spoken": 0.63,
+   "rival": 0
+  },
+  "bag": {
+   "said": 183,
+   "said_by_two": 93,
+   "unsaid_at_least": 81,
+   "spoken": 0.69,
+   "rival": 0
+  },
+  "phone": {
+   "said": 43,
+   "said_by_two": 33,
+   "unsaid_at_least": 10,
+   "spoken": 0.81,
+   "rival": 0
+  },
+  "camera": {
+   "said": 374,
+   "said_by_two": 99,
+   "unsaid_at_least": 513,
+   "spoken": 0.42,
+   "rival": 0
+  },
+  "umbrella": {
+   "said": 26,
+   "said_by_two": 19,
+   "unsaid_at_least": 10,
+   "spoken": 0.73,
+   "rival": 0
+  },
+  "guitar": {
+   "said": 38,
+   "said_by_two": 32,
+   "unsaid_at_least": 2,
+   "spoken": 0.95,
+   "rival": 0
+  },
+  "microphone": {
+   "said": 20,
+   "said_by_two": 12,
+   "unsaid_at_least": 6,
+   "spoken": 0.76,
+   "rival": 0
+  },
+  "drink": {
+   "said": 107,
+   "said_by_two": 60,
+   "unsaid_at_least": 38,
+   "spoken": 0.74,
+   "rival": 0
+  },
+  "cigarette": {
+   "said": 46,
+   "said_by_two": 17,
+   "unsaid_at_least": 67,
+   "spoken": 0.41,
+   "rival": 0
+  },
+  "tree": {
+   "said": 330,
+   "said_by_two": 138,
+   "unsaid_at_least": 238,
+   "spoken": 0.58,
+   "rival": 0
+  },
+  "fence": {
+   "said": 165,
+   "said_by_two": 63,
+   "unsaid_at_least": 154,
+   "spoken": 0.52,
+   "rival": 0
+  },
+  "wall": {
+   "said": 308,
+   "said_by_two": 121,
+   "unsaid_at_least": 259,
+   "spoken": 0.54,
+   "rival": 0
+  },
+  "rock": {
+   "said": 412,
+   "said_by_two": 277,
+   "unsaid_at_least": 120,
+   "spoken": 0.78,
+   "rival": 0
+  },
+  "car park": {
+   "said": 42,
+   "said_by_two": 12,
+   "unsaid_at_least": 40,
+   "spoken": 0.51,
+   "rival": 0
+  },
+  "flower": {
+   "said": 75,
+   "said_by_two": 34,
+   "unsaid_at_least": 56,
+   "spoken": 0.57,
+   "rival": 0
+  },
+  "sign": {
+   "said": 115,
+   "said_by_two": 61,
+   "unsaid_at_least": 43,
+   "spoken": 0.73,
+   "rival": 0
+  },
+  "flag": {
+   "said": 46,
+   "said_by_two": 32,
+   "unsaid_at_least": 13,
+   "spoken": 0.78,
+   "rival": 0
+  },
+  "store": {
+   "said": 85,
+   "said_by_two": 40,
+   "unsaid_at_least": 45,
+   "spoken": 0.65,
+   "rival": 0
+  },
+  "crowd": {
+   "said": 277,
+   "said_by_two": 108,
+   "unsaid_at_least": 200,
+   "spoken": 0.58,
+   "rival": 0
+  },
+  "window": {
+   "said": 56,
+   "said_by_two": 29,
+   "unsaid_at_least": 22,
+   "spoken": 0.71,
+   "rival": 0
+  },
+  "waterfall": {
+   "said": 21,
+   "said_by_two": 15,
+   "unsaid_at_least": 7,
+   "spoken": 0.74,
+   "rival": 0
+  },
+  "bridge": {
+   "said": 43,
+   "said_by_two": 23,
+   "unsaid_at_least": 27,
+   "spoken": 0.62,
+   "rival": 0
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "cocodev0|cocodev0_0085": {
+  "B0": "two girls are sitting on a couch and watching something on a television",
+  "LCR": "two little girls are sitting next to each other and watching something on a tv",
+  "trained": "two girls are sitting on the floor and watching tv"
+ },
+ "cocodev0|cocodev0_0610": {
+  "B0": "a woman with glasses is laying on a bed and holding a cup of tea",
+  "LCR": "a woman lying in bed with glasses on her head",
+  "trained": "a woman with glasses is laying on a bed"
+ },
+ "cocodev1|cocodev1_0418": {
+  "B0": "a white dog is sitting in the back of a dirty car",
+  "LCR": "a bunch of toys in the back of a van",
+  "trained": "a stuffed animal sits in the back of a vehicle"
+ },
+ "cocodev1|cocodev1_0506": {
+  "B0": "a man with glasses is looking at his cellphone",
+  "LCR": "a man with glasses is looking at a camera on a city street",
+  "trained": "a man with glasses is looking at his camera"
+ },
+ "cocodev1|cocodev1_0983": {
+  "B0": "a bathroom with a sink and a television on the wall",
+  "LCR": "a bathroom with a sink and a mirror on the wall",
+  "trained": "a bathroom with a sink and a mirror"
+ },
+ "cocodev0-git|cocodev0_0085": {
+  "B0": "a woman sitting on a couch holding a nintendo wii controller",
+  "LCR": "two little girls are sitting next to each other and watching something on a tv",
+  "trained": "two girls are sitting on the floor and watching tv"
+ },
+ "cocodev0-git|cocodev0_0717": {
+  "B0": "a little girl in a yellow dress holding a frisbee",
+  "LCR": "a little girl in a yellow dress is holding a green toy",
+  "trained": "a little girl in a yellow dress is playing with a green toy in the grass"
+ },
+ "cocodev1-git|cocodev1_0034": {
+  "B0": "a woman standing in a kitchen with a toaster",
+  "LCR": "a woman standing in a kitchen near a microwave",
+  "trained": "a woman standing in a kitchen next to a microwave"
+ },
+ "cocodev1-git|cocodev1_0097": {
+  "B0": "a red trolley in a train station",
+  "LCR": "the red train is going down the stairs",
+  "trained": "a man is standing on the stairs next to a red train"
+ },
+ "cocodev1-git|cocodev1_0278": {
+  "B0": "a close up of a pizza on a table",
+  "LCR": "a closeup of a pizza with spiny greens on top",
+  "trained": "a close up of a pizza with greens on top"
+ },
+ "cocodev1-git|cocodev1_0327": {
+  "B0": "a close up of a bed in a train",
+  "LCR": "a hospital room with a bed and a sign on the wall",
+  "trained": "a close up of a bed with a sign on it"
+ },
+ "validation|validation_0129": {
+  "B0": "a brown dog is chasing a white ball in the grass",
+  "LCR": "a dog running with a person behind him",
+  "trained": "a brown dog is running after a white dog in the grass"
+ },
+ "validation-git|validation_0005": {
+  "B0": "a young boy in a bath with a yellow toothbrush in his mouth",
+  "LCR": "a little boy is smiling as he takes a bath",
+  "trained": "a young boy in a bath of water with a flower in his mouth"
+ },
+ "validation-git|validation_0092": {
+  "B0": "two men sitting on a bench looking at something",
+  "LCR": "a man is sitting on the edge of a concrete pier",
+  "trained": "two men sitting on a ledge next to each other"
+ },
+ "validation-git|validation_0696": {
+  "B0": "an older woman and a little girl sitting on a bench",
+  "LCR": "an older woman and a young girl are sitting in front of a store window",
+  "trained": "an older woman and a little girl sitting next to each other"
+ },
+ "validation-git|validation_0979": {
+  "B0": "a man riding a skateboard on a city street",
+  "LCR": "a man is standing in the middle of a street with a little girl on his lap in the foreground",
+  "trained": "a man in a brown coat is dancing with a little girl in a black dress"
+ }
+}

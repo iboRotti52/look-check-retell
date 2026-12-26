@@ -1,0 +1,242 @@
+{
+ "ours: T - LCR": {
+  "n": 79,
+  "better": 42,
+  "worse": 12,
+  "tie": 25,
+  "mean": 0.72,
+  "ci95": [
+   0.46,
+   0.97
+  ],
+  "absent": [
+   16,
+   4
+  ],
+  "pass": true
+ },
+ "ours: S - LCR": {
+  "n": 79,
+  "better": 42,
+  "worse": 8,
+  "tie": 29,
+  "mean": 0.78,
+  "ci95": [
+   0.54,
+   1.03
+  ],
+  "absent": [
+   16,
+   3
+  ],
+  "pass": true
+ },
+ "ours: R - LCR": {
+  "n": 79,
+  "better": 23,
+  "worse": 1,
+  "tie": 55,
+  "mean": 0.43,
+  "ci95": [
+   0.27,
+   0.61
+  ],
+  "absent": [
+   16,
+   10
+  ],
+  "pass": true
+ },
+ "ours: R - S": {
+  "n": 79,
+  "better": 17,
+  "worse": 30,
+  "tie": 32,
+  "mean": -0.35,
+  "ci95": [
+   -0.61,
+   -0.1
+  ],
+  "absent": [
+   3,
+   10
+  ],
+  "pass": false
+ },
+ "ours: T - S": {
+  "n": 79,
+  "better": 0,
+  "worse": 4,
+  "tie": 75,
+  "mean": -0.06,
+  "ci95": [
+   -0.14,
+   -0.01
+  ],
+  "absent": [
+   3,
+   4
+  ],
+  "pass": false
+ },
+ "git: T - LCR": {
+  "n": 79,
+  "better": 50,
+  "worse": 10,
+  "tie": 19,
+  "mean": 0.81,
+  "ci95": [
+   0.54,
+   1.06
+  ],
+  "absent": [
+   12,
+   5
+  ],
+  "pass": true
+ },
+ "git: S - LCR": {
+  "n": 79,
+  "better": 46,
+  "worse": 5,
+  "tie": 28,
+  "mean": 0.82,
+  "ci95": [
+   0.59,
+   1.05
+  ],
+  "absent": [
+   12,
+   4
+  ],
+  "pass": true
+ },
+ "git: R - LCR": {
+  "n": 79,
+  "better": 19,
+  "worse": 3,
+  "tie": 57,
+  "mean": 0.29,
+  "ci95": [
+   0.11,
+   0.47
+  ],
+  "absent": [
+   12,
+   10
+  ],
+  "pass": true
+ },
+ "git: R - S": {
+  "n": 79,
+  "better": 10,
+  "worse": 35,
+  "tie": 34,
+  "mean": -0.53,
+  "ci95": [
+   -0.77,
+   -0.3
+  ],
+  "absent": [
+   4,
+   10
+  ],
+  "pass": false
+ },
+ "git: T - S": {
+  "n": 79,
+  "better": 4,
+  "worse": 5,
+  "tie": 70,
+  "mean": -0.01,
+  "ci95": [
+   -0.13,
+   0.1
+  ],
+  "absent": [
+   4,
+   5
+  ],
+  "pass": false
+ },
+ "both: T - LCR": {
+  "n": 158,
+  "better": 92,
+  "worse": 22,
+  "tie": 44,
+  "mean": 0.77,
+  "ci95": [
+   0.56,
+   0.97
+  ],
+  "absent": [
+   28,
+   9
+  ],
+  "pass": true
+ },
+ "both: S - LCR": {
+  "n": 158,
+  "better": 88,
+  "worse": 13,
+  "tie": 57,
+  "mean": 0.8,
+  "ci95": [
+   0.62,
+   0.98
+  ],
+  "absent": [
+   28,
+   7
+  ],
+  "pass": true
+ },
+ "both: R - LCR": {
+  "n": 158,
+  "better": 42,
+  "worse": 4,
+  "tie": 112,
+  "mean": 0.36,
+  "ci95": [
+   0.24,
+   0.49
+  ],
+  "absent": [
+   28,
+   20
+  ],
+  "pass": true
+ },
+ "both: R - S": {
+  "n": 158,
+  "better": 27,
+  "worse": 65,
+  "tie": 66,
+  "mean": -0.44,
+  "ci95": [
+   -0.63,
+   -0.26
+  ],
+  "absent": [
+   7,
+   20
+  ],
+  "pass": false
+ },
+ "both: T - S": {
+  "n": 158,
+  "better": 4,
+  "worse": 9,
+  "tie": 145,
+  "mean": -0.04,
+  "ci95": [
+   -0.11,
+   0.03
+  ],
+  "absent": [
+   7,
+   9
+  ],
+  "pass": false
+ }
+}

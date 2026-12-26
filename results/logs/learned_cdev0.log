@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 22575.43it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 5351.17it/s]
+cand_cocodev0 0 / 495 19
+cand_cocodev0 400 / 495 1123
+cand_cocodev0 1330 claims 89 wrong

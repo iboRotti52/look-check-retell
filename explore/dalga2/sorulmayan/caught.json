@@ -1,0 +1,126 @@
+{
+ "LCR": {
+  "auc": [
+   0.714,
+   0.618,
+   0.81
+  ],
+  "doubted": 19,
+  "faulty": 9,
+  "precision": [
+   0.47,
+   0.25,
+   0.71
+  ],
+  "of": 38,
+  "top": {
+   "10": 3,
+   "20": 9,
+   "30": 14,
+   "40": 17
+  },
+  "kinds": {
+   "object": [
+    6,
+    15
+   ],
+   "action": [
+    3,
+    12
+   ],
+   "count": [
+    3,
+    12
+   ],
+   "attribute": [
+    1,
+    4
+   ],
+   "broken": [
+    0,
+    4
+   ]
+  }
+ },
+ "causes caught": {
+  "never asked: number": [
+   0,
+   8
+  ],
+  "never asked: thing outside the 80": [
+   4,
+   9
+  ],
+  "never asked: verb without a question (put, cover, parasail, pitch)": [
+   1,
+   4
+  ],
+  "never asked: language (repetition, a/an)": [
+   0,
+   3
+  ],
+  "never asked: attribute, relation": [
+   0,
+   2
+  ],
+  "asked and believed": [
+   2,
+   4
+  ],
+  "doubted, no believed rival, so no repair": [
+   1,
+   1
+  ],
+  "our repair was wrong": [
+   0,
+   1
+  ],
+  "judge wrong or arguable": [
+   1,
+   6
+  ]
+ },
+ "B0": {
+  "auc": [
+   0.786,
+   0.71,
+   0.863
+  ],
+  "doubted": 27,
+  "faulty": 18,
+  "precision": [
+   0.67,
+   0.48,
+   0.84
+  ],
+  "of": 50,
+  "top": {
+   "10": 8,
+   "20": 14,
+   "30": 20,
+   "40": 26
+  },
+  "kinds": {
+   "object": [
+    13,
+    20
+   ],
+   "action": [
+    7,
+    17
+   ],
+   "count": [
+    3,
+    13
+   ],
+   "attribute": [
+    1,
+    4
+   ],
+   "broken": [
+    2,
+    9
+   ]
+  }
+ }
+}

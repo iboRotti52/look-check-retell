@@ -1,0 +1,122 @@
+{
+ "fit": {
+  "beam": {
+   "listed": {
+    "claims": 1680,
+    "wrong": 91,
+    "see": {
+     "auroc": 0.9902,
+     "gap": [
+      0.0341,
+      0.0214,
+      0.0498
+     ],
+     "doubted": [
+      63,
+      14
+     ]
+    },
+    "share": 0.869,
+    "today": 0.9546,
+    "doubted_today": [
+     41,
+     16
+    ],
+    "today + see": {
+     "auroc": 0.9901,
+     "gap": [
+      0.034,
+      0.0218,
+      0.0488
+     ],
+     "doubted": [
+      68,
+      13
+     ]
+    },
+    "margin + share + see": {
+     "auroc": 0.9901,
+     "gap": [
+      0.034,
+      0.0218,
+      0.0489
+     ],
+     "doubted": [
+      67,
+      13
+     ]
+    }
+   },
+   "person": {
+    "claims": 1343,
+    "wrong": 19,
+    "see": 0.9988,
+    "share": 0.9608,
+    "doubted by see alone": [
+     16,
+     3
+    ]
+   },
+   "off": {
+    "claims": 1071,
+    "wrong": 44,
+    "see": 0.9919,
+    "share": 0.8817,
+    "doubted by see alone": [
+     32,
+     8
+    ]
+   }
+  },
+  "n1": {
+   "listed": {
+    "claims": 1575,
+    "wrong": 140,
+    "see": 0.9917,
+    "share": 0.9136,
+    "today": 0.9695,
+    "doubted_today": [
+     91,
+     34
+    ]
+   },
+   "person": {
+    "claims": 1368,
+    "wrong": 63,
+    "see": 0.9984,
+    "share": 0.978
+   },
+   "off": {
+    "claims": 1028,
+    "wrong": 81,
+    "see": 0.9926,
+    "share": 0.8892
+   }
+  },
+  "n2": {
+   "listed": {
+    "claims": 1455,
+    "wrong": 168,
+    "see": 0.9924,
+    "share": 0.9274,
+    "today": 0.9754,
+    "doubted_today": [
+     126,
+     48
+    ]
+   },
+   "person": {
+    "claims": 1327,
+    "wrong": 86,
+    "see": 0.9975,
+    "share": 0.9806
+   },
+   "off": {
+    "claims": 948,
+    "wrong": 115,
+    "see": 0.9925,
+    "share": 0.8023
+   }
+  }
+ }
+}

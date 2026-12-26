@@ -1,43 +1,34 @@
 #!/usr/bin/env bash
-# Runs every GPU stage of the progress-report experiments on Colab, in order.
-# Each stage logs to results/logs/<stage>.log and is skipped if its output already exists,
-# so the script can simply be re-run after a disconnect.
-#   bash colab/run_all.sh            # all stages
-#   bash colab/run_all.sh retell     # only from the Retell stage on
-set -euo pipefail
-cd "$(dirname "$0")/.."
-mkdir -p results/logs
-FROM="${1:-all}"
-started=0; [ "$FROM" = "all" ] && started=1
+# The whole development queue on one L4 (or T4), in two lanes that share one directory. Started and watched by
+# colab/watch.py from a notebook cell. `run_all.sh evaluation` restarts one lane; finished parts are skipped.
+# 22 GB hold the training lane and one evaluation process, not two: keep JOBS=1. Every finished part writes an archive to out/, which the cell downloads at once.
+set -uo pipefail
+cd "$(dirname "$0")/.."; mkdir -p results/logs out
+export JOBS=${JOBS:-1} PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+say() { echo "$(date +%T) [$1] ${*:2}"; }
+ship() { local t=out/$1.tgz; shift; tar -czf "$t.part" "$@" && mv "$t.part" "$t"; }       # appears only when complete
+part() { local lane=$1 name=$2; shift 2; say "$lane" "$name start"
+  if "$@" > "results/logs/all_$name.log" 2>&1; then say "$lane" "$name done"; else say "$lane" "$name FAILED"; tail -n 15 "results/logs/all_$name.log"; tar -czf "out/fail_$name.tgz" results/logs; return 1; fi; }
 
-stage() {  # stage <name> <done-file> <command...>
-  local name="$1" done="$2"; shift 2
-  [ "$name" = "$FROM" ] && started=1
-  [ $started -eq 1 ] || return 0
-  if [ -n "$done" ] && [ -e "$done" ]; then echo "[skip] $name ($done exists)"; return 0; fi
-  echo "[run ] $name  $(date +%H:%M:%S)"
-  ( "$@" ) > "results/logs/$name.log" 2>&1 || { echo "[FAIL] $name -- tail of log:"; tail -30 "results/logs/$name.log"; exit 1; }
-  tail -3 "results/logs/$name.log"
+if [[ $# == 0 ]]; then
+part setup setup env SETUP_ONLY=1 bash colab/run_retell_s4.sh || exit 1
+part setup tests python -m pytest -q -p no:cacheprovider tests/test_subtract.py tests/test_guided.py tests/test_cem.py tests/test_trust.py tests/test_coco_chair.py tests/test_unified_lcr.py || true
+fi
+
+training() {
+  part train retell bash colab/run_retell_s4.sh && ship retell_s4 $(tar tzf retell_s4_out.tgz)
+  until [[ -e out/dev_compare.tgz || -e out/fail_dev.tgz || -e out/fail_dev_prep.tgz ]]; do sleep 10; done
+  part train editor bash explore/training/run_t4.sh; [[ -s route1_out.tgz ]] && cp route1_out.tgz out/route1.tgz
+  part train cem bash colab/run_retell_cem.sh && ship retell_cem $(tar tzf retell_cem_out.tgz)
 }
-
-P=data/cache/pipeline
-stage download  data/flickr8k/data             python scripts/00_download.py
-stage stats     ""                              python scripts/01_data_stats.py
-stage blip      data/cache/blip/train.f16.npy  python scripts/02_cache_features.py --splits validation train --what blip
-stage owl_val   data/cache/owl/validation.npz  python scripts/02_cache_features.py --splits validation --what owl --bs 16
-stage owl_B     data/cache/owl/train.npz       python scripts/02_cache_features.py --splits train --what owl --only B --bs 16
-stage finetune  data/cache/ckpt/decoder_A.pt   python scripts/03_finetune_decoder.py --half A --epochs 3
-stage drafts_zero $P/zero_validation.json      python scripts/04_draft_look_check.py --split validation --decoder zero --attn raw --region-rule v1
-stage drafts_val  $P/A_validation.json         python scripts/04_draft_look_check.py --split validation --decoder A --attn raw --region-rule v1
-stage drafts_B    $P/A_B.json                  python scripts/04_draft_look_check.py --split B --decoder A --attn raw --region-rule v1
-stage retell    results/retell_b0plus.json     python scripts/06_train_retell.py --mode b0plus --attn raw
-stage ours      results/retell_ours.json       python scripts/06_train_retell.py --mode ours --rho 0.15 --attn raw
-stage b3        results/retell_b3.json         python scripts/06_train_retell.py --mode b3 --rho 0.15 --attn raw
-stage b2        results/retell_b2.json         python scripts/06_train_retell.py --mode b2 --attn raw
-stage ours_rho0 results/retell_ours_rho0.json  python scripts/06_train_retell.py --mode ours --rho 0 --tag rho0 --attn raw
-stage metrics   results/full_metrics.json      python scripts/colab_full_metrics.py
-
-# Small artefacts to bring back (no images, no checkpoints, no feature caches).
-zip -qr lcr_results.zip results report/figures report/generated $P/*.json $P/*.maps.npz
-ls -lh lcr_results.zip
-echo "ALL DONE $(date +%H:%M:%S)"
+evaluation() {
+  part eval dev_prep env SPLIT=dev PREP_ONLY=1 NAMES="" bash colab/run_coco.sh || return 1
+  ship dev_records data/cache/pipeline/A_cocodev?_lcr4*.json
+  part eval dev bash colab/run_dev_compare.sh || return 1
+  cp dev_compare_out.tgz out/dev_compare.part && mv out/dev_compare.part out/dev_compare.tgz
+  part eval cocofit bash explore/evidence/run_cocofit_t4.sh && cp cocofit_out.tgz out/cocofit.tgz
+  part eval look bash explore/decoding/run_look_t4.sh && cp look_out.tgz out/look.tgz
+}
+if [[ $# == 0 ]]; then training & evaluation & wait; else "$1"; say "$1" lane finished; exit; fi
+tar -czf out/logs.tgz results/logs
+say all QUEUE DONE

@@ -1,0 +1,156 @@
+{
+ "supheci_rand cocodev0": {
+  "right": {
+   "n": 20,
+   "better": 0.15,
+   "worse": 0.35,
+   "clean_after": 0.85,
+   "mean": -0.25
+  },
+  "wrong": {
+   "n": 18,
+   "better": 0.83,
+   "worse": 0.06,
+   "clean_after": 0.72,
+   "mean": 1.5
+  },
+  "precision so that": {
+   "score gains": 0.14,
+   "as many better as worse": 0.21,
+   "better is twice worse": 0.44,
+   "fewer faulty captions": 0.17
+  }
+ },
+ "supheci_rand cocodev0-git": {
+  "right": {
+   "n": 22,
+   "better": 0.23,
+   "worse": 0.45,
+   "clean_after": 0.64,
+   "mean": -0.55
+  },
+  "wrong": {
+   "n": 24,
+   "better": 0.79,
+   "worse": 0.12,
+   "clean_after": 0.67,
+   "mean": 1.5
+  },
+  "precision so that": {
+   "score gains": 0.27,
+   "as many better as worse": 0.25,
+   "better is twice worse": 0.55,
+   "fewer faulty captions": 0.35
+  }
+ },
+ "supheci_rand cocodev1": {
+  "right": {
+   "n": 38,
+   "better": 0.03,
+   "worse": 0.71,
+   "clean_after": 0.63,
+   "mean": -1.24
+  },
+  "wrong": {
+   "n": 23,
+   "better": 0.87,
+   "worse": 0.0,
+   "clean_after": 0.65,
+   "mean": 1.7
+  },
+  "precision so that": {
+   "score gains": 0.42,
+   "as many better as worse": 0.44,
+   "better is twice worse": 0.62,
+   "fewer faulty captions": 0.36
+  }
+ },
+ "supheci_rand cocodev1-git": {
+  "right": {
+   "n": 28,
+   "better": 0.14,
+   "worse": 0.64,
+   "clean_after": 0.5,
+   "mean": -1.07
+  },
+  "wrong": {
+   "n": 27,
+   "better": 0.7,
+   "worse": 0.07,
+   "clean_after": 0.48,
+   "mean": 1.19
+  },
+  "precision so that": {
+   "score gains": 0.47,
+   "as many better as worse": 0.44,
+   "better is twice worse": 0.67,
+   "fewer faulty captions": 0.51
+  }
+ },
+ "ilk_ilkeler_say": {
+  "right": {
+   "n": 62,
+   "better": 0.27,
+   "worse": 0.27,
+   "clean_after": 0.87,
+   "mean": -0.08
+  },
+  "wrong": {
+   "n": 38,
+   "better": 0.82,
+   "worse": 0.08,
+   "clean_after": 0.74,
+   "mean": 1.5
+  },
+  "precision so that": {
+   "score gains": 0.05,
+   "as many better as worse": 0.0,
+   "better is twice worse": 0.29,
+   "fewer faulty captions": 0.15
+  }
+ },
+ "ilk_ilkeler_dev": {
+  "right": {
+   "n": 70,
+   "better": 0.16,
+   "worse": 0.41,
+   "clean_after": 0.81,
+   "mean": -0.41
+  },
+  "wrong": {
+   "n": 30,
+   "better": 0.73,
+   "worse": 0.0,
+   "clean_after": 0.57,
+   "mean": 1.4
+  },
+  "precision so that": {
+   "score gains": 0.23,
+   "as many better as worse": 0.26,
+   "better is twice worse": 0.47,
+   "fewer faulty captions": 0.25
+  }
+ },
+ "both 'say' rounds": {
+  "right": {
+   "n": 132,
+   "better": 0.21,
+   "worse": 0.35,
+   "clean_after": 0.84,
+   "mean": -0.26
+  },
+  "wrong": {
+   "n": 68,
+   "better": 0.78,
+   "worse": 0.04,
+   "clean_after": 0.66,
+   "mean": 1.46
+  },
+  "precision so that": {
+   "score gains": 0.15,
+   "as many better as worse": 0.16,
+   "better is twice worse": 0.41,
+   "fewer faulty captions": 0.2
+  }
+ }
+}

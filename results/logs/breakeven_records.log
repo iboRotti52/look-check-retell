@@ -1,0 +1,23 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 15666.83it/s]
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 5077.83it/s]
+cocodev0 n1 1000 records; a man on a wakeboard in the air over the ocean.
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights:  68%|██████▊   | 213/314 [00:00<00:00, 2121.47it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 2550.79it/s]
+cocodev0 n2 1000 records; a surfer dressed for wetsuiting is spray coming out into the water in an over head view.
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 5174.21it/s]
+cocodev1 n1 1000 records; two older men are sitting on the benches.
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 4541.22it/s]
+cocodev1 n2 1000 records; two older men talk on benches.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 16276.47it/s]
+A_cocodev0-n1_lcr4: 0/1000
+A_cocodev0-n1_lcr4: 640/1000
+A_cocodev0-n1_lcr4: 1764/1764 claims matched after re-tokenising the draft
+A_cocodev0-n2_lcr4: 0/1000
+A_cocodev0-n2_lcr4: 640/1000
+A_cocodev0-n2_lcr4: 1713/1713 claims matched after re-tokenising the draft
+A_cocodev1-n1_lcr4: 0/1000
+A_cocodev1-n1_lcr4: 640/1000
+A_cocodev1-n1_lcr4: 1828/1828 claims matched after re-tokenising the draft
+A_cocodev1-n2_lcr4: 0/1000
+A_cocodev1-n2_lcr4: 640/1000
+A_cocodev1-n2_lcr4: 1777/1777 claims matched after re-tokenising the draft

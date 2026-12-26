@@ -1,0 +1,148 @@
+{
+ "person": {
+  "claims": 1343,
+  "wrong": 19,
+  "eye": 0.9862,
+  "zero": 0.93,
+  "share": 0.9608,
+  "zero_share": {
+   "auroc": 0.9813,
+   "doubted_wrong": 4,
+   "doubted_right": 4
+  },
+  "eye_share": {
+   "auroc": 0.9823,
+   "doubted_wrong": 3,
+   "doubted_right": 8
+  },
+  "both": {
+   "auroc": 0.9839,
+   "doubted_wrong": 4,
+   "doubted_right": 7
+  },
+  "eye_share - zero_share": [
+   0.001,
+   -0.0064,
+   0.0086
+  ]
+ },
+ "off": {
+  "claims": 1033,
+  "wrong": 41,
+  "eye": 0.9013,
+  "zero": 0.8749,
+  "share": 0.8817,
+  "zero_share": {
+   "auroc": 0.9279,
+   "doubted_wrong": 10,
+   "doubted_right": 7
+  },
+  "eye_share": {
+   "auroc": 0.9341,
+   "doubted_wrong": 12,
+   "doubted_right": 5
+  },
+  "both": {
+   "auroc": 0.9396,
+   "doubted_wrong": 13,
+   "doubted_right": 8
+  },
+  "eye_share - zero_share": [
+   0.0062,
+   -0.0137,
+   0.0265
+  ]
+ },
+ "dev|beam": {
+  "eye_alone": 0.9394,
+  "today": 0.9612,
+  "with_eye": 0.9659,
+  "gap": [
+   0.0047,
+   0.001,
+   0.0093
+  ],
+  "doubted_today": [
+   30,
+   8
+  ],
+  "doubted_with_eye": [
+   35,
+   12
+  ],
+  "expected_wrong": [
+   62.4,
+   64.4
+  ],
+  "wrong": 59
+ },
+ "dev|git": {
+  "eye_alone": 0.93,
+  "today": 0.9516,
+  "with_eye": 0.9563,
+  "gap": [
+   0.0047,
+   -0.0002,
+   0.0098
+  ],
+  "doubted_today": [
+   45,
+   27
+  ],
+  "doubted_with_eye": [
+   46,
+   25
+  ],
+  "expected_wrong": [
+   107.6,
+   102.9
+  ],
+  "wrong": 74
+ },
+ "dev|n1": {
+  "eye_alone": 0.952,
+  "today": 0.9691,
+  "with_eye": 0.9713,
+  "gap": [
+   0.0022,
+   -0.0007,
+   0.0052
+  ],
+  "doubted_today": [
+   52,
+   14
+  ],
+  "doubted_with_eye": [
+   55,
+   14
+  ],
+  "expected_wrong": [
+   91.7,
+   89.6
+  ],
+  "wrong": 88
+ },
+ "dev|n2": {
+  "eye_alone": 0.9694,
+  "today": 0.9778,
+  "with_eye": 0.9815,
+  "gap": [
+   0.0037,
+   0.0013,
+   0.0065
+  ],
+  "doubted_today": [
+   87,
+   23
+  ],
+  "doubted_with_eye": [
+   88,
+   17
+  ],
+  "expected_wrong": [
+   130.9,
+   127.8
+  ],
+  "wrong": 120
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-26T20:27:43+03:00",
+ "system": "union",
+ "protocol": "docs/RETELL_S4_PROTOKOL.md",
+ "sha256": {
+  "explore/v2/infill.py": "b42c832f7cbdd5abdfb3469791984514936e4f62b192160512ede29e52658df2",
+  "explore/v2/taught.py": "0f3eabb27bb341d0fe7860116c20e910da99baac9bd23f6cf7c6275837c10351",
+  "explore/v2/exam_v2.py": "38f0b317d8f6630cd98b312b7c0b52ca36f42c6da24af270d414dff7ef573799",
+  "colab/run_v2_test.sh": "43c1443df6d5508cbac8e7ccd36c7987740b87e67ecda9b741185e9682efa15f",
+  "explore/learned/witness_system.py": "3d6922604f240653a41f4ebf8dd0b090977f75fa036510ab22a4fad58bbfcf7b"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "beam|tell": {
+  "n": 49,
+  "better": 26,
+  "worse": 11,
+  "tie": 12,
+  "mean": 0.51,
+  "ci95": [
+   0.102,
+   0.898
+  ],
+  "absent": [
+   5,
+   5
+  ],
+  "broken": [
+   1,
+   2
+  ],
+  "passes": true
+ },
+ "others|tell": {
+  "n": 38,
+  "better": 26,
+  "worse": 3,
+  "tie": 9,
+  "mean": 0.842,
+  "ci95": [
+   0.447,
+   1.211
+  ],
+  "absent": [
+   2,
+   1
+  ],
+  "broken": [
+   0,
+   0
+  ],
+  "passes": true
+ },
+ "all|tell": {
+  "n": 87,
+  "better": 52,
+  "worse": 14,
+  "tie": 21,
+  "mean": 0.655,
+  "ci95": [
+   0.368,
+   0.931
+  ],
+  "absent": [
+   7,
+   6
+  ],
+  "broken": [
+   1,
+   2
+  ],
+  "passes": true
+ }
+}

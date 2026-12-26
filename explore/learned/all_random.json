@@ -1,0 +1,26 @@
+{
+ "B0": {
+  "any": 25.0,
+  "ci": [
+   19.0,
+   31.0
+  ],
+  "object": 20,
+  "action": 17,
+  "count": 13,
+  "attribute": 4,
+  "broken": 9
+ },
+ "LCR": {
+  "any": 19.0,
+  "ci": [
+   14.0,
+   24.5
+  ],
+  "object": 15,
+  "action": 12,
+  "count": 12,
+  "attribute": 4,
+  "broken": 4
+ }
+}

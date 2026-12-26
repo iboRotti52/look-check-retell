@@ -30,7 +30,7 @@ ap.add_argument("--stems", nargs="+", default=["A_B_look2", "A_validation_look2"
 ap.add_argument("--decoder", default="A")
 ap.add_argument("--bs", type=int, default=32)
 a = ap.parse_args()
-assert not any("test" in s for s in a.stems), "the test split is not used during development"
+config.require_frozen(*a.stems)
 cap = Captioner(decoder_weights=str(config.CACHE / "ckpt" / f"decoder_{a.decoder}.pt"))
 P = config.CACHE / "pipeline"
 

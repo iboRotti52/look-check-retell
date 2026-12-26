@@ -1,0 +1,95 @@
+{
+ "draft": {
+  "absent": 34,
+  "broken": 7,
+  "score": 3.63
+ },
+ "full": {
+  "absent": 22,
+  "broken": 6,
+  "score": 4.02
+ },
+ "det": {
+  "absent": 24,
+  "broken": 6,
+  "score": 3.83
+ },
+ "look": {
+  "absent": 25,
+  "broken": 6,
+  "score": 3.92
+ },
+ "full vs draft": {
+  "better": 57,
+  "worse": 12,
+  "tie": 131,
+  "mean": 0.385,
+  "ci95": [
+   0.255,
+   0.515
+  ]
+ },
+ "det vs draft": {
+  "better": 74,
+  "worse": 51,
+  "tie": 75,
+  "mean": 0.195,
+  "ci95": [
+   0.025,
+   0.37
+  ]
+ },
+ "det vs full": {
+  "better": 44,
+  "worse": 74,
+  "tie": 82,
+  "mean": -0.19,
+  "ci95": [
+   -0.35,
+   -0.03
+  ]
+ },
+ "look vs draft": {
+  "better": 72,
+  "worse": 39,
+  "tie": 89,
+  "mean": 0.28,
+  "ci95": [
+   0.115,
+   0.445
+  ]
+ },
+ "look vs full": {
+  "better": 34,
+  "worse": 52,
+  "tie": 114,
+  "mean": -0.105,
+  "ci95": [
+   -0.235,
+   0.035
+  ]
+ },
+ "look vs det": {
+  "better": 78,
+  "worse": 58,
+  "tie": 64,
+  "mean": 0.085,
+  "ci95": [
+   -0.085,
+   0.255
+  ]
+ },
+ "gates": {
+  "decisive": 136,
+  "wins": 78,
+  "losses": 58,
+  "p": 0.1029,
+  "over_draft": 33,
+  "over_full": -18
+ },
+ "LOOK_HELPS": false,
+ "least_supported_half": [
+  42,
+  31
+ ]
+}

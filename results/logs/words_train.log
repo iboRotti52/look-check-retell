@@ -1,0 +1,99 @@
+Loading weights:   0%|          | 0/448 [00:00<?, ?it/s]Loading weights: 100%|██████████| 448/448 [00:00<00:00, 5174.09it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip2-so400m-patch16-512
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...26}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...26}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+78783 images, 12.4 M trained parameters
+step 100/6564 loss 0.0500 37 img/s
+step 200/6564 loss 0.0262 37 img/s
+step 300/6564 loss 0.0213 54 img/s
+step 400/6564 loss 0.0190 57 img/s
+step 500/6564 loss 0.0178 57 img/s
+step 600/6564 loss 0.0173 57 img/s
+step 700/6564 loss 0.0166 57 img/s
+step 800/6564 loss 0.0163 57 img/s
+step 900/6564 loss 0.0158 57 img/s
+step 1000/6564 loss 0.0155 57 img/s
+step 1100/6564 loss 0.0153 57 img/s
+step 1200/6564 loss 0.0152 57 img/s
+step 1300/6564 loss 0.0151 57 img/s
+step 1400/6564 loss 0.0150 57 img/s
+step 1500/6564 loss 0.0148 57 img/s
+step 1600/6564 loss 0.0147 57 img/s
+step 1700/6564 loss 0.0147 57 img/s
+step 1800/6564 loss 0.0147 57 img/s
+step 1900/6564 loss 0.0145 57 img/s
+step 2000/6564 loss 0.0144 57 img/s
+step 2100/6564 loss 0.0143 57 img/s
+step 2200/6564 loss 0.0144 57 img/s
+step 2300/6564 loss 0.0144 57 img/s
+step 2400/6564 loss 0.0142 57 img/s
+step 2500/6564 loss 0.0141 57 img/s
+step 2600/6564 loss 0.0143 57 img/s
+step 2700/6564 loss 0.0140 57 img/s
+step 2800/6564 loss 0.0141 57 img/s
+step 2900/6564 loss 0.0140 57 img/s
+step 3000/6564 loss 0.0140 57 img/s
+step 3100/6564 loss 0.0140 57 img/s
+step 3200/6564 loss 0.0141 57 img/s
+held-out train2014: {'epoch': 1, 'mAP': 0.42715241010702026, 'log_loss': 0.016760244965553284}
+step 3300/6564 loss 0.0139 285 img/s
+step 3400/6564 loss 0.0135 57 img/s
+step 3500/6564 loss 0.0135 57 img/s
+step 3600/6564 loss 0.0135 57 img/s
+step 3700/6564 loss 0.0135 57 img/s
+step 3800/6564 loss 0.0134 57 img/s
+step 3900/6564 loss 0.0134 57 img/s
+step 4000/6564 loss 0.0134 57 img/s
+step 4100/6564 loss 0.0134 57 img/s
+step 4200/6564 loss 0.0134 57 img/s
+step 4300/6564 loss 0.0134 57 img/s
+step 4400/6564 loss 0.0134 57 img/s
+step 4500/6564 loss 0.0134 57 img/s
+step 4600/6564 loss 0.0132 44 img/s
+step 4700/6564 loss 0.0133 42 img/s
+step 4800/6564 loss 0.0133 35 img/s
+step 4900/6564 loss 0.0133 27 img/s
+step 5000/6564 loss 0.0133 25 img/s
+step 5100/6564 loss 0.0133 27 img/s
+step 5200/6564 loss 0.0134 26 img/s
+step 5300/6564 loss 0.0132 26 img/s
+step 5400/6564 loss 0.0134 25 img/s
+step 5500/6564 loss 0.0131 26 img/s
+step 5600/6564 loss 0.0132 25 img/s
+step 5700/6564 loss 0.0132 38 img/s
+step 5800/6564 loss 0.0131 37 img/s
+step 5900/6564 loss 0.0132 35 img/s
+step 6000/6564 loss 0.0133 39 img/s
+step 6100/6564 loss 0.0131 38 img/s
+step 6200/6564 loss 0.0134 36 img/s
+step 6300/6564 loss 0.0132 35 img/s
+step 6400/6564 loss 0.0131 37 img/s
+step 6500/6564 loss 0.0131 37 img/s
+held-out train2014: {'epoch': 2, 'mAP': 0.44297632891341304, 'log_loss': 0.016209254041314125}

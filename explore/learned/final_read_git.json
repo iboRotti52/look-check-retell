@@ -1,0 +1,61 @@
+{
+ "git": {
+  "LCR vs B0": {
+   "different": 115,
+   "better": 83,
+   "worse": 9,
+   "tie": 23,
+   "score": [
+    0.991,
+    0.783,
+    1.191
+   ],
+   "absent": [
+    55,
+    11
+   ],
+   "broken": [
+    2,
+    0
+   ]
+  },
+  "rerank vs B0": {
+   "different": 115,
+   "better": 83,
+   "worse": 11,
+   "tie": 21,
+   "score": [
+    0.983,
+    0.774,
+    1.191
+   ],
+   "absent": [
+    55,
+    8
+   ],
+   "broken": [
+    2,
+    0
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 53,
+   "better": 11,
+   "worse": 14,
+   "tie": 28,
+   "score": [
+    0.019,
+    -0.22,
+    0.275
+   ],
+   "absent": [
+    3,
+    6
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ }
+}

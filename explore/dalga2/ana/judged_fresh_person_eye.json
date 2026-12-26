@@ -1,0 +1,50 @@
+{
+ "all": {
+  "n": 81,
+  "better": 36,
+  "worse": 31,
+  "tie": 14,
+  "mean": 0.05,
+  "ci95": [
+   -0.31,
+   0.4
+  ],
+  "absent": [
+   38,
+   26
+  ],
+  "pass": false
+ },
+ "person": {
+  "n": 61,
+  "better": 33,
+  "worse": 17,
+  "tie": 11,
+  "mean": 0.38,
+  "ci95": [
+   0.02,
+   0.75
+  ],
+  "absent": [
+   34,
+   22
+  ],
+  "pass": false
+ },
+ "colour": {
+  "n": 20,
+  "better": 3,
+  "worse": 14,
+  "tie": 3,
+  "mean": -0.95,
+  "ci95": [
+   -1.45,
+   -0.35
+  ],
+  "absent": [
+   4,
+   4
+  ],
+  "pass": false
+ }
+}

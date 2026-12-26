@@ -1,0 +1,10 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5410.40it/s]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 294.99it/s]
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 5855.23it/s]
+cocodev0 B0 proposed 0 accepted 0
+cocodev0 LCR-R proposed 128 accepted 128
+cocodev0 B1 proposed 11 accepted 11
+cocodev0 LCR-G proposed 66 accepted 59
+cocodev0 LCR-A proposed 36 accepted 31
+cocodev0 LCR-Aplus proposed 141 accepted 128

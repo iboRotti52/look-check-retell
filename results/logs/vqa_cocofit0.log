@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/788 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 110/788 [00:00<00:00, 1080.02it/s]Loading weights: 100%|██████████| 788/788 [00:00<00:00, 5544.11it/s]
+Loading weights:   0%|          | 0/472 [00:00<?, ?it/s]Loading weights: 100%|██████████| 472/472 [00:00<00:00, 14642.08it/s]
+0 / 1000
+100 / 1000
+200 / 1000
+300 / 1000
+400 / 1000
+500 / 1000
+600 / 1000
+700 / 1000
+800 / 1000
+900 / 1000
+written 830 images

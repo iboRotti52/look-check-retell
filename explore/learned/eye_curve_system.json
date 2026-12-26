@@ -1,0 +1,158 @@
+{
+ "owl": {
+  "U": [
+   1.55,
+   0.95,
+   2.25
+  ],
+  "U_words_only": 1.6,
+  "doubted": 9,
+  "doubted_wrong": 3,
+  "CHAIR_i": 4.01,
+  "CIDEr": 1.0426
+ },
+ "zero": {
+  "U": [
+   1.6,
+   1.05,
+   2.2
+  ],
+  "U_words_only": 1.6,
+  "doubted": 4,
+  "doubted_wrong": 2,
+  "CHAIR_i": 4.01,
+  "CIDEr": 1.0443
+ },
+ "n1000": {
+  "U": [
+   3.05,
+   1.9,
+   4.2
+  ],
+  "U_words_only": 1.6,
+  "doubted": 63,
+  "doubted_wrong": 44,
+  "CHAIR_i": 2.78,
+  "CIDEr": 1.0453
+ },
+ "n4000": {
+  "U": [
+   4.95,
+   3.65,
+   6.25
+  ],
+  "U_words_only": 1.6,
+  "doubted": 80,
+  "doubted_wrong": 64,
+  "CHAIR_i": 1.92,
+  "CIDEr": 1.0466
+ },
+ "n16000": {
+  "U": [
+   5.3,
+   3.95,
+   6.6
+  ],
+  "U_words_only": 1.6,
+  "doubted": 88,
+  "doubted_wrong": 70,
+  "CHAIR_i": 1.68,
+  "CIDEr": 1.0465
+ },
+ "all": {
+  "U": [
+   5.4,
+   4.0,
+   6.75
+  ],
+  "U_words_only": 1.6,
+  "doubted": 89,
+  "doubted_wrong": 72,
+  "CHAIR_i": 1.61,
+  "CIDEr": 1.0497
+ },
+ "n1000s1": {
+  "U": [
+   3.15,
+   2.1,
+   4.2
+  ],
+  "U_words_only": 1.6,
+  "doubted": 57,
+  "doubted_wrong": 38,
+  "CHAIR_i": 2.85,
+  "CIDEr": 1.0435
+ },
+ "n1000s2": {
+  "U": [
+   2.9,
+   1.75,
+   4.05
+  ],
+  "U_words_only": 1.6,
+  "doubted": 67,
+  "doubted_wrong": 44,
+  "CHAIR_i": 2.79,
+  "CIDEr": 1.0443
+ },
+ "n4000s1": {
+  "U": [
+   4.95,
+   3.65,
+   6.3
+  ],
+  "U_words_only": 1.6,
+  "doubted": 88,
+  "doubted_wrong": 66,
+  "CHAIR_i": 1.85,
+  "CIDEr": 1.0472
+ },
+ "n4000s2": {
+  "U": [
+   4.75,
+   3.4,
+   6.05
+  ],
+  "U_words_only": 1.6,
+  "doubted": 83,
+  "doubted_wrong": 63,
+  "CHAIR_i": 1.92,
+  "CIDEr": 1.0456
+ },
+ "n16000s1": {
+  "U": [
+   5.25,
+   3.85,
+   6.6
+  ],
+  "U_words_only": 1.6,
+  "doubted": 87,
+  "doubted_wrong": 70,
+  "CHAIR_i": 1.72,
+  "CIDEr": 1.0468
+ },
+ "n16000s2": {
+  "U": [
+   5.4,
+   4.05,
+   6.75
+  ],
+  "U_words_only": 1.6,
+  "doubted": 89,
+  "doubted_wrong": 71,
+  "CHAIR_i": 1.65,
+  "CIDEr": 1.0468
+ },
+ "n78783s1": {
+  "U": [
+   5.6,
+   4.2,
+   7.0
+  ],
+  "U_words_only": 1.6,
+  "doubted": 89,
+  "doubted_wrong": 73,
+  "CHAIR_i": 1.58,
+  "CIDEr": 1.0492
+ }
+}

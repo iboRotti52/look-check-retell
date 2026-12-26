@@ -1,0 +1,66 @@
+{
+ "all": {
+  "claims": 1795,
+  "look": 81.7,
+  "detector": 82.7,
+  "look_minus_detector": [
+   -1.1,
+   -2.8,
+   0.7
+  ],
+  "look_same_box_pool": 80.5,
+  "look_same_box_pool_minus_detector": [
+   -2.2,
+   -4.0,
+   -0.5
+  ]
+ },
+ "person": {
+  "claims": 761,
+  "look": 76.5,
+  "detector": 85.9,
+  "look_minus_detector": [
+   -9.5,
+   -12.7,
+   -6.0
+  ],
+  "look_same_box_pool": 73.7,
+  "look_same_box_pool_minus_detector": [
+   -12.2,
+   -15.3,
+   -9.0
+  ]
+ },
+ "thing": {
+  "claims": 758,
+  "look": 88.9,
+  "detector": 83.8,
+  "look_minus_detector": [
+   5.1,
+   2.9,
+   7.3
+  ],
+  "look_same_box_pool": 88.9,
+  "look_same_box_pool_minus_detector": [
+   5.1,
+   2.9,
+   7.3
+  ]
+ },
+ "stuff": {
+  "claims": 276,
+  "look": 76.1,
+  "detector": 71.0,
+  "look_minus_detector": [
+   5.1,
+   1.8,
+   8.6
+  ],
+  "look_same_box_pool": 76.1,
+  "look_same_box_pool_minus_detector": [
+   5.1,
+   1.8,
+   8.6
+  ]
+ }
+}

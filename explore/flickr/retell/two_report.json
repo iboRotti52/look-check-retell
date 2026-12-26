@@ -1,0 +1,155 @@
+{
+ "args": {
+  "steps": 1200,
+  "bs": 12,
+  "lr": 0.0001,
+  "seed": 415,
+  "margin": 1.0,
+  "beta": 0.5
+ },
+ "places": [
+  880,
+  203
+ ],
+ "curve": [
+  {
+   "step": 100,
+   "ce": 1.012,
+   "margin": 0.927,
+   "gap": 0.092
+  },
+  {
+   "step": 200,
+   "ce": 0.921,
+   "margin": 0.4,
+   "gap": 1.221
+  },
+  {
+   "step": 300,
+   "ce": 0.869,
+   "margin": 0.241,
+   "gap": 1.739
+  },
+  {
+   "step": 400,
+   "ce": 0.796,
+   "margin": 0.168,
+   "gap": 2.024
+  },
+  {
+   "step": 500,
+   "ce": 0.725,
+   "margin": 0.119,
+   "gap": 2.354
+  },
+  {
+   "step": 600,
+   "ce": 0.655,
+   "margin": 0.082,
+   "gap": 2.561
+  },
+  {
+   "step": 700,
+   "ce": 0.583,
+   "margin": 0.06,
+   "gap": 2.806
+  },
+  {
+   "step": 800,
+   "ce": 0.525,
+   "margin": 0.041,
+   "gap": 2.977
+  },
+  {
+   "step": 900,
+   "ce": 0.474,
+   "margin": 0.031,
+   "gap": 3.176
+  },
+  {
+   "step": 1000,
+   "ce": 0.446,
+   "margin": 0.023,
+   "gap": 3.303
+  },
+  {
+   "step": 1100,
+   "ce": 0.434,
+   "margin": 0.022,
+   "gap": 3.35
+  },
+  {
+   "step": 1200,
+   "ce": 0.419,
+   "margin": 0.02,
+   "gap": 3.369
+  }
+ ],
+ "before": {
+  "keep": {
+   "names_the_word": 0.759,
+   "passes_check": 0.222,
+   "words": 11.51,
+   "writes_the_offered_name": 0.075
+  },
+  "drop": {
+   "names_the_word": 0.759,
+   "passes_check": 0.222,
+   "words": 11.51,
+   "writes_the_offered_name": 0.075
+  },
+  "none": {
+   "names_the_word": 0.759,
+   "passes_check": 0.222,
+   "words": 11.51,
+   "writes_the_offered_name": 0.075
+  },
+  "frozen": {
+   "names_the_word": 0.759,
+   "passes_check": 0.222,
+   "words": 11.51,
+   "writes_the_offered_name": 0.075
+  }
+ },
+ "steps_done": 1200,
+ "after": {
+  "keep": {
+   "names_the_word": 0.847,
+   "passes_check": 0.118,
+   "words": 11.01,
+   "writes_the_offered_name": 0.075
+  },
+  "drop": {
+   "names_the_word": 0.167,
+   "passes_check": 0.793,
+   "words": 10.76,
+   "writes_the_offered_name": 0.05
+  },
+  "none": {
+   "names_the_word": 0.532,
+   "passes_check": 0.424,
+   "words": 10.84,
+   "writes_the_offered_name": 0.1
+  },
+  "frozen": {
+   "names_the_word": 0.759,
+   "passes_check": 0.222,
+   "words": 11.51,
+   "writes_the_offered_name": 0.075
+  }
+ },
+ "gates": {
+  "L6.attn": -0.016427701339125633,
+  "L6.ff": 0.054948750883340836,
+  "L7.attn": -0.012881200760602951,
+  "L7.ff": 0.051043007522821426,
+  "L8.attn": 0.011482695117592812,
+  "L8.ff": 0.04702598601579666,
+  "L9.attn": 0.014002431184053421,
+  "L9.ff": -0.044911760836839676,
+  "L10.attn": -0.014927158132195473,
+  "L10.ff": -0.047003455460071564,
+  "L11.attn": 0.01906958781182766,
+  "L11.ff": 0.0429379902780056
+ }
+}

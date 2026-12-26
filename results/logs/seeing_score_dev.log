@@ -1,0 +1,17 @@
+dev beam today {'U': 1.4, 'changed': 38, 'removed': [30, 10], 'added': [3, 11], 'CHAIR_i': 3.18, 'CIDEr': 1.0373}
+dev beam eye {'U': 3.2, 'changed': 86, 'removed': [69, 25], 'added': [6, 26], 'CHAIR_i': 1.98, 'CIDEr': 1.0385}
+dev beam loop {'U': 3.65, 'changed': 86, 'removed': [70, 25], 'added': [1, 29], 'CHAIR_i': 1.74, 'CIDEr': 1.0392}
+dev beam trained {'U': 3.3, 'changed': 87, 'removed': [71, 29], 'added': [0, 24], 'CHAIR_i': 1.67, 'CIDEr': 1.0356}
+beam loop - trained Retell: [0.35, 0.05, 0.7]
+dev git today {'U': 1.65, 'changed': 72, 'removed': [45, 31], 'added': [9, 28], 'CHAIR_i': 2.3, 'CIDEr': 1.2828}
+dev git eye {'U': 3.5, 'changed': 77, 'removed': [63, 21], 'added': [5, 33], 'CHAIR_i': 1.57, 'CIDEr': 1.2894}
+dev git loop {'U': 3.75, 'changed': 77, 'removed': [64, 22], 'added': [0, 33], 'CHAIR_i': 1.37, 'CIDEr': 1.2901}
+dev git trained {'U': 3.2, 'changed': 77, 'removed': [64, 22], 'added': [0, 22], 'CHAIR_i': 1.38, 'CIDEr': 1.2872}
+git loop - trained Retell: [0.55, 0.25, 0.9]
+dev n1 today {'U': 2.85, 'changed': 66, 'removed': [53, 21], 'added': [5, 30], 'CHAIR_i': 5.08, 'CIDEr': 0.654}
+dev n1 eye {'U': 6.95, 'changed': 150, 'removed': [131, 43], 'added': [10, 61], 'CHAIR_i': 2.58, 'CIDEr': 0.6729}
+dev n1 loop {'U': 7.55, 'changed': 150, 'removed': [137, 41], 'added': [4, 59], 'CHAIR_i': 2.13, 'CIDEr': 0.6738}
+dev n2 today {'U': 5.35, 'changed': 110, 'removed': [96, 29], 'added': [7, 47], 'CHAIR_i': 7.24, 'CIDEr': 0.4281}
+dev n2 eye {'U': 12.85, 'changed': 216, 'removed': [208, 43], 'added': [10, 102], 'CHAIR_i': 3.22, 'CIDEr': 0.4548}
+dev n2 loop {'U': 13.65, 'changed': 216, 'removed': [217, 43], 'added': [3, 102], 'CHAIR_i': 2.59, 'CIDEr': 0.4586}
+real U, mean over sources: {'eye - today': [3.812, 3.05, 4.575], 'loop - today': [4.338, 3.512, 5.15], 'loop - eye': [0.525, 0.238, 0.825]} | 455 captions differ

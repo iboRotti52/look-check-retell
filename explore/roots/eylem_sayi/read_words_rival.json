@@ -1,0 +1,122 @@
+{
+ "action: own use": {
+  "n": 133,
+  "wrong": 25,
+  "auroc": 0.866,
+  "ci95": [
+   0.765,
+   0.947
+  ]
+ },
+ "action: use of the verb or a kin": {
+  "n": 136,
+  "wrong": 25,
+  "auroc": 0.844,
+  "ci95": [
+   0.736,
+   0.941
+  ]
+ },
+ "action: kin against the strongest rival": {
+  "n": 136,
+  "wrong": 25,
+  "auroc": 0.831,
+  "ci95": [
+   0.72,
+   0.936
+  ]
+ },
+ "action: ?verb": {
+  "n": 126,
+  "wrong": 24,
+  "auroc": 0.858,
+  "ci95": [
+   0.733,
+   0.958
+  ]
+ },
+ "action: ?verb below 0.05": {
+  "flagged_wrong": 7,
+  "flagged_right": 0,
+  "wrong": 29,
+  "right": 114
+ },
+ "action: ?verb below 0.1": {
+  "flagged_wrong": 11,
+  "flagged_right": 2,
+  "wrong": 29,
+  "right": 114
+ },
+ "action: ?verb below 0.2": {
+  "flagged_wrong": 17,
+  "flagged_right": 4,
+  "wrong": 29,
+  "right": 114
+ },
+ "action: ?verb below 0.3": {
+  "flagged_wrong": 17,
+  "flagged_right": 7,
+  "wrong": 29,
+  "right": 114
+ },
+ "action: a rival 1.0 times likelier": {
+  "flagged_wrong": 19,
+  "flagged_right": 19,
+  "wrong": 29,
+  "right": 114
+ },
+ "action: a rival 2.7 times likelier": {
+  "flagged_wrong": 16,
+  "flagged_right": 7,
+  "wrong": 29,
+  "right": 114
+ },
+ "action: a rival 7.4 times likelier": {
+  "flagged_wrong": 10,
+  "flagged_right": 2,
+  "wrong": 29,
+  "right": 114
+ },
+ "action: a rival 20.1 times likelier": {
+  "flagged_wrong": 6,
+  "flagged_right": 0,
+  "wrong": 29,
+  "right": 114
+ },
+ "number: number word against the others": {
+  "n": 256,
+  "wrong": 29,
+  "auroc": 0.874,
+  "ci95": [
+   0.815,
+   0.922
+  ]
+ },
+ "number: singular against plural": {
+  "n": 256,
+  "wrong": 29,
+  "auroc": 0.832,
+  "ci95": [
+   0.773,
+   0.889
+  ]
+ },
+ "number: boxes and the statement": {
+  "n": 255,
+  "wrong": 29,
+  "auroc": 0.922,
+  "ci95": [
+   0.881,
+   0.957
+  ]
+ },
+ "number: boxes + word eye (plain sum)": {
+  "n": 255,
+  "wrong": 29,
+  "auroc": 0.933,
+  "ci95": [
+   0.897,
+   0.96
+  ]
+ }
+}

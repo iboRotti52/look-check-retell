@@ -1,0 +1,632 @@
+{
+ "beam|cocofit0_0229": {
+  "draft": "a woman is playing with a yellow ball on the beach",
+  "primary": "a woman is playing on the beach",
+  "cascade": "a woman is playing on the beach",
+  "retold": "a woman is playing on the beach",
+  "right": false
+ },
+ "beam|cocofit0_0305": {
+  "draft": "a plate of food and a glass of milk on a colorful table cloth",
+  "primary": "a plate with pancakes on it and a glass of milk in the background",
+  "cascade": "a plate with pancakes on it and a glass of milk in the background",
+  "retold": "a plate with pancakes on it and a glass of milk in the background",
+  "right": true
+ },
+ "beam|cocofit0_0420": {
+  "draft": "a laptop computer sits on a bed",
+  "primary": "a person is playing a video on a laptop computer",
+  "cascade": "a person is playing a video on a laptop computer",
+  "retold": "a person is playing a video on a laptop computer",
+  "right": true
+ },
+ "beam|cocofit0_0438": {
+  "draft": "a person is sitting at a table with a plate of pizza and a glass of beer",
+  "primary": "a person is sitting with a plate of pizza and a glass of beer",
+  "cascade": "a person is sitting with a plate of pizza and a glass of beer",
+  "retold": "a person is sitting with a plate of pizza and a glass of beer",
+  "right": true
+ },
+ "beam|cocofit0_0440": {
+  "draft": "a child in a blue shirt is riding a blue boat in the water",
+  "primary": "a child in a blue shirt is riding a blue surfboard in the water",
+  "cascade": "a child in a blue shirt is riding a blue surfboard in the water",
+  "retold": "a child in a blue shirt is riding a blue surfboard in the water",
+  "right": false
+ },
+ "beam|cocofit0_0530": {
+  "draft": "a pizza with meat mushrooms and green onions is on a silver plate on a wooden table",
+  "primary": "a pizza with meat mushrooms and green onions is on a silver plate",
+  "cascade": "a pizza with meat mushrooms and green onions is on a silver plate",
+  "retold": "a pizza with meat mushrooms and green onions is on a silver plate",
+  "right": true
+ },
+ "beam|cocofit1_0065": {
+  "draft": "a man in a green jacket is standing in front of a bus stop sign",
+  "primary": "a man in a green jacket is standing in front of a stop sign",
+  "cascade": "a man in a green jacket is standing in front of a stop sign",
+  "retold": "a man in a green jacket is standing in front of a stop sign",
+  "right": true
+ },
+ "beam|cocofit1_0328": {
+  "draft": "a plate of food with a book and a lemon on it",
+  "primary": "a plate of food with a lemon on it",
+  "cascade": "a plate of food with a lemon on it",
+  "retold": "a plate of food with a lemon on it",
+  "right": false
+ },
+ "beam|cocofit1_0354": {
+  "draft": "a desk with a computer and a chair in front of a yellow curtain",
+  "primary": "a desk with a computer and a monitor on it",
+  "cascade": "a desk with a computer and a monitor on it",
+  "retold": "a desk with a computer and a monitor on it",
+  "right": true
+ },
+ "beam|cocofit1_0396": {
+  "draft": "a plate of broccoli and carrots on a table",
+  "primary": "a plate of broccoli and carrots",
+  "cascade": "a plate of broccoli and carrots",
+  "retold": "a plate of broccoli and carrots",
+  "right": true
+ },
+ "beam|cocofit1_0426": {
+  "draft": "a plate of food and chopsticks on a green table cloth",
+  "primary": "a plate of food with chopsticks next to it",
+  "cascade": "a plate of food with chopsticks next to it",
+  "retold": "a plate of food with chopsticks next to it",
+  "right": true
+ },
+ "beam|cocofit1_0490": {
+  "draft": "a person is riding a horse down a rocky road",
+  "primary": "a man is riding a camel down a mountain path",
+  "cascade": "a man is riding a camel down a mountain path",
+  "retold": "a man is riding a camel down a mountain path",
+  "right": true
+ },
+ "beam|cocofit1_0910": {
+  "draft": "a person is doing a trick in the air on a skateboard",
+  "primary": "a person is doing a trick in the air",
+  "cascade": "a person is doing a trick in the air",
+  "retold": "a person is doing a trick in the air",
+  "right": false
+ },
+ "beam|cocofit1_0983": {
+  "draft": "a black and white dog is standing on top of a dirty table",
+  "primary": "a cat climbs onto a table in the desert",
+  "cascade": "a cat climbs onto a table in the desert",
+  "retold": "a cat climbs onto a table in the desert",
+  "right": false
+ },
+ "beam|cocofit2_0049": {
+  "draft": "a red train car is parked on the tracks",
+  "primary": "a train sits on railroad tracks with a mountain in the background",
+  "cascade": "a train sits on railroad tracks with a mountain in the background",
+  "retold": "a train sits on railroad tracks with a mountain in the background",
+  "right": true
+ },
+ "beam|cocofit2_0129": {
+  "draft": "a brown and white dog is chewing on a green ball",
+  "primary": "a brown and white dog is chewing on a green toy",
+  "cascade": "a brown and white dog is chewing on a green toy",
+  "retold": "a brown and white dog is chewing on a green toy",
+  "right": false
+ },
+ "beam|cocofit2_0187": {
+  "draft": "two horses graze in a field with a mountain in the background",
+  "primary": "two brown and white cows standing in a field",
+  "cascade": "two brown and white cows standing in a field",
+  "retold": "two brown and white cows standing in a field",
+  "right": false
+ },
+ "beam|cocofit2_0532": {
+  "draft": "a plate of vegetables and dips on a blue table cloth",
+  "primary": "a black plate with vegetables and dips and dippers on it",
+  "cascade": "a black plate with vegetables and dips and dippers on it",
+  "retold": "a black plate with vegetables and dips and dippers on it",
+  "right": true
+ },
+ "beam|cocofit2_0549": {
+  "draft": "a bunch of fresh vegetables on a table",
+  "primary": "a bunch of vegetables being sold on a vegetable farm",
+  "cascade": "a bunch of vegetables being sold on a vegetable farm",
+  "retold": "a bunch of vegetables being sold on a vegetable farm",
+  "right": false
+ },
+ "beam|cocofit2_0742": {
+  "draft": "a woman and a child are laying on a table",
+  "primary": "a woman and a child are laying on the ground",
+  "cascade": "a woman and a child are laying on the ground",
+  "retold": "a woman and a child are laying on the ground",
+  "right": false
+ },
+ "beam|cocofit2_0919": {
+  "draft": "a person rides a bike down a dirt road",
+  "primary": "a person rides a motorcycle down a dirt road",
+  "cascade": "a person rides a motorcycle down a dirt road",
+  "retold": "a person rides a motorcycle down a dirt road",
+  "right": false
+ },
+ "n1|cocofit0_0013": {
+  "draft": "a closeup of a bunch of flowers sitting in a cup",
+  "primary": "a closeup of a bunch of flowers sitting on a table",
+  "cascade": "a closeup of a bunch of flowers sitting on a table",
+  "retold": "a closeup of a bunch of flowers sitting on a table",
+  "right": true
+ },
+ "n1|cocofit0_0078": {
+  "draft": "a miniature model of cars is stuck into a toy kitchen",
+  "primary": "a miniature model of a plane is flying through the air",
+  "cascade": "a miniature model of a plane is flying through the air",
+  "retold": "a miniature model of a plane is flying through the air",
+  "right": false
+ },
+ "n1|cocofit0_0135": {
+  "draft": "a woman in a red cardigan and blue dress is standing in front of some cars holding a clear umbrella",
+  "primary": "a woman in a red cardigan and blue dress is standing in front of a group of people holding umbrellas",
+  "cascade": "a woman in a red cardigan and blue dress is standing in front of a group of people holding umbrellas",
+  "retold": "a woman in a red cardigan and blue dress is standing in front of a group of people holding umbrellas",
+  "right": true
+ },
+ "n1|cocofit0_0179": {
+  "draft": "a room with chairs a laptop two laptops and a large screen",
+  "primary": "a room with two laptop computers and a projector screen",
+  "cascade": "a room with two laptop computers and a projector screen",
+  "retold": "a room with two laptop computers and a projector screen",
+  "right": true
+ },
+ "n1|cocofit0_0420": {
+  "draft": "the laptop computer is on the purple flower bed with the animal in the background",
+  "primary": "the laptop computer with the animal in the background",
+  "cascade": "the laptop computer with the animal in the background",
+  "retold": "the laptop computer with the animal in the background",
+  "right": true
+ },
+ "n1|cocofit0_0478": {
+  "draft": "the man is riding his bicycle in the intersection of the city road",
+  "primary": "the man is walking down the street in the middle of the street",
+  "cascade": "the man is walking down the street in the middle of the street",
+  "retold": "the man is walking down the street in the middle of the street",
+  "right": false
+ },
+ "n1|cocofit0_0661": {
+  "draft": "a man in a red jacket holds a chocolate covered cup of ice cream",
+  "primary": "a man in a red jacket holds a chocolate covered ice cream cone",
+  "cascade": "a man in a red jacket holds a chocolate covered ice cream cone",
+  "retold": "a man in a red jacket holds a chocolate covered ice cream cone",
+  "right": true
+ },
+ "n1|cocofit1_0131": {
+  "draft": "a woman in an orange skirt and white cap prepares to hit a tennis ball",
+  "primary": "a woman in an orange skirt is playing tennis",
+  "cascade": "a woman in an orange skirt is playing tennis",
+  "retold": "a woman in an orange skirt is playing tennis",
+  "right": false
+ },
+ "n1|cocofit1_0260": {
+  "draft": "a well decorated living room with floral wallpaper and floral chairs",
+  "primary": "a well decorated living room with a floral wallpapered wall and a fireplace",
+  "cascade": "a well decorated living room with a floral wallpapered wall and a fireplace",
+  "retold": "a well decorated living room with a floral wallpapered wall and a fireplace",
+  "right": true
+ },
+ "n1|cocofit1_0282": {
+  "draft": "people on skis skiing down a snowy mountain",
+  "primary": "people are skiing down a snowy mountain",
+  "cascade": "people are skiing down a snowy mountain",
+  "retold": "people are skiing down a snowy mountain",
+  "right": true
+ },
+ "n1|cocofit1_0287": {
+  "draft": "children with bright colored paper umbrellas",
+  "primary": "children are playing with colorful paper decorations",
+  "cascade": "children are playing with colorful paper decorations",
+  "retold": "children are playing with colorful paper decorations",
+  "right": false
+ },
+ "n1|cocofit1_0471": {
+  "draft": "there are a lot of people at the beach with umbrellas and chairs",
+  "primary": "there are a lot of people at the beach with umbrellas",
+  "cascade": "there are a lot of people at the beach with umbrellas",
+  "retold": "there are a lot of people at the beach with umbrellas",
+  "right": true
+ },
+ "n1|cocofit1_0568": {
+  "draft": "a man with a large beard riding a motorcycle on the street",
+  "primary": "a man with a large beard is standing in the middle of the street",
+  "cascade": "a man with a large beard is standing in the middle of the street",
+  "retold": "a man with a large beard is standing in the middle of the street",
+  "right": false
+ },
+ "n1|cocofit1_0640": {
+  "draft": "a closeup shot of a horse s feet wearing colorful sequin shoes",
+  "primary": "a closeup of a pair of brightly painted shoes",
+  "cascade": "a closeup of a pair of brightly painted shoes",
+  "retold": "a closeup of a pair of brightly painted shoes",
+  "right": true
+ },
+ "n1|cocofit1_0642": {
+  "draft": "two women sitting on a porch near green chairs",
+  "primary": "two women sitting on a porch",
+  "cascade": "two women sitting on a porch",
+  "retold": "two women sitting on a porch",
+  "right": true
+ },
+ "n1|cocofit1_0676": {
+  "draft": "people looking up at a snowboard in the air",
+  "primary": "people looking up at a red flag in the air",
+  "cascade": "people looking up at a red flag in the air",
+  "retold": "people looking up at a red flag in the air",
+  "right": false
+ },
+ "n1|cocofit1_0764": {
+  "draft": "an empty spoon and a brown spoon rest on a table",
+  "primary": "an empty spoon and a brown spoon rest on a bamboo mat",
+  "cascade": "an empty spoon and a brown spoon rest on a bamboo mat",
+  "retold": "an empty spoon and a brown spoon rest on a bamboo mat",
+  "right": true
+ },
+ "n1|cocofit1_0775": {
+  "draft": "a person wearing a blue t shirt and a backpack is standing in front of some buildings",
+  "primary": "a person wearing a blue tshirt is standing in front of a building",
+  "cascade": "a person wearing a blue tshirt is standing in front of a building",
+  "retold": "a person wearing a blue tshirt is standing in front of a building",
+  "right": true
+ },
+ "n1|cocofit1_0879": {
+  "draft": "a woman holds a large purse in a street at night",
+  "primary": "a woman holds the leash of a dog on a leash",
+  "cascade": "a woman holds the leash of a dog on a leash",
+  "retold": "a woman holds the leash of a dog on a leash",
+  "right": true
+ },
+ "n1|cocofit1_0983": {
+  "draft": "a black and white dog is running on cement next to water bottles",
+  "primary": "a cat climbs onto a table in the desert",
+  "cascade": "a cat climbs onto a table in the desert",
+  "retold": "a cat climbs onto a table in the desert",
+  "right": false
+ },
+ "n1|cocofit2_0000": {
+  "draft": "a yellow and red flower arrangement in a store with chairs in the background",
+  "primary": "a yellow and red flower arrangement in a store",
+  "cascade": "a yellow and red flower arrangement in a store",
+  "retold": "a yellow and red flower arrangement in a store",
+  "right": true
+ },
+ "n1|cocofit2_0129": {
+  "draft": "a brown and white dog and a green tennis ball are standing in front of a fence",
+  "primary": "a brown and white dog is chewing on a green toy",
+  "cascade": "a brown and white dog is chewing on a green toy",
+  "retold": "a brown and white dog is chewing on a green toy",
+  "right": false
+ },
+ "n1|cocofit2_0148": {
+  "draft": "a tennis player on the court is about to hit a tennis ball",
+  "primary": "a man in a white shirt and black shorts is playing tennis",
+  "cascade": "a man in a white shirt and black shorts is playing tennis",
+  "retold": "a man in a white shirt and black shorts is playing tennis",
+  "right": true
+ },
+ "n1|cocofit2_0285": {
+  "draft": "a cat sits on a table",
+  "primary": "a cat sits on a white purse",
+  "cascade": "a cat sits on a white purse",
+  "retold": "a cat sits on a white purse",
+  "right": false
+ },
+ "n1|cocofit2_0350": {
+  "draft": "a woman is playing a game while another stands at the table",
+  "primary": "a woman is playing a game while another stands behind her",
+  "cascade": "a woman is playing a game while another stands behind her",
+  "retold": "a woman is playing a game while another stands behind her",
+  "right": false
+ },
+ "n1|cocofit2_0357": {
+  "draft": "a tennis player is holding a tennis racquet and ready to hit the ball",
+  "primary": "a man in a black shirt and blue shorts is playing tennis",
+  "cascade": "a man in a black shirt and blue shorts is playing tennis",
+  "retold": "a man in a black shirt and blue shorts is playing tennis",
+  "right": true
+ },
+ "n1|cocofit2_0423": {
+  "draft": "a chair and television are near the sliding glass door",
+  "primary": "a flat screen tv sits on a stand in front of a blue wall",
+  "cascade": "a flat screen tv sits on a stand in front of a blue wall",
+  "retold": "a flat screen tv sits on a stand in front of a blue wall",
+  "right": true
+ },
+ "n1|cocofit2_0659": {
+  "draft": "the white van is parked with bikes and scooters in the front of it",
+  "primary": "the white van is parked with bikes on the back",
+  "cascade": "the white van is parked with bikes on the back",
+  "retold": "the white van is parked with bikes on the back",
+  "right": true
+ },
+ "n1|cocofit2_0812": {
+  "draft": "a computer a stack of paperwork and a cup of coffee sit on a messy desk",
+  "primary": "an open laptop computer sitting on a desk covered with paperwork",
+  "cascade": "an open laptop computer sitting on a desk covered with paperwork",
+  "retold": "an open laptop computer sitting on a desk covered with paperwork",
+  "right": false
+ },
+ "n1|cocofit2_0893": {
+  "draft": "a bowl full of fruit and a cup of orange juice",
+  "primary": "a bowl full of fruit and a glass of orange juice",
+  "cascade": "a bowl full of fruit and a glass of orange juice",
+  "retold": "a bowl full of fruit and a glass of orange juice",
+  "right": true
+ },
+ "n1|cocofit2_0996": {
+  "draft": "a dining table and a couch sit at the center of a room",
+  "primary": "a kitchen and living room in a house",
+  "cascade": "a kitchen and living room in a house",
+  "retold": "a kitchen and living room in a house",
+  "right": true
+ },
+ "n2|cocofit0_0013": {
+  "draft": "a closeup of a bunch of flowers sitting in a cup",
+  "primary": "a closeup of a bunch of flowers sitting on a table",
+  "cascade": "a closeup of a bunch of flowers sitting on a table",
+  "retold": "a closeup of a bunch of flowers sitting on a table",
+  "right": true
+ },
+ "n2|cocofit0_0179": {
+  "draft": "a young man sits alone during an open presentation wearing white in the background while a young man in blue sits on the chair",
+  "primary": "a young man sits alone during an open presentation wearing white in the background while a young man in blue sits behind him",
+  "cascade": "a young man sits alone during an open presentation wearing white in the background while a young man in blue sits behind him",
+  "retold": "a young man sits alone during an open presentation wearing white in the background while a young man in blue sits behind him",
+  "right": true
+ },
+ "n2|cocofit0_0198": {
+  "draft": "the white cat has fur on its fur and is looking at the cat behind a book",
+  "primary": "the white cat has fur on its fur and is looking at the cat on the tv screen",
+  "cascade": "the white cat has fur on its fur and is looking at the cat on the tv screen",
+  "retold": "the white cat has fur on its fur and is looking at the cat on the tv screen",
+  "right": true
+ },
+ "n2|cocofit0_0201": {
+  "draft": "a man sits in a chair under a colored umbrella",
+  "primary": "a man sits at a table with an umbrella over his head",
+  "cascade": "a man sits at a table with an umbrella over his head",
+  "retold": "a man sits at a table with an umbrella over his head",
+  "right": true
+ },
+ "n2|cocofit0_0437": {
+  "draft": "the man sailing a sailboat",
+  "primary": "the man sailing a sail",
+  "cascade": "the man sailing a sail",
+  "retold": "the man sailing a sail",
+  "right": true
+ },
+ "n2|cocofit0_0661": {
+  "draft": "a dark haired man holding a don crisbee cup during an in store event",
+  "primary": "a dark haired man in a red sweater is eating a chocolate covered donut",
+  "cascade": "a dark haired man in a red sweater is eating a chocolate covered donut",
+  "retold": "a dark haired man in a red sweater is eating a chocolate covered donut",
+  "right": true
+ },
+ "n2|cocofit0_0714": {
+  "draft": "a big tree has fallen to several small chairs and a couch",
+  "primary": "a big tree has fallen to several small chairs",
+  "cascade": "a big tree has fallen to several small chairs",
+  "retold": "a big tree has fallen to several small chairs",
+  "right": false
+ },
+ "n2|cocofit0_0827": {
+  "draft": "a child sitting at a table with a computer and headphones on to a cup",
+  "primary": "a child sitting at a table with a computer and headphones on",
+  "cascade": "a child sitting at a table with a computer and headphones on",
+  "retold": "a child sitting at a table with a computer and headphones on",
+  "right": true
+ },
+ "n2|cocofit0_0847": {
+  "draft": "a large couch is covered with green cloth and a small grey cat lays on the couch and lies on pillows",
+  "primary": "a large couch is covered with green cloth and two dogs are sleeping on it",
+  "cascade": "a large couch is covered with green cloth and two dogs are sleeping on it",
+  "retold": "a large couch is covered with green cloth and two dogs are sleeping on it",
+  "right": false
+ },
+ "n2|cocofit0_0906": {
+  "draft": "many people with red shirts and backpacks are gathered in the center of a large square the buildings a gate and a pagoda in the far",
+  "primary": "many people with red shirts are gathered in the center of a large square the buildings a gate and a pagoda in the far",
+  "cascade": "many people with red shirts are gathered in the center of a large square the buildings a gate and a pagoda in the far",
+  "retold": "many people with red shirts are gathered in the center of a large square the buildings a gate and a pagoda in the far",
+  "right": true
+ },
+ "n2|cocofit0_0929": {
+  "draft": "young asian girl drinking beer while standing next to another young indian man holding wii on the table",
+  "primary": "young asian girl drinking beer while standing next to another young indian man holding wii game controller",
+  "cascade": "young asian girl drinking beer while standing next to another young indian man holding wii game controller",
+  "retold": "young asian girl drinking beer while standing next to another young indian man holding wii game controller",
+  "right": false
+ },
+ "n2|cocofit1_0046": {
+  "draft": "someone skiing in the snow with the blue jacket attached while skis uphill",
+  "primary": "someone skiing in the snow with the blue jacket attached while holding ski poles",
+  "cascade": "someone skiing in the snow with the blue jacket attached while holding ski poles",
+  "retold": "someone skiing in the snow with the blue jacket attached while holding ski poles",
+  "right": true
+ },
+ "n2|cocofit1_0178": {
+  "draft": "vegetables on the table at outdoor market",
+  "primary": "vegetables are on display at a farmer s market",
+  "cascade": "vegetables are on display at a farmer s market",
+  "retold": "vegetables are on display at a farmer s market",
+  "right": true
+ },
+ "n2|cocofit1_0260": {
+  "draft": "a well decorated room with floral wallpaper and chairs",
+  "primary": "a well decorated room with floral wallpaper and a fireplace",
+  "cascade": "a well decorated room with floral wallpaper and a fireplace",
+  "retold": "a well decorated room with floral wallpaper and a fireplace",
+  "right": true
+ },
+ "n2|cocofit1_0287": {
+  "draft": "children with bright colored paper umbrellas hanging from poles",
+  "primary": "children are playing with colorful paper decorations",
+  "cascade": "children are playing with colorful paper decorations",
+  "retold": "children are playing with colorful paper decorations",
+  "right": false
+ },
+ "n2|cocofit1_0464": {
+  "draft": "the cow on the motorcycle is going to a car in front of a man",
+  "primary": "the cow on the motorcycle is going for a ride",
+  "cascade": "the cow on the motorcycle is going for a ride",
+  "retold": "the cow on the motorcycle is going for a ride",
+  "right": true
+ },
+ "n2|cocofit1_0565": {
+  "draft": "an art space with three colored balls one with chairs and two chairs has the message dig on one beside it and a picture",
+  "primary": "an art space with three colored chairs and a blue and white sculpture",
+  "cascade": "an art space with three colored chairs and a blue and white sculpture",
+  "retold": "an art space with three colored chairs and a blue and white sculpture",
+  "right": false
+ },
+ "n2|cocofit1_0583": {
+  "draft": "a dog is running over surfboard with water behind him",
+  "primary": "a dog is running out of the water",
+  "cascade": "a dog is running out of the water",
+  "retold": "a dog is running out of the water",
+  "right": true
+ },
+ "n2|cocofit1_0642": {
+  "draft": "two women sitting on a porch near green chairs",
+  "primary": "two women sitting on a porch",
+  "cascade": "two women sitting on a porch",
+  "retold": "two women sitting on a porch",
+  "right": true
+ },
+ "n2|cocofit1_0764": {
+  "draft": "an empty spoon lays on an object and on a table",
+  "primary": "an empty spoon lays on an object on a bamboo mat",
+  "cascade": "an empty spoon lays on an object on a bamboo mat",
+  "retold": "an empty spoon lays on an object on a bamboo mat",
+  "right": true
+ },
+ "n2|cocofit1_0812": {
+  "draft": "a bedroom a bed with bedding covered shelves with items and a computer on a table",
+  "primary": "a bedroom a bed with bedding covered shelves with items and a computer",
+  "cascade": "a bedroom a bed with bedding covered shelves with items and a computer",
+  "retold": "a bedroom a bed with bedding covered shelves with items and a computer",
+  "right": true
+ },
+ "n2|cocofit1_0879": {
+  "draft": "a woman holds a large purse in a street at night",
+  "primary": "a woman holds the leash of a dog on a leash",
+  "cascade": "a woman holds the leash of a dog on a leash",
+  "retold": "a woman holds the leash of a dog on a leash",
+  "right": true
+ },
+ "n2|cocofit1_0983": {
+  "draft": "a brown and white dog is grabbing some of some glass and water",
+  "primary": "a cat climbs onto a table in the desert",
+  "cascade": "a cat climbs onto a table in the desert",
+  "retold": "a cat climbs onto a table in the desert",
+  "right": false
+ },
+ "n2|cocofit2_0026": {
+  "draft": "the girl in the white tennis uniform hits the tennis ball while holding the racket",
+  "primary": "a woman in a white tank top is playing tennis",
+  "cascade": "a woman in a white tank top is playing tennis",
+  "retold": "a woman in a white tank top is playing tennis",
+  "right": false
+ },
+ "n2|cocofit2_0129": {
+  "draft": "the brown and white dog and green balls together resting together in front of the fence",
+  "primary": "a brown dog is chewing on a green toy",
+  "cascade": "a brown dog is chewing on a green toy",
+  "retold": "a brown dog is chewing on a green toy",
+  "right": false
+ },
+ "n2|cocofit2_0227": {
+  "draft": "a surfer is riding a large white board in the water whilst riding on a paddle boat",
+  "primary": "a surfer is riding a large white board in the water whilst splashing",
+  "cascade": "a surfer is riding a large white board in the water whilst splashing",
+  "retold": "a surfer is riding a large white board in the water whilst splashing",
+  "right": true
+ },
+ "n2|cocofit2_0302": {
+  "draft": "a plated bowl with a dough pudding with powdered sugar and a cup of iced coffee with a drink nearby",
+  "primary": "a plated bowl with a dough pudding with powdered sugar on top",
+  "cascade": "a plated bowl with a dough pudding with powdered sugar on top",
+  "retold": "a plated bowl with a dough pudding with powdered sugar on top",
+  "right": false
+ },
+ "n2|cocofit2_0310": {
+  "draft": "a wooden table near potted plant are sitting on a tiled tile floor",
+  "primary": "a wooden bench with a plant on top of it",
+  "cascade": "a wooden bench with a plant on top of it",
+  "retold": "a wooden bench with a plant on top of it",
+  "right": false
+ },
+ "n2|cocofit2_0320": {
+  "draft": "one batter gets ready with the ball to be pitched while another catcher approaches behind",
+  "primary": "a baseball player is at bat on the field",
+  "cascade": "a baseball player is at bat on the field",
+  "retold": "a baseball player is at bat on the field",
+  "right": true
+ },
+ "n2|cocofit2_0350": {
+  "draft": "a woman wearing glasses and a coat is sitting at a table while a woman sits in between her",
+  "primary": "a woman wearing glasses and a coat is sitting on a couch playing a video game",
+  "cascade": "a woman wearing glasses and a coat is sitting on a couch playing a video game",
+  "retold": "a woman wearing glasses and a coat is sitting on a couch playing a video game",
+  "right": false
+ },
+ "n2|cocofit2_0370": {
+  "draft": "a woman holding a lit match and throwing her hand in a concentment near to the cup",
+  "primary": "a woman holding a lit match and throwing her hand in a concentment",
+  "cascade": "a woman holding a lit match and throwing her hand in a concentment",
+  "retold": "a woman holding a lit match and throwing her hand in a concentment",
+  "right": false
+ },
+ "n2|cocofit2_0423": {
+  "draft": "a chair television and bed are next to a wall",
+  "primary": "a flat screen tv sits on a stand in front of a blue wall",
+  "cascade": "a flat screen tv sits on a stand in front of a blue wall",
+  "retold": "a flat screen tv sits on a stand in front of a blue wall",
+  "right": true
+ },
+ "n2|cocofit2_0500": {
+  "draft": "a blue and red van is parked in the middle of a residential street with a house behind it",
+  "primary": "a red and black bus is parked on the side of the road",
+  "cascade": "a red and black bus is parked on the side of the road",
+  "retold": "a red and black bus is parked on the side of the road",
+  "right": false
+ },
+ "n2|cocofit2_0615": {
+  "draft": "boys riding skateboards in a lot behind trucks",
+  "primary": "boys riding skateboards in a lot",
+  "cascade": "boys riding skateboards in a lot",
+  "retold": "boys riding skateboards in a lot",
+  "right": false
+ },
+ "n2|cocofit2_0659": {
+  "draft": "motor scooters on a line lined up",
+  "primary": "a white truck is parked on the side of the road",
+  "cascade": "a white truck is parked on the side of the road",
+  "retold": "a white truck is parked on the side of the road",
+  "right": true
+ },
+ "n2|cocofit2_0759": {
+  "draft": "men practicing hitting balls",
+  "primary": "men practicing baseball drills",
+  "cascade": "men practicing baseball drills",
+  "retold": "men practicing baseball drills",
+  "right": true
+ },
+ "n2|cocofit2_0869": {
+  "draft": "a van is parked on a residential street",
+  "primary": "a red bus is parked on the side of the road",
+  "cascade": "a red bus is parked on the side of the road",
+  "retold": "a red bus is parked on the side of the road",
+  "right": false
+ },
+ "n2|cocofit2_0996": {
+  "draft": "a dining table and a couch sit at center of a kitchen in a barn cabin",
+  "primary": "a kitchen and living room in a house",
+  "cascade": "a kitchen and living room in a house",
+  "retold": "a kitchen and living room in a house",
+  "right": true
+ }
+}

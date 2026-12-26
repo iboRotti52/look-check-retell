@@ -1,0 +1,238 @@
+{
+ "all": {
+  "trained - LCR": {
+   "n": 102,
+   "better": 21,
+   "worse": 54,
+   "tie": 27,
+   "score": [
+    -0.49,
+    -0.752,
+    -0.228
+   ],
+   "absent": {
+    "LCR": 23,
+    "trained": 17
+   },
+   "broken": {
+    "LCR": 1,
+    "trained": 3
+   }
+  },
+  "trained - B0": {
+   "n": 102,
+   "better": 63,
+   "worse": 13,
+   "tie": 26,
+   "score": [
+    0.706,
+    0.495,
+    0.904
+   ],
+   "absent": {
+    "B0": 77,
+    "trained": 17
+   },
+   "broken": {
+    "B0": 1,
+    "trained": 3
+   }
+  },
+  "LCR - B0": {
+   "n": 101,
+   "better": 70,
+   "worse": 11,
+   "tie": 20,
+   "score": [
+    1.208,
+    0.93,
+    1.485
+   ],
+   "absent": {
+    "B0": 76,
+    "LCR": 22
+   },
+   "broken": {
+    "B0": 1,
+    "LCR": 1
+   }
+  }
+ },
+ "beam": {
+  "trained - LCR": {
+   "n": 24,
+   "better": 6,
+   "worse": 15,
+   "tie": 3,
+   "score": [
+    -0.542,
+    -1.167,
+    0.167
+   ],
+   "absent": {
+    "LCR": 6,
+    "trained": 3
+   },
+   "broken": {
+    "LCR": 0,
+    "trained": 1
+   }
+  },
+  "trained - B0": {
+   "n": 24,
+   "better": 15,
+   "worse": 3,
+   "tie": 6,
+   "score": [
+    0.75,
+    0.375,
+    1.167
+   ],
+   "absent": {
+    "B0": 19,
+    "trained": 3
+   },
+   "broken": {
+    "B0": 0,
+    "trained": 1
+   }
+  },
+  "LCR - B0": {
+   "n": 23,
+   "better": 17,
+   "worse": 4,
+   "tie": 2,
+   "score": [
+    1.348,
+    0.739,
+    1.957
+   ],
+   "absent": {
+    "B0": 18,
+    "LCR": 5
+   },
+   "broken": {
+    "B0": 0,
+    "LCR": 0
+   }
+  }
+ },
+ "fit": {
+  "trained - LCR": {
+   "n": 48,
+   "better": 9,
+   "worse": 21,
+   "tie": 18,
+   "score": [
+    -0.417,
+    -0.729,
+    -0.104
+   ],
+   "absent": {
+    "LCR": 13,
+    "trained": 8
+   },
+   "broken": {
+    "LCR": 1,
+    "trained": 1
+   }
+  },
+  "trained - B0": {
+   "n": 48,
+   "better": 30,
+   "worse": 4,
+   "tie": 14,
+   "score": [
+    0.812,
+    0.542,
+    1.083
+   ],
+   "absent": {
+    "B0": 41,
+    "trained": 8
+   },
+   "broken": {
+    "B0": 1,
+    "trained": 1
+   }
+  },
+  "LCR - B0": {
+   "n": 48,
+   "better": 33,
+   "worse": 2,
+   "tie": 13,
+   "score": [
+    1.229,
+    0.875,
+    1.584
+   ],
+   "absent": {
+    "B0": 41,
+    "LCR": 13
+   },
+   "broken": {
+    "B0": 1,
+    "LCR": 1
+   }
+  }
+ },
+ "git": {
+  "trained - LCR": {
+   "n": 30,
+   "better": 6,
+   "worse": 18,
+   "tie": 6,
+   "score": [
+    -0.567,
+    -1.0,
+    -0.1
+   ],
+   "absent": {
+    "LCR": 4,
+    "trained": 6
+   },
+   "broken": {
+    "LCR": 0,
+    "trained": 1
+   }
+  },
+  "trained - B0": {
+   "n": 30,
+   "better": 18,
+   "worse": 6,
+   "tie": 6,
+   "score": [
+    0.5,
+    0.033,
+    0.933
+   ],
+   "absent": {
+    "B0": 17,
+    "trained": 6
+   },
+   "broken": {
+    "B0": 0,
+    "trained": 1
+   }
+  },
+  "LCR - B0": {
+   "n": 30,
+   "better": 20,
+   "worse": 5,
+   "tie": 5,
+   "score": [
+    1.067,
+    0.533,
+    1.6
+   ],
+   "absent": {
+    "B0": 17,
+    "LCR": 4
+   },
+   "broken": {
+    "B0": 0,
+    "LCR": 0
+   }
+  }
+ }
+}

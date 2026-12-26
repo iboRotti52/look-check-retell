@@ -1,0 +1,357 @@
+{
+ "settled_non_person": 196,
+ "left_out": {
+  "person": 66,
+  "no stored answer: dirt": 3,
+  "no stored answer: car park": 1,
+  "no stored answer: drink": 2,
+  "no stored answer: hill": 2,
+  "no stored answer: grass": 2,
+  "no stored answer: ball": 3,
+  "no stored answer: bicycle": 2,
+  "no stored answer: crowd": 1,
+  "no stored answer: rock": 2,
+  "no stored answer: soccer": 1,
+  "no stored answer: wetsuit": 1,
+  "no stored answer: rail": 1,
+  "no stored answer: store": 1,
+  "no stored answer: snow": 1,
+  "no stored answer: skateboard": 2,
+  "no stored answer: uniform": 1,
+  "no stored answer: baseball": 1,
+  "no stored answer: ski": 1,
+  "no stored answer: motorcycle": 1,
+  "no stored answer: swimsuit": 2,
+  "no stored answer: wall": 1
+ },
+ "all": {
+  "n": 196,
+  "absent": 24,
+  "vqa_word": [
+   0.803,
+   [
+    0.716,
+    0.89
+   ]
+  ],
+  "vqa_yes": [
+   0.818,
+   [
+    0.739,
+    0.891
+   ]
+  ],
+  "vqa_ens": [
+   0.83,
+   [
+    0.757,
+    0.901
+   ]
+  ],
+  "itm_full": [
+   0.705,
+   [
+    0.6,
+    0.802
+   ]
+  ],
+  "itm_drop": [
+   0.609,
+   [
+    0.462,
+    0.755
+   ]
+  ],
+  "itm_crop_att": [
+   0.709,
+   [
+    0.579,
+    0.83
+   ]
+  ],
+  "doubt < 0.1": {
+   "absent": 1,
+   "there": 1
+  },
+  "doubt < 0.3": {
+   "absent": 2,
+   "there": 2
+  },
+  "doubt < 0.5": {
+   "absent": 4,
+   "there": 3
+  },
+  "doubt < 0.7": {
+   "absent": 7,
+   "there": 9
+  },
+  "doubt < 0.9": {
+   "absent": 11,
+   "there": 15
+  }
+ },
+ "unsaid": {
+  "n": 117,
+  "absent": 21,
+  "vqa_word": [
+   0.781,
+   [
+    0.666,
+    0.883
+   ]
+  ],
+  "vqa_yes": [
+   0.781,
+   [
+    0.671,
+    0.881
+   ]
+  ],
+  "vqa_ens": [
+   0.803,
+   [
+    0.699,
+    0.897
+   ]
+  ],
+  "itm_full": [
+   0.654,
+   [
+    0.531,
+    0.775
+   ]
+  ],
+  "itm_drop": [
+   0.583,
+   [
+    0.412,
+    0.745
+   ]
+  ],
+  "itm_crop_att": [
+   0.742,
+   [
+    0.614,
+    0.863
+   ]
+  ],
+  "doubt < 0.1": {
+   "absent": 1,
+   "there": 1
+  },
+  "doubt < 0.3": {
+   "absent": 2,
+   "there": 2
+  },
+  "doubt < 0.5": {
+   "absent": 4,
+   "there": 3
+  },
+  "doubt < 0.7": {
+   "absent": 7,
+   "there": 7
+  },
+  "doubt < 0.9": {
+   "absent": 10,
+   "there": 11
+  }
+ },
+ "outside the 80": {
+  "n": 138,
+  "absent": 13,
+  "vqa_word": [
+   0.793,
+   [
+    0.639,
+    0.909
+   ]
+  ],
+  "vqa_yes": [
+   0.797,
+   [
+    0.657,
+    0.907
+   ]
+  ],
+  "vqa_ens": [
+   0.803,
+   [
+    0.666,
+    0.912
+   ]
+  ],
+  "itm_full": [
+   0.666,
+   [
+    0.482,
+    0.825
+   ]
+  ],
+  "itm_drop": [
+   0.639,
+   [
+    0.476,
+    0.776
+   ]
+  ],
+  "itm_crop_att": [
+   0.562,
+   [
+    0.348,
+    0.753
+   ]
+  ],
+  "doubt < 0.1": {
+   "absent": 0,
+   "there": 1
+  },
+  "doubt < 0.3": {
+   "absent": 1,
+   "there": 2
+  },
+  "doubt < 0.5": {
+   "absent": 2,
+   "there": 2
+  },
+  "doubt < 0.7": {
+   "absent": 4,
+   "there": 7
+  },
+  "doubt < 0.9": {
+   "absent": 6,
+   "there": 13
+  }
+ },
+ "outside, unsaid": {
+  "n": 97,
+  "absent": 11,
+  "vqa_word": [
+   0.794,
+   [
+    0.639,
+    0.917
+   ]
+  ],
+  "vqa_yes": [
+   0.774,
+   [
+    0.612,
+    0.915
+   ]
+  ],
+  "vqa_ens": [
+   0.789,
+   [
+    0.637,
+    0.919
+   ]
+  ],
+  "itm_full": [
+   0.662,
+   [
+    0.448,
+    0.836
+   ]
+  ],
+  "itm_drop": [
+   0.609,
+   [
+    0.418,
+    0.769
+   ]
+  ],
+  "itm_crop_att": [
+   0.612,
+   [
+    0.397,
+    0.821
+   ]
+  ],
+  "doubt < 0.1": {
+   "absent": 0,
+   "there": 1
+  },
+  "doubt < 0.3": {
+   "absent": 1,
+   "there": 2
+  },
+  "doubt < 0.5": {
+   "absent": 2,
+   "there": 2
+  },
+  "doubt < 0.7": {
+   "absent": 4,
+   "there": 6
+  },
+  "doubt < 0.9": {
+   "absent": 5,
+   "there": 10
+  }
+ },
+ "inside the 80": {
+  "n": 58,
+  "absent": 11,
+  "vqa_word": [
+   0.845,
+   [
+    0.701,
+    0.957
+   ]
+  ],
+  "vqa_yes": [
+   0.884,
+   [
+    0.763,
+    0.974
+   ]
+  ],
+  "vqa_ens": [
+   0.896,
+   [
+    0.778,
+    0.981
+   ]
+  ],
+  "itm_full": [
+   0.828,
+   [
+    0.709,
+    0.925
+   ]
+  ],
+  "itm_drop": [
+   0.576,
+   [
+    0.324,
+    0.822
+   ]
+  ],
+  "itm_crop_att": [
+   0.911,
+   [
+    0.8,
+    0.988
+   ]
+  ],
+  "doubt < 0.1": {
+   "absent": 1,
+   "there": 0
+  },
+  "doubt < 0.3": {
+   "absent": 1,
+   "there": 0
+  },
+  "doubt < 0.5": {
+   "absent": 2,
+   "there": 1
+  },
+  "doubt < 0.7": {
+   "absent": 3,
+   "there": 2
+  },
+  "doubt < 0.9": {
+   "absent": 5,
+   "there": 2
+  }
+ }
+}

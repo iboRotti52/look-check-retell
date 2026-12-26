@@ -1,0 +1,157 @@
+{
+ "both vs LCR, all": {
+  "n": 126,
+  "better": 34,
+  "worse": 43,
+  "tie": 49,
+  "mean": -0.02,
+  "ci95": [
+   -0.22,
+   0.18
+  ],
+  "fault": [
+   15,
+   18
+  ]
+ },
+ "both vs LCR, act": {
+  "n": 80,
+  "better": 22,
+  "worse": 28,
+  "tie": 30,
+  "mean": -0.04,
+  "ci95": [
+   -0.3,
+   0.23
+  ],
+  "fault": [
+   7,
+   7
+  ]
+ },
+ "both vs LCR, say": {
+  "n": 46,
+  "better": 12,
+  "worse": 15,
+  "tie": 19,
+  "mean": 0.0,
+  "ci95": [
+   -0.27,
+   0.29
+  ],
+  "fault": [
+   8,
+   11
+  ]
+ },
+ "both vs LCR, ours": {
+  "n": 41,
+  "better": 10,
+  "worse": 13,
+  "tie": 18,
+  "mean": -0.07,
+  "ci95": [
+   -0.37,
+   0.22
+  ],
+  "fault": [
+   5,
+   8
+  ]
+ },
+ "both vs LCR, GIT": {
+  "n": 85,
+  "better": 24,
+  "worse": 30,
+  "tie": 31,
+  "mean": 0.0,
+  "ci95": [
+   -0.24,
+   0.24
+  ],
+  "fault": [
+   10,
+   10
+  ]
+ },
+ "both vs B0, all": {
+  "n": 101,
+  "better": 54,
+  "worse": 22,
+  "tie": 25,
+  "mean": 0.67,
+  "ci95": [
+   0.38,
+   0.96
+  ],
+  "fault": [
+   42,
+   16
+  ]
+ },
+ "both vs B0, act": {
+  "n": 55,
+  "better": 23,
+  "worse": 16,
+  "tie": 16,
+  "mean": 0.27,
+  "ci95": [
+   -0.1,
+   0.66
+  ],
+  "fault": [
+   8,
+   5
+  ]
+ },
+ "both vs B0, say": {
+  "n": 46,
+  "better": 31,
+  "worse": 6,
+  "tie": 9,
+  "mean": 1.15,
+  "ci95": [
+   0.76,
+   1.55
+  ],
+  "fault": [
+   34,
+   11
+  ]
+ },
+ "both vs B0, ours": {
+  "n": 31,
+  "better": 13,
+  "worse": 7,
+  "tie": 11,
+  "mean": 0.26,
+  "ci95": [
+   -0.13,
+   0.65
+  ],
+  "fault": [
+   10,
+   8
+  ]
+ },
+ "both vs B0, GIT": {
+  "n": 70,
+  "better": 41,
+  "worse": 15,
+  "tie": 14,
+  "mean": 0.86,
+  "ci95": [
+   0.51,
+   1.19
+  ],
+  "fault": [
+   32,
+   8
+  ]
+ },
+ "gate": {
+  "all": false,
+  "act": false,
+  "say": false
+ }
+}

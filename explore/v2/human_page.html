@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Altyazı değerlendirme</title>
+<style>:root{color-scheme:light}body{font:16px/1.45 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:14px;color:#1c2430;background:#fafafa}
+button{font:inherit;padding:8px 14px;border:1px solid #8a94a3;border-radius:7px;background:#fff;cursor:pointer}button.on{background:#1f5fae;color:#fff;border-color:#1f5fae}
+img{display:block;max-width:100%;max-height:46vh;margin:10px auto;border-radius:6px}.cap{background:#fff;border:1px solid #d4d9e0;border-radius:9px;padding:10px 12px;margin:10px 0}
+.w{display:inline-block;padding:3px 5px;margin:1px;border-radius:5px;cursor:pointer;font-size:19px;border:0;background:none}.w:hover{background:#e7edf5}.w.bad{background:#c62f2f;color:#fff;text-decoration:line-through}
+label{margin-right:16px;cursor:pointer}.bar{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.warn{color:#a02020;min-height:1.4em}li{margin:4px 0}[hidden]{display:none!important}</style></head><body>
+<div id="intro"><h1>Cümle fotoğrafa uyuyor mu?</h1><p>Yaklaşık 20 dakika, 40 fotoğraf. Her fotoğrafın altında iki ile dört İngilizce cümle var. Hangisini hangi sistemin yazdığını bilmiyorsun; tahmin etmeye çalışma.</p>
+<ol><li><b>Yanlış kelimeye tıkla.</b> Fotoğrafa uymayan her kelimeyi işaretle: olmayan nesne, yanlış kişi, sayı, renk ya da eylem (üç çocuğa "two", oğlana "girl"). Makul bir ad doğrudur (couch / sofa). Fotoğraftan anlaşılmayan şeyi yanlış sayma.</li>
+<li><b>Her cümleye bir not ver:</b> <i>Doğru</i>: fotoğrafa uyuyor. <i>Küçük kusur</i>: genel olarak doğru, ama küçük bir ayrıntı yanlış ya da İngilizcesi biraz bozuk. <i>Yanlış</i>: önemli bir şey yanlış ya da cümle anlaşılmıyor.</li>
+<li>Kısa cümle, doğruysa doğrudur. Eksik ayrıntı kusur sayılmaz.</li><li>Karar veremiyorsan yine en yakın notu ver ve "Emin değilim"i işaretle.</li></ol>
+<p>Kimseyle konuşmadan tek başına yap. Cevaplar bu tarayıcıda saklanır; kapatıp aynı tarayıcıda devam edebilirsin. Bitince CSV dosyasını indirip gönder. Fotoğraflar veri setine ait: bu dosyayı herkese açık bir yere koyma.</p>
+<p><b>Sana verilen numarayı seç:</b></p><div id="people" class="bar" style="justify-content:flex-start"></div></div>
+<div id="task" hidden><div class="bar"><b id="prog"></b><button id="help">Yönerge</button></div><img id="im" alt="Değerlendirilecek görüntü"><div id="caps"></div>
+<p><label><input type="checkbox" id="unsure"> Emin değilim</label></p><p class="warn" id="warn" role="alert"></p>
+<div class="bar"><button id="prev">← Önceki</button><button id="next">Sonraki →</button></div></div>
+<div id="done" hidden><h1>Bitti, teşekkürler</h1><p id="left"></p><button id="csv">CSV indir</button> <button id="back">Cevaplara dön</button></div>
+<script>
+const NAME=__NAME__,N=__PEOPLE__,ALL=__ITEMS__,$=i=>document.getElementById(i),L="abcdefghij";let me=0,items=[],k=0,A={};
+const key=()=>"judge_"+NAME+"_"+me,show=x=>["intro","task","done"].forEach(i=>$(i).hidden=i!==x);
+function save(){try{localStorage.setItem(key(),JSON.stringify(A))}catch(e){$("warn").textContent="Tarayıcı kaydedemiyor: bitirmeden sayfayı kapatma."}}
+function blank(t){return{wrong:t.captions.map(_=>[]),grade:t.captions.map(_=>null),unsure:0}}
+for(let i=1;i<=N;i++){const b=document.createElement("button");b.textContent="Kişi "+i;b.onclick=()=>{me=i;try{A=JSON.parse(localStorage.getItem(key())||"{}")}catch(e){A={}}
+ items=ALL.filter(t=>t.people.includes(i));const f=items.findIndex(t=>!ok(t));if(f<0){finish()}else{k=f;show("task");draw()}};$("people").append(b)}
+const ok=t=>A[t.item]&&A[t.item].grade.every(g=>g!==null);
+function draw(){const t=items[k],a=A[t.item]=A[t.item]||blank(t);$("prog").textContent=`Görüntü ${k+1} / ${items.length}`;$("im").src="data:image/jpeg;base64,"+t.img;$("warn").textContent="";
+ const C=$("caps");C.textContent="";t.captions.forEach((c,j)=>{const d=document.createElement("div");d.className="cap";const h=document.createElement("b");h.textContent=(j+1)+". ";d.append(h);
+  c.split(" ").forEach((w,p)=>{const s=document.createElement("button");s.className="w"+(a.wrong[j].includes(p)?" bad":"");s.textContent=w;s.setAttribute("aria-pressed",a.wrong[j].includes(p));s.onclick=()=>{a.wrong[j]=a.wrong[j].includes(p)?a.wrong[j].filter(x=>x!==p):[...a.wrong[j],p];save();draw()};d.append(s)});
+  const q=document.createElement("div");[[2,"Doğru"],[1,"Küçük kusur"],[0,"Yanlış"]].forEach(([v,x])=>{const b=document.createElement("button");b.textContent=x;b.className=a.grade[j]===v?"on":"";b.style.marginRight="8px";b.setAttribute("aria-pressed",a.grade[j]===v);b.onclick=()=>{a.grade[j]=v;save();draw()};q.append(b)});d.append(q);C.append(d)});
+ $("unsure").checked=!!a.unsure;$("prev").disabled=k===0}
+$("unsure").onchange=e=>{A[items[k].item].unsure=+e.target.checked;save()};$("prev").onclick=()=>{if(k){k--;draw()}};
+$("next").onclick=()=>{if(!ok(items[k])){$("warn").textContent="Önce her cümleye bir not ver.";return}if(k+1<items.length){k++;draw();scrollTo(0,0)}else finish()};
+$("help").onclick=()=>show("intro");$("back").onclick=()=>{k=0;show("task");draw()};
+const complete=()=>items.filter(ok);
+function finish(){const m=items.length-complete().length;$("left").textContent=m?m+" görüntü eksik; CSV yalnız tamamlananları içerir.":"Bütün görüntüler tamam. CSV'yi indirip gönder.";show("done")}
+function toCSV(){const R=["item,annotator,caption,grade,wrong_words,unsure"];complete().forEach(t=>{const a=A[t.item];t.captions.forEach((c,j)=>{const w=c.split(" ");R.push([t.item,"H"+me,L[j],a.grade[j],a.wrong[j].slice().sort((x,y)=>x-y).map(p=>w[p]).join(" "),a.unsure].join(","))})});return R.join("\n")+"\n"}
+$("csv").onclick=()=>{const u=document.createElement("a");u.href=URL.createObjectURL(new Blob([toCSV()],{type:"text/csv"}));u.download=`judge_${NAME}_H${me}.csv`;u.click()};
+</script></body></html>

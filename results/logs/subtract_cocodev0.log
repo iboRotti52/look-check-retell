@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 22442.63it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+cocodev0 S-s4 flagged images 44 changed 18 twin 18
+cocodev0 S-arb flagged images 30 changed 10 twin 10
+cocodev0 S-s4bel flagged images 26 changed 12 twin 12
+cocodev0 S-bel flagged images 137 changed 79 twin 79
+cocodev0 S-share flagged images 107 changed 59 twin 59
+cocodev0 S-s4 changed 18 of 1000
+cocodev0 S-s4@rand changed 18 of 1000
+cocodev0 S-arb changed 10 of 1000
+cocodev0 S-arb+rep changed 13 of 1000
+cocodev0 S-arb@rand changed 10 of 1000
+cocodev0 S-s4bel changed 12 of 1000
+cocodev0 S-s4bel@rand changed 12 of 1000
+cocodev0 S-bel changed 79 of 1000
+cocodev0 S-bel@rand changed 79 of 1000
+cocodev0 S-share changed 59 of 1000
+cocodev0 S-share@rand changed 59 of 1000

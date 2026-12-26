@@ -1,0 +1,26 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 18927.69it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 4612.68it/s]
+cocofit0 43 captions with a broken word
+cocofit0 0 / 41
+cocofit0 1000 drafts, 41 doubted, without a place from Look 0 changed 41
+cocofit1 23 captions with a broken word
+cocofit1 0 / 51
+cocofit1 50 / 51
+cocofit1 1000 drafts, 51 doubted, without a place from Look 0 changed 50
+cocofit2 28 captions with a broken word
+cocofit2 0 / 41
+cocofit2 1000 drafts, 41 doubted, without a place from Look 0 changed 41
+cocofit0-n1 65 captions with a broken word
+cocofit0-n1 0 / 81
+Traceback (most recent call last):
+  File "/content/job/explore/learned/eye_system.py", line 117, in <module>
+    run(s, W, metric, B, not a.no_rand)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/job/explore/learned/eye_system.py", line 99, in run
+    t = dict(system=pick_(some("re_look", "cut"), (e["re_look"], e["cut"])))
+                          ~~~~^^^^^^^^^^^^^^^^^^
+  File "/content/job/explore/learned/eye_system.py", line 98, in <lambda>
+    e, pool, lp, box = W.candidates(i, text, o, own[i], metric); believe = lambda x, i=i, o=o, k=kind: 0. if k == "rand" and x == o else B(seen[i][x]); some = lambda *keys: {e[k]: lp[e[k]] for k in keys if e[k]}; pick_ = lambda extra, order: choose(text, o, pool | extra, order, believe, said, real)
+                                                                                                                                                                                    ~~^^^^^^
+KeyError: 'a person in sunglasses and a gray sweat shirt is flying a colorful kite'

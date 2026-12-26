@@ -1,0 +1,16 @@
+{
+ "with clothes phrase": 370,
+ "n": 3000,
+ "draft": {
+  "all": 1.0212204069855662,
+  "with phrase": 0.7601822453354042
+ },
+ "no clothes phrase": {
+  "all": 1.0306460675189635,
+  "with phrase": 0.8258385533713248
+ },
+ "no colour word": {
+  "all": 1.0090667460875014,
+  "with phrase": 0.7896340013135734
+ }
+}

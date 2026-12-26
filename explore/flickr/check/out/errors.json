@@ -1,0 +1,52 @@
+{
+ "really absent among the unsaid": {
+  "all": 31,
+  "a_person_word": 5,
+  "another_COCO_object": 10,
+  "outside_COCO": 16,
+  "by_answer": {
+   "near": 4,
+   "rival": 9,
+   "silent": 18
+  },
+  "things": {
+   "car park": 1,
+   "shirt": 2,
+   "drink": 1,
+   "woman": 1,
+   "rope": 1,
+   "street": 1,
+   "man": 2,
+   "toy": 3,
+   "rock": 2,
+   "ball": 3,
+   "field": 1,
+   "table": 1,
+   "horse": 1,
+   "jacket": 2,
+   "phone": 1,
+   "couch": 1,
+   "bench": 2,
+   "ski": 1,
+   "floor": 1,
+   "dog": 1,
+   "girl": 1,
+   "boy": 1
+  }
+ },
+ "version 1 calls these absent (COCO objects, no person word) when it learns and calibrates": {
+  "yes": 11,
+  "no": 10
+ },
+ "half B, estimate": {
+  "claims": 6537,
+  "unsaid": 1203,
+  "really_wrong_and_unsaid": {
+   "near": 30,
+   "silent": 137,
+   "rival": 76
+  },
+  "share_of_claims": 0.037,
+  "rival_share_of_the_wrong": 0.31
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "draft": {
+  "absent": 82,
+  "broken": 14,
+  "score": 2.75
+ },
+ "pool": {
+  "absent": 13,
+  "broken": 3,
+  "score": 3.94
+ },
+ "loop": {
+  "absent": 16,
+  "broken": 4,
+  "score": 3.79
+ },
+ "pool vs draft": {
+  "better": 90,
+  "worse": 9,
+  "tie": 18,
+  "mean": 1.188,
+  "ci95": [
+   0.991,
+   1.393
+  ]
+ },
+ "loop vs draft": {
+  "better": 89,
+  "worse": 8,
+  "tie": 20,
+  "mean": 1.043,
+  "ci95": [
+   0.863,
+   1.222
+  ]
+ },
+ "loop vs pool": {
+  "better": 31,
+  "worse": 47,
+  "tie": 39,
+  "mean": -0.145,
+  "ci95": [
+   -0.359,
+   0.068
+  ]
+ }
+}

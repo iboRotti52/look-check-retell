@@ -1,0 +1,179 @@
+{
+ "beam": {
+  "LCR vs B0": {
+   "different": 185,
+   "better": 117,
+   "worse": 16,
+   "tie": 52,
+   "score": [
+    0.908,
+    0.741,
+    1.07
+   ],
+   "absent": [
+    78,
+    29
+   ],
+   "broken": [
+    11,
+    2
+   ]
+  },
+  "rerank vs B0": {
+   "different": 185,
+   "better": 114,
+   "worse": 22,
+   "tie": 49,
+   "score": [
+    0.865,
+    0.681,
+    1.038
+   ],
+   "absent": [
+    78,
+    29
+   ],
+   "broken": [
+    11,
+    2
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 36,
+   "better": 14,
+   "worse": 6,
+   "tie": 16,
+   "score": [
+    0.222,
+    -0.179,
+    0.632
+   ],
+   "absent": [
+    9,
+    9
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "git": {
+  "LCR vs B0": {
+   "different": 115,
+   "better": 83,
+   "worse": 9,
+   "tie": 23,
+   "score": [
+    0.991,
+    0.783,
+    1.191
+   ],
+   "absent": [
+    55,
+    11
+   ],
+   "broken": [
+    2,
+    0
+   ]
+  },
+  "rerank vs B0": {
+   "different": 115,
+   "better": 83,
+   "worse": 11,
+   "tie": 21,
+   "score": [
+    0.983,
+    0.774,
+    1.191
+   ],
+   "absent": [
+    55,
+    8
+   ],
+   "broken": [
+    2,
+    0
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 53,
+   "better": 11,
+   "worse": 14,
+   "tie": 28,
+   "score": [
+    0.019,
+    -0.22,
+    0.275
+   ],
+   "absent": [
+    3,
+    6
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "together": {
+  "LCR vs B0": {
+   "different": 300,
+   "better": 200,
+   "worse": 25,
+   "tie": 75,
+   "score": [
+    0.94,
+    0.801,
+    1.073
+   ],
+   "absent": [
+    133,
+    40
+   ],
+   "broken": [
+    13,
+    2
+   ]
+  },
+  "rerank vs B0": {
+   "different": 300,
+   "better": 197,
+   "worse": 33,
+   "tie": 70,
+   "score": [
+    0.91,
+    0.765,
+    1.053
+   ],
+   "absent": [
+    133,
+    37
+   ],
+   "broken": [
+    13,
+    2
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 89,
+   "better": 25,
+   "worse": 20,
+   "tie": 44,
+   "score": [
+    0.101,
+    -0.116,
+    0.329
+   ],
+   "absent": [
+    12,
+    15
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ }
+}

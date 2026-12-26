@@ -1,0 +1,512 @@
+{
+ "judge": "Claude, one fresh agent per round, blind (an AI judge)",
+ "rounds": {
+  "rehearse_coco_beam": {
+   "LCR vs B0": {
+    "different": 200,
+    "better": 132,
+    "worse": 20,
+    "tie": 48,
+    "score": [
+     1.035,
+     0.855,
+     1.21
+    ],
+    "absent": [
+     91,
+     24
+    ],
+    "broken": [
+     23,
+     5
+    ]
+   },
+   "rerank vs B0": {
+    "different": 200,
+    "better": 124,
+    "worse": 25,
+    "tie": 51,
+    "score": [
+     0.875,
+     0.7,
+     1.045
+    ],
+    "absent": [
+     91,
+     28
+    ],
+    "broken": [
+     23,
+     10
+    ]
+   },
+   "LCR vs rerank": {
+    "different": 78,
+    "better": 29,
+    "worse": 14,
+    "tie": 35,
+    "score": [
+     0.41,
+     0.152,
+     0.676
+    ],
+    "absent": [
+     15,
+     11
+    ],
+    "broken": [
+     6,
+     1
+    ]
+   }
+  },
+  "rehearse_coco_git": {
+   "LCR vs B0": {
+    "different": 151,
+    "better": 110,
+    "worse": 9,
+    "tie": 32,
+    "score": [
+     1.172,
+     0.987,
+     1.344
+    ],
+    "absent": [
+     72,
+     12
+    ],
+    "broken": [
+     20,
+     2
+    ]
+   },
+   "rerank vs B0": {
+    "different": 151,
+    "better": 105,
+    "worse": 13,
+    "tie": 33,
+    "score": [
+     1.053,
+     0.861,
+     1.232
+    ],
+    "absent": [
+     72,
+     14
+    ],
+    "broken": [
+     20,
+     3
+    ]
+   },
+   "LCR vs rerank": {
+    "different": 43,
+    "better": 16,
+    "worse": 6,
+    "tie": 21,
+    "score": [
+     0.419,
+     0.136,
+     0.727
+    ],
+    "absent": [
+     8,
+     6
+    ],
+    "broken": [
+     1,
+     0
+    ]
+   }
+  },
+  "rehearse_flickr_beam": {
+   "LCR vs B0": {
+    "different": 84,
+    "better": 48,
+    "worse": 9,
+    "tie": 27,
+    "score": [
+     0.738,
+     0.5,
+     0.964
+    ],
+    "absent": [
+     30,
+     12
+    ],
+    "broken": [
+     4,
+     2
+    ]
+   },
+   "rerank vs B0": {
+    "different": 84,
+    "better": 47,
+    "worse": 12,
+    "tie": 25,
+    "score": [
+     0.679,
+     0.44,
+     0.917
+    ],
+    "absent": [
+     30,
+     12
+    ],
+    "broken": [
+     4,
+     2
+    ]
+   },
+   "LCR vs rerank": {
+    "different": 15,
+    "better": 7,
+    "worse": 3,
+    "tie": 5,
+    "score": [
+     0.333,
+     -0.118,
+     0.778
+    ],
+    "absent": [
+     3,
+     3
+    ],
+    "broken": [
+     1,
+     1
+    ]
+   }
+  },
+  "rehearse_flickr_git": {
+   "LCR vs B0": {
+    "different": 161,
+    "better": 120,
+    "worse": 16,
+    "tie": 25,
+    "score": [
+     1.261,
+     1.068,
+     1.447
+    ],
+    "absent": [
+     97,
+     18
+    ],
+    "broken": [
+     7,
+     1
+    ]
+   },
+   "rerank vs B0": {
+    "different": 161,
+    "better": 113,
+    "worse": 18,
+    "tie": 30,
+    "score": [
+     1.143,
+     0.95,
+     1.329
+    ],
+    "absent": [
+     97,
+     24
+    ],
+    "broken": [
+     7,
+     1
+    ]
+   },
+   "LCR vs rerank": {
+    "different": 59,
+    "better": 19,
+    "worse": 8,
+    "tie": 32,
+    "score": [
+     0.322,
+     0.109,
+     0.564
+    ],
+    "absent": [
+     13,
+     7
+    ],
+    "broken": [
+     0,
+     0
+    ]
+   }
+  },
+  "coco together": {
+   "LCR vs B0": {
+    "different": 351,
+    "better": 242,
+    "worse": 29,
+    "tie": 80,
+    "score": [
+     1.094,
+     0.96,
+     1.229
+    ],
+    "absent": [
+     163,
+     36
+    ],
+    "broken": [
+     43,
+     7
+    ]
+   },
+   "rerank vs B0": {
+    "different": 351,
+    "better": 229,
+    "worse": 38,
+    "tie": 84,
+    "score": [
+     0.952,
+     0.81,
+     1.092
+    ],
+    "absent": [
+     163,
+     42
+    ],
+    "broken": [
+     43,
+     13
+    ]
+   },
+   "LCR vs rerank": {
+    "different": 121,
+    "better": 45,
+    "worse": 20,
+    "tie": 56,
+    "score": [
+     0.413,
+     0.2,
+     0.642
+    ],
+    "absent": [
+     23,
+     17
+    ],
+    "broken": [
+     7,
+     1
+    ]
+   }
+  },
+  "flickr together": {
+   "LCR vs B0": {
+    "different": 245,
+    "better": 168,
+    "worse": 25,
+    "tie": 52,
+    "score": [
+     1.082,
+     0.928,
+     1.247
+    ],
+    "absent": [
+     127,
+     30
+    ],
+    "broken": [
+     11,
+     3
+    ]
+   },
+   "rerank vs B0": {
+    "different": 245,
+    "better": 160,
+    "worse": 30,
+    "tie": 55,
+    "score": [
+     0.984,
+     0.827,
+     1.147
+    ],
+    "absent": [
+     127,
+     36
+    ],
+    "broken": [
+     11,
+     3
+    ]
+   },
+   "LCR vs rerank": {
+    "different": 74,
+    "better": 26,
+    "worse": 11,
+    "tie": 37,
+    "score": [
+     0.324,
+     0.118,
+     0.533
+    ],
+    "absent": [
+     16,
+     10
+    ],
+    "broken": [
+     1,
+     1
+    ]
+   }
+  },
+  "faults": {
+   "changed": 84,
+   "unchanged": 116,
+   "share_changed": 0.084,
+   "any_fault_percent": {
+    "B0": [
+     33.14,
+     25.83,
+     40.93
+    ],
+    "LCR": [
+     30.24,
+     23.03,
+     37.94
+    ],
+    "LCR_minus_B0": [
+     -2.9,
+     -3.9,
+     -1.9
+    ]
+   },
+   "in_changed_captions": [
+    65.5,
+    31.0
+   ],
+   "repaired": 32,
+   "spoiled": 3,
+   "kinds": {
+    "object": [
+     [
+      12.96,
+      7.72,
+      18.49
+     ],
+     [
+      12.16,
+      7.12,
+      17.78
+     ]
+    ],
+    "action": [
+     [
+      10.69,
+      6.15,
+      15.83
+     ],
+     [
+      9.69,
+      5.24,
+      14.91
+     ]
+    ],
+    "count": [
+     [
+      4.25,
+      1.19,
+      8.1
+     ],
+     [
+      4.35,
+      1.29,
+      8.2
+     ]
+    ],
+    "attribute": [
+     [
+      8.42,
+      4.47,
+      12.96
+     ],
+     [
+      6.62,
+      2.67,
+      11.26
+     ]
+    ],
+    "broken": [
+     [
+      0.4,
+      0.1,
+      0.8
+     ],
+     [
+      0.3,
+      0.0,
+      0.7
+     ]
+    ]
+   }
+  },
+  "Flickr8k-only Check: own, all": {
+   "own vs B0": {
+    "different": 200,
+    "better": 128,
+    "worse": 29,
+    "tie": 43,
+    "score": [
+     0.785,
+     0.602,
+     0.97
+    ],
+    "absent": [
+     99,
+     18
+    ],
+    "broken": [
+     10,
+     3
+    ]
+   }
+  },
+  "Flickr8k-only Check: own, our captioner": {
+   "own vs B0": {
+    "different": 69,
+    "better": 34,
+    "worse": 16,
+    "tie": 19,
+    "score": [
+     0.391,
+     0.087,
+     0.681
+    ],
+    "absent": [
+     24,
+     6
+    ],
+    "broken": [
+     5,
+     3
+    ]
+   }
+  },
+  "Flickr8k-only Check: own, GIT": {
+   "own vs B0": {
+    "different": 131,
+    "better": 94,
+    "worse": 13,
+    "tie": 24,
+    "score": [
+     0.992,
+     0.786,
+     1.191
+    ],
+    "absent": [
+     75,
+     12
+    ],
+    "broken": [
+     5,
+     0
+    ]
+   }
+  }
+ }
+}

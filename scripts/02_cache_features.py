@@ -61,6 +61,7 @@ if __name__ == "__main__":
     ap.add_argument("--bs", type=int, default=8)
     ap.add_argument("--only", default=None, choices=["A", "B"], help="OWLv2 on one half of train only")
     a = ap.parse_args()
+    config.require_frozen(*a.splits)
     t0 = time.time()
     for what in a.what:
         for split in a.splits:

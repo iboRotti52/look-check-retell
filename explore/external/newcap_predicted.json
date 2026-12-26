@@ -1,0 +1,40 @@
+{
+ "vitgpt2": {
+  "images": 2000,
+  "claims": 3010,
+  "doubted": 129,
+  "expected_wrong": 148.9,
+  "U": 6.572,
+  "interval_of_the_constants": [
+   6.217,
+   6.91
+  ]
+ },
+ "blipl": {
+  "images": 2000,
+  "claims": 3114,
+  "doubted": 73,
+  "expected_wrong": 106.5,
+  "U": 3.553,
+  "interval_of_the_constants": [
+   3.346,
+   3.75
+  ]
+ },
+ "blip2": {
+  "images": 2000,
+  "claims": 3187,
+  "doubted": 56,
+  "expected_wrong": 90.8,
+  "U": 2.65,
+  "interval_of_the_constants": [
+   2.489,
+   2.803
+  ]
+ },
+ "order": [
+  "blip2",
+  "blipl",
+  "vitgpt2"
+ ]
+}

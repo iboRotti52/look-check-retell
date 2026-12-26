@@ -1,0 +1,588 @@
+{
+ "cocofit": {
+  "pieces": 5638,
+  "faults": 1509,
+  "eye": {
+   "n": 3936,
+   "faults": 1041,
+   "pictures": 268,
+   "auroc": 0.642,
+   "ci95": [
+    0.602,
+    0.678
+   ]
+  },
+  "definition": {
+   "n": 3936,
+   "faults": 1041,
+   "pictures": 268,
+   "auroc": 0.645,
+   "ci95": [
+    0.617,
+    0.671
+   ]
+  },
+  "faults_naming_no_object": 468,
+  "marked_wrong": {
+   "names_an_absent_object": [
+    0.651,
+    573
+   ],
+   "all_objects_there": [
+    0.199,
+    3363
+   ],
+   "no_object": [
+    0.275,
+    1702
+   ]
+  },
+  "itm_all": {
+   "n": 4697,
+   "faults": 1260,
+   "pictures": 226,
+   "auroc": 0.762,
+   "ci95": [
+    0.739,
+    0.786
+   ]
+  },
+  "itm_objects": {
+   "n": 3388,
+   "faults": 899,
+   "pictures": 226,
+   "auroc": 0.793,
+   "ci95": [
+    0.767,
+    0.818
+   ]
+  },
+  "itm_no_object": {
+   "n": 1309,
+   "faults": 361,
+   "pictures": 201,
+   "auroc": 0.672,
+   "ci95": [
+    0.627,
+    0.717
+   ]
+  }
+ },
+ "cocodev": {
+  "pieces": 3263,
+  "faults": 854,
+  "eye": {
+   "n": 2243,
+   "faults": 574,
+   "pictures": 166,
+   "auroc": 0.646,
+   "ci95": [
+    0.587,
+    0.698
+   ]
+  },
+  "definition": {
+   "n": 2243,
+   "faults": 574,
+   "pictures": 166,
+   "auroc": 0.647,
+   "ci95": [
+    0.612,
+    0.681
+   ]
+  },
+  "faults_naming_no_object": 280,
+  "marked_wrong": {
+   "names_an_absent_object": [
+    0.663,
+    309
+   ],
+   "all_objects_there": [
+    0.191,
+    1934
+   ],
+   "no_object": [
+    0.275,
+    1020
+   ]
+  },
+  "itm_all": {
+   "n": 1735,
+   "faults": 426,
+   "pictures": 90,
+   "auroc": 0.741,
+   "ci95": [
+    0.694,
+    0.784
+   ]
+  },
+  "itm_objects": {
+   "n": 1217,
+   "faults": 274,
+   "pictures": 90,
+   "auroc": 0.761,
+   "ci95": [
+    0.705,
+    0.812
+   ]
+  },
+  "itm_no_object": {
+   "n": 518,
+   "faults": 152,
+   "pictures": 81,
+   "auroc": 0.683,
+   "ci95": [
+    0.611,
+    0.746
+   ]
+  }
+ },
+ "after_seeing": {
+  "cocofit one_object": {
+   "eye": {
+    "n": 2616,
+    "faults": 670,
+    "pictures": 263,
+    "auroc": 0.586,
+    "ci95": [
+     0.539,
+     0.633
+    ]
+   },
+   "definition": {
+    "n": 2616,
+    "faults": 670,
+    "pictures": 263,
+    "auroc": 0.598,
+    "ci95": [
+     0.569,
+     0.628
+    ]
+   },
+   "marked_wrong": {
+    "eye there, COCO there": [
+     2330,
+     0.21
+    ],
+    "eye there, COCO absent": [
+     53,
+     0.453
+    ],
+    "eye absent, COCO there": [
+     29,
+     0.586
+    ],
+    "eye absent, COCO absent": [
+     204,
+     0.686
+    ]
+   }
+  },
+  "cocofit one_object_not_person_max12words": {
+   "eye": {
+    "n": 1130,
+    "faults": 268,
+    "pictures": 238,
+    "auroc": 0.653,
+    "ci95": [
+     0.588,
+     0.717
+    ]
+   },
+   "definition": {
+    "n": 1130,
+    "faults": 268,
+    "pictures": 238,
+    "auroc": 0.631,
+    "ci95": [
+     0.59,
+     0.674
+    ]
+   },
+   "marked_wrong": {
+    "eye there, COCO there": [
+     998,
+     0.179
+    ],
+    "eye there, COCO absent": [
+     29,
+     0.414
+    ],
+    "eye absent, COCO there": [
+     16,
+     0.5
+    ],
+    "eye absent, COCO absent": [
+     87,
+     0.793
+    ]
+   }
+  },
+  "cocodev one_object": {
+   "eye": {
+    "n": 1598,
+    "faults": 402,
+    "pictures": 165,
+    "auroc": 0.62,
+    "ci95": [
+     0.557,
+     0.679
+    ]
+   },
+   "definition": {
+    "n": 1598,
+    "faults": 402,
+    "pictures": 165,
+    "auroc": 0.618,
+    "ci95": [
+     0.582,
+     0.654
+    ]
+   },
+   "marked_wrong": {
+    "eye there, COCO there": [
+     1413,
+     0.197
+    ],
+    "eye there, COCO absent": [
+     37,
+     0.351
+    ],
+    "eye absent, COCO there": [
+     13,
+     0.692
+    ],
+    "eye absent, COCO absent": [
+     135,
+     0.748
+    ]
+   }
+  },
+  "cocodev one_object_not_person_max12words": {
+   "eye": {
+    "n": 612,
+    "faults": 143,
+    "pictures": 146,
+    "auroc": 0.648,
+    "ci95": [
+     0.553,
+     0.735
+    ]
+   },
+   "definition": {
+    "n": 612,
+    "faults": 143,
+    "pictures": 146,
+    "auroc": 0.627,
+    "ci95": [
+     0.566,
+     0.686
+    ]
+   },
+   "marked_wrong": {
+    "eye there, COCO there": [
+     535,
+     0.176
+    ],
+    "eye there, COCO absent": [
+     23,
+     0.304
+    ],
+    "eye absent, COCO there": [
+     8,
+     0.625
+    ],
+    "eye absent, COCO absent": [
+     46,
+     0.804
+    ]
+   }
+  }
+ },
+ "controls": {
+  "cocofit": {
+   "all": {
+    "n": 4697,
+    "faults": 1260,
+    "pictures": 226,
+    "auroc": 0.762,
+    "ci95": [
+     0.739,
+     0.786
+    ]
+   },
+   "less_the_picture_mean": {
+    "n": 4697,
+    "faults": 1260,
+    "pictures": 226,
+    "auroc": 0.743,
+    "ci95": [
+     0.722,
+     0.766
+    ]
+   },
+   "length_only": {
+    "n": 4697,
+    "faults": 1260,
+    "pictures": 226,
+    "auroc": 0.517,
+    "ci95": [
+     0.487,
+     0.548
+    ]
+   },
+   "no_absent_object": {
+    "n": 4176,
+    "faults": 920,
+    "pictures": 226,
+    "auroc": 0.724,
+    "ci95": [
+     0.698,
+     0.75
+    ]
+   },
+   "objects_itm": {
+    "n": 3388,
+    "faults": 899,
+    "pictures": 226,
+    "auroc": 0.793,
+    "ci95": [
+     0.767,
+     0.818
+    ]
+   },
+   "objects_eye": {
+    "n": 3388,
+    "faults": 899,
+    "pictures": 226,
+    "auroc": 0.662,
+    "ci95": [
+     0.623,
+     0.697
+    ]
+   },
+   "objects_both": {
+    "n": 3388,
+    "faults": 899,
+    "pictures": 226,
+    "auroc": 0.769,
+    "ci95": [
+     0.743,
+     0.795
+    ]
+   },
+   "base_rate": 0.268,
+   "precision_top_tenth": 0.657,
+   "kind number": {
+    "n": 556,
+    "faults": 185,
+    "pictures": 150,
+    "auroc": 0.703,
+    "ci95": [
+     0.636,
+     0.772
+    ]
+   },
+   "kind colour": {
+    "n": 789,
+    "faults": 81,
+    "pictures": 171,
+    "auroc": 0.775,
+    "ci95": [
+     0.688,
+     0.845
+    ]
+   },
+   "kind position": {
+    "n": 763,
+    "faults": 247,
+    "pictures": 181,
+    "auroc": 0.768,
+    "ci95": [
+     0.721,
+     0.814
+    ]
+   },
+   "kind action": {
+    "n": 849,
+    "faults": 128,
+    "pictures": 157,
+    "auroc": 0.798,
+    "ci95": [
+     0.746,
+     0.848
+    ]
+   },
+   "other_picture": {
+    "n": 4697,
+    "faults": 1260,
+    "pictures": 226,
+    "auroc": 0.392,
+    "ci95": [
+     0.36,
+     0.424
+    ]
+   },
+   "true_minus_other": [
+    0.37,
+    [
+     0.323,
+     0.416
+    ]
+   ]
+  },
+  "cocodev": {
+   "all": {
+    "n": 1735,
+    "faults": 426,
+    "pictures": 90,
+    "auroc": 0.741,
+    "ci95": [
+     0.694,
+     0.784
+    ]
+   },
+   "less_the_picture_mean": {
+    "n": 1735,
+    "faults": 426,
+    "pictures": 90,
+    "auroc": 0.708,
+    "ci95": [
+     0.671,
+     0.746
+    ]
+   },
+   "length_only": {
+    "n": 1735,
+    "faults": 426,
+    "pictures": 90,
+    "auroc": 0.493,
+    "ci95": [
+     0.439,
+     0.546
+    ]
+   },
+   "no_absent_object": {
+    "n": 1548,
+    "faults": 303,
+    "pictures": 90,
+    "auroc": 0.696,
+    "ci95": [
+     0.645,
+     0.745
+    ]
+   },
+   "objects_itm": {
+    "n": 1217,
+    "faults": 274,
+    "pictures": 90,
+    "auroc": 0.761,
+    "ci95": [
+     0.705,
+     0.812
+    ]
+   },
+   "objects_eye": {
+    "n": 1217,
+    "faults": 274,
+    "pictures": 90,
+    "auroc": 0.712,
+    "ci95": [
+     0.632,
+     0.781
+    ]
+   },
+   "objects_both": {
+    "n": 1217,
+    "faults": 274,
+    "pictures": 90,
+    "auroc": 0.775,
+    "ci95": [
+     0.717,
+     0.827
+    ]
+   },
+   "base_rate": 0.246,
+   "precision_top_tenth": 0.595,
+   "kind number": {
+    "n": 216,
+    "faults": 54,
+    "pictures": 55,
+    "auroc": 0.705,
+    "ci95": [
+     0.595,
+     0.809
+    ]
+   },
+   "kind colour": {
+    "n": 323,
+    "faults": 33,
+    "pictures": 73,
+    "auroc": 0.774,
+    "ci95": [
+     0.649,
+     0.874
+    ]
+   },
+   "kind position": {
+    "n": 330,
+    "faults": 80,
+    "pictures": 71,
+    "auroc": 0.688,
+    "ci95": [
+     0.597,
+     0.779
+    ]
+   },
+   "kind action": {
+    "n": 312,
+    "faults": 34,
+    "pictures": 57,
+    "auroc": 0.6,
+    "ci95": [
+     0.461,
+     0.743
+    ]
+   },
+   "other_picture": {
+    "n": 1735,
+    "faults": 426,
+    "pictures": 90,
+    "auroc": 0.363,
+    "ci95": [
+     0.315,
+     0.415
+    ]
+   },
+   "true_minus_other": [
+    0.378,
+    [
+     0.288,
+     0.458
+    ]
+   ]
+  }
+ },
+ "sibling": {
+  "BLIP, ours": {
+   "n": 469,
+   "faults": 174,
+   "pictures": 469,
+   "auroc": 0.537,
+   "ci95": [
+    0.481,
+    0.592
+   ]
+  },
+  "GIT": {
+   "n": 29,
+   "faults": 12,
+   "pictures": 29,
+   "auroc": 0.564,
+   "ci95": [
+    0.309,
+    0.791
+   ]
+  }
+ }
+}

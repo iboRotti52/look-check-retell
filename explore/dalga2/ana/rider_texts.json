@@ -1,0 +1,86 @@
+{
+ "B|train_0126": {
+  "B0": "a snowboarder is in the air above the snow covered mountains",
+  "LCR": "a skier is in the air above the snow covered mountains"
+ },
+ "B|train_0266": {
+  "B0": "a snowboarder in the air",
+  "LCR": "a skier in the air"
+ },
+ "B|train_0446": {
+  "B0": "a skateboarder is doing a trick on a graffiti covered wall",
+  "LCR": "a bicyclist is doing a trick on a graffiti covered wall"
+ },
+ "B|train_1664": {
+  "B0": "a snowboarder in midair on a ramp",
+  "LCR": "a skier in midair on a ramp"
+ },
+ "B|train_2106": {
+  "B0": "a person is skiing down a snowy mountain",
+  "LCR": "a person is snowboarding down a snowy mountain"
+ },
+ "B|train_4457": {
+  "B0": "a skateboarder is doing a trick in front of a crowd",
+  "LCR": "a motorcyclist is doing a trick in front of a crowd"
+ },
+ "B|train_5519": {
+  "B0": "a snowboarder is in the air above a snowy mountain",
+  "LCR": "a skier is in the air above a snowy mountain"
+ },
+ "validation|validation_0179": {
+  "B0": "a snowboarder is in the air above a snowy mountain",
+  "LCR": "a skier is in the air above a snowy mountain"
+ },
+ "validation|validation_0209": {
+  "B0": "a skateboarder is doing a trick on a ramp",
+  "LCR": "a bicyclist is doing a trick on a ramp"
+ },
+ "validation|validation_0366": {
+  "B0": "a snowboarder is in the air above a sand mound",
+  "LCR": "a bicyclist is in the air above a sand mound"
+ },
+ "validation|validation_0581": {
+  "B0": "a skateboarder is doing a trick on a ramp",
+  "LCR": "a bicyclist is doing a trick on a ramp"
+ },
+ "validation|validation_0803": {
+  "B0": "a group of motorcyclists are performing tricks on a ramp",
+  "LCR": "a group of bicyclists are performing tricks on a ramp"
+ },
+ "cocofit0|cocofit0_0737": {
+  "B0": "a man is skiing down a snowy hill",
+  "LCR": "a man is snowboarding down a snowy hill"
+ },
+ "cocofit0|cocofit0_0991": {
+  "B0": "a man in a yellow jacket is snowboarding down a snowy hill",
+  "LCR": "a man in a yellow jacket is skiing down a snowy hill"
+ },
+ "cocofit1|cocofit1_0117": {
+  "B0": "a snowboarder is in the air above a ski course",
+  "LCR": "a skier is in the air above a ski course"
+ },
+ "cocodev1-n2|cocodev1_0963": {
+  "B0": "a skier is wearing a yellow jacket and is going into the tree",
+  "LCR": "a snowboarder is wearing a yellow jacket and is going into the tree"
+ },
+ "cocofit0-n1|cocofit0_0991": {
+  "B0": "a snowboarder wearing yellow is going downhill",
+  "LCR": "a skier wearing yellow is going downhill"
+ },
+ "cocofit0-n2|cocofit0_0144": {
+  "B0": "a group of snowboarders in the snow standing around with ski equipment with mountain range behind",
+  "LCR": "a group of skiers in the snow standing around with ski equipment with mountain range behind"
+ },
+ "cocofit0-n2|cocofit0_0567": {
+  "B0": "a skier wearing a snowsuit as part of his jump from a snow covered cliff to a snowboarding center",
+  "LCR": "a skier wearing a snowsuit as part of his jump from a snow covered cliff to a skiing center"
+ },
+ "cocofit0-n2|cocofit0_0988": {
+  "B0": "one lone snowboarder is skiing",
+  "LCR": "one lone skier is skiing"
+ },
+ "cocofit0-n2|cocofit0_0991": {
+  "B0": "a snowboarder wearing yellow is going downhill in midair",
+  "LCR": "a skier wearing yellow is going downhill in midair"
+ }
+}

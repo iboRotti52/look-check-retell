@@ -1,0 +1,118 @@
+{
+ "say it once": {
+  "n": 72,
+  "better": 69,
+  "worse": 0,
+  "tie": 3,
+  "mean": 1.778,
+  "ci95": [
+   1.611,
+   1.944
+  ],
+  "absent": [
+   18,
+   9
+  ],
+  "broken": [
+   68,
+   4
+  ]
+ },
+ "say it once, our captioner": {
+  "n": 35,
+  "better": 33,
+  "worse": 0,
+  "tie": 2,
+  "mean": 1.714,
+  "ci95": [
+   1.486,
+   1.943
+  ],
+  "absent": [
+   9,
+   6
+  ],
+  "broken": [
+   33,
+   2
+  ]
+ },
+ "play/look repairs, new": {
+  "n": 20,
+  "better": 10,
+  "worse": 6,
+  "tie": 4,
+  "mean": 0.25,
+  "ci95": [
+   -0.45,
+   0.95
+  ],
+  "absent": [
+   4,
+   4
+  ],
+  "broken": [
+   2,
+   1
+  ]
+ },
+ "other action repairs, new": {
+  "n": 45,
+  "better": 31,
+  "worse": 6,
+  "tie": 8,
+  "mean": 0.889,
+  "ci95": [
+   0.467,
+   1.289
+  ],
+  "absent": [
+   11,
+   7
+  ],
+  "broken": [
+   11,
+   6
+  ]
+ },
+ "play/look, new + verb_fit": {
+  "n": 42,
+  "better": 19,
+  "worse": 17,
+  "tie": 6,
+  "mean": 0.119,
+  "ci95": [
+   -0.405,
+   0.619
+  ],
+  "absent": [
+   null,
+   null
+  ],
+  "broken": [
+   null,
+   null
+  ]
+ },
+ "others, new + verb_fit": {
+  "n": 144,
+  "better": 92,
+  "worse": 21,
+  "tie": 31,
+  "mean": 0.75,
+  "ci95": [
+   0.549,
+   0.944
+  ],
+  "absent": [
+   null,
+   null
+  ],
+  "broken": [
+   null,
+   null
+  ]
+ },
+ "adopt say it once": true,
+ "adopt rule A": false
+}

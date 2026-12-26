@@ -24,6 +24,11 @@ class Claim:
     index: int        # word index in the tokenised caption
 
 
+def hyphen(text: str) -> str:
+    """The captioner's own spelling of 'tshirt'; 'sweatshirt' stays one word."""
+    return re.sub(r"\btshirt\b", "t - shirt", text)
+
+
 def words(caption: str) -> list[str]:
     """Lower-cased alphabetic words; 't-shirt' is normalised to 'tshirt'."""
     return _WORD.findall(caption.lower().replace("t-shirt", "tshirt").replace("t shirt", "tshirt"))

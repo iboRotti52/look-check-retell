@@ -1,0 +1,36 @@
+{
+ "COCO claims": {
+  "claims": 9695,
+  "wrong": 356,
+  "auroc": 0.8301,
+  "precision_at_half_recall": 0.12,
+  "objects_in_50_images": {
+   "claims": 5414,
+   "wrong": 190,
+   "auroc": 0.9445
+  },
+  "rarer_objects": {
+   "claims": 4281,
+   "wrong": 166,
+   "auroc": 0.7369
+  }
+ },
+ "cocodev": {
+  "U": [
+   -18.15,
+   -20.5,
+   -15.9
+  ],
+  "CHAIR_i": 2.29,
+  "CIDEr": 0.9257,
+  "doubted": 576
+ },
+ "validation": {
+  "doubted": 41,
+  "changed": 44
+ },
+ "validation-git": {
+  "doubted": 133,
+  "changed": 136
+ }
+}

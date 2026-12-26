@@ -1,0 +1,1774 @@
+[
+ {
+  "n": 1,
+  "id": "train_4417",
+  "draft": "a woman in a purple shirt is pushing a stroller while a man in a black shirt is pushing a stroller behind her.",
+  "said": [
+   "purple"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 2,
+  "id": "train_1017",
+  "draft": "three men in red bathing trunks are standing on rocks near a river.",
+  "said": [
+   "red"
+  ],
+  "noun": "trunks",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 3,
+  "id": "train_2296",
+  "draft": "a shirtless man in a black hat is falling off his knees while another man in a black hat watches.",
+  "said": [
+   "black"
+  ],
+  "noun": "hat",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 4,
+  "id": "train_3905",
+  "draft": "a boy in a red shirt is jumping on an inflatable toy.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 5,
+  "id": "train_2937",
+  "draft": "a woman in a red vest and white shirt is talking to a man in a blue vest.",
+  "said": [
+   "red"
+  ],
+  "noun": "vest",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 6,
+  "id": "train_5677",
+  "draft": "a man in a blue and yellow uniform is being hugged by another man in a blue and yellow uniform.",
+  "said": [
+   "blue",
+   "yellow"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 7,
+  "id": "train_5724",
+  "draft": "a man in a black shirt and white pants is talking to a woman in a green shirt and white pants.",
+  "said": [
+   "white"
+  ],
+  "noun": "pants",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 8,
+  "id": "train_3399",
+  "draft": "two blonde women in white shirts and blue jeans are playing a game.",
+  "said": [
+   "blue"
+  ],
+  "noun": "jeans",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 9,
+  "id": "train_0111",
+  "draft": "a woman in a green dress is playing the piano while a man in a green suit watches.",
+  "said": [
+   "green"
+  ],
+  "noun": "dress",
+  "astra": "U",
+  "clear_mixture": false
+ },
+ {
+  "n": 10,
+  "id": "train_2552",
+  "draft": "a woman in a white shirt and khaki pants is reading a book while a man in a blue shirt watches.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 11,
+  "id": "train_2939",
+  "draft": "a boy in a blue shirt is playing baseball with another boy in an orange shirt.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 12,
+  "id": "train_0780",
+  "draft": "a woman in a blue shirt and red pants is riding a skateboard on a bridge.",
+  "said": [
+   "red"
+  ],
+  "noun": "pants",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 13,
+  "id": "train_3341",
+  "draft": "a group of people in red shirts and black shorts are playing in a muddy area.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 14,
+  "id": "train_0880",
+  "draft": "a cheerleader in a red uniform is dancing on the field.",
+  "said": [
+   "red"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 15,
+  "id": "train_0120",
+  "draft": "two boys in black t - shirts stand on skateboards near a street sign.",
+  "said": [
+   "black"
+  ],
+  "noun": "shirts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 16,
+  "id": "train_1536",
+  "draft": "a man in a green jacket is skiing down a snowy mountain.",
+  "said": [
+   "green"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 17,
+  "id": "train_4084",
+  "draft": "a man in a black suit is playing with a brown dog.",
+  "said": [
+   "black"
+  ],
+  "noun": "suit",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 18,
+  "id": "train_5158",
+  "draft": "a boy in a white t - shirt and black shorts is running in a parking lot.",
+  "said": [
+   "black"
+  ],
+  "noun": "shorts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 19,
+  "id": "train_5005",
+  "draft": "two girls in blue shirts pose for a picture.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 20,
+  "id": "train_3228",
+  "draft": "a little girl in a white dress is holding a pink umbrella.",
+  "said": [
+   "white"
+  ],
+  "noun": "dress",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 21,
+  "id": "train_4984",
+  "draft": "a girl in a purple hat is sleeping on a wooden deck.",
+  "said": [
+   "purple"
+  ],
+  "noun": "hat",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 22,
+  "id": "train_5789",
+  "draft": "a baby in a red plaid shirt is being held high in the air.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 23,
+  "id": "train_1404",
+  "draft": "a woman in a red sweatshirt and a woman in a red sweatshirt pose for a picture.",
+  "said": [
+   "red"
+  ],
+  "noun": "sweatshirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 24,
+  "id": "train_5920",
+  "draft": "a young boy in a blue shirt and blue shorts is running on the street.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shorts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 25,
+  "id": "train_1295",
+  "draft": "a man in red shorts and a white helmet is surfing a waterfall.",
+  "said": [
+   "white"
+  ],
+  "noun": "helmet",
+  "astra": "S",
+  "clear_mixture": true
+ },
+ {
+  "n": 26,
+  "id": "train_4427",
+  "draft": "a woman in a pink bathing suit is standing in the water.",
+  "said": [
+   "pink"
+  ],
+  "noun": "suit",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 27,
+  "id": "train_3339",
+  "draft": "a little girl in a red coat is taking a picture.",
+  "said": [
+   "red"
+  ],
+  "noun": "coat",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 28,
+  "id": "train_4767",
+  "draft": "a man in a red shirt is rock climbing.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 29,
+  "id": "train_4875",
+  "draft": "a little girl in a pink dress is running on the sidewalk.",
+  "said": [
+   "pink"
+  ],
+  "noun": "dress",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 30,
+  "id": "train_0397",
+  "draft": "a man in an orange shirt is walking past a red and white car.",
+  "said": [
+   "orange"
+  ],
+  "noun": "shirt",
+  "astra": "S",
+  "clear_mixture": false
+ },
+ {
+  "n": 31,
+  "id": "train_0159",
+  "draft": "a football player in a red jersey is about to throw the ball.",
+  "said": [
+   "red"
+  ],
+  "noun": "jersey",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 32,
+  "id": "train_3608",
+  "draft": "a woman in a black dress is holding a bag of candy.",
+  "said": [
+   "black"
+  ],
+  "noun": "dress",
+  "astra": "N",
+  "clear_mixture": false
+ },
+ {
+  "n": 33,
+  "id": "train_4839",
+  "draft": "a girl in a green uniform is putting a yellow feather on another girl ' s head.",
+  "said": [
+   "green"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 34,
+  "id": "train_3189",
+  "draft": "a man in a black coat is standing in the middle of a busy street.",
+  "said": [
+   "black"
+  ],
+  "noun": "coat",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 35,
+  "id": "train_4981",
+  "draft": "a man in an orange shirt and blue jeans is standing next to a white dog.",
+  "said": [
+   "blue"
+  ],
+  "noun": "jeans",
+  "astra": "S",
+  "clear_mixture": true
+ },
+ {
+  "n": 36,
+  "id": "train_0787",
+  "draft": "a man in a blue shirt is standing next to a silver car while another man in a blue shirt is standing next to a silver car.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 37,
+  "id": "train_4925",
+  "draft": "a man in a blue tank top is standing next to a woman in a blue tank top.",
+  "said": [
+   "blue"
+  ],
+  "noun": "top",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 38,
+  "id": "train_5854",
+  "draft": "a man in a blue tank top and a black hat is standing in front of a group of people.",
+  "said": [
+   "blue"
+  ],
+  "noun": "top",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 39,
+  "id": "train_5989",
+  "draft": "a man in a black top hat and a white shirt is standing next to another man in a black suit and top hat.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 40,
+  "id": "train_2333",
+  "draft": "a man in a white t - shirt is kicking another man in black shorts.",
+  "said": [
+   "black"
+  ],
+  "noun": "shorts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 41,
+  "id": "train_1318",
+  "draft": "a girl in a pink coat is playing a video game.",
+  "said": [
+   "pink"
+  ],
+  "noun": "coat",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 42,
+  "id": "train_0070",
+  "draft": "a man in a blue shirt is holding a sign in the middle of the street.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 43,
+  "id": "train_3482",
+  "draft": "a girl in a pink shirt is standing in front of a group of people in a courtyard.",
+  "said": [
+   "pink"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 44,
+  "id": "train_2366",
+  "draft": "a basketball player in a white uniform is being guarded by a player in a red uniform.",
+  "said": [
+   "white"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 45,
+  "id": "train_3260",
+  "draft": "a soccer player in a blue jersey is jumping to catch the ball.",
+  "said": [
+   "blue"
+  ],
+  "noun": "jersey",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 46,
+  "id": "train_5404",
+  "draft": "a hockey player in a blue uniform is being pursued by another player in a red uniform.",
+  "said": [
+   "blue"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 47,
+  "id": "train_3834",
+  "draft": "a man in a red and black plaid shirt is wrestling a man in a black and red plaid shirt.",
+  "said": [
+   "black",
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "S",
+  "clear_mixture": false
+ },
+ {
+  "n": 48,
+  "id": "train_0648",
+  "draft": "a woman in a blue shirt is standing in the middle of a group of children.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 49,
+  "id": "train_1258",
+  "draft": "a woman in a purple tank top is looking at another woman in a purple tank top.",
+  "said": [
+   "purple"
+  ],
+  "noun": "top",
+  "astra": "S",
+  "clear_mixture": true
+ },
+ {
+  "n": 50,
+  "id": "train_1624",
+  "draft": "a girl in a pink shirt is riding on a yellow and blue trampoline.",
+  "said": [
+   "pink"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 51,
+  "id": "train_5234",
+  "draft": "a man in a brown jacket is throwing a net at another man in a brown jacket.",
+  "said": [
+   "brown"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 52,
+  "id": "train_4618",
+  "draft": "a woman in a black and gold costume is walking down the street.",
+  "said": [
+   "black",
+   "yellow"
+  ],
+  "noun": "costume",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 53,
+  "id": "train_5962",
+  "draft": "a woman in a white shirt is holding a child in a blue mask.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 54,
+  "id": "train_5234",
+  "draft": "a man in a brown jacket is throwing a net at another man in a brown jacket.",
+  "said": [
+   "brown"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 55,
+  "id": "train_4594",
+  "draft": "a woman in a white shirt and black shorts is jumping in the air.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 56,
+  "id": "train_3801",
+  "draft": "a boy in a red shirt is playing with a soccer ball.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 57,
+  "id": "train_0899",
+  "draft": "a man in a black jacket is kissing a woman in a white dress.",
+  "said": [
+   "black"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 58,
+  "id": "train_4421",
+  "draft": "a man in a green shirt is skateboarding.",
+  "said": [
+   "green"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 59,
+  "id": "train_2529",
+  "draft": "three women in red dresses stand around a woman in a white dress.",
+  "said": [
+   "red"
+  ],
+  "noun": "dresses",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 60,
+  "id": "train_1130",
+  "draft": "a boy in a blue shirt is holding onto another boy in a blue shirt.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 61,
+  "id": "train_3306",
+  "draft": "a man in a red shirt and blue jeans is running with a little girl in a red shirt.",
+  "said": [
+   "blue"
+  ],
+  "noun": "jeans",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 62,
+  "id": "train_4114",
+  "draft": "a baseball player in a red uniform is swinging a bat at home plate.",
+  "said": [
+   "red"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 63,
+  "id": "train_4162",
+  "draft": "two soccer players in blue uniforms are kicking a soccer ball.",
+  "said": [
+   "blue"
+  ],
+  "noun": "uniforms",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 64,
+  "id": "train_5920",
+  "draft": "a young boy in a blue shirt and blue shorts is running on the street.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 65,
+  "id": "train_1688",
+  "draft": "a man wearing sunglasses and a white shirt is standing in front of a group of people.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 66,
+  "id": "train_4341",
+  "draft": "a football player in a red uniform prepares to block a player in a white uniform.",
+  "said": [
+   "red"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 67,
+  "id": "train_5467",
+  "draft": "a group of asian people wearing black shirts and hats.",
+  "said": [
+   "black"
+  ],
+  "noun": "shirts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 68,
+  "id": "train_5487",
+  "draft": "a woman in a blue dress is standing in a crowd.",
+  "said": [
+   "blue"
+  ],
+  "noun": "dress",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 69,
+  "id": "train_0827",
+  "draft": "a man in a red jacket is standing on a bench in the snow.",
+  "said": [
+   "red"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 70,
+  "id": "train_0221",
+  "draft": "a little girl in a white shirt and blue pants is running through the grass.",
+  "said": [
+   "blue"
+  ],
+  "noun": "pants",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 71,
+  "id": "train_0894",
+  "draft": "three people in red shirts stand on a busy street.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 72,
+  "id": "train_3583",
+  "draft": "a man in a black tank top is running with another man in a blue shirt.",
+  "said": [
+   "black"
+  ],
+  "noun": "top",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 73,
+  "id": "train_5833",
+  "draft": "a woman in a red jacket is sitting in an airplane.",
+  "said": [
+   "red"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 74,
+  "id": "train_4721",
+  "draft": "a man in jeans and a green jacket is walking past a graffiti covered wall.",
+  "said": [
+   "green"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 75,
+  "id": "train_4488",
+  "draft": "a basketball player in a blue and white uniform is going to the basket.",
+  "said": [
+   "blue",
+   "white"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 76,
+  "id": "train_2933",
+  "draft": "a boy in a white shirt is running through the grass.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 77,
+  "id": "train_1083",
+  "draft": "a woman in a red shirt is pushing a child in a wheelchair.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 78,
+  "id": "train_4175",
+  "draft": "a man in a white hat and a woman in a black dress pose for a picture.",
+  "said": [
+   "black"
+  ],
+  "noun": "dress",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 79,
+  "id": "train_5969",
+  "draft": "a boy in a black shirt is throwing a green object in the air while another boy in a blue shirt watches.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "U",
+  "clear_mixture": false
+ },
+ {
+  "n": 80,
+  "id": "train_5828",
+  "draft": "a football player in a red uniform is running with the ball.",
+  "said": [
+   "red"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 81,
+  "id": "train_2660",
+  "draft": "a man in a pink shirt and sunglasses sits on a blue bench.",
+  "said": [
+   "pink"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 82,
+  "id": "train_5502",
+  "draft": "a group of men in white shirts and camo pants are running in a line.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 83,
+  "id": "train_2473",
+  "draft": "a man in a red shirt and a woman in a red shirt pose for a picture.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 84,
+  "id": "train_1081",
+  "draft": "a man in a black jersey is holding a basketball while two other men in black shorts stand behind him.",
+  "said": [
+   "black"
+  ],
+  "noun": "jersey",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 85,
+  "id": "train_2034",
+  "draft": "a man in a white jersey is shooting a basketball.",
+  "said": [
+   "white"
+  ],
+  "noun": "jersey",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 86,
+  "id": "train_5837",
+  "draft": "a group of men in blue and yellow uniforms stand in a field.",
+  "said": [
+   "blue",
+   "yellow"
+  ],
+  "noun": "uniforms",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 87,
+  "id": "train_0220",
+  "draft": "a man in a white suit is playing a guitar while another man in a white suit watches.",
+  "said": [
+   "white"
+  ],
+  "noun": "suit",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 88,
+  "id": "train_2159",
+  "draft": "a woman in a red shirt is swinging a bat at a baseball game.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "S",
+  "clear_mixture": true
+ },
+ {
+  "n": 89,
+  "id": "train_4443",
+  "draft": "a girl in a red hoodie is standing next to another girl in a red hoodie.",
+  "said": [
+   "red"
+  ],
+  "noun": "hoodie",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 90,
+  "id": "train_2410",
+  "draft": "a man in a blue jacket is fishing.",
+  "said": [
+   "blue"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 91,
+  "id": "train_2473",
+  "draft": "a man in a red shirt and a woman in a red shirt pose for a picture.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 92,
+  "id": "train_5989",
+  "draft": "a man in a black top hat and a white shirt is standing next to another man in a black suit and top hat.",
+  "said": [
+   "black"
+  ],
+  "noun": "suit",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 93,
+  "id": "train_1404",
+  "draft": "a woman in a red sweatshirt and a woman in a red sweatshirt pose for a picture.",
+  "said": [
+   "red"
+  ],
+  "noun": "sweatshirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 94,
+  "id": "train_3124",
+  "draft": "a man in a blue and red uniform is falling off a soccer ball.",
+  "said": [
+   "blue",
+   "red"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 95,
+  "id": "train_3929",
+  "draft": "a man in a white shirt is handing something to a group of people.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 96,
+  "id": "train_1562",
+  "draft": "a woman in a black shirt is holding a red, white, and blue ribbon.",
+  "said": [
+   "black"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 97,
+  "id": "train_5607",
+  "draft": "a man in a black shirt is standing at the front of a hotel lobby.",
+  "said": [
+   "black"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 98,
+  "id": "train_2224",
+  "draft": "a boy in a white shirt and blue pants is smiling while another boy in a white shirt watches.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 99,
+  "id": "train_4124",
+  "draft": "a man in a black hoodie is making a funny face.",
+  "said": [
+   "black"
+  ],
+  "noun": "hoodie",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 100,
+  "id": "train_5354",
+  "draft": "a girl in a green shirt is sitting on a stool and a woman in a green shirt is standing behind her.",
+  "said": [
+   "green"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 101,
+  "id": "train_1783",
+  "draft": "a man in a gray jacket and a blue jacket stands next to another man in a blue jacket.",
+  "said": [
+   "gray"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 102,
+  "id": "train_4477",
+  "draft": "a man in a red and black outfit is skateboarding.",
+  "said": [
+   "black",
+   "red"
+  ],
+  "noun": "outfit",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 103,
+  "id": "train_0570",
+  "draft": "a man in a black suit and glasses is talking to a woman in a black suit and glasses.",
+  "said": [
+   "black"
+  ],
+  "noun": "suit",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 104,
+  "id": "train_2904",
+  "draft": "a man in a maroon and yellow striped uniform is holding a ball while another man in a black and yellow striped uniform watches.",
+  "said": [
+   "red",
+   "yellow"
+  ],
+  "noun": "uniform",
+  "astra": "S",
+  "clear_mixture": false
+ },
+ {
+  "n": 105,
+  "id": "train_2279",
+  "draft": "a group of people in brown shirts row a boat.",
+  "said": [
+   "brown"
+  ],
+  "noun": "shirts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 106,
+  "id": "train_0528",
+  "draft": "a man in a black shirt and a woman in a black dress are laughing.",
+  "said": [
+   "black"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 107,
+  "id": "train_0221",
+  "draft": "a little girl in a white shirt and blue pants is running through the grass.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 108,
+  "id": "train_5115",
+  "draft": "a boy in a white jersey is playing basketball.",
+  "said": [
+   "white"
+  ],
+  "noun": "jersey",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 109,
+  "id": "train_4265",
+  "draft": "a man in a yellow hat is pushing a wheelbarrow while another man in a green hat is pushing a wheelbarrow.",
+  "said": [
+   "green"
+  ],
+  "noun": "hat",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 110,
+  "id": "train_1104",
+  "draft": "a man in a blue shirt is standing at the door of a subway train.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 111,
+  "id": "train_3341",
+  "draft": "a group of people in red shirts and black shorts are playing in a muddy area.",
+  "said": [
+   "black"
+  ],
+  "noun": "shorts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 112,
+  "id": "train_2232",
+  "draft": "a woman in a black dress is holding a doll.",
+  "said": [
+   "black"
+  ],
+  "noun": "dress",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 113,
+  "id": "train_1136",
+  "draft": "a woman in a black shirt is sitting on a white chair while another woman in a black shirt stands behind her.",
+  "said": [
+   "black"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 114,
+  "id": "train_1230",
+  "draft": "a man in blue swim trunks is jumping into a river.",
+  "said": [
+   "blue"
+  ],
+  "noun": "trunks",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 115,
+  "id": "train_4942",
+  "draft": "two women in black shirts and black pants are playing a game of badminton.",
+  "said": [
+   "black"
+  ],
+  "noun": "shirts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 116,
+  "id": "train_3972",
+  "draft": "a boy in a green shirt and blue shorts is running while another boy in a green shirt watches.",
+  "said": [
+   "green"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 117,
+  "id": "train_5286",
+  "draft": "a man in a black wetsuit is running out of the water.",
+  "said": [
+   "black"
+  ],
+  "noun": "wetsuit",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 118,
+  "id": "train_0916",
+  "draft": "a woman in a black shirt is singing into a microphone.",
+  "said": [
+   "black"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 119,
+  "id": "train_5344",
+  "draft": "a man in a blue shirt is playing a guitar while another man in a blue shirt watches.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "S",
+  "clear_mixture": false
+ },
+ {
+  "n": 120,
+  "id": "train_4417",
+  "draft": "a woman in a purple shirt is pushing a stroller while a man in a black shirt is pushing a stroller behind her.",
+  "said": [
+   "black"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 121,
+  "id": "train_0509",
+  "draft": "a man in a blue coat and hat sits on a stone wall.",
+  "said": [
+   "blue"
+  ],
+  "noun": "coat",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 122,
+  "id": "train_1552",
+  "draft": "a woman in a black bathing suit is surfing on a green surfboard.",
+  "said": [
+   "black"
+  ],
+  "noun": "suit",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 123,
+  "id": "train_0832",
+  "draft": "a girl in a blue shirt is pushing another girl on a swing.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 124,
+  "id": "train_1208",
+  "draft": "a child in a blue shirt is sitting in a hay bale.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 125,
+  "id": "train_5484",
+  "draft": "a basketball player in a black and white uniform is shooting the ball.",
+  "said": [
+   "black",
+   "white"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 126,
+  "id": "train_2025",
+  "draft": "a football player in a red uniform is running with the ball.",
+  "said": [
+   "red"
+  ],
+  "noun": "uniform",
+  "astra": "S",
+  "clear_mixture": true
+ },
+ {
+  "n": 127,
+  "id": "train_1151",
+  "draft": "a man in a red uniform is running after a soccer ball.",
+  "said": [
+   "red"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 128,
+  "id": "train_4380",
+  "draft": "two people in the snow, one in a red jacket and the other in a black coat.",
+  "said": [
+   "black"
+  ],
+  "noun": "coat",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 129,
+  "id": "train_3958",
+  "draft": "a man in a red shirt is jumping into the water.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "N",
+  "clear_mixture": false
+ },
+ {
+  "n": 130,
+  "id": "train_4075",
+  "draft": "two men in orange shirts pull a large inflatable ball.",
+  "said": [
+   "orange"
+  ],
+  "noun": "shirts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 131,
+  "id": "train_2712",
+  "draft": "a man in a blue and white striped shirt is holding a boy in a blue and white striped shirt.",
+  "said": [
+   "blue",
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 132,
+  "id": "train_4571",
+  "draft": "a boy in a red shirt is running with another boy in a red shirt.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 133,
+  "id": "train_2081",
+  "draft": "a man in a white shirt is hanging upside down on a man in a white shirt.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "N",
+  "clear_mixture": false
+ },
+ {
+  "n": 134,
+  "id": "train_3994",
+  "draft": "a football player in an orange and white uniform is being tackled by another player in an orange and white uniform.",
+  "said": [
+   "orange",
+   "white"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 135,
+  "id": "train_5817",
+  "draft": "a man in a black jacket is sitting at a table with another man in a black jacket behind him.",
+  "said": [
+   "black"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 136,
+  "id": "train_0787",
+  "draft": "a man in a blue shirt is standing next to a silver car while another man in a blue shirt is standing next to a silver car.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 137,
+  "id": "train_5445",
+  "draft": "a little girl in a white shirt and blue jeans is sitting on the grass with a butterfly in her hand.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 138,
+  "id": "train_2642",
+  "draft": "a man in a white t - shirt is holding another man in a white t - shirt.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 139,
+  "id": "train_2062",
+  "draft": "a woman in a blue dress is walking down the street.",
+  "said": [
+   "blue"
+  ],
+  "noun": "dress",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 140,
+  "id": "train_0701",
+  "draft": "a boy in a yellow shirt is walking down the street.",
+  "said": [
+   "yellow"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 141,
+  "id": "train_2472",
+  "draft": "a boy in green shorts is posing in front of a white brick wall.",
+  "said": [
+   "green"
+  ],
+  "noun": "shorts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 142,
+  "id": "train_5953",
+  "draft": "two people wearing red helmets are sitting on top of a mountain.",
+  "said": [
+   "red"
+  ],
+  "noun": "helmets",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 143,
+  "id": "train_2918",
+  "draft": "a boy with a red shirt and a green jacket is surrounded by other people.",
+  "said": [
+   "green"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 144,
+  "id": "train_0457",
+  "draft": "a man in a white shirt and a white hat kneels on the ground.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 145,
+  "id": "train_4076",
+  "draft": "a girl in a red jacket is standing on top of a rock.",
+  "said": [
+   "red"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 146,
+  "id": "train_5354",
+  "draft": "a girl in a green shirt is sitting on a stool and a woman in a green shirt is standing behind her.",
+  "said": [
+   "green"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 147,
+  "id": "train_4818",
+  "draft": "a group of women in red shirts sing together.",
+  "said": [
+   "red"
+  ],
+  "noun": "shirts",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 148,
+  "id": "train_2347",
+  "draft": "a woman in a blue shirt is smoking a cigarette.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 149,
+  "id": "train_4816",
+  "draft": "a woman in a blue headscarf and a boy in a white shirt pose for a picture.",
+  "said": [
+   "white"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 150,
+  "id": "train_4349",
+  "draft": "a woman in a purple shirt is playing tennis.",
+  "said": [
+   "purple"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 151,
+  "id": "train_5854",
+  "draft": "a man in a blue tank top and a black hat is standing in front of a group of people.",
+  "said": [
+   "black"
+  ],
+  "noun": "hat",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 152,
+  "id": "train_4981",
+  "draft": "a man in an orange shirt and blue jeans is standing next to a white dog.",
+  "said": [
+   "orange"
+  ],
+  "noun": "shirt",
+  "astra": "S",
+  "clear_mixture": true
+ },
+ {
+  "n": 153,
+  "id": "train_2313",
+  "draft": "a young boy in a black shirt and blue jeans is playing on a playground.",
+  "said": [
+   "black"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 154,
+  "id": "train_2669",
+  "draft": "a girl in a white top and black skirt is holding a white umbrella.",
+  "said": [
+   "white"
+  ],
+  "noun": "top",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 155,
+  "id": "train_2376",
+  "draft": "a boy in a red jacket is standing in front of a white shed.",
+  "said": [
+   "red"
+  ],
+  "noun": "jacket",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 156,
+  "id": "train_2552",
+  "draft": "a woman in a white shirt and khaki pants is reading a book while a man in a blue shirt watches.",
+  "said": [
+   "blue"
+  ],
+  "noun": "shirt",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 157,
+  "id": "train_1742",
+  "draft": "a woman in a blue bathing suit is being pulled by a woman in a blue bathing suit in the water.",
+  "said": [
+   "blue"
+  ],
+  "noun": "suit",
+  "astra": "S",
+  "clear_mixture": true
+ },
+ {
+  "n": 158,
+  "id": "train_2836",
+  "draft": "a football player in a red and white uniform is being tackled by a player in a black and white uniform.",
+  "said": [
+   "red",
+   "white"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 159,
+  "id": "train_2815",
+  "draft": "a woman in a black tank top is holding a blue and white rope.",
+  "said": [
+   "black"
+  ],
+  "noun": "top",
+  "astra": "T",
+  "clear_mixture": false
+ },
+ {
+  "n": 160,
+  "id": "train_3259",
+  "draft": "a football player in a red uniform is throwing a football.",
+  "said": [
+   "red"
+  ],
+  "noun": "uniform",
+  "astra": "T",
+  "clear_mixture": false
+ }
+]

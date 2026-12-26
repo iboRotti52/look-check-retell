@@ -1,0 +1,41 @@
+{
+ "judged": {
+  "changed": [
+   24,
+   82
+  ],
+  "unchanged": [
+   68,
+   248
+  ]
+ },
+ "faulty_per_1000": {
+  "changed": 30.4390243902439,
+  "unchanged": 245.6774193548387
+ },
+ "groups": {
+  "nothing doubted": 64,
+  "changed, still faulty": 24,
+  "low action belief, no rival sure enough": 4
+ },
+ "kinds": {
+  "nothing doubted": {
+   "object": 20,
+   "action": 19,
+   "attribute": 17,
+   "count": 14
+  },
+  "changed, still faulty": {
+   "count": 4,
+   "broken": 3,
+   "action": 8,
+   "object": 10,
+   "attribute": 3
+  },
+  "low action belief, no rival sure enough": {
+   "action": 4
+  }
+ },
+ "untouched_share": 0.8897601896598887,
+ "nothing_doubted_share": 0.8374213549740128
+}

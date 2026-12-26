@@ -1,0 +1,20 @@
+W1223 16:25:01.058000 78107 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 48409.20it/s]
+init identical to drafts: True
+ep 0 step 100/1110 loss 1.905 1.6 min
+ep 0 step 200/1110 loss 1.858 4.0 min
+ep 0 step 300/1110 loss 1.859 5.9 min
+epoch 1 {'epoch': 1, 'train_loss': 1.8764953245987763}
+ep 1 step 400/1110 loss 1.854 8.4 min
+ep 1 step 500/1110 loss 1.832 10.2 min
+ep 1 step 600/1110 loss 1.830 11.6 min
+ep 1 step 700/1110 loss 1.838 13.1 min
+epoch 2 {'epoch': 2, 'train_loss': 1.8351489018749547}
+ep 2 step 800/1110 loss 1.794 14.7 min
+ep 2 step 900/1110 loss 1.813 16.3 min
+ep 2 step 1000/1110 loss 1.791 17.9 min
+ep 2 step 1100/1110 loss 1.788 19.5 min
+epoch 3 {'epoch': 3, 'train_loss': 1.7969034356039923}
+real {'BLEU-4': 34.33916236868502, 'CIDEr': 1.003645098507753, 'RUOR': 17.095709570957094, 'claims': 1515, 'claims_per_image': 2.3858267716535435, 'changed_captions': 77.32283464566929, 'n_contradicted': 0, 'contradicted_claim_retained': nan, 'alternative_adopted': nan, 'supported_claim_retained': nan, 'ref_supported_retained': 91.50485436893204, 'ref_unsupported_retained': 61.92468619246862}
+masked {'BLEU-4': 34.33916236868502, 'CIDEr': 1.003645098507753, 'RUOR': 17.095709570957094, 'claims': 1515, 'claims_per_image': 2.3858267716535435, 'changed_captions': 77.32283464566929, 'n_contradicted': 0, 'contradicted_claim_retained': nan, 'alternative_adopted': nan, 'supported_claim_retained': nan, 'ref_supported_retained': 91.50485436893204, 'ref_unsupported_retained': 61.92468619246862}
+sensitivity {'masked': 0.0}

@@ -1,0 +1,341 @@
+{
+ "split": "B_cal (S4 thresholds were fitted on all of B)",
+ "systems": {
+  "ours_s4c_lcr4": {
+   "false": {
+    "images": 49,
+    "changed": 0.0,
+    "masked_same_images": 28.57142857142857
+   },
+   "reverse": {
+    "images": 554,
+    "changed": 25.451263537906136,
+    "masked_same_images": 21.660649819494584
+   },
+   "keep": {
+    "claims": 866,
+    "in_caption": {
+     "real": 83.37,
+     "reverse": 82.56,
+     "masked": 84.06
+    },
+    "reverse_minus_real": {
+     "diff": -0.8083140877598153,
+     "ci95": [
+      -2.2912143752545684,
+      0.5876658907000957
+     ]
+    },
+    "masked_minus_real": {
+     "diff": 0.6928406466512702,
+     "ci95": [
+      -0.5820891370949579,
+      2.050172336319457
+     ]
+    }
+   },
+   "doubt": {
+    "claims": 50,
+    "in_caption": {
+     "real": 70.0,
+     "reverse": 70.0,
+     "masked": 72.0
+    },
+    "reverse_minus_real": {
+     "diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "masked_minus_real": {
+     "diff": 2.0,
+     "ci95": [
+      0.0,
+      6.122448979591836
+     ]
+    }
+   }
+  },
+  "ours_cem_lcr4": {
+   "false": {
+    "images": 49,
+    "changed": 42.857142857142854,
+    "masked_same_images": 81.63265306122449
+   },
+   "reverse": {
+    "images": 554,
+    "changed": 95.30685920577618,
+    "masked_same_images": 33.935018050541515
+   },
+   "keep": {
+    "claims": 866,
+    "in_caption": {
+     "real": 82.45,
+     "reverse": 10.97,
+     "masked": 83.49
+    },
+    "reverse_minus_real": {
+     "diff": -71.47806004618937,
+     "ci95": [
+      -74.71896296256674,
+      -68.28653558417903
+     ]
+    },
+    "masked_minus_real": {
+     "diff": 1.0392609699769053,
+     "ci95": [
+      -0.7269291306668108,
+      2.8806015079750713
+     ]
+    }
+   },
+   "doubt": {
+    "claims": 50,
+    "in_caption": {
+     "real": 34.0,
+     "reverse": 32.0,
+     "masked": 68.0
+    },
+    "reverse_minus_real": {
+     "diff": -2.0,
+     "ci95": [
+      -14.0,
+      10.0
+     ]
+    },
+    "masked_minus_real": {
+     "diff": 34.0,
+     "ci95": [
+      20.0,
+      48.0
+     ]
+    }
+   }
+  },
+  "ours_cemplus_lcr4": {
+   "false": {
+    "images": 49,
+    "changed": 32.6530612244898,
+    "masked_same_images": 81.63265306122449
+   },
+   "reverse": {
+    "images": 554,
+    "changed": 96.38989169675091,
+    "masked_same_images": 62.454873646209386
+   },
+   "keep": {
+    "claims": 866,
+    "in_caption": {
+     "real": 84.18,
+     "reverse": 13.63,
+     "masked": 78.18
+    },
+    "reverse_minus_real": {
+     "diff": -70.55427251732101,
+     "ci95": [
+      -73.91863710738234,
+      -67.12628039721636
+     ]
+    },
+    "masked_minus_real": {
+     "diff": -6.0046189376443415,
+     "ci95": [
+      -8.629134392260678,
+      -3.1423702765166186
+     ]
+    }
+   },
+   "doubt": {
+    "claims": 50,
+    "in_caption": {
+     "real": 24.0,
+     "reverse": 42.0,
+     "masked": 60.0
+    },
+    "reverse_minus_real": {
+     "diff": 18.0,
+     "ci95": [
+      4.0,
+      33.333333333333336
+     ]
+    },
+    "masked_minus_real": {
+     "diff": 36.0,
+     "ci95": [
+      22.448979591836736,
+      48.97959183673469
+     ]
+    }
+   }
+  },
+  "ours_cemplus416_lcr4": {
+   "false": {
+    "images": 49,
+    "changed": 32.6530612244898,
+    "masked_same_images": 85.71428571428571
+   },
+   "reverse": {
+    "images": 554,
+    "changed": 96.028880866426,
+    "masked_same_images": 64.4404332129964
+   },
+   "keep": {
+    "claims": 866,
+    "in_caption": {
+     "real": 82.56,
+     "reverse": 12.01,
+     "masked": 78.75
+    },
+    "reverse_minus_real": {
+     "diff": -70.55427251732101,
+     "ci95": [
+      -73.97969184799813,
+      -67.05720957932832
+     ]
+    },
+    "masked_minus_real": {
+     "diff": -3.810623556581986,
+     "ci95": [
+      -6.336446095930421,
+      -1.0476387587142018
+     ]
+    }
+   },
+   "doubt": {
+    "claims": 50,
+    "in_caption": {
+     "real": 18.0,
+     "reverse": 46.0,
+     "masked": 60.0
+    },
+    "reverse_minus_real": {
+     "diff": 28.0,
+     "ci95": [
+      14.285714285714286,
+      43.13725490196079
+     ]
+    },
+    "masked_minus_real": {
+     "diff": 42.0,
+     "ci95": [
+      26.0,
+      56.0
+     ]
+    }
+   }
+  },
+  "ours_cemplus417_lcr4": {
+   "false": {
+    "images": 49,
+    "changed": 20.408163265306122,
+    "masked_same_images": 83.6734693877551
+   },
+   "reverse": {
+    "images": 554,
+    "changed": 97.11191335740072,
+    "masked_same_images": 61.55234657039711
+   },
+   "keep": {
+    "claims": 866,
+    "in_caption": {
+     "real": 84.18,
+     "reverse": 13.16,
+     "masked": 79.45
+    },
+    "reverse_minus_real": {
+     "diff": -71.01616628175519,
+     "ci95": [
+      -74.26328585125324,
+      -67.56740988362925
+     ]
+    },
+    "masked_minus_real": {
+     "diff": -4.734411085450346,
+     "ci95": [
+      -7.274981148533789,
+      -2.0732592639353604
+     ]
+    }
+   },
+   "doubt": {
+    "claims": 50,
+    "in_caption": {
+     "real": 18.0,
+     "reverse": 42.0,
+     "masked": 54.0
+    },
+    "reverse_minus_real": {
+     "diff": 24.0,
+     "ci95": [
+      8.16326530612245,
+      39.62264150943396
+     ]
+    },
+    "masked_minus_real": {
+     "diff": 36.0,
+     "ci95": [
+      22.448979591836736,
+      49.01960784313726
+     ]
+    }
+   }
+  },
+  "ours_targetonly_lcr4": {
+   "false": {
+    "images": 49,
+    "changed": 14.285714285714285,
+    "masked_same_images": 79.59183673469387
+   },
+   "reverse": {
+    "images": 554,
+    "changed": 87.90613718411552,
+    "masked_same_images": 52.888086642599276
+   },
+   "keep": {
+    "claims": 866,
+    "in_caption": {
+     "real": 84.87,
+     "reverse": 47.92,
+     "masked": 78.87
+    },
+    "reverse_minus_real": {
+     "diff": -36.95150115473441,
+     "ci95": [
+      -40.022939086589844,
+      -33.86505966950393
+     ]
+    },
+    "masked_minus_real": {
+     "diff": -6.0046189376443415,
+     "ci95": [
+      -8.47826718174014,
+      -3.554414151778202
+     ]
+    }
+   },
+   "doubt": {
+    "claims": 50,
+    "in_caption": {
+     "real": 34.0,
+     "reverse": 48.0,
+     "masked": 68.0
+    },
+    "reverse_minus_real": {
+     "diff": 14.0,
+     "ci95": [
+      3.9215686274509802,
+      24.489795918367346
+     ]
+    },
+    "masked_minus_real": {
+     "diff": 34.0,
+     "ci95": [
+      21.568627450980394,
+      46.93877551020408
+     ]
+    }
+   }
+  }
+ }
+}

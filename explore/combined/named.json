@@ -1,0 +1,315 @@
+{
+ "real/fit/primary": {
+  "U": 0.767,
+  "ci95": [
+   0.27,
+   1.3
+  ],
+  "removed": [
+   20,
+   7
+  ],
+  "added": [
+   0,
+   10
+  ],
+  "CHAIR_i": 3.6
+ },
+ "real/fit/named": {
+  "U": 0.633,
+  "ci95": [
+   -0.0,
+   1.3
+  ],
+  "removed": [
+   28,
+   12
+  ],
+  "added": [
+   18,
+   21
+  ],
+  "CHAIR_i": 3.81
+ },
+ "real/fit/named_ctrl": {
+  "U": 0.367,
+  "ci95": [
+   -0.27,
+   1.0
+  ],
+  "removed": [
+   29,
+   12
+  ],
+  "added": [
+   22,
+   16
+  ],
+  "CHAIR_i": 3.91
+ },
+ "perfect/fit/primary": {
+  "U": 2.1,
+  "ci95": [
+   1.5,
+   2.77
+  ],
+  "removed": [
+   50,
+   1
+  ],
+  "added": [
+   1,
+   15
+  ],
+  "CHAIR_i": 2.95
+ },
+ "perfect/fit/named": {
+  "U": 3.1,
+  "ci95": [
+   2.23,
+   4.0
+  ],
+  "removed": [
+   75,
+   3
+  ],
+  "added": [
+   19,
+   40
+  ],
+  "CHAIR_i": 2.77
+ },
+ "perfect/fit/named_ctrl": {
+  "U": 2.4,
+  "ci95": [
+   1.63,
+   3.2
+  ],
+  "removed": [
+   81,
+   3
+  ],
+  "added": [
+   36,
+   30
+  ],
+  "CHAIR_i": 3.05
+ },
+ "real/dev/primary": {
+  "U": 0.75,
+  "ci95": [
+   0.3,
+   1.3
+  ],
+  "removed": [
+   12,
+   2
+  ],
+  "added": [
+   0,
+   5
+  ],
+  "CHAIR_i": 3.74
+ },
+ "real/dev/named": {
+  "U": 0.55,
+  "ci95": [
+   0.05,
+   1.15
+  ],
+  "removed": [
+   19,
+   7
+  ],
+  "added": [
+   13,
+   12
+  ],
+  "CHAIR_i": 3.91
+ },
+ "real/dev/named_ctrl": {
+  "U": 0.15,
+  "ci95": [
+   -0.4,
+   0.75
+  ],
+  "removed": [
+   19,
+   7
+  ],
+  "added": [
+   17,
+   8
+  ],
+  "CHAIR_i": 4.05
+ },
+ "perfect/dev/primary": {
+  "U": 1.45,
+  "ci95": [
+   0.85,
+   2.15
+  ],
+  "removed": [
+   27,
+   1
+  ],
+  "added": [
+   4,
+   7
+  ],
+  "CHAIR_i": 3.37
+ },
+ "perfect/dev/named": {
+  "U": 1.9,
+  "ci95": [
+   1.1,
+   2.8
+  ],
+  "removed": [
+   46,
+   2
+  ],
+  "added": [
+   22,
+   16
+  ],
+  "CHAIR_i": 3.26
+ },
+ "perfect/dev/named_ctrl": {
+  "U": 1.85,
+  "ci95": [
+   1.1,
+   2.75
+  ],
+  "removed": [
+   48,
+   1
+  ],
+  "added": [
+   26,
+   16
+  ],
+  "CHAIR_i": 3.33
+ },
+ "real/git/primary": {
+  "U": 1.65,
+  "ci95": [
+   0.75,
+   2.6
+  ],
+  "removed": [
+   32,
+   14
+  ],
+  "added": [
+   4,
+   19
+  ],
+  "CHAIR_i": 2.55
+ },
+ "real/git/named": {
+  "U": 1.0,
+  "ci95": [
+   0.1,
+   1.9
+  ],
+  "removed": [
+   36,
+   16
+  ],
+  "added": [
+   21,
+   21
+  ],
+  "CHAIR_i": 2.96
+ },
+ "real/git/named_ctrl": {
+  "U": 0.3,
+  "ci95": [
+   -0.55,
+   1.15
+  ],
+  "removed": [
+   35,
+   18
+  ],
+  "added": [
+   27,
+   16
+  ],
+  "CHAIR_i": 3.19
+ },
+ "perfect/git/primary": {
+  "U": 3.2,
+  "ci95": [
+   2.2,
+   4.3
+  ],
+  "removed": [
+   47,
+   3
+  ],
+  "added": [
+   4,
+   24
+  ],
+  "CHAIR_i": 2.05
+ },
+ "perfect/git/named": {
+  "U": 3.15,
+  "ci95": [
+   2.05,
+   4.35
+  ],
+  "removed": [
+   62,
+   4
+  ],
+  "added": [
+   26,
+   31
+  ],
+  "CHAIR_i": 2.27
+ },
+ "perfect/git/named_ctrl": {
+  "U": 2.4,
+  "ci95": [
+   1.5,
+   3.4
+  ],
+  "removed": [
+   59,
+   4
+  ],
+  "added": [
+   30,
+   23
+  ],
+  "CHAIR_i": 2.5
+ },
+ "real: named - primary": [
+  -0.3,
+  -0.653,
+  0.043
+ ],
+ "real: named - named_ctrl": [
+  0.429,
+  0.157,
+  0.717
+ ],
+ "perfect: named - primary": [
+  0.543,
+  0.1,
+  0.989
+ ],
+ "perfect: named - named_ctrl": [
+  0.529,
+  0.185,
+  0.877
+ ],
+ "true name among wrong claims with a referent": {
+  "n": 111,
+  "look": 76,
+  "ctrl": 58
+ }
+}

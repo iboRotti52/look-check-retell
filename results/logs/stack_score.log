@@ -1,0 +1,15 @@
+fit beam today {'U': 0.933, 'doubted': 45, 'removed': [31, 15], 'added': [4, 16], 'CHAIR_i': 3.425, 'CIDEr': 1.023}
+fit beam stack {'U': 1.167, 'doubted': 57, 'removed': [42, 18], 'added': [6, 17], 'CHAIR_i': 3.224, 'CIDEr': 1.021}
+fit n1 today {'U': 3.0, 'doubted': 95, 'removed': [78, 23], 'added': [6, 41], 'CHAIR_i': 5.888, 'CIDEr': 0.63}
+fit n1 stack {'U': 3.067, 'doubted': 124, 'removed': [93, 41], 'added': [8, 48], 'CHAIR_i': 5.615, 'CIDEr': 0.633}
+fit n2 today {'U': 4.6, 'doubted': 138, 'removed': [122, 43], 'added': [7, 66], 'CHAIR_i': 7.331, 'CIDEr': 0.416}
+fit n2 stack {'U': 5.067, 'doubted': 171, 'removed': [140, 63], 'added': [7, 82], 'CHAIR_i': 6.932, 'CIDEr': 0.42}
+dev beam today {'U': 0.95, 'doubted': 29, 'removed': [21, 10], 'added': [0, 8], 'CHAIR_i': 3.415, 'CIDEr': 1.037}
+dev beam stack {'U': 1.4, 'doubted': 38, 'removed': [30, 10], 'added': [3, 11], 'CHAIR_i': 3.177, 'CIDEr': 1.037}
+dev git today {'U': 1.7, 'doubted': 53, 'removed': [36, 21], 'added': [4, 23], 'CHAIR_i': 2.424, 'CIDEr': 1.284}
+dev git stack {'U': 1.65, 'doubted': 72, 'removed': [45, 31], 'added': [9, 28], 'CHAIR_i': 2.298, 'CIDEr': 1.283}
+dev n1 today {'U': 2.0, 'doubted': 55, 'removed': [39, 25], 'added': [1, 27], 'CHAIR_i': 5.427, 'CIDEr': 0.654}
+dev n1 stack {'U': 2.85, 'doubted': 66, 'removed': [53, 21], 'added': [5, 30], 'CHAIR_i': 5.084, 'CIDEr': 0.654}
+dev n2 today {'U': 4.95, 'doubted': 90, 'removed': [82, 21], 'added': [4, 42], 'CHAIR_i': 7.605, 'CIDEr': 0.425}
+dev n2 stack {'U': 5.35, 'doubted': 110, 'removed': [96, 29], 'added': [7, 47], 'CHAIR_i': 7.238, 'CIDEr': 0.428}
+stack - today, real U {'fit': [0.256, -0.111, 0.622], 'dev': [0.412, 0.0, 0.85], 'both': [0.318, 0.052, 0.602]} passes: True | dev captions that differ 117

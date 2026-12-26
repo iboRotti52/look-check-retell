@@ -1,0 +1,28 @@
+{
+ "images": 58,
+ "draft": {
+  "absent": 50,
+  "broken": 0,
+  "best": 16
+ },
+ "untrained": {
+  "absent": 34,
+  "broken": 0,
+  "best": 31
+ },
+ "cem": {
+  "absent": 15,
+  "broken": 3,
+  "best": 39
+ },
+ "absent: cem - untrained": [
+  -0.3275862068965517,
+  -0.448,
+  -0.207
+ ],
+ "absent: cem - draft": [
+  -0.603448275862069,
+  -0.724,
+  -0.483
+ ]
+}

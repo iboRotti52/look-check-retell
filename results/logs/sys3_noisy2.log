@@ -1,0 +1,13 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 17082.90it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 4472.02it/s]
+cocodev0-n2 100 captions with a broken word
+cocodev0-n2 0 / 123
+cocodev0-n2 50 / 123
+cocodev0-n2 100 / 123
+cocodev0-n2 1000 drafts, 112 doubted, without a place from Look 1 changed 111
+cocodev1-n2 100 captions with a broken word
+cocodev1-n2 0 / 112
+cocodev1-n2 50 / 112
+cocodev1-n2 100 / 112
+cocodev1-n2 1000 drafts, 103 doubted, without a place from Look 0 changed 103

@@ -1,0 +1,12 @@
+fit beam today {'U': 1.167, 'changed': 57, 'removed': [42, 18], 'added': [6, 17], 'CHAIR_i': 3.22, 'CIDEr': 1.0215}
+fit beam eye {'U': 4.033, 'changed': 132, 'removed': [113, 27], 'added': [3, 38], 'CHAIR_i': 1.52, 'CIDEr': 1.0287}
+fit beam loop {'U': 4.2, 'changed': 132, 'removed': [115, 26], 'added': [2, 39], 'CHAIR_i': 1.45, 'CIDEr': 1.0291}
+fit beam trained {'U': 3.667, 'changed': 132, 'removed': [115, 30], 'added': [2, 27], 'CHAIR_i': 1.46, 'CIDEr': 1.0267}
+beam loop - trained Retell: [0.533, 0.233, 0.867]
+fit n1 today {'U': 3.067, 'changed': 125, 'removed': [94, 41], 'added': [8, 47], 'CHAIR_i': 5.6, 'CIDEr': 0.633}
+fit n1 eye {'U': 8.533, 'changed': 244, 'removed': [226, 49], 'added': [15, 94], 'CHAIR_i': 2.65, 'CIDEr': 0.6481}
+fit n1 loop {'U': 9.033, 'changed': 244, 'removed': [231, 49], 'added': [5, 94], 'CHAIR_i': 2.3, 'CIDEr': 0.6502}
+fit n2 today {'U': 4.967, 'changed': 174, 'removed': [141, 66], 'added': [8, 82], 'CHAIR_i': 6.94, 'CIDEr': 0.4199}
+fit n2 eye {'U': 12.6, 'changed': 354, 'removed': [324, 92], 'added': [15, 161], 'CHAIR_i': 2.46, 'CIDEr': 0.4489}
+fit n2 loop {'U': 13.167, 'changed': 354, 'removed': [333, 93], 'added': [6, 161], 'CHAIR_i': 2.01, 'CIDEr': 0.4517}
+real U, mean over sources: {'eye - today': [5.322, 4.522, 6.156], 'loop - today': [5.733, 4.889, 6.633], 'loop - eye': [0.411, 0.2, 0.644]} | 593 captions differ

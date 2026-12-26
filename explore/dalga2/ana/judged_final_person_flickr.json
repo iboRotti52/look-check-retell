@@ -1,0 +1,59 @@
+{
+ "all": {
+  "n": 41,
+  "better": 24,
+  "worse": 0,
+  "tie": 17,
+  "mean": 1.0,
+  "ci95": [
+   0.71,
+   1.27
+  ],
+  "absent": [
+   24,
+   4
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "validation": {
+  "n": 24,
+  "better": 13,
+  "worse": 0,
+  "tie": 11,
+  "mean": 1.0,
+  "ci95": [
+   0.62,
+   1.38
+  ],
+  "absent": [
+   13,
+   2
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "validation-git": {
+  "n": 17,
+  "better": 11,
+  "worse": 0,
+  "tie": 6,
+  "mean": 1.0,
+  "ci95": [
+   0.59,
+   1.41
+  ],
+  "absent": [
+   11,
+   2
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ }
+}

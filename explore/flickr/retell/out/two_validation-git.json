@@ -1,0 +1,2252 @@
+{
+ "validation_0005": {
+  "word": "toothbrush",
+  "offered": "",
+  "draft": "a young boy in a bath with a yellow toothbrush in his mouth",
+  "text": {
+   "frozen": "a young boy in a bathtub with a flower in his mouth",
+   "trained": "a young boy in a bath of water with a flower in his mouth",
+   "none": "a young boy in a bathtub is eating an ice cream cone",
+   "turned": "a young boy in a bathtub with an ice cream cone and an ice cream cone in his mouth",
+   "elsewhere": "a young boy in a bath of water with a flower in his mouth",
+   "frozen_many": "a young boy in a bathtub with a flower in his mouth",
+   "frozen_share": 0.824,
+   "trained_many": "a young boy in a bathtub is holding a flower in his mouth",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0007": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a group of young people playing a game of frisbee",
+  "text": {
+   "frozen": "a group of young people playing a game in the grass",
+   "trained": "a group of young people playing a game in the grass",
+   "none": "a group of young people playing a game in the grass",
+   "turned": "a group of young people playing a game of ball in a field",
+   "elsewhere": "a group of young people playing a game in the grass",
+   "frozen_many": "a group of young people playing a game in the grass",
+   "frozen_share": 0.933,
+   "trained_many": "a group of young people playing a game in a field",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0028": {
+  "word": "bowl",
+  "offered": "",
+  "draft": "a black poodle holding two wooden bowls in its mouth",
+  "text": {
+   "frozen": "a black poodle is playing with a wooden toy",
+   "trained": "a black poodle is playing with a wooden toy in its mouth",
+   "none": "a black poodle is playing with a wooden toy in its mouth",
+   "turned": "a black poodle with a wooden stick in its mouth",
+   "elsewhere": "a black poodle is playing with a wooden toy in its mouth",
+   "frozen_many": "a black poodle is playing with a wooden toy",
+   "frozen_share": 0.765,
+   "trained_many": "a black poodle is playing with a wooden toy",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0040": {
+  "word": "remote",
+  "offered": "",
+  "draft": "a young boy smiles while playing with a remote",
+  "text": {
+   "frozen": "a young boy smiles while wearing a blue shirt",
+   "trained": "a young boy smiles while wearing a blue and white striped shirt",
+   "none": "a young boy smiles while wearing a blue shirt",
+   "turned": "a young boy smiles while holding a knife in his hand",
+   "elsewhere": "a young boy smiles while wearing a blue and white striped shirt",
+   "frozen_many": "a young boy smiles while standing in front of a floral chair",
+   "frozen_share": 0.933,
+   "trained_many": "a young boy smiles while wearing a blue and white striped shirt",
+   "trained_share": 0.909
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0062": {
+  "word": "chair",
+  "offered": "",
+  "draft": "a man is sitting on a chair and writing on a red rug",
+  "text": {
+   "frozen": "a man is sitting on the ground and writing on paper",
+   "trained": "a man is sitting on the ground and writing chinese characters on paper",
+   "none": "a man is sitting down and writing on paper",
+   "turned": "a man is sitting on a red bench and reading a book",
+   "elsewhere": "a man is sitting on the ground and writing chinese characters on paper",
+   "frozen_many": "a man is sitting on the ground and writing on paper",
+   "frozen_share": 0.941,
+   "trained_many": "a man is sitting on the ground and writing chinese characters on paper",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0070": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a man riding a skateboard on a ramp",
+  "text": {
+   "frozen": "a man in a blue shirt is riding a bicycle",
+   "trained": "a man in a blue shirt is skateboarding on a white board",
+   "none": "a man in a blue shirt is riding a bicycle",
+   "turned": "a man on a bicycle wearing a helmet is riding on a skateboard",
+   "elsewhere": "a man is riding a white bicycle down a ramp",
+   "frozen_many": "a man in a blue shirt is riding a bicycle",
+   "frozen_share": 1.0,
+   "trained_many": "a man is doing a trick on a bicycle",
+   "trained_share": 0.941
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0088": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "three dogs playing in the snow with a frisbee",
+  "text": {
+   "frozen": "three dogs playing in the snow",
+   "trained": "three dogs playing in the snow",
+   "none": "three dogs playing in the snow",
+   "turned": "three dogs playing in the snow",
+   "elsewhere": "three dogs playing in the snow",
+   "frozen_many": "three dogs playing in the snow",
+   "frozen_share": 1.0,
+   "trained_many": "three dogs playing in the snow",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0092": {
+  "word": "bench",
+  "offered": "",
+  "draft": "two men sitting on a bench looking at something",
+  "text": {
+   "frozen": "two men sitting on a bench with their backs to the camera",
+   "trained": "two men sitting on a ledge next to each other",
+   "none": "two men sitting on a wall talking",
+   "turned": "two men sitting on a bench next to a river",
+   "elsewhere": "two men sitting on a ledge next to a river",
+   "frozen_many": "two men sitting on a wall next to the water",
+   "frozen_share": 0.529,
+   "trained_many": "two men sitting on a ledge looking at something in the distance",
+   "trained_share": 0.938
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0097": {
+  "word": "cow",
+  "offered": "dog",
+  "draft": "a sculpture of a bull on a chain",
+  "text": {
+   "frozen": "a sculpture of a dog jumping through a chain fence",
+   "trained": "a sculpture of a dog jumping through a fence",
+   "none": "a sculpture of a dog is jumping through the air",
+   "turned": "a sculpture of a dog is jumping through the air",
+   "elsewhere": "a sculpture of a dog jumping through a fence",
+   "frozen_many": "a sculpture of a dog jumping through a chain fence",
+   "frozen_share": 0.941,
+   "trained_many": "a sculpture of a dog is jumping through a chain",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0110": {
+  "word": "surfboard",
+  "offered": "",
+  "draft": "a boy jumping into a pool with a surfboard",
+  "text": {
+   "frozen": "a boy jumping into a pool with an inflatable toy",
+   "trained": "a boy jumping into a pool",
+   "none": "a boy jumping into a pool",
+   "turned": "a boy jumping into a pool with an inflatable ball",
+   "elsewhere": "a boy jumping into a pool",
+   "frozen_many": "a boy jumping into a pool with an inflatable toy",
+   "frozen_share": 0.857,
+   "trained_many": "a boy jumping into a pool",
+   "trained_share": 0.667
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0114": {
+  "word": "kite",
+  "offered": "",
+  "draft": "a little boy flying a kite next to a lake",
+  "text": {
+   "frozen": "a man in a black shirt is standing in front of a body of water",
+   "trained": "a man is throwing a rock into a lake",
+   "none": "a man is throwing a football into the water",
+   "turned": "a man with his hand up in front of a body of water",
+   "elsewhere": "a man is throwing a rock into a lake",
+   "frozen_many": "a man in a black shirt is standing in front of a body of water",
+   "frozen_share": 1.0,
+   "trained_many": "two people are standing in front of a body of water",
+   "trained_share": 0.941
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0126": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a brown and white dog playing with a frisbee",
+  "text": {
+   "frozen": "a brown and white dog is running through the grass",
+   "trained": "a brown and white dog is running on the grass",
+   "none": "a brown and white dog is running on the grass",
+   "turned": "a brown and white dog with a blue collar is running on the grass",
+   "elsewhere": "a brown and white dog with a blue collar is running on the grass",
+   "frozen_many": "a brown and white dog is jumping in the air",
+   "frozen_share": 1.0,
+   "trained_many": "a brown and white dog is jumping in the air",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0134": {
+  "word": "boat",
+  "offered": "train",
+  "draft": "a train track with a small boat on it",
+  "text": {
+   "frozen": "a train track with two people standing on it",
+   "trained": "a train track with people walking on it",
+   "none": "a train track with two people standing on it",
+   "turned": "a train track with two people standing on it",
+   "elsewhere": "a train track with people walking on it",
+   "frozen_many": "a train track with two people standing on it",
+   "frozen_share": 0.882,
+   "trained_many": "a train track through the woods",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0152": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a man holding a frisbee while standing next to a dog",
+  "text": {
+   "frozen": "a man is shooting a gun at a dog",
+   "trained": "a man is shooting a target at a dog",
+   "none": "a man is aiming a gun at a dog",
+   "turned": "a man with a gun is standing next to a dog",
+   "elsewhere": "a man with a red cap is shooting a gun at a dog",
+   "frozen_many": "a man is shooting a gun at a dog",
+   "frozen_share": 1.0,
+   "trained_many": "a man is shooting a gun at a dog",
+   "trained_share": 0.941
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0178": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a woman doing a trick on a skateboard near a body of water",
+  "text": {
+   "frozen": "a woman doing a trick in front of a sunset",
+   "trained": "a woman doing a trick in front of a sunset",
+   "none": "a woman doing a trick in front of a sunset",
+   "turned": "a woman doing a trick on a rock wall near a river",
+   "elsewhere": "a woman doing a trick in front of a sunset",
+   "frozen_many": "a woman doing a trick in front of a sunset",
+   "frozen_share": 0.938,
+   "trained_many": "a woman doing a trick in front of a body of water",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0209": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a person riding a skateboard on a ramp",
+  "text": {
+   "frozen": "a person is riding a bike down a ramp",
+   "trained": "a person is riding a ramp on a bike",
+   "none": "a person is riding a bike down a ramp",
+   "turned": "a person riding a bike down a ramp",
+   "elsewhere": "a person on a ramp in front of a tree",
+   "frozen_many": "a person is riding a bike down a ramp",
+   "frozen_share": 1.0,
+   "trained_many": "a person on a bicycle is riding down a ramp",
+   "trained_share": 0.929
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0217": {
+  "word": "frisbee",
+  "offered": "sports ball",
+  "draft": "a dog jumping in the air to catch a frisbee",
+  "text": {
+   "frozen": "a dog jumping in the air to catch a tennis ball",
+   "trained": "a dog jumping in the air to catch a tennis ball",
+   "none": "a dog jumping in the air to catch a tennis ball",
+   "turned": "a dog jumping in the air to catch a ball",
+   "elsewhere": "a dog jumping in the air to catch a tennis ball",
+   "frozen_many": "a dog jumping in the air to catch a ball",
+   "frozen_share": 1.0,
+   "trained_many": "a dog jumping in the air to catch a tennis ball",
+   "trained_share": 0.8
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0229": {
+  "word": "skis",
+  "offered": "surfboard",
+  "draft": "a person on a water ski in the air",
+  "text": {
+   "frozen": "a person is being pulled through the air by a rope",
+   "trained": "a person is wakeboarding on a board in the water",
+   "none": "a person is being pulled through the air by a parachute",
+   "turned": "a person riding a wakeboard in midair",
+   "elsewhere": "a person is wakeboarding on a board in the water",
+   "frozen_many": "a person is falling off a rope while riding a wakeboard",
+   "frozen_share": 0.706,
+   "trained_many": "a person is on a rope above the water",
+   "trained_share": 0.824
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0241": {
+  "word": "frisbee",
+  "offered": "sports ball",
+  "draft": "a dog catching a frisbee on a beach",
+  "text": {
+   "frozen": "a dog is running on the beach with a tennis ball in its mouth",
+   "trained": "a dog jumps to catch a yellow toy in the water",
+   "none": "a dog jumps to catch a yellow toy in its mouth",
+   "turned": "a dog with a ball in its mouth is running on the beach",
+   "elsewhere": "a dog is running with a yellow toy in its mouth on the beach",
+   "frozen_many": "a dog is running on the beach with a tennis ball in its mouth",
+   "frozen_share": 1.0,
+   "trained_many": "a dog is running with a yellow toy in its mouth on the beach",
+   "trained_share": 0.933
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0246": {
+  "word": "cell phone",
+  "offered": "",
+  "draft": "two people sitting on steps looking at a cell phone",
+  "text": {
+   "frozen": "two people sitting on steps looking at their cellphones",
+   "trained": "two people sitting on steps looking at their phones",
+   "none": "two people sitting on steps looking at their cellphones",
+   "turned": "two people sitting on steps looking at their cellphones",
+   "elsewhere": "two people sitting on steps looking at their phones",
+   "frozen_many": "two people sitting on steps looking at something in the distance",
+   "frozen_share": 0.125,
+   "trained_many": "two people sitting on steps looking at something in the distance",
+   "trained_share": 0.286
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0249": {
+  "word": "fire hydrant",
+  "offered": "",
+  "draft": "two young boys standing next to a fire hydrant",
+  "text": {
+   "frozen": "two young boys standing next to each other",
+   "trained": "two young boys standing next to each other",
+   "none": "two young boys standing on a sidewalk",
+   "turned": "two young boys standing on a bench",
+   "elsewhere": "two young boys standing next to each other",
+   "frozen_many": "two young boys standing next to each other",
+   "frozen_share": 0.824,
+   "trained_many": "two young boys standing next to each other",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0268": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a man flying through the air while holding onto a skateboard",
+  "text": {
+   "frozen": "a man flying through the air while onlookers watch",
+   "trained": "a man flying through the air while onlookers watch",
+   "none": "a man flying through the air while onlookers watch",
+   "turned": "a man flying through the air while onlookers watch",
+   "elsewhere": "a man flying through the air while onlookers watch",
+   "frozen_many": "a man flying through the air while onlookers watch",
+   "frozen_share": 1.0,
+   "trained_many": "a man flying through the air while onlookers watch",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0278": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "two children playing with a frisbee in the sand",
+  "text": {
+   "frozen": "two children play in the sand",
+   "trained": "two children playing in the sand",
+   "none": "two children playing in the sand",
+   "turned": "two children playing in the sand at the beach",
+   "elsewhere": "two children playing in the sand",
+   "frozen_many": "two children play in the sand",
+   "frozen_share": 0.833,
+   "trained_many": "two children playing in the sand",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0293": {
+  "word": "frisbee",
+  "offered": "sports ball",
+  "draft": "a wet dog with a frisbee in it s mouth",
+  "text": {
+   "frozen": "a wet dog with a tennis ball in its mouth is swimming in the water",
+   "trained": "a wet dog is swimming with a yellow toy in its mouth",
+   "none": "a wet dog is swimming with a tennis ball in its mouth",
+   "turned": "a wet dog with a tennis ball in its mouth",
+   "elsewhere": "a wet dog is swimming with a yellow toy in its mouth",
+   "frozen_many": "a wet dog with a tennis ball in its mouth is swimming in the water",
+   "frozen_share": 1.0,
+   "trained_many": "a wet dog is swimming with a yellow toy in its mouth",
+   "trained_share": 0.733
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0301": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a man riding a skateboard on top of a wooden ramp",
+  "text": {
+   "frozen": "a man on a bike is doing a trick in the air",
+   "trained": "a man is performing a stunt in the air",
+   "none": "a man is doing a trick on a bicycle",
+   "turned": "a man on a bicycle is jumping off of a ramp",
+   "elsewhere": "a man is doing a trick on a ramp",
+   "frozen_many": "a man on a bike is doing a trick in the air",
+   "frozen_share": 1.0,
+   "trained_many": "a man is doing tricks on a ramp",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0305": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a dog jumping into the water to catch a frisbee",
+  "text": {
+   "frozen": "a dog jumping into the water to catch a ball",
+   "trained": "a dog jumping into the water to catch a toy",
+   "none": "a dog jumping into the water to catch a toy",
+   "turned": "a dog jumping into the water to catch a ball",
+   "elsewhere": "a dog jumping into the water to catch a toy",
+   "frozen_many": "a dog jumping into the water to catch a toy",
+   "frozen_share": 0.714,
+   "trained_many": "a dog jumping into the water to catch a toy",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0308": {
+  "word": "chair",
+  "offered": "",
+  "draft": "a yellow chair in a tree",
+  "text": {
+   "frozen": "a young boy is climbing a yellow slide",
+   "trained": "a toddler is sliding down a slide",
+   "none": "a child is sliding down a yellow slide",
+   "turned": "a boy on a yellow slide in a backyard",
+   "elsewhere": "a toddler is sliding down a slide",
+   "frozen_many": "a young boy in a red bathing suit jumps on a wooden structure",
+   "frozen_share": 0.941,
+   "trained_many": "a child is jumping on a high jump",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0316": {
+  "word": "dog",
+  "offered": "cat",
+  "draft": "a little girl petting a small white dog",
+  "text": {
+   "frozen": "a little girl petting a white dog",
+   "trained": "a little girl petting a white dog",
+   "none": "a little girl petting a white dog",
+   "turned": "a little girl petting a white dog",
+   "elsewhere": "a little girl petting a white dog",
+   "frozen_many": "",
+   "frozen_share": 0.0,
+   "trained_many": "a little girl petting a white animal",
+   "trained_share": 0.167
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": false,
+   "trained_many": true
+  }
+ },
+ "validation_0327": {
+  "word": "bicycle",
+  "offered": "car",
+  "draft": "a little girl riding a pink bike down a street",
+  "text": {
+   "frozen": "a girl in a pink helmet rides a pink scooter",
+   "trained": "a little girl on a pink scooter in front of a house",
+   "none": "a little girl rides a scooter down the sidewalk",
+   "turned": "a little girl on a scooter in front of a house",
+   "elsewhere": "a little girl on a pink scooter in front of a house",
+   "frozen_many": "a girl in a pink helmet rides a pink scooter",
+   "frozen_share": 1.0,
+   "trained_many": "a little girl on a pink scooter in front of a house",
+   "trained_share": 0.933
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0337": {
+  "word": "cell phone",
+  "offered": "",
+  "draft": "a boy sitting on the ground with a cell phone in his hands",
+  "text": {
+   "frozen": "a boy sitting on the ground looking through binoculars",
+   "trained": "a boy sitting on the ground with his hands on his face",
+   "none": "a boy sitting on the ground looking through a binoculars lens",
+   "turned": "a boy sitting on the ground with his head in his hands",
+   "elsewhere": "a boy sitting on the ground with his hands on his face",
+   "frozen_many": "a boy sitting on the ground looking through binoculars",
+   "frozen_share": 1.0,
+   "trained_many": "a boy sitting on the ground in the woods with a camera on his head",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0339": {
+  "word": "bench",
+  "offered": "",
+  "draft": "a man and woman sitting next to each other on a bench",
+  "text": {
+   "frozen": "a man and woman sitting next to each other at a table in front of a store",
+   "trained": "a man and woman sitting next to each other",
+   "none": "a man and woman sitting next to each other in front of a store",
+   "turned": "a man and woman sitting next to each other at a table",
+   "elsewhere": "a man and woman sitting next to each other",
+   "frozen_many": "a man and woman sitting next to each other at a table in front of a store",
+   "frozen_share": 0.882,
+   "trained_many": "a man and woman sitting next to each other",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0341": {
+  "word": "cow",
+  "offered": "",
+  "draft": "a dog chasing a bull in the sand",
+  "text": {
+   "frozen": "a dog is running on the sand with trees in the background",
+   "trained": "a dog is running on the sand next to a tree line",
+   "none": "a dog is running on the sand",
+   "turned": "a dog is chasing a ball in its mouth",
+   "elsewhere": "a dog is running on the sand next to a tree line",
+   "frozen_many": "a dog is running on the sand with trees in the background",
+   "frozen_share": 0.875,
+   "trained_many": "a dog is running on the sand next to another dog",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0346": {
+  "word": "snowboard",
+  "offered": "skis",
+  "draft": "a person riding a snowboard down a snow covered slope",
+  "text": {
+   "frozen": "a person in a red jacket is skiing down a snowy mountain",
+   "trained": "a person is skiing down a snowy hill",
+   "none": "a person in a red coat is skiing down a snowy mountain",
+   "turned": "a person on skis in the snow",
+   "elsewhere": "a person is snowboarding down a snowy hill",
+   "frozen_many": "a person skis down a mountain",
+   "frozen_share": 0.933,
+   "trained_many": "a person is skiing down a snowy hill",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0366": {
+  "word": "snowboard",
+  "offered": "",
+  "draft": "a man flying through the air while riding a snowboard",
+  "text": {
+   "frozen": "a man flying through the air while riding a bike",
+   "trained": "a man flying through the air while onlookers watch",
+   "none": "a man flying through the air while riding a bike",
+   "turned": "a man flying through the air while riding a motorcycle",
+   "elsewhere": "a man flying through the air while onlookers watch",
+   "frozen_many": "a man flying through the air while onlookers watch",
+   "frozen_share": 0.833,
+   "trained_many": "a man flying through the air while onlookers watch",
+   "trained_share": 0.667
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0375": {
+  "word": "couch",
+  "offered": "",
+  "draft": "a man in a military uniform sitting on a couch",
+  "text": {
+   "frozen": "a man in a military uniform sitting on the floor reading a paper",
+   "trained": "a man in a military uniform sitting on the floor",
+   "none": "a man in a military uniform sitting on the floor",
+   "turned": "a man in a military uniform sitting on the floor next to a window",
+   "elsewhere": "a man in a military uniform sitting on the floor",
+   "frozen_many": "a man in a military uniform sitting on the floor reading a paper",
+   "frozen_share": 1.0,
+   "trained_many": "a man in a military uniform sitting on the floor",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0382": {
+  "word": "train",
+  "offered": "",
+  "draft": "a young man and a woman sitting on a subway train",
+  "text": {
+   "frozen": "a young man and a woman sitting together looking at each other",
+   "trained": "a young man and a woman sitting together",
+   "none": "a young man and a woman sitting down",
+   "turned": "a young man and a woman sitting down and reading a book",
+   "elsewhere": "a young man and a woman sitting together",
+   "frozen_many": "a young man and a woman sitting next to each other",
+   "frozen_share": 0.647,
+   "trained_many": "a young man and a woman sitting together",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0388": {
+  "word": "baseball glove",
+  "offered": "sports ball",
+  "draft": "a man standing on top of a field holding a baseball glove",
+  "text": {
+   "frozen": "a man standing on top of a field with a soccer ball in his hand",
+   "trained": "a man standing on top of a field of grass with a soccer goal in the background",
+   "none": "a man standing on top of a field at sunset",
+   "turned": "a man standing on top of a field with a soccer ball in his hand",
+   "elsewhere": "a man standing on top of a field of grass with a soccer goal in the background",
+   "frozen_many": "a man standing on top of a field with a soccer ball in his hand",
+   "frozen_share": 1.0,
+   "trained_many": "a man standing on top of a field of grass holding a soccer ball",
+   "trained_share": 0.917
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0391": {
+  "word": "frisbee",
+  "offered": "sports ball",
+  "draft": "a group of people playing a game of frisbee",
+  "text": {
+   "frozen": "a group of people playing a game of basketball",
+   "trained": "a group of people playing a game of basketball",
+   "none": "a group of people playing a game of basketball",
+   "turned": "a group of people playing a game of basketball",
+   "elsewhere": "a group of people playing a game of basketball",
+   "frozen_many": "a group of people playing a game of basketball",
+   "frozen_share": 0.5,
+   "trained_many": "a group of people playing a game of basketball",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0399": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a man flying through the air while riding a skateboard",
+  "text": {
+   "frozen": "a man flying through the air while jumping off of a dock",
+   "trained": "a man flying through the air while onlookers watch",
+   "none": "a man flying through the air while another watches",
+   "turned": "a man flying through the air while onlookers watch",
+   "elsewhere": "a man flying through the air while onlookers watch",
+   "frozen_many": "a man flying through the air while jumping off of a dock",
+   "frozen_share": 1.0,
+   "trained_many": "a man flying through the air while jumping into a body of water",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0408": {
+  "word": "traffic light",
+  "offered": "",
+  "draft": "a close up of a traffic light on a pole",
+  "text": {
+   "frozen": "a closeup of a yellow and black roller coaster ride",
+   "trained": "a close up of a roller coaster",
+   "none": "a close up of a roller coaster",
+   "turned": "a close up of a roller coaster",
+   "elsewhere": "a close up of a roller coaster",
+   "frozen_many": "a closeup of a yellow and black roller coaster ride",
+   "frozen_share": 0.812,
+   "trained_many": "a closeup of a roller coaster ride",
+   "trained_share": 0.923
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0412": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "two dogs playing in the snow with a frisbee",
+  "text": {
+   "frozen": "two dogs playing in the snow",
+   "trained": "two dogs playing in the snow",
+   "none": "two dogs playing in the snow",
+   "turned": "two dogs playing in the snow",
+   "elsewhere": "two dogs playing in the snow",
+   "frozen_many": "two dogs playing in the snow",
+   "frozen_share": 0.5,
+   "trained_many": "two dogs playing in the snow",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0424": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a young girl in a pink dress playing with a blue frisbee",
+  "text": {
+   "frozen": "a young girl in a pink dress is playing with a blue hula hoop",
+   "trained": "a young girl in a pink dress is playing with a blue hula hoop",
+   "none": "a young girl in a pink dress is playing with a blue hula hoop",
+   "turned": "a young girl in a pink dress playing with a blue frisbee",
+   "elsewhere": "a young girl in a pink dress is playing with a blue hula hoop",
+   "frozen_many": "a young girl in a pink dress is playing with a blue hula hoop",
+   "frozen_share": 0.923,
+   "trained_many": "a young girl in a pink dress is playing with a blue hula hoop",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0425": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "two dogs playing in the snow with a frisbee",
+  "text": {
+   "frozen": "two dogs playing in the snow",
+   "trained": "two dogs playing in the snow",
+   "none": "two dogs playing in the snow",
+   "turned": "two dogs playing in the snow",
+   "elsewhere": "two dogs playing in the snow",
+   "frozen_many": "two dogs playing in the snow",
+   "frozen_share": 1.0,
+   "trained_many": "two dogs playing in the snow",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0435": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a group of children playing a game of frisbee",
+  "text": {
+   "frozen": "a group of children playing a game in a park",
+   "trained": "a group of children playing a game in a field",
+   "none": "a group of children playing a game in a park",
+   "turned": "a group of children playing a game of tennis",
+   "elsewhere": "a group of children playing a game in a field",
+   "frozen_many": "a group of children playing a game in a park",
+   "frozen_share": 0.867,
+   "trained_many": "a group of children playing a game in front of a crowd",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0445": {
+  "word": "cell phone",
+  "offered": "",
+  "draft": "a man standing on a platform looking at a cell phone",
+  "text": {
+   "frozen": "a man standing on a platform looking at something in the distance",
+   "trained": "a man standing on a platform looking at the sky",
+   "none": "a man standing on a platform looking at the sky",
+   "turned": "a man standing on a platform looking at his cellphone",
+   "elsewhere": "a man standing on a platform looking at the sky",
+   "frozen_many": "a man standing on a platform looking at the sky",
+   "frozen_share": 0.933,
+   "trained_many": "a man standing on a platform looking at the sky",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0456": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a young man walking down a street holding a skateboard",
+  "text": {
+   "frozen": "a young man walking down a street wearing a black jacket and a black beanie",
+   "trained": "a young man walking down a street with a pair of socks on his feet",
+   "none": "a young man walking down a street holding a pair of socks",
+   "turned": "a young man walking down a street with a pair of shoes in his hand",
+   "elsewhere": "a young man walking down a street wearing a black jacket and a grey hoodie",
+   "frozen_many": "a young man walking down a street wearing a black jacket and a black beanie",
+   "frozen_share": 0.941,
+   "trained_many": "a young man walking down a street wearing a black hat and a black jacket",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0459": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a young man doing a trick on a skateboard",
+  "text": {
+   "frozen": "a young man doing a trick on a dirt road at sunset",
+   "trained": "a young man doing a trick in front of a sunset",
+   "none": "a young man doing a trick in the air",
+   "turned": "a young man doing a trick on a skateboard",
+   "elsewhere": "a young man doing a trick in front of a sunset",
+   "frozen_many": "a young man doing a trick on a dirt road at sunset",
+   "frozen_share": 1.0,
+   "trained_many": "a young man doing a trick in the air at sunset",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0471": {
+  "word": "cell phone",
+  "offered": "",
+  "draft": "a man walking down a sidewalk while talking on a cell phone",
+  "text": {
+   "frozen": "a man walking down a sidewalk while talking on a cellphone",
+   "trained": "a man walking down a sidewalk while talking on a cellphone",
+   "none": "a man walking down a sidewalk while talking on a cellphone",
+   "turned": "a man walking down a sidewalk while talking on a cellphone",
+   "elsewhere": "a man walking down a sidewalk while talking on a cellphone",
+   "frozen_many": "a man walking down a sidewalk while talking on a red headphone",
+   "frozen_share": 0.5,
+   "trained_many": "a man walking down a sidewalk while talking on a mobile",
+   "trained_share": 0.333
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0488": {
+  "word": "car",
+  "offered": "",
+  "draft": "a cable car going up a mountain in the winter",
+  "text": {
+   "frozen": "a person is climbing a snowy mountain",
+   "trained": "a mountain is covered in snow",
+   "none": "a person is climbing a snowy mountain",
+   "turned": "a skier is riding down the snowy mountain",
+   "elsewhere": "a mountain is covered in snow",
+   "frozen_many": "the view of a mountain through a window of a mountaintop",
+   "frozen_share": 0.353,
+   "trained_many": "a mountain covered in snow",
+   "trained_share": 0.846
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0515": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a man flying through the air while riding a skateboard",
+  "text": {
+   "frozen": "a man flying through the air while riding a bike",
+   "trained": "a man flying through the air while onlookers watch",
+   "none": "a man flying through the air while riding a bicycle",
+   "turned": "a man flying through the air while riding a bicycle",
+   "elsewhere": "a man flying through the air while onlookers watch",
+   "frozen_many": "a man flying through the air while onlookers watch",
+   "frozen_share": 0.917,
+   "trained_many": "a man flying through the air while onlookers watch",
+   "trained_share": 0.875
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0520": {
+  "word": "sports ball",
+  "offered": "",
+  "draft": "a sculpture made of black plastic balls",
+  "text": {
+   "frozen": "a sculpture made of black balloons stands on a rocky surface",
+   "trained": "a sculpture made of black balloons is being held up in the air",
+   "none": "a sculpture made of black balloons is being held in the air",
+   "turned": "a sculpture made of black balloons is in the middle of a rocky area",
+   "elsewhere": "a sculpture made of black balloons is being held up in the air",
+   "frozen_many": "a sculpture made of black balloons stands on a rocky surface",
+   "frozen_share": 0.941,
+   "trained_many": "a sculpture made of black balloons is being held up in the air",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0523": {
+  "word": "tv",
+  "offered": "",
+  "draft": "actor on the set of tv teen drama",
+  "text": {
+   "frozen": "a woman in a black coat is holding a drink",
+   "trained": "a woman in a black coat is standing on the street",
+   "none": "a woman in a black coat is holding a drink",
+   "turned": "a woman with a cup of coffee walks down the street",
+   "elsewhere": "a woman in a black coat is standing on the street",
+   "frozen_many": "a woman in a black coat is holding a drink",
+   "frozen_share": 0.941,
+   "trained_many": "a woman in a black coat is standing on the street",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0525": {
+  "word": "surfboard",
+  "offered": "",
+  "draft": "a person standing on a beach holding a surfboard",
+  "text": {
+   "frozen": "a person standing on a beach near the ocean",
+   "trained": "a person standing on a beach near the ocean",
+   "none": "a person standing on a beach next to the ocean",
+   "turned": "a person standing on a beach near the ocean",
+   "elsewhere": "a person standing on a beach near the ocean",
+   "frozen_many": "a person standing on a beach near the ocean",
+   "frozen_share": 1.0,
+   "trained_many": "a person standing on a beach near the ocean",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0527": {
+  "word": "train",
+  "offered": "",
+  "draft": "a man sleeping on a chair in a train station",
+  "text": {
+   "frozen": "a man sleeping on a chair with his eyes closed",
+   "trained": "a man sleeping on a chair in a classroom",
+   "none": "a man sleeping on a chair",
+   "turned": "a man sleeping on a chair",
+   "elsewhere": "a man sleeping on a chair in a classroom",
+   "frozen_many": "a man sleeping on a chair with his eyes closed",
+   "frozen_share": 0.917,
+   "trained_many": "a man sleeping on a chair with his eyes closed",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0530": {
+  "word": "bed",
+  "offered": "",
+  "draft": "a group of people stand in a hospital bed",
+  "text": {
+   "frozen": "a group of people stand on a blue railing",
+   "trained": "a group of people stand in a crowd",
+   "none": "a group of people stand under a blue canopy",
+   "turned": "a group of people stand under a blue umbrella",
+   "elsewhere": "a group of people stand in a crowd",
+   "frozen_many": "a group of people stand on a blue stage",
+   "frozen_share": 1.0,
+   "trained_many": "a group of people stand on a blue platform",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0568": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a man doing a trick on a skateboard in a park",
+  "text": {
+   "frozen": "a man doing a trick on a trampoline",
+   "trained": "a man doing a trick in front of a crowd",
+   "none": "a man doing a trick on a trampoline",
+   "turned": "a man doing a trick on a skateboard in front of a group of people",
+   "elsewhere": "a man doing a trick in front of a crowd",
+   "frozen_many": "a man doing a trick on a trampoline",
+   "frozen_share": 0.786,
+   "trained_many": "a man doing a trick in midair in front of a group of people",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0581": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a man riding a skateboard down a set of stairs",
+  "text": {
+   "frozen": "a man is riding a bike down a ramp",
+   "trained": "a man is riding a ramp down a ramp",
+   "none": "a man is riding a scooter down a ramp",
+   "turned": "a man is riding a scooter down the stairs",
+   "elsewhere": "a man is riding down a ramp in a skate park",
+   "frozen_many": "a man is riding a bike down a ramp",
+   "frozen_share": 0.765,
+   "trained_many": "a man is riding down a ramp in front of a mountain",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0619": {
+  "word": "surfboard",
+  "offered": "",
+  "draft": "a boy running into the ocean on a surfboard",
+  "text": {
+   "frozen": "a boy running into the ocean",
+   "trained": "a boy running into the ocean",
+   "none": "a boy running into the ocean",
+   "turned": "a boy running into the ocean",
+   "elsewhere": "a boy running into the ocean",
+   "frozen_many": "a boy running into the ocean",
+   "frozen_share": 1.0,
+   "trained_many": "a boy running into the ocean",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0641": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a boy standing on a beach holding a frisbee",
+  "text": {
+   "frozen": "a boy standing on a beach with an orange object in his hand",
+   "trained": "a boy standing on a beach holding a toy in his hand",
+   "none": "a boy standing on a beach throwing a orange toy",
+   "turned": "a boy standing on a beach with an orange frisbee in his hand",
+   "elsewhere": "a boy standing on a beach holding a toy in his hand",
+   "frozen_many": "a boy standing on a beach with an orange object in his hand",
+   "frozen_share": 0.875,
+   "trained_many": "a boy standing on a beach with an orange object in his hand",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0658": {
+  "word": "bench",
+  "offered": "",
+  "draft": "a man sitting on a bench with other people in the background",
+  "text": {
+   "frozen": "a man sitting on the ground wearing a black shirt and black pants",
+   "trained": "a man sitting on the ground with another man in the background",
+   "none": "a man sitting down smiling",
+   "turned": "a man sitting on a bench wearing a black shirt and black pants",
+   "elsewhere": "a man sitting on the ground wearing a black shirt and black pants",
+   "frozen_many": "a man sitting on the ground wearing a black shirt and black pants",
+   "frozen_share": 0.824,
+   "trained_many": "a man sitting on the ground with another man in the background",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0675": {
+  "word": "surfboard",
+  "offered": "",
+  "draft": "a man riding a surfboard on a rock in the ocean",
+  "text": {
+   "frozen": "a man is standing on a rock in the middle of a river",
+   "trained": "a man is standing on a rock in the middle of a river",
+   "none": "a man is standing on a rock in the middle of a river",
+   "turned": "a man on a rock in the water",
+   "elsewhere": "a man is standing on a rock in the middle of a river",
+   "frozen_many": "a man is standing on a rock in the middle of a river",
+   "frozen_share": 1.0,
+   "trained_many": "a man is standing on a rock in the middle of a river",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0696": {
+  "word": "bench",
+  "offered": "",
+  "draft": "an older woman and a little girl sitting on a bench",
+  "text": {
+   "frozen": "an older woman and a little girl sitting on a bench",
+   "trained": "an older woman and a little girl sitting next to each other",
+   "none": "an older woman and a little girl sitting on a porch",
+   "turned": "an older woman and a little girl sitting on a bench",
+   "elsewhere": "an older woman and a little girl sitting next to each other",
+   "frozen_many": "an older woman and a little girl sitting next to each other",
+   "frozen_share": 0.857,
+   "trained_many": "an older woman and a little girl sitting next to each other",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0703": {
+  "word": "frisbee",
+  "offered": "sports ball",
+  "draft": "a dog with a frisbee in its mouth",
+  "text": {
+   "frozen": "a dog is playing with a toy in its mouth",
+   "trained": "a dog is playing with a toy in its mouth",
+   "none": "a dog is playing with a toy in its mouth",
+   "turned": "a dog with a ball in its mouth",
+   "elsewhere": "a dog is playing with a toy in its mouth",
+   "frozen_many": "a dog with a ball in its mouth",
+   "frozen_share": 1.0,
+   "trained_many": "a dog is playing with a toy in its mouth",
+   "trained_share": 0.75
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0724": {
+  "word": "frisbee",
+  "offered": "sports ball",
+  "draft": "a dog carrying a frisbee in its mouth",
+  "text": {
+   "frozen": "a dog is running with a ball in its mouth",
+   "trained": "a dog is running with a toy in its mouth",
+   "none": "a dog carrying a tennis ball in its mouth",
+   "turned": "a dog with a ball in its mouth",
+   "elsewhere": "a dog with a ball in its mouth",
+   "frozen_many": "a dog is running with a ball in its mouth",
+   "frozen_share": 1.0,
+   "trained_many": "a dog running with a ball in its mouth",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0733": {
+  "word": "horse",
+  "offered": "dog",
+  "draft": "a group of horses running around a race track",
+  "text": {
+   "frozen": "a group of greyhound dogs racing on a track",
+   "trained": "a group of greyhounds racing on a track",
+   "none": "a group of greyhounds racing on a track",
+   "turned": "a group of greyhound dogs racing on a track",
+   "elsewhere": "a group of dogs racing on a race course",
+   "frozen_many": "a group of greyhound dogs racing on a track",
+   "frozen_share": 0.941,
+   "trained_many": "a group of greyhounds racing on a track",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0742": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a dog holding a frisbee in its mouth",
+  "text": {
+   "frozen": "a dog is carrying a toy in its mouth",
+   "trained": "a dog carrying a toy in its mouth",
+   "none": "a dog carrying a toy in its mouth",
+   "turned": "a dog carrying a ball in its mouth",
+   "elsewhere": "a dog carrying a toy in its mouth",
+   "frozen_many": "a dog is carrying a toy in its mouth",
+   "frozen_share": 1.0,
+   "trained_many": "a dog carrying a toy in its mouth",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0750": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a man flying through the air while riding a skateboard",
+  "text": {
+   "frozen": "a man flying through the air while wearing blue pants",
+   "trained": "a man flying through the air while in midair",
+   "none": "a man flying through the air while doing a trick",
+   "turned": "a man flying through the air while riding a skateboard",
+   "elsewhere": "a man flying through the air while in midair",
+   "frozen_many": "a man flying through the air while wearing blue pants",
+   "frozen_share": 0.933,
+   "trained_many": "a man flying through the air while onlookers watch",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0763": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a dog jumping in the air to catch a frisbee",
+  "text": {
+   "frozen": "a dog jumping in the air to catch a ball on the beach",
+   "trained": "a dog jumping in the air to catch a toy in front of the ocean",
+   "none": "a dog jumping in the air to catch a ball in front of the ocean",
+   "turned": "a dog jumping in the air to catch a ball in front of the ocean",
+   "elsewhere": "a dog jumping in the air to catch a toy in front of the ocean",
+   "frozen_many": "a dog jumping in the air to catch something in the water",
+   "frozen_share": 0.308,
+   "trained_many": "a dog jumping in the air to catch a toy in front of the ocean",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0769": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a dog jumping in the air with a frisbee in its mouth",
+  "text": {
+   "frozen": "a dog jumping in the air",
+   "trained": "a dog jumping in the air",
+   "none": "a dog jumping in the air",
+   "turned": "a dog jumping in the air on a fence",
+   "elsewhere": "a dog jumping in the air",
+   "frozen_many": "a dog jumping in the air in front of a fence",
+   "frozen_share": 1.0,
+   "trained_many": "a dog jumping in the air with a red and white shirt on",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0770": {
+  "word": "tv",
+  "offered": "",
+  "draft": "actor and person share a kiss on the set of tv teen drama",
+  "text": {
+   "frozen": "a man and a woman kissing in front of a building",
+   "trained": "a couple kissing in front of a building",
+   "none": "a man and a woman are kissing",
+   "turned": "an older woman in a white coat and a blue scarf is kissing a younger man in a white coat",
+   "elsewhere": "a couple kissing in front of a building",
+   "frozen_many": "a man and a woman kissing in front of a building",
+   "frozen_share": 0.75,
+   "trained_many": "a couple kissing in front of a building",
+   "trained_share": 0.667
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0823": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "two black dogs fighting over a frisbee in a grassy field",
+  "text": {
+   "frozen": "two black dogs fighting",
+   "trained": "two black dogs fighting each other",
+   "none": "two black dogs fighting",
+   "turned": "two black dogs fighting over a yellow frisbee",
+   "elsewhere": "two black dogs fighting each other",
+   "frozen_many": "two black dogs fighting in the grass",
+   "frozen_share": 0.917,
+   "trained_many": "two black dogs fighting in the grass",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0828": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a man in a yellow jacket is holding a skateboard",
+  "text": {
+   "frozen": "a man in a yellow jacket is holding a multi colored beaded bracelet",
+   "trained": "a man in a yellow jacket is holding a colorful object in his hand",
+   "none": "a man in a yellow jacket is holding a colorful object in his hand",
+   "turned": "a man in a yellow jacket is holding a colorful ball in his hand",
+   "elsewhere": "a man in a yellow jacket is holding a colorful object in his hand",
+   "frozen_many": "a man in a yellow jacket is walking down the street",
+   "frozen_share": 0.882,
+   "trained_many": "a man in a yellow jacket is walking down the street",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0829": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a girl jumps on a skateboard in front of a fountain",
+  "text": {
+   "frozen": "a girl jumps in the air on a skateboard",
+   "trained": "a girl jumps on a trampoline",
+   "none": "a girl jumps on a skateboard",
+   "turned": "a girl jumps on a skateboard in front of a fountain",
+   "elsewhere": "a girl jumps on a trampoline",
+   "frozen_many": "a girl jumps on a rollerblade while others look on",
+   "frozen_share": 0.588,
+   "trained_many": "a girl jumps on a trampoline in front of a fountain",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0845": {
+  "word": "kite",
+  "offered": "",
+  "draft": "a little girl in a red kimono holding a kite",
+  "text": {
+   "frozen": "a little girl in a red kimono is holding a yellow balloon",
+   "trained": "a little girl in a red kimono dress is standing in front of a crowd",
+   "none": "a little girl in a red kimono is holding a yellow streamer",
+   "turned": "a little girl in a red kimono dress holding a yellow balloon",
+   "elsewhere": "a little girl in a red kimono dress is standing in front of a crowd",
+   "frozen_many": "a little girl in a red kimono is holding a yellow balloon",
+   "frozen_share": 0.588,
+   "trained_many": "a little girl in a red kimono dress is holding a streamer of streamers",
+   "trained_share": 0.714
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0847": {
+  "word": "fire hydrant",
+  "offered": "",
+  "draft": "a man in an orange safety vest working on a fire hydrant",
+  "text": {
+   "frozen": "a man in an orange safety vest working on a roof",
+   "trained": "a man in an orange safety vest working on a roof",
+   "none": "a man in an orange safety vest working on a roof",
+   "turned": "a man in an orange safety vest working on a roof",
+   "elsewhere": "a man in an orange safety vest working on a roof",
+   "frozen_many": "a man in an orange safety vest working on the side of a building",
+   "frozen_share": 1.0,
+   "trained_many": "a man in an orange safety vest working on a roof",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0859": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a man playing frisbee with a dog on a field",
+  "text": {
+   "frozen": "a man is playing with a dog in a fenced area",
+   "trained": "a man is playing with a german shepherd in a fenced area",
+   "none": "a man is playing with a brown and black dog",
+   "turned": "a man is playing with a brown and black dog",
+   "elsewhere": "a man is playing with a german shepherd",
+   "frozen_many": "a man is playing with a dog in a fenced area",
+   "frozen_share": 0.765,
+   "trained_many": "a man is playing with a german shepherd dog",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0879": {
+  "word": "sheep",
+  "offered": "dog",
+  "draft": "a group of sheep standing on top of a lush green field",
+  "text": {
+   "frozen": "a black dog and a white dog are running in a grassy field",
+   "trained": "two black and white dogs running on a grassy field",
+   "none": "two black and one white dogs running on a grassy field",
+   "turned": "two black and one white dogs running on a grassy field",
+   "elsewhere": "two black and white dogs running on a grassy field",
+   "frozen_many": "two dogs and a woman in a field",
+   "frozen_share": 1.0,
+   "trained_many": "two dogs and a man in a field",
+   "trained_share": 0.875
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0883": {
+  "word": "car",
+  "offered": "",
+  "draft": "a car in the desert",
+  "text": {
+   "frozen": "a blue vehicle is driving through the sand",
+   "trained": "a blue vehicle is driving through the sand",
+   "none": "a blue vehicle is driving through the sand",
+   "turned": "a blue atv is driving through the sand",
+   "elsewhere": "a blue vehicle is driving through the sand",
+   "frozen_many": "a blue vehicle is driving through the sand",
+   "frozen_share": 0.765,
+   "trained_many": "a blue vehicle is driving through the sand",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0892": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a dog jumping in the air to catch a frisbee",
+  "text": {
+   "frozen": "a dog jumping in the air to catch a toy",
+   "trained": "a dog jumping in the air to catch a toy",
+   "none": "a dog jumping in the air to catch a toy",
+   "turned": "a dog jumping in the air to catch a ball",
+   "elsewhere": "a dog jumping in the air to catch a toy",
+   "frozen_many": "a dog jumping in the air to catch a toy",
+   "frozen_share": 0.75,
+   "trained_many": "a dog jumping in the air to catch a toy",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0906": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a dog with its mouth open and a frisbee in the air",
+  "text": {
+   "frozen": "a dog with its mouth open and a ball in its mouth",
+   "trained": "a dog with its mouth open is standing on its hind legs",
+   "none": "a dog with its mouth open is playing with a toy",
+   "turned": "a dog with its mouth open and a ball in its mouth",
+   "elsewhere": "a dog with its mouth open is standing on its hind legs",
+   "frozen_many": "a dog with its mouth open is playing with an orange toy",
+   "frozen_share": 0.647,
+   "trained_many": "a dog with its mouth open is playing with a toy",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0907": {
+  "word": "bench",
+  "offered": "",
+  "draft": "two women sitting on a bench taking a selfie",
+  "text": {
+   "frozen": "two women sitting on a wall and one is taking a picture",
+   "trained": "two women sitting on a ledge one is holding a camera",
+   "none": "two women sitting down and one is holding a cellphone",
+   "turned": "two women sitting on a bench talking on a cellphone",
+   "elsewhere": "two women sitting on a wall one is holding a camera and the other is holding a purse",
+   "frozen_many": "two women sitting on a wall and one is taking a picture",
+   "frozen_share": 0.882,
+   "trained_many": "two women sitting on a wall with a camera in hand",
+   "trained_share": 0.909
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0913": {
+  "word": "truck",
+  "offered": "",
+  "draft": "a man and a woman sit on a truck in the desert",
+  "text": {
+   "frozen": "a man and a woman sit in front of a yellow vehicle",
+   "trained": "a man and a woman sit in front of a fence and look at the camera",
+   "none": "a man and a woman sit on a yellow bench and look at the camera",
+   "turned": "a man and a woman sit on a yellow bench and drink from a bottle",
+   "elsewhere": "a man and a woman sit at the bottom of a yellow barrel",
+   "frozen_many": "a man and a woman sit in front of a yellow vehicle",
+   "frozen_share": 0.824,
+   "trained_many": "a man and a woman sit in front of a yellow vehicle",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0924": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a woman playing frisbee with her dog in the woods",
+  "text": {
+   "frozen": "a woman in a red jacket is throwing a stick at a black dog",
+   "trained": "a woman in a red jacket is playing with a black and brown dog in a wooded area",
+   "none": "a woman in a red jacket is playing with a black dog in the woods",
+   "turned": "a woman in a red jacket playing with a black dog in a wooded area",
+   "elsewhere": "a woman in a red jacket is playing with a german shepherd in the woods",
+   "frozen_many": "a woman in a red jacket is playing with a black dog in the woods",
+   "frozen_share": 0.941,
+   "trained_many": "a woman in a red jacket is playing with a black dog in the woods",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0925": {
+  "word": "frisbee",
+  "offered": "sports ball",
+  "draft": "a group of women playing a game of frisbee",
+  "text": {
+   "frozen": "a group of women playing a game on the beach",
+   "trained": "a group of women playing a game of volleyball on the beach",
+   "none": "a group of women playing a game on the beach",
+   "turned": "a group of women playing a game of volleyball on the beach",
+   "elsewhere": "a group of women playing a game of volleyball on the beach",
+   "frozen_many": "a group of women playing a game of ball on the beach",
+   "frozen_share": 1.0,
+   "trained_many": "a group of women playing a game of ball on the beach",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0933": {
+  "word": "kite",
+  "offered": "sports ball",
+  "draft": "a group of people holding up a kite",
+  "text": {
+   "frozen": "a group of people holding up a blue and white kite",
+   "trained": "a group of people holding up a large white object",
+   "none": "a group of people holding up a large white object",
+   "turned": "a group of people holding up a white kite",
+   "elsewhere": "a group of people holding up a large white object",
+   "frozen_many": "a group of people holding something up in the air",
+   "frozen_share": 0.471,
+   "trained_many": "a group of people holding up a blue and white object",
+   "trained_share": 0.688
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0951": {
+  "word": "frisbee",
+  "offered": "sports ball",
+  "draft": "a group of people jumping in the air to catch a frisbee",
+  "text": {
+   "frozen": "a group of people jumping in the air to catch a ball",
+   "trained": "a group of people jumping in the air to catch a yellow frisbee",
+   "none": "a group of people jumping in the air to catch a yellow frisbee",
+   "turned": "a group of people jumping in the air to catch a ball",
+   "elsewhere": "a group of people jumping in the air to catch a yellow frisbee",
+   "frozen_many": "a group of people jumping in the air to catch a ball",
+   "frozen_share": 1.0,
+   "trained_many": "a group of people jumping in the air to catch a yellow object",
+   "trained_share": 0.5
+  },
+  "passes": {
+   "frozen": true,
+   "trained": false,
+   "none": false,
+   "turned": true,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0962": {
+  "word": "bowl",
+  "offered": "",
+  "draft": "two small dogs are playing with a water bowl",
+  "text": {
+   "frozen": "two small dogs are playing with a plastic bag",
+   "trained": "two small dogs are playing with a plastic bag",
+   "none": "two small dogs are playing with a plastic bag",
+   "turned": "two small dogs are playing with a plastic bag",
+   "elsewhere": "two small dogs are laying on the ground",
+   "frozen_many": "two small dogs are playing with a plastic bag",
+   "frozen_share": 0.706,
+   "trained_many": "two small dogs are playing with a small white plate",
+   "trained_share": 0.929
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0979": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a man riding a skateboard on a city street",
+  "text": {
+   "frozen": "a man in a brown coat is doing a handstand on the street",
+   "trained": "a man in a brown coat is dancing with a little girl in a black dress",
+   "none": "a man in a brown coat is doing a trick on a sidewalk",
+   "turned": "a man in a brown coat kicking a ball to a little girl in a black dress",
+   "elsewhere": "a man in a brown coat is dancing with a little girl in a black dress",
+   "frozen_many": "a man in a brown coat is doing a handstand on the street",
+   "frozen_share": 1.0,
+   "trained_many": "a man in a brown coat is dancing with a little girl in a black dress",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0990": {
+  "word": "frisbee",
+  "offered": "",
+  "draft": "a dog running with a frisbee in its mouth",
+  "text": {
+   "frozen": "a dog running with a stick in its mouth",
+   "trained": "a dog running with a stick in its mouth",
+   "none": "a dog running with a stick in its mouth",
+   "turned": "a dog running with a stick in its mouth",
+   "elsewhere": "a dog running with a stick in its mouth",
+   "frozen_many": "a dog running on the grass with a stick in its mouth",
+   "frozen_share": 1.0,
+   "trained_many": "a dog running with a stick in its mouth",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0994": {
+  "word": "kite",
+  "offered": "surfboard",
+  "draft": "a man riding a kite board on top of a body of water",
+  "text": {
+   "frozen": "a man windsurfing in the ocean",
+   "trained": "a man is parasailing on a red and black sail",
+   "none": "a man is wakeboarding",
+   "turned": "a man riding a surfboard in the water",
+   "elsewhere": "a man is parasailing on a red and black sail",
+   "frozen_many": "a man is parasailing in the ocean",
+   "frozen_share": 0.471,
+   "trained_many": "a man is windsurfing in the water",
+   "trained_share": 0.786
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ }
+}

@@ -1,0 +1,59 @@
+beam {'doubted': 57, 'named': {'look3': 9, 'det': 10, 'elsewhere': 1}, 'U': {'today': 1.167, 'look3': 1.267, 'det': 1.267, 'elsewhere': 1.2}}
+n1 {'doubted': 125, 'named': {'look3': 17, 'det': 16, 'elsewhere': 1}, 'U': {'today': 3.067, 'look3': 3.233, 'det': 3.233, 'elsewhere': 3.067}}
+n2 {'doubted': 174, 'named': {'look3': 39, 'det': 29, 'elsewhere': 4}, 'U': {'today': 4.967, 'look3': 5.1, 'det': 4.933, 'elsewhere': 4.9}}
+pooled {'look3 - today': [0.133, -0.022, 0.3], 'det - today': [0.078, -0.056, 0.211], 'look3 - det': [0.056, -0.111, 0.222], 'look3 - elsewhere': [0.144, -0.011, 0.311]} | without edits 0
+62 captions differ
+   W a black and white horse is laying under a tree => a black and white cow is laying under a tree | today: a black and white cow is laying down in a fenced area
+   W a black and brown dog sleeps in a tan and brown dog bed on a wooden floor => a black and brown cat sleeps in a tan and brown dog bed on a wooden floor | today: a cat sleeps on a bed in front of a computer on a wooden desk
+   R a white truck is parked outside of the building with a clock => a white car is parked outside of the building with a clock | today: a police car is parked in front of a building
+   W a white dog with a muzzle plays with a handheld toy => a white cat with a muzzle plays with a handheld toy | today: a white cat is playing with a toy on a bed
+   W a train is moving down the street and is crossing the street => a bus is moving down the street and is crossing the street | today: a bus is driving down a city street
+   W a tennis player in a blue shirt is about to hit a ball => a tennis player in a blue shirt is about to hit a tennis racket | today: a man in a blue shirt and red shorts is playing tennis
+   W a woman in an orange skirt and white cap prepares to hit a tennis ball => a woman in an orange skirt and white cap prepares to hit a tennis tennis racket | today: a woman in an orange skirt is playing tennis
+   W a steam engine car in a museum => a steam engine train in a museum | today: a black train engine is on display in a museum
+   W a cat drinking from a green beer bottle => a cat drinking from a green beer cup | today: a cat drinking from a green cup
+   W a person wearing a shirt on is asleep on a chair near a white lamp => a person wearing a shirt on is asleep on a bed near a white lamp | today: a person wearing a shirt on is asleep on a bed
+   W a train passes through the mountains => a truck passes through the mountains | today: a truck drives down a mountain road
+   W a young boy wearing white shorts and a white shirt is hitting a small ball => a young boy wearing white shorts and a white shirt is hitting a small baseball bat | today: a young boy wearing white shorts and a white shirt is swinging a baseball bat
+   W a baby girafing calf is sitting down under its neck next to a larger animal => a baby girafing giraffe is sitting down under its neck next to a larger animal | today: a baby girafing next to a larger girafing animal
+   W a man is riding his bike down the street => a man is riding his motorcycle down the street | today: a man is riding a motorcycle
+   R a baseball player with a glove on ready to throw a ball => a baseball player with a glove on ready to throw a baseball glove | today: a man wearing a baseball uniform is pitching a baseball
+   W a woman with white skirt and tennis shoes is about to hit a ball => a woman with white skirt and tennis shoes is about to hit a tennis racket | today: a woman in a white dress is holding a tennis racket
+   W a bicycle leans against a pole => a motorcycle leans against a pole | today: a green and yellow motorcycle parked in front of a building
+   R two railroad cars on rail tracks and under the wires => two railroad trains on rail tracks and under the wires | today: a train is coming down the tracks
+   R a man is doing a trick on a red bicycle whilst jumping into the air in half turn => a man is doing a trick on a red motorcycle whilst jumping into the air in half turn | today: a motocross rider is doing a trick in the air
+   W this is a homemade pizza next to a glass of beer on a table while some other beer bottles and baskets stand nearby => this is a homemade pizza next to a glass of beer on a table while some other beer bowls and baskets stand nearby | today: this is a homemade pizza next to a glass of beer on a t
+   W a black and brown dog laying on a tan and brown dog bed => a black and brown cat laying on a tan and brown dog bed | today: a cat sleeps on a bed in front of a computer on a wooden desk
+   R a white truck with police lights parked in front of a building => a white car with police lights parked in front of a building | today: a police car is parked in front of a building
+   W three large shaggy mountain dogs are looking into the camera as they move through rocky terrain => three large shaggy mountain sheep are looking into the camera as they move through rocky terrain | today: two bighorns are running down a rocky hill
+   W an older dog with a tube of cold syrup playing on the bed surrounded by some pillows => an older cat with a tube of cold syrup playing on the bed surrounded by some pillows | today: a white cat is playing with a toy on a bed
+   W a black cat sitting behind a tree => a black bear sitting behind a tree | today: a black bear is climbing a tree
+   W a large couch is covered with green cloth and a small grey cat lays on the couch and lies on pillows => a large couch is covered with green cloth and a small grey dog lays on the couch and lies on pillows | today: a large couch is covered with green cloth and two dogs are sleeping on it
+   W a tennis player in a blue uniform is about to hit a ball with his racquet => a tennis player in a blue uniform is about to hit a tennis racket with his racquet | today: a man in a blue shirt and red shorts is playing tennis
+   W the large white and brown dog stands on the wide grassy field with several brown and white sheep following his body as it looks to the left => the large white and brown cow stands on the wide grassy field with several brown and white sheep following his body as it looks to the left | today: the
+   W a child is standing up to catch a ball => a child is standing up to catch a frisbee | today: a child is standing up to catch a green frisbee
+   W three people walk one of which has a shoulder backpack across a busy brick paved street lined with tall building => three people walk one of which has a shoulder handbag across a busy brick paved street lined with tall building | today: three people walk one of which has a blue bag on her shoul
+   W two old double decker trains are parked beside each other in a lot => two old double decker buses are parked beside each other in a lot | today: a red bus is parked next to another red bus
+   W a black dog riding along a beach in the middle of an ocean scene => a black horse riding along a beach in the middle of an ocean scene | today: a man is riding a horse on the beach
+   W a dog runs on the floor while playing on an unmade up sized bed => a cat runs on the floor while playing on an unmade up sized bed | today: an orange cat is jumping on a blue and yellow striped blanket
+   W a steam engine car that has stopped => a steam engine train that has stopped | today: a black train engine is on display in a museum
+   W the cat is drinking from a green and yellow striped water bottle => the cat is drinking from a green and yellow striped water cup | today: the cat is drinking from a green and yellow striped cup
+   R a short brown dog chases something on the dirt while its ears out => a short brown elephant chases something on the dirt while its ears out | today: a baby elephant is walking in the dirt
+   R a woman in a blue jean looks at a street near a red car => a woman in a blue jean looks at a street near a red bus | today: a woman in a blue jean looks at a street with a red bus in the background
+   W there is a brown cat and a little puppy in the grass => there is a brown bear and a little puppy in the grass | today: there is a brown bear in the grass
+   W two trucks on the track that are orange and blue some black with numbers that read s on the side of each while part of them waits => two trains on the track that are orange and blue some black with numbers that read s on the side of each while part of them waits | today: two trains one orange a
+   W a man and two black and white horses are outside with two dogs on leashes => a man and two black and white cows are outside with two dogs on leashes | today: a man is standing in front of two cows
+   R a person with a shaved head is holding a carrot with its mouth while two goats behind him stand behind them => a person with a shaved head is holding a carrot with its mouth while two horses behind him stand behind them | today: a person with a shaved head is holding a carrot with its mouth whi
+   W there are three people that are dressed up and one is standing in the snow while a bus goes by => there are three people that are dressed up and one is standing in the snow while a truck goes by | today: there are three people that are dressed up and one is standing in the snow while the other 
+   W an old black dog running through a fence covered in rocks => an old black cow running through a fence covered in rocks | today: a brown bear is in the grass behind a fence
+   R one batter gets ready with the ball to be pitched while another catcher approaches behind => one batter gets ready with the baseball bat to be pitched while another catcher approaches behind | today: a baseball player is at bat on the field
+   W a blond woman wearing a blue and white top hits a clay ball => a blond woman wearing a blue and white top hits a clay tennis racket | today: a woman in a blue dress is playing tennis
+   W the small fluffy dog sits on the gray chair behind itself => the small fluffy dog sits on the gray couch behind itself | today: the small fluffy dog sits on a blue couch
+   W a wild horse some rocks and an artificial stone path to its right is walking away from camera => a wild giraffe some rocks and an artificial stone path to its right is walking away from camera | today: a lone giraf standing on a grassy hill with mountains in the background
+   R the baseball player wearing pants gets running for a ball => the baseball player wearing pants gets running for a baseball glove | today: the baseball player wearing pants gets running away from the catcher
+   W a baby girafing calf is surrounded behind two young girafs and the mother is seated down => a baby girafing giraffe is surrounded behind two young girafs and the mother is seated down | today: a baby girafing next to a larger girafing animal
+   R motor scooters on a line lined up => motor bicycles on a line lined up | today: a white truck is parked on the side of the road
+   W an old man holds a white horse near to his dog => an old man holds a white sheep near to his dog | today: an old man holds a stick while two sheep stand on the grass
+   R a pitcher ready to strike his leg as well dressed ready to throw the ball => a pitcher ready to strike his leg as well dressed ready to throw the baseball glove | today: a man wearing a baseball uniform is pitching a baseball
+   W a van is parked on a residential street => a bus is parked on a residential street | today: a red bus is parked on the side of the road
+   R the man is wearing a brown plaid jacket next to an opened drink bottle on a white counter => the man is wearing a brown plaid jacket next to an opened drink cup on a white counter | today: the man is wearing a brown plaid jacket and has a knife in his hand

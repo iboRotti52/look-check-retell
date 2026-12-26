@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 4452.53it/s]
+0 / 4000 105
+800 / 4000 10042
+1600 / 4000 20103
+2400 / 4000 30078
+3200 / 4000 40160
+probe_0of1.npz 50183
+weight decay 0.0001 loss 0.7854 right on objects 0.8763 right name 0.929
+weight decay 0.001 loss 0.7854 right on objects 0.8763 right name 0.929
+weight decay 0.01 loss 0.7856 right on objects 0.8763 right name 0.9292
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 5158.97it/s]
+cocofit0 1000 images
+cocofit1 1000 images
+cocofit2 1000 images
+cocodev0 1000 images
+cocodev1 1000 images

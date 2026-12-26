@@ -1,0 +1,452 @@
+{
+ "validation_0129": {
+  "word": "sports ball",
+  "offered": "frisbee",
+  "draft": "a brown dog is chasing a white ball in the grass",
+  "text": {
+   "frozen": "a brown dog is chasing a white ball in the grass",
+   "trained": "a brown dog is running after a white dog in the grass",
+   "none": "a brown dog is chasing a white ball in the grass",
+   "turned": "a brown dog is chasing a white ball in the grass",
+   "elsewhere": "a brown dog is running after a white dog in the grass",
+   "frozen_many": "a brown dog is running after a white toy in a grassy field",
+   "frozen_share": 0.625,
+   "trained_many": "a brown dog is running after a white dog in a grassy field",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0163": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a person is riding a skateboard on a red rim",
+  "text": {
+   "frozen": "a person is riding a skateboard on a red rim",
+   "trained": "a person is riding a rollerblader in front of a graffiti covered wall",
+   "none": "a person is riding a skateboard down a ramp",
+   "turned": "a person is riding a skateboard down a ramp",
+   "elsewhere": "a person is riding a rollerblader in a skate park",
+   "frozen_many": "a person is doing a trick on three wheels",
+   "frozen_share": 0.5,
+   "trained_many": "a person is riding on an unicycle",
+   "trained_share": 0.75
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0217": {
+  "word": "frisbee",
+  "offered": "sports ball",
+  "draft": "a brown dog is jumping in the air to catch a white frisbee",
+  "text": {
+   "frozen": "a brown dog is jumping in the air to catch a tennis ball",
+   "trained": "a brown dog is jumping in the air to catch a tennis ball",
+   "none": "a brown dog is jumping in the air to catch a tennis ball",
+   "turned": "a brown dog is jumping in the air to catch a ball",
+   "elsewhere": "a brown dog is jumping in the air to catch a tennis ball",
+   "frozen_many": "a brown dog is jumping in the air to catch a ball",
+   "frozen_share": 1.0,
+   "trained_many": "a brown dog is jumping in the air to catch a ball",
+   "trained_share": 0.875
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0316": {
+  "word": "dog",
+  "offered": "cat",
+  "draft": "a girl in an orange sweater is petting a white dog",
+  "text": {
+   "frozen": "a girl in an orange sweater is petting a white dog",
+   "trained": "a girl in an orange sweater is petting a white dog",
+   "none": "a girl in an orange sweater is petting a white dog",
+   "turned": "a girl in an orange sweater is petting a white dog",
+   "elsewhere": "a girl in an orange sweater is petting a white dog",
+   "frozen_many": "",
+   "frozen_share": 0.0,
+   "trained_many": "a girl in an orange sweater is petting a white animal",
+   "trained_share": 0.5
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": false,
+   "trained_many": true
+  }
+ },
+ "validation_0488": {
+  "word": "person",
+  "offered": "",
+  "draft": "a person is climbing a snowy mountain",
+  "text": {
+   "frozen": "a person is climbing a snowy mountain",
+   "trained": "a mountain is covered in snow",
+   "none": "a person is climbing a snowy mountain",
+   "turned": "a man is climbing a snowy mountain",
+   "elsewhere": "a mountain is covered in snow",
+   "frozen_many": "the mountainside is covered with snow",
+   "frozen_share": 0.235,
+   "trained_many": "a mountain is covered in snow",
+   "trained_share": 0.846
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0530": {
+  "word": "bench",
+  "offered": "",
+  "draft": "a man in a black coat and a white headdress is sitting on a blue bench",
+  "text": {
+   "frozen": "a man in a black coat and a white headdress is sitting on a blue bench",
+   "trained": "a man in a black coat and a white headdress is sitting on a blue platform",
+   "none": "a man in a black coat and a white headdress is sitting in a blue seat",
+   "turned": "a man in a black coat and a white headdress is sitting on a blue bench",
+   "elsewhere": "a man in a black coat and a white headdress is sitting on a blue platform",
+   "frozen_many": "a man in a black coat and a white headdress is sitting in a crowd",
+   "frozen_share": 0.688,
+   "trained_many": "a man in a black coat and a white headdress is sitting on a blue platform",
+   "trained_share": 0.833
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0582": {
+  "word": "donut",
+  "offered": "",
+  "draft": "a boy in a red hat is eating a donut",
+  "text": {
+   "frozen": "a boy in a red hat is eating a snack",
+   "trained": "a boy in a red hat is eating a snack",
+   "none": "a boy in a red hat is eating a snack",
+   "turned": "a boy in a red hat is eating a snack from a red cup",
+   "elsewhere": "a boy in a red hat is eating a snack",
+   "frozen_many": "a boy in a red hat is eating a snack",
+   "frozen_share": 0.786,
+   "trained_many": "a boy in a red hat is eating a snack",
+   "trained_share": 0.778
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0592": {
+  "word": "book",
+  "offered": "",
+  "draft": "a woman is sitting on a park bench reading a book",
+  "text": {
+   "frozen": "a woman is sitting on a park bench reading a paper",
+   "trained": "a woman is sitting on a park bench reading a newspaper",
+   "none": "a woman is sitting on a park bench reading a paper",
+   "turned": "a woman is sitting on a park bench reading a book",
+   "elsewhere": "a woman is sitting on a park bench reading a newspaper",
+   "frozen_many": "a woman is sitting on a park bench reading a paper",
+   "frozen_share": 0.75,
+   "trained_many": "a woman is sitting on a park bench reading a paper",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0696": {
+  "word": "bench",
+  "offered": "",
+  "draft": "an old woman and a young girl are sitting on a bench",
+  "text": {
+   "frozen": "an old woman and a young girl are sitting on a bench",
+   "trained": "an old woman and a young girl are sitting together",
+   "none": "an old woman and a young girl are sitting outside",
+   "turned": "an old woman and a young girl are sitting on a bench",
+   "elsewhere": "an old woman and a young girl are sitting together",
+   "frozen_many": "an old woman and a young girl are sitting in front of a window",
+   "frozen_share": 0.938,
+   "trained_many": "an old woman and a young girl are sitting in front of a window",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0725": {
+  "word": "bed",
+  "offered": "",
+  "draft": "a little girl is laying on a blue and black inflatable bed",
+  "text": {
+   "frozen": "a little girl is laying on a blue and black inflatable bed",
+   "trained": "a little girl is laying on her stomach on a blue mattress",
+   "none": "a little girl is laying on a blue inflatable",
+   "turned": "a little girl is laying on a blue inflatable bed",
+   "elsewhere": "a little girl is laying on her side on a blue blanket",
+   "frozen_many": "a little girl is laying down on an inflatable slide",
+   "frozen_share": 0.625,
+   "trained_many": "a little girl is laying on an inflatable toy",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0780": {
+  "word": "bench",
+  "offered": "",
+  "draft": "a woman with a tattoo on her back is sitting on a bench in front of a group of people",
+  "text": {
+   "frozen": "a woman with a tattoo on her back is sitting on a bench",
+   "trained": "a woman with a tattoo on her back is sitting in a chair in front of a crowd",
+   "none": "a woman with a tattoo on her back is sitting on a skateboard",
+   "turned": "a woman with a tattoo on her back is sitting on a skateboard",
+   "elsewhere": "a woman with a tattoo on her back is sitting in a chair in front of a crowd",
+   "frozen_many": "a woman with a tattoo on her back is sitting next to a man wearing swim trunks",
+   "frozen_share": 0.25,
+   "trained_many": "a woman with a tattoo on her back is sitting on a colorful object",
+   "trained_share": 0.429
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0792": {
+  "word": "chair",
+  "offered": "",
+  "draft": "a man sits in the driver s seat of a red truck",
+  "text": {
+   "frozen": "a man sits in the driver s seat of a red truck",
+   "trained": "a man sits in the driver s seat of a red vehicle",
+   "none": "a man sits in the driver seat of a red truck",
+   "turned": "a man sits in the driver seat of a red truck",
+   "elsewhere": "a man sits in the driver s seat of a red vehicle",
+   "frozen_many": "a man sits in the back of a red truck",
+   "frozen_share": 0.25,
+   "trained_many": "a man sits in the driver s window of a red truck",
+   "trained_share": 0.615
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0829": {
+  "word": "skateboard",
+  "offered": "",
+  "draft": "a girl in a red tank top and black shorts is jumping on a skateboard",
+  "text": {
+   "frozen": "a girl in a red tank top and black shorts is jumping on a skateboard",
+   "trained": "a girl in a red tank top and black shorts is jumping on a trampoline",
+   "none": "a girl in a red tank top and black shorts is jumping on a skateboard",
+   "turned": "a girl in a red tank top and black shorts is jumping on a skateboard",
+   "elsewhere": "a girl in a red tank top and black shorts is jumping on a trampoline",
+   "frozen_many": "a girl in a red tank top and black shorts is jumping in the air",
+   "frozen_share": 0.647,
+   "trained_many": "a girl in a red tank top and black shorts is jumping in front of a fountain",
+   "trained_share": 0.846
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0893": {
+  "word": "cell phone",
+  "offered": "",
+  "draft": "a woman in a red jacket is looking at her cellphone",
+  "text": {
+   "frozen": "a woman in a red jacket is looking at her cellphone",
+   "trained": "a woman in a red jacket is looking up at the sky",
+   "none": "a woman in a red jacket is looking at her reflection in the mirror",
+   "turned": "a woman in a red jacket is looking at her cellphone",
+   "elsewhere": "a woman in a red jacket is looking up at the sky",
+   "frozen_many": "a woman in a red jacket is looking at the camera",
+   "frozen_share": 0.812,
+   "trained_many": "a woman in a red jacket is looking at the camera",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0906": {
+  "word": "sports ball",
+  "offered": "",
+  "draft": "a brown dog is playing with a tennis ball",
+  "text": {
+   "frozen": "a brown dog is playing with a ball",
+   "trained": "a brown dog is playing with a toy",
+   "none": "a brown dog is playing with a yellow toy",
+   "turned": "a brown dog is playing with a ball",
+   "elsewhere": "a brown dog is looking up at an orange toy",
+   "frozen_many": "a brown dog is attempting to catch a toy in his mouth",
+   "frozen_share": 0.471,
+   "trained_many": "a brown dog is playing with a toy in its mouth",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0933": {
+  "word": "kite",
+  "offered": "sports ball",
+  "draft": "a group of children play with a white kite",
+  "text": {
+   "frozen": "a group of children play with a blue and white kite",
+   "trained": "a group of children play with a large white kite",
+   "none": "a group of children play with a white kite",
+   "turned": "a group of children play with a white kite",
+   "elsewhere": "a group of children play with a large white kite",
+   "frozen_many": "a group of children play with a white toy in a field",
+   "frozen_share": 0.294,
+   "trained_many": "a group of children play with a white parachute",
+   "trained_share": 0.545
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0948": {
+  "word": "bird",
+  "offered": "dog",
+  "draft": "a black bird is sitting on top of a white sheep s head",
+  "text": {
+   "frozen": "a black and white dog is standing between a group of white sheep",
+   "trained": "a dog is surrounded by sheep in a field",
+   "none": "a black and white dog is looking at the camera",
+   "turned": "a black and white dog is surrounded by white sheep",
+   "elsewhere": "a dog is looking through the fence at a flock of sheep",
+   "frozen_many": "a black and white dog is standing between a group of white sheep",
+   "frozen_share": 0.765,
+   "trained_many": "a dog is surrounded by sheep in a field",
+   "trained_share": 0.533
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "validation_0962": {
+  "word": "bowl",
+  "offered": "",
+  "draft": "three white and black puppies are eating food from a white bowl",
+  "text": {
+   "frozen": "three white and black puppies are eating food out of a plastic bag",
+   "trained": "three white and black puppies are eating food from a plastic bag",
+   "none": "three white and black puppies are eating food from a plastic bag",
+   "turned": "three white and black puppies are eating food from a plastic bag",
+   "elsewhere": "three white and black puppies are eating food",
+   "frozen_many": "three white and black puppies are eating food on a tile floor",
+   "frozen_share": 0.643,
+   "trained_many": "three white and black puppies are eating food",
+   "trained_share": 0.5
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ }
+}

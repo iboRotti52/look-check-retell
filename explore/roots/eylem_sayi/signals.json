@@ -1,0 +1,161 @@
+{
+ "humans: how many of 5 use the verb": {
+  "n": 143,
+  "wrong": 29,
+  "auroc": 0.788,
+  "ci95": [
+   0.703,
+   0.865
+  ]
+ },
+ "humans: verb or a kin": {
+  "n": 143,
+  "wrong": 29,
+  "auroc": 0.797,
+  "ci95": [
+   0.703,
+   0.875
+  ]
+ },
+ "humans: kin minus another verb": {
+  "n": 143,
+  "wrong": 29,
+  "auroc": 0.799,
+  "ci95": [
+   0.706,
+   0.88
+  ]
+ },
+ "no human uses the verb": {
+  "flagged_wrong": 21,
+  "flagged_right": 24,
+  "wrong": 29,
+  "right": 114
+ },
+ "no human uses it or a kin": {
+  "flagged_wrong": 20,
+  "flagged_right": 20,
+  "wrong": 29,
+  "right": 114
+ },
+ "no kin and >=2 humans use another verb": {
+  "flagged_wrong": 20,
+  "flagged_right": 19,
+  "wrong": 29,
+  "right": 114
+ },
+ "no kin and >=3 humans use another verb": {
+  "flagged_wrong": 17,
+  "flagged_right": 15,
+  "wrong": 29,
+  "right": 114
+ },
+ "two other own captions (greedy/samples) say it or a kin": {
+  "n": 143,
+  "wrong": 29,
+  "auroc": 0.641,
+  "ci95": [
+   0.539,
+   0.738
+  ]
+ },
+ "50 own captions: share with the verb or a kin": {
+  "n": 15,
+  "wrong": 2,
+  "auroc": 0.731,
+  "ci95": [
+   0.5,
+   1.0
+  ]
+ },
+ "humans: share that agree on the number": {
+  "n": 238,
+  "wrong": 27,
+  "auroc": 0.931,
+  "ci95": [
+   0.866,
+   0.982
+  ]
+ },
+ "most humans who count say another number": {
+  "flagged_wrong": 21,
+  "flagged_right": 15,
+  "wrong": 29,
+  "right": 227
+ },
+ "two other own captions agree": {
+  "n": 214,
+  "wrong": 26,
+  "auroc": 0.672,
+  "ci95": [
+   0.576,
+   0.772
+  ]
+ },
+ "human boxes, area >= 0 of the largest, disagree": {
+  "flagged_wrong": 27,
+  "flagged_right": 42,
+  "wrong": 29,
+  "right": 227
+ },
+ "human boxes, area >= 0.1 of the largest, disagree": {
+  "flagged_wrong": 25,
+  "flagged_right": 31,
+  "wrong": 29,
+  "right": 227
+ },
+ "human boxes, area >= 0.2 of the largest, disagree": {
+  "flagged_wrong": 25,
+  "flagged_right": 29,
+  "wrong": 29,
+  "right": 227
+ },
+ "human boxes, area >= 0.3 of the largest, disagree": {
+  "flagged_wrong": 24,
+  "flagged_right": 29,
+  "wrong": 29,
+  "right": 227
+ },
+ "human boxes, area >= 0.5 of the largest, disagree": {
+  "flagged_wrong": 23,
+  "flagged_right": 37,
+  "wrong": 29,
+  "right": 227
+ },
+ "eye boxes P>=0.3, area >= 0, disagree": {
+  "flagged_wrong": 26,
+  "flagged_right": 123,
+  "wrong": 29,
+  "right": 227
+ },
+ "eye boxes P>=0.3, area >= 0.3, disagree": {
+  "flagged_wrong": 24,
+  "flagged_right": 111,
+  "wrong": 29,
+  "right": 227
+ },
+ "eye boxes P>=0.3, area >= 0.5, disagree": {
+  "flagged_wrong": 23,
+  "flagged_right": 52,
+  "wrong": 29,
+  "right": 227
+ },
+ "eye boxes P>=0.5, area >= 0, disagree": {
+  "flagged_wrong": 25,
+  "flagged_right": 100,
+  "wrong": 29,
+  "right": 227
+ },
+ "eye boxes P>=0.5, area >= 0.3, disagree": {
+  "flagged_wrong": 24,
+  "flagged_right": 84,
+  "wrong": 29,
+  "right": 227
+ },
+ "eye boxes P>=0.5, area >= 0.5, disagree": {
+  "flagged_wrong": 22,
+  "flagged_right": 46,
+  "wrong": 29,
+  "right": 227
+ }
+}

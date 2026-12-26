@@ -1,0 +1,82 @@
+{
+ "draft": {
+  "absent": 119,
+  "broken": 15,
+  "score": 3.0
+ },
+ "today": {
+  "absent": 105,
+  "broken": 19,
+  "score": 3.1
+ },
+ "trained": {
+  "absent": 34,
+  "broken": 3,
+  "score": 4.14
+ },
+ "loop": {
+  "absent": 38,
+  "broken": 3,
+  "score": 4.18
+ },
+ "today vs draft": {
+  "better": 29,
+  "worse": 21,
+  "tie": 142,
+  "mean": 0.099,
+  "ci95": [
+   -0.031,
+   0.229
+  ]
+ },
+ "trained vs draft": {
+  "better": 118,
+  "worse": 5,
+  "tie": 69,
+  "mean": 1.141,
+  "ci95": [
+   0.974,
+   1.307
+  ]
+ },
+ "trained vs today": {
+  "better": 124,
+  "worse": 22,
+  "tie": 46,
+  "mean": 1.042,
+  "ci95": [
+   0.849,
+   1.234
+  ]
+ },
+ "loop vs draft": {
+  "better": 122,
+  "worse": 5,
+  "tie": 65,
+  "mean": 1.182,
+  "ci95": [
+   1.016,
+   1.349
+  ]
+ },
+ "loop vs today": {
+  "better": 126,
+  "worse": 21,
+  "tie": 45,
+  "mean": 1.083,
+  "ci95": [
+   0.891,
+   1.271
+  ]
+ },
+ "loop vs trained": {
+  "better": 10,
+  "worse": 5,
+  "tie": 177,
+  "mean": 0.042,
+  "ci95": [
+   -0.005,
+   0.094
+  ]
+ }
+}

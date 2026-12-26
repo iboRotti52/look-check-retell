@@ -1,0 +1,4259 @@
+{
+ "all": {
+  "phrases": 127,
+  "pictures": 67,
+  "look": 0.732,
+  "look3": 0.732,
+  "biggest": 0.827,
+  "detector": 0.63,
+  "object_detector": 0.976,
+  "chance": 0.325,
+  "look - biggest": [
+   -0.094,
+   -0.209,
+   0.015
+  ],
+  "look - detector": [
+   0.102,
+   -0.061,
+   0.264
+  ],
+  "look - object_detector": [
+   -0.244,
+   -0.357,
+   -0.144
+  ],
+  "look - chance": [
+   0.407,
+   0.285,
+   0.515
+  ]
+ },
+ "he is not the biggest": {
+  "phrases": 22,
+  "pictures": 14,
+  "look": 0.318,
+  "look3": 0.318,
+  "biggest": 0.0,
+  "detector": 0.273,
+  "object_detector": 0.909,
+  "chance": 0.347,
+  "look - biggest": [
+   0.318,
+   0.091,
+   0.583
+  ],
+  "look - detector": [
+   0.045,
+   -0.304,
+   0.375
+  ],
+  "look - object_detector": [
+   -0.591,
+   -0.857,
+   -0.333
+  ],
+  "look - chance": [
+   -0.029,
+   -0.268,
+   0.233
+  ]
+ },
+ "beam": {
+  "phrases": 51,
+  "not_biggest": 6
+ },
+ "rows": [
+  {
+   "id": "cocofit0_0149",
+   "src": "beam",
+   "draft": "a man is sitting in the snow with a snowboard in front of him.",
+   "word": "man",
+   "obj": "snowboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.22425,
+    0.561890625,
+    0.7051458333333334,
+    0.966625
+   ],
+   "reg": [
+    0.2291666716337204,
+    0.567187488079071,
+    0.6875,
+    0.9468749761581421
+   ],
+   "big": [
+    0.22425,
+    0.561890625,
+    0.7051458333333334,
+    0.966625
+   ]
+  },
+  {
+   "id": "cocofit0_0173",
+   "src": "beam",
+   "draft": "a man is carrying a surfboard on the beach.",
+   "word": "man",
+   "obj": "surfboard",
+   "n": 10,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.1,
+   "object_detector": 1.0,
+   "pbox": [
+    0.5387187499999999,
+    0.07190588235294117,
+    0.722265625,
+    0.9348235294117647
+   ],
+   "reg": [
+    0.543749988079071,
+    0.08235294371843338,
+    0.71875,
+    0.9270588159561157
+   ],
+   "big": [
+    0.5387187499999999,
+    0.07190588235294117,
+    0.722265625,
+    0.9348235294117647
+   ]
+  },
+  {
+   "id": "cocofit0_0192",
+   "src": "beam",
+   "draft": "a man is sitting on a cement pillar while talking on a cellphone.",
+   "word": "man",
+   "obj": "cell phone",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.13105515587529976,
+    0.10748437500000001,
+    0.7622062350119904,
+    0.90525
+   ],
+   "reg": [
+    0.14148680865764618,
+    0.10625000298023224,
+    0.7529975771903992,
+    0.9906250238418579
+   ],
+   "big": [
+    0.13105515587529976,
+    0.10748437500000001,
+    0.7622062350119904,
+    0.90525
+   ]
+  },
+  {
+   "id": "cocofit0_0201",
+   "src": "beam",
+   "draft": "a man and a woman sitting at a table with umbrellas.",
+   "word": "man",
+   "obj": "umbrella",
+   "n": 2,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.062828125,
+    0.18859484777517566,
+    0.596875,
+    0.9038407494145201
+   ],
+   "reg": [
+    0.859375,
+    0.3044496476650238,
+    1.0,
+    0.8290398120880127
+   ],
+   "big": [
+    0.062828125,
+    0.18859484777517566,
+    0.596875,
+    0.9038407494145201
+   ]
+  },
+  {
+   "id": "cocofit0_0241",
+   "src": "beam",
+   "draft": "a man is sitting on a bench and feeding seagulls.",
+   "word": "man",
+   "obj": "bench",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.550765625,
+    0.17023419203747073,
+    0.847796875,
+    0.8816393442622951
+   ],
+   "reg": [
+    0.6187499761581421,
+    0.16861826181411743,
+    0.84375,
+    0.8149883151054382
+   ],
+   "big": [
+    0.550765625,
+    0.17023419203747073,
+    0.847796875,
+    0.8816393442622951
+   ]
+  },
+  {
+   "id": "cocofit0_0267",
+   "src": "beam",
+   "draft": "a man in a blue shirt is driving a red truck with bananas in the back.",
+   "word": "man",
+   "obj": "truck",
+   "n": 12,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.08333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.43556249999999996,
+    0.4383958333333334,
+    0.595625,
+    0.6342291666666667
+   ],
+   "reg": [
+    0.44218748807907104,
+    0.4416666626930237,
+    0.5953124761581421,
+    0.6333333253860474
+   ],
+   "big": [
+    0.43556249999999996,
+    0.4383958333333334,
+    0.595625,
+    0.6342291666666667
+   ]
+  },
+  {
+   "id": "cocofit0_0522",
+   "src": "beam",
+   "draft": "a man on a scooter is waiting for a bus.",
+   "word": "man",
+   "obj": "bus",
+   "n": 4,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.104859375,
+    0.23022916666666668,
+    0.181328125,
+    0.30120833333333336
+   ],
+   "reg": [
+    0.723437488079071,
+    0.5166666507720947,
+    1.0,
+    0.9979166388511658
+   ],
+   "big": [
+    0.718234375,
+    0.5218333333333333,
+    0.999375,
+    0.995625
+   ]
+  },
+  {
+   "id": "cocofit0_0534",
+   "src": "beam",
+   "draft": "a man sits on a bike next to a surfboard.",
+   "word": "man",
+   "obj": "bicycle",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.48809375,
+    0.2112266112266112,
+    0.648546875,
+    0.5752806652806653
+   ],
+   "reg": [
+    0.4375,
+    0.20997920632362366,
+    0.640625,
+    0.5717255473136902
+   ],
+   "big": [
+    0.48809375,
+    0.2112266112266112,
+    0.648546875,
+    0.5752806652806653
+   ]
+  },
+  {
+   "id": "cocofit0_0568",
+   "src": "beam",
+   "draft": "a man and a little girl ride a horse.",
+   "word": "man",
+   "obj": "horse",
+   "n": 2,
+   "big_is_he": false,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 0.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.5313749999999999,
+    0.1547072599531616,
+    0.6790468749999999,
+    0.44154566744730683
+   ],
+   "reg": [
+    0.5328124761581421,
+    0.15690866112709045,
+    0.7046874761581421,
+    0.5035128593444824
+   ],
+   "big": [
+    0.613453125,
+    0.1366744730679157,
+    0.935859375,
+    0.98903981264637
+   ]
+  },
+  {
+   "id": "cocofit0_0686",
+   "src": "beam",
+   "draft": "a man is laying on the grass with a yellow frisbee in his hand.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.0033799999999999998,
+    0.60248,
+    0.79222,
+    0.9898666666666668
+   ],
+   "reg": [
+    0.0,
+    0.6053333282470703,
+    0.800000011920929,
+    0.9973333477973938
+   ],
+   "big": [
+    0.0033799999999999998,
+    0.60248,
+    0.79222,
+    0.9898666666666668
+   ]
+  },
+  {
+   "id": "cocofit0_0812",
+   "src": "beam",
+   "draft": "a woman in a black bathing suit is throwing a white frisbee into the water.",
+   "word": "woman",
+   "obj": "frisbee",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.24803125,
+    0.39775413711583923,
+    0.435171875,
+    0.8898817966903072
+   ],
+   "reg": [
+    0.2515625059604645,
+    0.4018912613391876,
+    0.43281251192092896,
+    0.8794326186180115
+   ],
+   "big": [
+    0.24803125,
+    0.39775413711583923,
+    0.435171875,
+    0.8898817966903072
+   ]
+  },
+  {
+   "id": "cocofit0_0907",
+   "src": "beam",
+   "draft": "a person is holding a cellphone with a blue screen.",
+   "word": "person",
+   "obj": "cell phone",
+   "n": 3,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.3333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.0,
+    0.496765625,
+    0.7197083333333333,
+    1.0
+   ],
+   "reg": [
+    0.0020833334419876337,
+    0.504687488079071,
+    0.7041666507720947,
+    1.0
+   ],
+   "big": [
+    0.0,
+    0.496765625,
+    0.7197083333333333,
+    1.0
+   ]
+  },
+  {
+   "id": "cocofit0_0933",
+   "src": "beam",
+   "draft": "a woman in a green sweater is sitting on the floor next to a golden retriever.",
+   "word": "woman",
+   "obj": "dog",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.290125,
+    0.16891666666666666,
+    0.6144375,
+    1.0
+   ],
+   "reg": [
+    0.2906250059604645,
+    0.16944444179534912,
+    0.6031249761581421,
+    0.9972222447395325
+   ],
+   "big": [
+    0.290125,
+    0.16891666666666666,
+    0.6144375,
+    1.0
+   ]
+  },
+  {
+   "id": "cocofit0_0173",
+   "src": "n1",
+   "draft": "a young man holding a surfboard on the beach",
+   "word": "man",
+   "obj": "surfboard",
+   "n": 10,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.1,
+   "object_detector": 1.0,
+   "pbox": [
+    0.5387187499999999,
+    0.07190588235294117,
+    0.722265625,
+    0.9348235294117647
+   ],
+   "reg": [
+    0.0,
+    0.002352941082790494,
+    1.0,
+    0.3623529374599457
+   ],
+   "big": [
+    0.5387187499999999,
+    0.07190588235294117,
+    0.722265625,
+    0.9348235294117647
+   ]
+  },
+  {
+   "id": "cocofit0_0192",
+   "src": "n1",
+   "draft": "a man is talking on a cellphone while sitting on concrete poles.",
+   "word": "man",
+   "obj": "cell phone",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.13105515587529976,
+    0.10748437500000001,
+    0.7622062350119904,
+    0.90525
+   ],
+   "reg": [
+    0.14148680865764618,
+    0.10625000298023224,
+    0.7529975771903992,
+    0.9906250238418579
+   ],
+   "big": [
+    0.13105515587529976,
+    0.10748437500000001,
+    0.7622062350119904,
+    0.90525
+   ]
+  },
+  {
+   "id": "cocofit0_0241",
+   "src": "n1",
+   "draft": "a man sits on a bench near pigeons.",
+   "word": "man",
+   "obj": "bench",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.550765625,
+    0.17023419203747073,
+    0.847796875,
+    0.8816393442622951
+   ],
+   "reg": [
+    0.6187499761581421,
+    0.16861826181411743,
+    0.84375,
+    0.8149883151054382
+   ],
+   "big": [
+    0.550765625,
+    0.17023419203747073,
+    0.847796875,
+    0.8816393442622951
+   ]
+  },
+  {
+   "id": "cocofit0_0263",
+   "src": "n1",
+   "draft": "a person riding a horse jumping an orange barrel on a brown horse.",
+   "word": "person",
+   "obj": "horse",
+   "n": 3,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.3333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.30041666666666667,
+    0.0617,
+    0.4419666666666667,
+    0.361775
+   ],
+   "reg": [
+    0.3016666769981384,
+    0.10000000149011612,
+    0.4333333373069763,
+    0.35749998688697815
+   ],
+   "big": [
+    0.30041666666666667,
+    0.0617,
+    0.4419666666666667,
+    0.361775
+   ]
+  },
+  {
+   "id": "cocofit0_0384",
+   "src": "n1",
+   "draft": "a woman is holding an umbrella while the man is walking.",
+   "word": "woman",
+   "obj": "umbrella",
+   "n": 2,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.43746875,
+    0.43736497545008185,
+    0.700390625,
+    0.8414238952536826
+   ],
+   "reg": [
+    0.668749988079071,
+    0.44189852476119995,
+    0.9156249761581421,
+    0.8494271636009216
+   ],
+   "big": [
+    0.6691874999999999,
+    0.4000981996726678,
+    0.9187031250000001,
+    0.8505400981996728
+   ]
+  },
+  {
+   "id": "cocofit0_0462",
+   "src": "n1",
+   "draft": "a boy wearing a green striped jersey kicks a soccer ball in the soccer field.",
+   "word": "boy",
+   "obj": "sports ball",
+   "n": 14,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.07142857142857142,
+   "object_detector": 1.0,
+   "pbox": [
+    0.356140625,
+    0.21960187353629976,
+    0.7077656250000001,
+    0.8367213114754097
+   ],
+   "reg": [
+    0.885937511920929,
+    0.13817329704761505,
+    1.0,
+    0.7962529063224792
+   ],
+   "big": [
+    0.0015625,
+    0.1288056206088993,
+    0.890625,
+    0.6885245901639344
+   ]
+  },
+  {
+   "id": "cocofit0_0522",
+   "src": "n1",
+   "draft": "the man is sitting on the red motor scooter while he waits for a bus to pass.",
+   "word": "man",
+   "obj": "bus",
+   "n": 4,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.104859375,
+    0.23022916666666668,
+    0.181328125,
+    0.30120833333333336
+   ],
+   "reg": [
+    0.723437488079071,
+    0.5166666507720947,
+    1.0,
+    0.9979166388511658
+   ],
+   "big": [
+    0.718234375,
+    0.5218333333333333,
+    0.999375,
+    0.995625
+   ]
+  },
+  {
+   "id": "cocofit0_0534",
+   "src": "n1",
+   "draft": "a man is holding a bike next to a white surfboard on the beach.",
+   "word": "man",
+   "obj": "bicycle",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.48809375,
+    0.2112266112266112,
+    0.648546875,
+    0.5752806652806653
+   ],
+   "reg": [
+    0.4375,
+    0.20997920632362366,
+    0.640625,
+    0.5717255473136902
+   ],
+   "big": [
+    0.48809375,
+    0.2112266112266112,
+    0.648546875,
+    0.5752806652806653
+   ]
+  },
+  {
+   "id": "cocofit0_0568",
+   "src": "n1",
+   "draft": "a woman with a child on a horse stands next to a man",
+   "word": "woman",
+   "obj": "horse",
+   "n": 2,
+   "big_is_he": false,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 0.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.5313749999999999,
+    0.1547072599531616,
+    0.6790468749999999,
+    0.44154566744730683
+   ],
+   "reg": [
+    0.5328124761581421,
+    0.15690866112709045,
+    0.7046874761581421,
+    0.5035128593444824
+   ],
+   "big": [
+    0.613453125,
+    0.1366744730679157,
+    0.935859375,
+    0.98903981264637
+   ]
+  },
+  {
+   "id": "cocofit0_0765",
+   "src": "n1",
+   "draft": "a girl eating pizza, drinking from a plastic bottle.",
+   "word": "girl",
+   "obj": "bottle",
+   "n": 7,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.14285714285714285,
+   "object_detector": 1.0,
+   "pbox": [
+    0.06063231850117096,
+    0.038203125,
+    0.9228805620608899,
+    0.687640625
+   ],
+   "reg": [
+    0.4941451847553253,
+    0.2953124940395355,
+    0.777517557144165,
+    0.4625000059604645
+   ],
+   "big": [
+    0.06063231850117096,
+    0.038203125,
+    0.9228805620608899,
+    0.687640625
+   ]
+  },
+  {
+   "id": "cocofit0_0843",
+   "src": "n1",
+   "draft": "the man is in a white tank top and poses with his 5 men and a small dog in his lap.",
+   "word": "man",
+   "obj": "dog",
+   "n": 10,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.1,
+   "object_detector": 1.0,
+   "pbox": [
+    0.3841875,
+    0.45555831265508684,
+    0.5379531249999999,
+    0.8962282878411911
+   ],
+   "reg": [
+    0.5015624761581421,
+    0.06451612710952759,
+    0.628125011920929,
+    0.5533498525619507
+   ],
+   "big": [
+    0.14485937499999998,
+    0.028883374689826304,
+    0.3000625,
+    0.7800496277915633
+   ]
+  },
+  {
+   "id": "cocofit0_0907",
+   "src": "n1",
+   "draft": "the man is holding up a cellphone on a table.",
+   "word": "man",
+   "obj": "cell phone",
+   "n": 3,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.3333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.0,
+    0.496765625,
+    0.7197083333333333,
+    1.0
+   ],
+   "reg": [
+    0.38749998807907104,
+    0.3265624940395355,
+    0.8229166865348816,
+    0.8203125
+   ],
+   "big": [
+    0.0,
+    0.496765625,
+    0.7197083333333333,
+    1.0
+   ]
+  },
+  {
+   "id": "cocofit0_0933",
+   "src": "n1",
+   "draft": "a smiling woman sits at a table with a dog.",
+   "word": "woman",
+   "obj": "dog",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.290125,
+    0.16891666666666666,
+    0.6144375,
+    1.0
+   ],
+   "reg": [
+    0.2906250059604645,
+    0.16944444179534912,
+    0.6031249761581421,
+    0.9972222447395325
+   ],
+   "big": [
+    0.290125,
+    0.16891666666666666,
+    0.6144375,
+    1.0
+   ]
+  },
+  {
+   "id": "cocofit0_0103",
+   "src": "n2",
+   "draft": "there is a woman with blonde hair holding up a blue cellphone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 2,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.30453125000000003,
+    0.3178888888888889,
+    0.833046875,
+    0.9890277777777778
+   ],
+   "reg": [
+    0.528124988079071,
+    0.10000000149011612,
+    0.7562500238418579,
+    0.8444444537162781
+   ],
+   "big": [
+    0.30453125000000003,
+    0.3178888888888889,
+    0.833046875,
+    0.9890277777777778
+   ]
+  },
+  {
+   "id": "cocofit0_0173",
+   "src": "n2",
+   "draft": "a young man standing with surfboard on the beach",
+   "word": "man",
+   "obj": "surfboard",
+   "n": 10,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.1,
+   "object_detector": 1.0,
+   "pbox": [
+    0.5387187499999999,
+    0.07190588235294117,
+    0.722265625,
+    0.9348235294117647
+   ],
+   "reg": [
+    0.0,
+    0.002352941082790494,
+    1.0,
+    0.3623529374599457
+   ],
+   "big": [
+    0.5387187499999999,
+    0.07190588235294117,
+    0.722265625,
+    0.9348235294117647
+   ]
+  },
+  {
+   "id": "cocofit0_0192",
+   "src": "n2",
+   "draft": "the man is talking on cellphone and sitting against a concrete structure.",
+   "word": "man",
+   "obj": "cell phone",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.13105515587529976,
+    0.10748437500000001,
+    0.7622062350119904,
+    0.90525
+   ],
+   "reg": [
+    0.14148680865764618,
+    0.10625000298023224,
+    0.7529975771903992,
+    0.9906250238418579
+   ],
+   "big": [
+    0.13105515587529976,
+    0.10748437500000001,
+    0.7622062350119904,
+    0.90525
+   ]
+  },
+  {
+   "id": "cocofit0_0462",
+   "src": "n2",
+   "draft": "a boy wearing a green striped jersey kicks an orange ball in the soccer field during a game.",
+   "word": "boy",
+   "obj": "sports ball",
+   "n": 14,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.07142857142857142,
+   "object_detector": 1.0,
+   "pbox": [
+    0.356140625,
+    0.21960187353629976,
+    0.7077656250000001,
+    0.8367213114754097
+   ],
+   "reg": [
+    0.885937511920929,
+    0.13817329704761505,
+    1.0,
+    0.7962529063224792
+   ],
+   "big": [
+    0.0015625,
+    0.1288056206088993,
+    0.890625,
+    0.6885245901639344
+   ]
+  },
+  {
+   "id": "cocofit0_0534",
+   "src": "n2",
+   "draft": "a male is holding a sign next to a bicycle by a sign with a no past.",
+   "word": "male",
+   "obj": "bicycle",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.48809375,
+    0.2112266112266112,
+    0.648546875,
+    0.5752806652806653
+   ],
+   "reg": [
+    0.4375,
+    0.20997920632362366,
+    0.640625,
+    0.5717255473136902
+   ],
+   "big": [
+    0.48809375,
+    0.2112266112266112,
+    0.648546875,
+    0.5752806652806653
+   ]
+  },
+  {
+   "id": "cocofit0_0933",
+   "src": "n2",
+   "draft": "a smiling woman sits at a stool, hugging at the base next to her with a brown dog dressed in green and a black jacket.",
+   "word": "woman",
+   "obj": "dog",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.290125,
+    0.16891666666666666,
+    0.6144375,
+    1.0
+   ],
+   "reg": [
+    0.2906250059604645,
+    0.16944444179534912,
+    0.6031249761581421,
+    0.9972222447395325
+   ],
+   "big": [
+    0.290125,
+    0.16891666666666666,
+    0.6144375,
+    1.0
+   ]
+  },
+  {
+   "id": "cocofit1_0003",
+   "src": "beam",
+   "draft": "a boy in a black shirt is holding a blue skateboard.",
+   "word": "boy",
+   "obj": "skateboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.27955503512880564,
+    0.006734374999999999,
+    0.7713114754098361,
+    0.9865156249999998
+   ],
+   "reg": [
+    0.34660422801971436,
+    0.0234375,
+    0.641686201095581,
+    0.28125
+   ],
+   "big": [
+    0.27955503512880564,
+    0.006734374999999999,
+    0.7713114754098361,
+    0.9865156249999998
+   ]
+  },
+  {
+   "id": "cocofit1_0085",
+   "src": "beam",
+   "draft": "a man in a white shirt is sitting on a bed covered with white sheets.",
+   "word": "man",
+   "obj": "bed",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.295328125,
+    0.367112676056338,
+    0.5516875,
+    0.7567605633802816
+   ],
+   "reg": [
+    0.2890625,
+    0.3708920180797577,
+    0.5546875,
+    0.7582159638404846
+   ],
+   "big": [
+    0.295328125,
+    0.367112676056338,
+    0.5516875,
+    0.7567605633802816
+   ]
+  },
+  {
+   "id": "cocofit1_0095",
+   "src": "beam",
+   "draft": "a man on a skateboard in the middle of a city street.",
+   "word": "man",
+   "obj": "skateboard",
+   "n": 13,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.07692307692307693,
+   "object_detector": 1.0,
+   "pbox": [
+    0.32890625,
+    0.3400936768149883,
+    0.4574375,
+    0.8037939110070258
+   ],
+   "reg": [
+    0.3453125059604645,
+    0.34660422801971436,
+    0.44999998807907104,
+    0.8126463890075684
+   ],
+   "big": [
+    0.32890625,
+    0.3400936768149883,
+    0.4574375,
+    0.8037939110070258
+   ]
+  },
+  {
+   "id": "cocofit1_0230",
+   "src": "beam",
+   "draft": "a man is riding a motorcycle on the street.",
+   "word": "man",
+   "obj": "motorcycle",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.3350625,
+    0.2883125,
+    0.683109375,
+    0.86234375
+   ],
+   "reg": [
+    0.3343749940395355,
+    0.2890625,
+    0.6546875238418579,
+    0.859375
+   ],
+   "big": [
+    0.3350625,
+    0.2883125,
+    0.683109375,
+    0.86234375
+   ]
+  },
+  {
+   "id": "cocofit1_0238",
+   "src": "beam",
+   "draft": "a man in a green shirt is holding a tennis racket.",
+   "word": "man",
+   "obj": "tennis racket",
+   "n": 6,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.16666666666666666,
+   "object_detector": 1.0,
+   "pbox": [
+    0.34034375,
+    0.038196721311475404,
+    0.8890781249999999,
+    1.0
+   ],
+   "reg": [
+    0.34375,
+    0.03747072443366051,
+    0.8843749761581421,
+    1.0
+   ],
+   "big": [
+    0.34034375,
+    0.038196721311475404,
+    0.8890781249999999,
+    1.0
+   ]
+  },
+  {
+   "id": "cocofit1_0248",
+   "src": "beam",
+   "draft": "a man in a gray suit is eating a hot dog.",
+   "word": "man",
+   "obj": "hot dog",
+   "n": 2,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.24630000000000002,
+    0.0,
+    1.0,
+    0.985825
+   ],
+   "reg": [
+    0.6840000152587891,
+    0.0024999999441206455,
+    1.0,
+    0.4300000071525574
+   ],
+   "big": [
+    0.24630000000000002,
+    0.0,
+    1.0,
+    0.985825
+   ]
+  },
+  {
+   "id": "cocofit1_0307",
+   "src": "beam",
+   "draft": "a man is playing with a frisbee on the beach.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.60596875,
+    0.21356250000000002,
+    0.8870000000000001,
+    0.6515000000000001
+   ],
+   "reg": [
+    0.6000000238418579,
+    0.21041665971279144,
+    0.890625,
+    0.6479166746139526
+   ],
+   "big": [
+    0.60596875,
+    0.21356250000000002,
+    0.8870000000000001,
+    0.6515000000000001
+   ]
+  },
+  {
+   "id": "cocofit1_0361",
+   "src": "beam",
+   "draft": "a man in a white shirt is sitting on a bench in the middle of the street.",
+   "word": "man",
+   "obj": "bench",
+   "n": 9,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.1111111111111111,
+   "object_detector": 1.0,
+   "pbox": [
+    0.5779764705882353,
+    0.70665625,
+    0.7851294117647059,
+    0.987078125
+   ],
+   "reg": [
+    0.5835294127464294,
+    0.707812488079071,
+    0.774117648601532,
+    0.9859374761581421
+   ],
+   "big": [
+    0.5779764705882353,
+    0.70665625,
+    0.7851294117647059,
+    0.987078125
+   ]
+  },
+  {
+   "id": "cocofit1_0429",
+   "src": "beam",
+   "draft": "a man in a blue shirt is using a hose to fix a fire hydrant.",
+   "word": "man",
+   "obj": "fire hydrant",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.234421875,
+    0.048430913348946135,
+    0.44328124999999996,
+    0.6790632318501171
+   ],
+   "reg": [
+    0.23906250298023224,
+    0.04683840647339821,
+    0.44218748807907104,
+    0.6768149733543396
+   ],
+   "big": [
+    0.234421875,
+    0.048430913348946135,
+    0.44328124999999996,
+    0.6790632318501171
+   ]
+  },
+  {
+   "id": "cocofit1_0591",
+   "src": "beam",
+   "draft": "a shirtless man is standing on the beach with a frisbee in his hand.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 12,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.08333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.458359375,
+    0.1955140186915888,
+    0.712328125,
+    0.9887616822429907
+   ],
+   "reg": [
+    0.47187501192092896,
+    0.19392523169517517,
+    0.714062511920929,
+    1.0
+   ],
+   "big": [
+    0.458359375,
+    0.1955140186915888,
+    0.712328125,
+    0.9887616822429907
+   ]
+  },
+  {
+   "id": "cocofit1_0785",
+   "src": "beam",
+   "draft": "a boy in a green jersey is holding a baseball bat.",
+   "word": "boy",
+   "obj": "baseball bat",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.18861826697892273,
+    0.146609375,
+    0.7149414519906324,
+    0.92578125
+   ],
+   "reg": [
+    0.18735362589359283,
+    0.14374999701976776,
+    0.7002341747283936,
+    0.9046875238418579
+   ],
+   "big": [
+    0.18861826697892273,
+    0.146609375,
+    0.7149414519906324,
+    0.92578125
+   ]
+  },
+  {
+   "id": "cocofit1_0839",
+   "src": "beam",
+   "draft": "a woman is talking on a cellphone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.05096874999999999,
+    0.12135831381733021,
+    0.503765625,
+    0.9865105386416863
+   ],
+   "reg": [
+    0.09062500298023224,
+    0.11943794041872025,
+    0.503125011920929,
+    1.0
+   ],
+   "big": [
+    0.05096874999999999,
+    0.12135831381733021,
+    0.503765625,
+    0.9865105386416863
+   ]
+  },
+  {
+   "id": "cocofit1_0849",
+   "src": "beam",
+   "draft": "a man is sitting on a bench and looking up at the sky.",
+   "word": "man",
+   "obj": "bench",
+   "n": 3,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.3333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.30552693208430914,
+    0.447734375,
+    0.6242622950819672,
+    0.87625
+   ],
+   "reg": [
+    0.33021077513694763,
+    0.44843751192092896,
+    0.6252927184104919,
+    0.859375
+   ],
+   "big": [
+    0.30552693208430914,
+    0.447734375,
+    0.6242622950819672,
+    0.87625
+   ]
+  },
+  {
+   "id": "cocofit1_0912",
+   "src": "beam",
+   "draft": "a man is riding a bike on a city street at night.",
+   "word": "man",
+   "obj": "bicycle",
+   "n": 6,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.16666666666666666,
+   "object_detector": 1.0,
+   "pbox": [
+    0.159546875,
+    0.361796875,
+    0.361796875,
+    0.896625
+   ],
+   "reg": [
+    0.17343750596046448,
+    0.3828125,
+    0.34062498807907104,
+    0.875
+   ],
+   "big": [
+    0.159546875,
+    0.361796875,
+    0.361796875,
+    0.896625
+   ]
+  },
+  {
+   "id": "cocofit1_0917",
+   "src": "beam",
+   "draft": "a man in a wetsuit is riding a bike on the beach.",
+   "word": "man",
+   "obj": "bicycle",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.4337091503267974,
+    0.307859477124183,
+    0.6741503267973857,
+    0.8404575163398693
+   ],
+   "reg": [
+    0.4346405267715454,
+    0.3153594732284546,
+    0.6781045794487,
+    0.9117646813392639
+   ],
+   "big": [
+    0.4337091503267974,
+    0.307859477124183,
+    0.6741503267973857,
+    0.8404575163398693
+   ]
+  },
+  {
+   "id": "cocofit1_0972",
+   "src": "beam",
+   "draft": "a man is sitting on top of an elephant.",
+   "word": "man",
+   "obj": "elephant",
+   "n": 2,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.74303125,
+    0.5034426229508197,
+    0.8400000000000001,
+    0.8557142857142856
+   ],
+   "reg": [
+    0.4781250059604645,
+    0.1053864136338234,
+    0.59375,
+    0.3629976511001587
+   ],
+   "big": [
+    0.74303125,
+    0.5034426229508197,
+    0.8400000000000001,
+    0.8557142857142856
+   ]
+  },
+  {
+   "id": "cocofit1_0003",
+   "src": "n1",
+   "draft": "a boy in a black shirt is holding a blue skateboard.",
+   "word": "boy",
+   "obj": "skateboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.27955503512880564,
+    0.006734374999999999,
+    0.7713114754098361,
+    0.9865156249999998
+   ],
+   "reg": [
+    0.34660422801971436,
+    0.0234375,
+    0.641686201095581,
+    0.28125
+   ],
+   "big": [
+    0.27955503512880564,
+    0.006734374999999999,
+    0.7713114754098361,
+    0.9865156249999998
+   ]
+  },
+  {
+   "id": "cocofit1_0085",
+   "src": "n1",
+   "draft": "a man is sitting on the bed while drinking from a glass of milk",
+   "word": "man",
+   "obj": "bed",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.295328125,
+    0.367112676056338,
+    0.5516875,
+    0.7567605633802816
+   ],
+   "reg": [
+    0.2890625,
+    0.3708920180797577,
+    0.5546875,
+    0.7582159638404846
+   ],
+   "big": [
+    0.295328125,
+    0.367112676056338,
+    0.5516875,
+    0.7567605633802816
+   ]
+  },
+  {
+   "id": "cocofit1_0139",
+   "src": "n1",
+   "draft": "the bicycle rider wearing santa claus hat is on the street with a green bus behind him.",
+   "word": "rider",
+   "obj": "bus",
+   "n": 14,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.07142857142857142,
+   "object_detector": 1.0,
+   "pbox": [
+    0.6542343749999999,
+    0.34275700934579434,
+    0.684375,
+    0.3785514018691588
+   ],
+   "reg": [
+    0.25468748807907104,
+    0.2032710313796997,
+    0.43437498807907104,
+    0.9509345889091492
+   ],
+   "big": [
+    0.246453125,
+    0.20411214953271029,
+    0.4373125,
+    0.9457009345794393
+   ]
+  },
+  {
+   "id": "cocofit1_0230",
+   "src": "n1",
+   "draft": "a man in a black helmet is on a motorcycle on a city street.",
+   "word": "man",
+   "obj": "motorcycle",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.3350625,
+    0.2883125,
+    0.683109375,
+    0.86234375
+   ],
+   "reg": [
+    0.3343749940395355,
+    0.2890625,
+    0.6546875238418579,
+    0.859375
+   ],
+   "big": [
+    0.3350625,
+    0.2883125,
+    0.683109375,
+    0.86234375
+   ]
+  },
+  {
+   "id": "cocofit1_0245",
+   "src": "n1",
+   "draft": "a woman with a tennis racket is standing up in front of an audience.",
+   "word": "woman",
+   "obj": "tennis racket",
+   "n": 3,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.3333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.322625,
+    0.055625,
+    0.5879375,
+    0.9165416666666667
+   ],
+   "reg": [
+    0.3265624940395355,
+    0.06458333134651184,
+    0.581250011920929,
+    0.9979166388511658
+   ],
+   "big": [
+    0.322625,
+    0.055625,
+    0.5879375,
+    0.9165416666666667
+   ]
+  },
+  {
+   "id": "cocofit1_0248",
+   "src": "n1",
+   "draft": "a man in a grey suit is eating a hot dog with a sprinkler.",
+   "word": "man",
+   "obj": "hot dog",
+   "n": 2,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.24630000000000002,
+    0.0,
+    1.0,
+    0.985825
+   ],
+   "reg": [
+    0.6840000152587891,
+    0.0024999999441206455,
+    1.0,
+    0.4300000071525574
+   ],
+   "big": [
+    0.24630000000000002,
+    0.0,
+    1.0,
+    0.985825
+   ]
+  },
+  {
+   "id": "cocofit1_0307",
+   "src": "n1",
+   "draft": "a man and two children in a grassy field playing frisbee.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.60596875,
+    0.21356250000000002,
+    0.8870000000000001,
+    0.6515000000000001
+   ],
+   "reg": [
+    0.6000000238418579,
+    0.21041665971279144,
+    0.890625,
+    0.6479166746139526
+   ],
+   "big": [
+    0.60596875,
+    0.21356250000000002,
+    0.8870000000000001,
+    0.6515000000000001
+   ]
+  },
+  {
+   "id": "cocofit1_0361",
+   "src": "n1",
+   "draft": "a man in a white shirt is sitting on a park bench near a busy street.",
+   "word": "man",
+   "obj": "bench",
+   "n": 9,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.1111111111111111,
+   "object_detector": 1.0,
+   "pbox": [
+    0.5779764705882353,
+    0.70665625,
+    0.7851294117647059,
+    0.987078125
+   ],
+   "reg": [
+    0.5835294127464294,
+    0.707812488079071,
+    0.774117648601532,
+    0.9859374761581421
+   ],
+   "big": [
+    0.5779764705882353,
+    0.70665625,
+    0.7851294117647059,
+    0.987078125
+   ]
+  },
+  {
+   "id": "cocofit1_0591",
+   "src": "n1",
+   "draft": "a man is holding a white frisbee at the beach.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 12,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.08333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.458359375,
+    0.1955140186915888,
+    0.712328125,
+    0.9887616822429907
+   ],
+   "reg": [
+    0.47187501192092896,
+    0.19392523169517517,
+    0.714062511920929,
+    1.0
+   ],
+   "big": [
+    0.458359375,
+    0.1955140186915888,
+    0.712328125,
+    0.9887616822429907
+   ]
+  },
+  {
+   "id": "cocofit1_0651",
+   "src": "n1",
+   "draft": "the man is playing with the white frisbee in front of the man and the beach with the gray and blue surf behind him.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 2,
+   "big_is_he": false,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.0,
+    0.18960093896713615,
+    0.43740625,
+    0.987018779342723
+   ],
+   "reg": [
+    0.0,
+    0.18544600903987885,
+    0.4359374940395355,
+    0.9976525902748108
+   ],
+   "big": [
+    0.38292187499999997,
+    0.37502347417840376,
+    0.9543125,
+    1.0
+   ]
+  },
+  {
+   "id": "cocofit1_0785",
+   "src": "n1",
+   "draft": "the girl in the green jersey is holding a blue and white baseball bat in the air.",
+   "word": "girl",
+   "obj": "baseball bat",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.18861826697892273,
+    0.146609375,
+    0.7149414519906324,
+    0.92578125
+   ],
+   "reg": [
+    0.18735362589359283,
+    0.14374999701976776,
+    0.7002341747283936,
+    0.9046875238418579
+   ],
+   "big": [
+    0.18861826697892273,
+    0.146609375,
+    0.7149414519906324,
+    0.92578125
+   ]
+  },
+  {
+   "id": "cocofit1_0788",
+   "src": "n1",
+   "draft": "a woman in a blue jean looks at a street with a red bus on it.",
+   "word": "woman",
+   "obj": "bus",
+   "n": 5,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.2,
+   "object_detector": 1.0,
+   "pbox": [
+    0.516875,
+    0.31432812499999996,
+    0.5625625,
+    0.335796875
+   ],
+   "reg": [
+    0.25208333134651184,
+    0.5249999761581421,
+    0.8395833373069763,
+    1.0
+   ],
+   "big": [
+    0.25710416666666663,
+    0.52690625,
+    0.8101666666666667,
+    0.9905781250000001
+   ]
+  },
+  {
+   "id": "cocofit1_0816",
+   "src": "n1",
+   "draft": "a tennis player with blue shorts and a red headband swings his racket at the ball.",
+   "word": "player",
+   "obj": "tennis racket",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.508015625,
+    0.20749414519906323,
+    0.67740625,
+    0.890351288056206
+   ],
+   "reg": [
+    0.5093749761581421,
+    0.2107728272676468,
+    0.6734374761581421,
+    0.8899297714233398
+   ],
+   "big": [
+    0.508015625,
+    0.20749414519906323,
+    0.67740625,
+    0.890351288056206
+   ]
+  },
+  {
+   "id": "cocofit1_0839",
+   "src": "n1",
+   "draft": "a woman standing on the street talking on a cellphone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.05096874999999999,
+    0.12135831381733021,
+    0.503765625,
+    0.9865105386416863
+   ],
+   "reg": [
+    0.09062500298023224,
+    0.11943794041872025,
+    0.503125011920929,
+    1.0
+   ],
+   "big": [
+    0.05096874999999999,
+    0.12135831381733021,
+    0.503765625,
+    0.9865105386416863
+   ]
+  },
+  {
+   "id": "cocofit1_0912",
+   "src": "n1",
+   "draft": "a person in a white t - shirt is standing on a bicycle in the middle of the road near a street with traffic lights.",
+   "word": "person",
+   "obj": "bicycle",
+   "n": 6,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.16666666666666666,
+   "object_detector": 1.0,
+   "pbox": [
+    0.159546875,
+    0.361796875,
+    0.361796875,
+    0.896625
+   ],
+   "reg": [
+    0.17343750596046448,
+    0.3828125,
+    0.34062498807907104,
+    0.875
+   ],
+   "big": [
+    0.159546875,
+    0.361796875,
+    0.361796875,
+    0.896625
+   ]
+  },
+  {
+   "id": "cocofit1_0972",
+   "src": "n1",
+   "draft": "a man rides on top of an elephant.",
+   "word": "man",
+   "obj": "elephant",
+   "n": 2,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.74303125,
+    0.5034426229508197,
+    0.8400000000000001,
+    0.8557142857142856
+   ],
+   "reg": [
+    0.4781250059604645,
+    0.1053864136338234,
+    0.59375,
+    0.3629976511001587
+   ],
+   "big": [
+    0.74303125,
+    0.5034426229508197,
+    0.8400000000000001,
+    0.8557142857142856
+   ]
+  },
+  {
+   "id": "cocofit1_0003",
+   "src": "n2",
+   "draft": "a boy in a shirt is on the blue skateboard.",
+   "word": "boy",
+   "obj": "skateboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.27955503512880564,
+    0.006734374999999999,
+    0.7713114754098361,
+    0.9865156249999998
+   ],
+   "reg": [
+    0.34660422801971436,
+    0.0234375,
+    0.641686201095581,
+    0.28125
+   ],
+   "big": [
+    0.27955503512880564,
+    0.006734374999999999,
+    0.7713114754098361,
+    0.9865156249999998
+   ]
+  },
+  {
+   "id": "cocofit1_0085",
+   "src": "n2",
+   "draft": "a man is sitting and waking on a dark wooden bed in a pale colored room.",
+   "word": "man",
+   "obj": "bed",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.295328125,
+    0.367112676056338,
+    0.5516875,
+    0.7567605633802816
+   ],
+   "reg": [
+    0.2890625,
+    0.3708920180797577,
+    0.5546875,
+    0.7582159638404846
+   ],
+   "big": [
+    0.295328125,
+    0.367112676056338,
+    0.5516875,
+    0.7567605633802816
+   ]
+  },
+  {
+   "id": "cocofit1_0095",
+   "src": "n2",
+   "draft": "a kid standing on a little skateboard on one of the streets.",
+   "word": "kid",
+   "obj": "skateboard",
+   "n": 13,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.07692307692307693,
+   "object_detector": 1.0,
+   "pbox": [
+    0.32890625,
+    0.3400936768149883,
+    0.4574375,
+    0.8037939110070258
+   ],
+   "reg": [
+    0.3453125059604645,
+    0.34660422801971436,
+    0.44999998807907104,
+    0.8126463890075684
+   ],
+   "big": [
+    0.32890625,
+    0.3400936768149883,
+    0.4574375,
+    0.8037939110070258
+   ]
+  },
+  {
+   "id": "cocofit1_0230",
+   "src": "n2",
+   "draft": "young man riding motorcycle outdoors.",
+   "word": "man",
+   "obj": "motorcycle",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.3350625,
+    0.2883125,
+    0.683109375,
+    0.86234375
+   ],
+   "reg": [
+    0.3343749940395355,
+    0.2890625,
+    0.6546875238418579,
+    0.859375
+   ],
+   "big": [
+    0.3350625,
+    0.2883125,
+    0.683109375,
+    0.86234375
+   ]
+  },
+  {
+   "id": "cocofit1_0245",
+   "src": "n2",
+   "draft": "a woman takes the baton as the court stands by her behind her with a blurred white tennis match bench behind her.",
+   "word": "woman",
+   "obj": "bench",
+   "n": 3,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 1.0,
+   "chance": 0.3333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.794421875,
+    0.16983333333333334,
+    0.9659062500000001,
+    0.5304375
+   ],
+   "reg": [
+    0.3265624940395355,
+    0.06458333134651184,
+    0.581250011920929,
+    0.9979166388511658
+   ],
+   "big": [
+    0.322625,
+    0.055625,
+    0.5879375,
+    0.9165416666666667
+   ]
+  },
+  {
+   "id": "cocofit1_0307",
+   "src": "n2",
+   "draft": "a man and two kids in a busy playground playing frisbee.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.60596875,
+    0.21356250000000002,
+    0.8870000000000001,
+    0.6515000000000001
+   ],
+   "reg": [
+    0.6000000238418579,
+    0.21041665971279144,
+    0.890625,
+    0.6479166746139526
+   ],
+   "big": [
+    0.60596875,
+    0.21356250000000002,
+    0.8870000000000001,
+    0.6515000000000001
+   ]
+  },
+  {
+   "id": "cocofit1_0591",
+   "src": "n2",
+   "draft": "a man is holding a white frisbee at the beach during his hot day.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 12,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.08333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.458359375,
+    0.1955140186915888,
+    0.712328125,
+    0.9887616822429907
+   ],
+   "reg": [
+    0.47187501192092896,
+    0.19392523169517517,
+    0.714062511920929,
+    1.0
+   ],
+   "big": [
+    0.458359375,
+    0.1955140186915888,
+    0.712328125,
+    0.9887616822429907
+   ]
+  },
+  {
+   "id": "cocofit1_0651",
+   "src": "n2",
+   "draft": "the man is in deep work with the two men holding on to the beach and chasing the frisbee and smiling.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 2,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.0,
+    0.18960093896713615,
+    0.43740625,
+    0.987018779342723
+   ],
+   "reg": [
+    0.3921875059604645,
+    0.3755868673324585,
+    0.9453125,
+    0.9976525902748108
+   ],
+   "big": [
+    0.38292187499999997,
+    0.37502347417840376,
+    0.9543125,
+    1.0
+   ]
+  },
+  {
+   "id": "cocofit1_0816",
+   "src": "n2",
+   "draft": "a bald, curly, male in an all white outfit and blue shorts holds a tennis racket during a match.",
+   "word": "male",
+   "obj": "tennis racket",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.508015625,
+    0.20749414519906323,
+    0.67740625,
+    0.890351288056206
+   ],
+   "reg": [
+    0.5093749761581421,
+    0.2107728272676468,
+    0.6734374761581421,
+    0.8899297714233398
+   ],
+   "big": [
+    0.508015625,
+    0.20749414519906323,
+    0.67740625,
+    0.890351288056206
+   ]
+  },
+  {
+   "id": "cocofit1_0839",
+   "src": "n2",
+   "draft": "a woman standing on the pavement while speaking on a cellphone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.05096874999999999,
+    0.12135831381733021,
+    0.503765625,
+    0.9865105386416863
+   ],
+   "reg": [
+    0.09062500298023224,
+    0.11943794041872025,
+    0.503125011920929,
+    1.0
+   ],
+   "big": [
+    0.05096874999999999,
+    0.12135831381733021,
+    0.503765625,
+    0.9865105386416863
+   ]
+  },
+  {
+   "id": "cocofit1_0912",
+   "src": "n2",
+   "draft": "a person in a safety vest rides a bicycle on the street.",
+   "word": "person",
+   "obj": "bicycle",
+   "n": 6,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.16666666666666666,
+   "object_detector": 1.0,
+   "pbox": [
+    0.159546875,
+    0.361796875,
+    0.361796875,
+    0.896625
+   ],
+   "reg": [
+    0.17343750596046448,
+    0.3828125,
+    0.34062498807907104,
+    0.875
+   ],
+   "big": [
+    0.159546875,
+    0.361796875,
+    0.361796875,
+    0.896625
+   ]
+  },
+  {
+   "id": "cocofit1_0921",
+   "src": "n2",
+   "draft": "the man wearing white ties and black pants is dancing around with a soccer ball.",
+   "word": "man",
+   "obj": "sports ball",
+   "n": 7,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.14285714285714285,
+   "object_detector": 1.0,
+   "pbox": [
+    0.069984375,
+    0.08075117370892018,
+    0.318671875,
+    0.8794131455399061
+   ],
+   "reg": [
+    0.5609375238418579,
+    0.004694835748523474,
+    0.7359374761581421,
+    0.8051643371582031
+   ],
+   "big": [
+    0.069984375,
+    0.08075117370892018,
+    0.318671875,
+    0.8794131455399061
+   ]
+  },
+  {
+   "id": "cocofit1_0972",
+   "src": "n2",
+   "draft": "a small person on top of an elephant.",
+   "word": "person",
+   "obj": "elephant",
+   "n": 2,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.74303125,
+    0.5034426229508197,
+    0.8400000000000001,
+    0.8557142857142856
+   ],
+   "reg": [
+    0.47187501192092896,
+    0.2084309160709381,
+    0.609375,
+    0.3700234293937683
+   ],
+   "big": [
+    0.74303125,
+    0.5034426229508197,
+    0.8400000000000001,
+    0.8557142857142856
+   ]
+  },
+  {
+   "id": "cocofit2_0093",
+   "src": "beam",
+   "draft": "a man in a white t - shirt is holding a pink umbrella while another man in a white t - shirt is holding a red umbrella.",
+   "word": "man",
+   "obj": "umbrella",
+   "n": 5,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.2,
+   "object_detector": 1.0,
+   "pbox": [
+    0.19038,
+    0.20674220963172807,
+    0.37760000000000005,
+    0.9146175637393769
+   ],
+   "reg": [
+    0.18799999356269836,
+    0.1983002871274948,
+    0.3580000102519989,
+    0.9036827087402344
+   ],
+   "big": [
+    0.19038,
+    0.20674220963172807,
+    0.37760000000000005,
+    0.9146175637393769
+   ]
+  },
+  {
+   "id": "cocofit2_0220",
+   "src": "beam",
+   "draft": "a woman in a red tank top smiles while holding a cellphone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 11,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.09090909090909091,
+   "object_detector": 1.0,
+   "pbox": [
+    0.10810416666666667,
+    0.047296875,
+    0.9279375,
+    0.9887343749999999
+   ],
+   "reg": [
+    0.0062500000931322575,
+    0.04218750074505806,
+    0.9020833373069763,
+    1.0
+   ],
+   "big": [
+    0.10810416666666667,
+    0.047296875,
+    0.9279375,
+    0.9887343749999999
+   ]
+  },
+  {
+   "id": "cocofit2_0273",
+   "src": "beam",
+   "draft": "a man with a surfboard is standing on a dock.",
+   "word": "man",
+   "obj": "surfboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.195484375,
+    0.32356993736951983,
+    0.28503125,
+    0.7343006263048018
+   ],
+   "reg": [
+    0.19687500596046448,
+    0.3256784975528717,
+    0.27812498807907104,
+    0.7286012768745422
+   ],
+   "big": [
+    0.195484375,
+    0.32356993736951983,
+    0.28503125,
+    0.7343006263048018
+   ]
+  },
+  {
+   "id": "cocofit2_0314",
+   "src": "beam",
+   "draft": "a man in a white shirt is doing a trick on a skateboard.",
+   "word": "man",
+   "obj": "skateboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.006258205689277899,
+    0.13443750000000002,
+    0.7926477024070022,
+    0.7832187500000001
+   ],
+   "reg": [
+    0.019693654030561447,
+    0.13593749701976776,
+    0.7921225428581238,
+    0.78125
+   ],
+   "big": [
+    0.006258205689277899,
+    0.13443750000000002,
+    0.7926477024070022,
+    0.7832187500000001
+   ]
+  },
+  {
+   "id": "cocofit2_0353",
+   "src": "beam",
+   "draft": "a man in a white shirt and blue shorts is standing on a green surfboard in the water.",
+   "word": "man",
+   "obj": "surfboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.3078688524590164,
+    0.27659375,
+    0.8446370023419203,
+    0.74478125
+   ],
+   "reg": [
+    0.31147539615631104,
+    0.2796874940395355,
+    0.8337236642837524,
+    0.7484375238418579
+   ],
+   "big": [
+    0.3078688524590164,
+    0.27659375,
+    0.8446370023419203,
+    0.74478125
+   ]
+  },
+  {
+   "id": "cocofit2_0395",
+   "src": "beam",
+   "draft": "a man is sitting on a bench with a sign that says out of our way.",
+   "word": "man",
+   "obj": "bench",
+   "n": 8,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.125,
+   "object_detector": 1.0,
+   "pbox": [
+    0.0435,
+    0.5745208333333333,
+    0.23125,
+    0.9284791666666666
+   ],
+   "reg": [
+    0.05624999850988388,
+    0.5833333134651184,
+    0.22968749701976776,
+    0.9104166626930237
+   ],
+   "big": [
+    0.0435,
+    0.5745208333333333,
+    0.23125,
+    0.9284791666666666
+   ]
+  },
+  {
+   "id": "cocofit2_0501",
+   "src": "beam",
+   "draft": "a man in a suit is sitting on a bench in front of a building.",
+   "word": "man",
+   "obj": "bench",
+   "n": 2,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.45039999999999997,
+    0.5762349397590362,
+    0.5455599999999999,
+    0.9543674698795181
+   ],
+   "reg": [
+    0.6740000247955322,
+    0.4427710771560669,
+    0.7960000038146973,
+    0.6656626462936401
+   ],
+   "big": [
+    0.6654800000000001,
+    0.43421686746987953,
+    0.80214,
+    0.9509939759036146
+   ]
+  },
+  {
+   "id": "cocofit2_0579",
+   "src": "beam",
+   "draft": "a man in a red tank top is eating a hot dog.",
+   "word": "man",
+   "obj": "hot dog",
+   "n": 7,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.14285714285714285,
+   "object_detector": 1.0,
+   "pbox": [
+    0.22516,
+    0.010719999999999999,
+    1.0,
+    0.98816
+   ],
+   "reg": [
+    0.26600000262260437,
+    0.018666666001081467,
+    0.6959999799728394,
+    0.871999979019165
+   ],
+   "big": [
+    0.22516,
+    0.010719999999999999,
+    1.0,
+    0.98816
+   ]
+  },
+  {
+   "id": "cocofit2_0597",
+   "src": "beam",
+   "draft": "a woman in a black dress is talking on a cellphone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 6,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.16666666666666666,
+   "object_detector": 1.0,
+   "pbox": [
+    0.14918,
+    0.015825825825825826,
+    0.8272200000000001,
+    0.9864264264264263
+   ],
+   "reg": [
+    0.23600000143051147,
+    0.30630630254745483,
+    0.5080000162124634,
+    0.6606606841087341
+   ],
+   "big": [
+    0.14918,
+    0.015825825825825826,
+    0.8272200000000001,
+    0.9864264264264263
+   ]
+  },
+  {
+   "id": "cocofit2_0606",
+   "src": "beam",
+   "draft": "a man with an umbrella is standing in the rain.",
+   "word": "man",
+   "obj": "umbrella",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.4878125,
+    0.3261985018726592,
+    0.721234375,
+    0.8971161048689139
+   ],
+   "reg": [
+    0.4671874940395355,
+    0.28651684522628784,
+    0.6937500238418579,
+    0.8951311111450195
+   ],
+   "big": [
+    0.4878125,
+    0.3261985018726592,
+    0.721234375,
+    0.8971161048689139
+   ]
+  },
+  {
+   "id": "cocofit2_0693",
+   "src": "beam",
+   "draft": "a man in a pink hat is throwing a white frisbee.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.199984375,
+    0.014637002341920375,
+    0.6701406249999999,
+    0.9900234192037471
+   ],
+   "reg": [
+    0.21250000596046448,
+    0.07962529361248016,
+    0.5531250238418579,
+    0.9367681741714478
+   ],
+   "big": [
+    0.199984375,
+    0.014637002341920375,
+    0.6701406249999999,
+    0.9900234192037471
+   ]
+  },
+  {
+   "id": "cocofit2_0772",
+   "src": "beam",
+   "draft": "a man in a red shirt is holding a pink umbrella over his head.",
+   "word": "man",
+   "obj": "umbrella",
+   "n": 3,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.3333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.2678666666666667,
+    0.5445800000000001,
+    0.6591466666666667,
+    0.98476
+   ],
+   "reg": [
+    0.2720000147819519,
+    0.5339999794960022,
+    0.653333306312561,
+    1.0
+   ],
+   "big": [
+    0.2678666666666667,
+    0.5445800000000001,
+    0.6591466666666667,
+    0.98476
+   ]
+  },
+  {
+   "id": "cocofit2_0810",
+   "src": "beam",
+   "draft": "a woman takes a picture of a crowd with her cellphone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 3,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.3333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.010164705882352942,
+    0.358109375,
+    0.9971294117647058,
+    0.9887343749999999
+   ],
+   "reg": [
+    0.0070588234812021255,
+    0.4546875059604645,
+    0.9976470470428467,
+    1.0
+   ],
+   "big": [
+    0.010164705882352942,
+    0.358109375,
+    0.9971294117647058,
+    0.9887343749999999
+   ]
+  },
+  {
+   "id": "cocofit2_0877",
+   "src": "beam",
+   "draft": "a man in a blue jacket is carrying two snowboards while another man in a blue jacket stands behind him.",
+   "word": "man",
+   "obj": "snowboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.323109375,
+    0.1948130841121495,
+    0.5665625000000001,
+    0.9858411214953271
+   ],
+   "reg": [
+    0.3265624940395355,
+    0.19859813153743744,
+    0.6312500238418579,
+    1.0
+   ],
+   "big": [
+    0.323109375,
+    0.1948130841121495,
+    0.5665625000000001,
+    0.9858411214953271
+   ]
+  },
+  {
+   "id": "cocofit2_0884",
+   "src": "beam",
+   "draft": "a man in a yellow shirt is holding onto a green and yellow kite.",
+   "word": "man",
+   "obj": "kite",
+   "n": 14,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.07142857142857142,
+   "object_detector": 1.0,
+   "pbox": [
+    0.735125,
+    0.4266442953020134,
+    0.9358906250000001,
+    1.0
+   ],
+   "reg": [
+    0.7421875,
+    0.5055928230285645,
+    0.9359375238418579,
+    1.0
+   ],
+   "big": [
+    0.735125,
+    0.4266442953020134,
+    0.9358906250000001,
+    1.0
+   ]
+  },
+  {
+   "id": "cocofit2_0904",
+   "src": "beam",
+   "draft": "a woman is sitting on a bench with a pink umbrella.",
+   "word": "woman",
+   "obj": "bench",
+   "n": 9,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.1111111111111111,
+   "object_detector": 0.0,
+   "pbox": [
+    0.21525,
+    0.226453125,
+    0.9207708333333333,
+    0.9843125
+   ],
+   "reg": [
+    0.23125000298023224,
+    0.12968750298023224,
+    0.925000011920929,
+    0.9781249761581421
+   ],
+   "big": [
+    0.21525,
+    0.226453125,
+    0.9207708333333333,
+    0.9843125
+   ]
+  },
+  {
+   "id": "cocofit2_0935",
+   "src": "beam",
+   "draft": "a police officer is riding a motorcycle down the street.",
+   "word": "officer",
+   "obj": "motorcycle",
+   "n": 10,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.1,
+   "object_detector": 1.0,
+   "pbox": [
+    0.5863125,
+    0.29324999999999996,
+    0.7960625,
+    0.7960416666666668
+   ],
+   "reg": [
+    0.5703125,
+    0.3020833432674408,
+    0.7875000238418579,
+    0.793749988079071
+   ],
+   "big": [
+    0.5863125,
+    0.29324999999999996,
+    0.7960625,
+    0.7960416666666668
+   ]
+  },
+  {
+   "id": "cocofit2_0936",
+   "src": "beam",
+   "draft": "a woman in a plaid shirt is talking on a cellphone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 5,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.2,
+   "object_detector": 1.0,
+   "pbox": [
+    0.11292,
+    0.0067466666666666664,
+    0.7803399999999999,
+    0.9887733333333333
+   ],
+   "reg": [
+    0.40799999237060547,
+    0.07733333110809326,
+    0.6119999885559082,
+    0.5146666765213013
+   ],
+   "big": [
+    0.11292,
+    0.0067466666666666664,
+    0.7803399999999999,
+    0.9887733333333333
+   ]
+  },
+  {
+   "id": "cocofit2_0945",
+   "src": "beam",
+   "draft": "a little boy is standing on a skateboard while an older woman watches.",
+   "word": "boy",
+   "obj": "skateboard",
+   "n": 2,
+   "big_is_he": false,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.24684374999999997,
+    0.23002341920374708,
+    0.45146875,
+    0.9443559718969555
+   ],
+   "reg": [
+    0.234375,
+    0.2271662801504135,
+    0.4453125,
+    0.9601873755455017
+   ],
+   "big": [
+    0.36890625,
+    0.19817330210772835,
+    0.72915625,
+    0.9886651053864169
+   ]
+  },
+  {
+   "id": "cocofit2_0969",
+   "src": "beam",
+   "draft": "a man in a wetsuit is carrying a red and white surfboard.",
+   "word": "man",
+   "obj": "surfboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.1570625,
+    0.05169014084507042,
+    0.29617187500000003,
+    0.5213380281690141
+   ],
+   "reg": [
+    0.16249999403953552,
+    0.051643192768096924,
+    0.2828125059604645,
+    0.5164319276809692
+   ],
+   "big": [
+    0.1570625,
+    0.05169014084507042,
+    0.29617187500000003,
+    0.5213380281690141
+   ]
+  },
+  {
+   "id": "cocofit2_0985",
+   "src": "beam",
+   "draft": "a woman is riding in a horse drawn carriage down a city street.",
+   "word": "woman",
+   "obj": "horse",
+   "n": 7,
+   "big_is_he": false,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.14285714285714285,
+   "object_detector": 1.0,
+   "pbox": [
+    0.3665807962529274,
+    0.2639375,
+    0.5476580796252928,
+    0.402640625
+   ],
+   "reg": [
+    0.3700234293937683,
+    0.26249998807907104,
+    0.5409836173057556,
+    0.4046874940395355
+   ],
+   "big": [
+    0.6992505854800937,
+    0.271625,
+    0.8718735362997657,
+    0.461890625
+   ]
+  },
+  {
+   "id": "cocofit2_0992",
+   "src": "beam",
+   "draft": "a man is helping a young boy on a skateboard.",
+   "word": "man",
+   "obj": "skateboard",
+   "n": 2,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.335253164556962,
+    0.35146875,
+    0.626882911392405,
+    0.8594062499999999
+   ],
+   "reg": [
+    0.33544304966926575,
+    0.10468749701976776,
+    0.6867088675498962,
+    0.8109375238418579
+   ],
+   "big": [
+    0.3367879746835443,
+    0.10300000000000001,
+    0.6917879746835444,
+    0.83109375
+   ]
+  },
+  {
+   "id": "cocofit2_0220",
+   "src": "n1",
+   "draft": "a woman is smiling and holding a cellphone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 11,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.09090909090909091,
+   "object_detector": 1.0,
+   "pbox": [
+    0.10810416666666667,
+    0.047296875,
+    0.9279375,
+    0.9887343749999999
+   ],
+   "reg": [
+    0.0062500000931322575,
+    0.04218750074505806,
+    0.9020833373069763,
+    1.0
+   ],
+   "big": [
+    0.10810416666666667,
+    0.047296875,
+    0.9279375,
+    0.9887343749999999
+   ]
+  },
+  {
+   "id": "cocofit2_0353",
+   "src": "n1",
+   "draft": "a man on a surfboard, bending the green sidebar of another board while attempting to put it in the water.",
+   "word": "man",
+   "obj": "surfboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.3078688524590164,
+    0.27659375,
+    0.8446370023419203,
+    0.74478125
+   ],
+   "reg": [
+    0.31147539615631104,
+    0.2796874940395355,
+    0.8337236642837524,
+    0.7484375238418579
+   ],
+   "big": [
+    0.3078688524590164,
+    0.27659375,
+    0.8446370023419203,
+    0.74478125
+   ]
+  },
+  {
+   "id": "cocofit2_0379",
+   "src": "n1",
+   "draft": "a man on a sailboat in the middle of a large body of water.",
+   "word": "man",
+   "obj": "boat",
+   "n": 2,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 0.0,
+   "pbox": [
+    0.48910937499999996,
+    0.7870781250000001,
+    0.546828125,
+    0.83990625
+   ],
+   "reg": [
+    0.590624988079071,
+    0.703125,
+    0.645312488079071,
+    0.8187500238418579
+   ],
+   "big": [
+    0.586046875,
+    0.7031562499999999,
+    0.638953125,
+    0.821265625
+   ]
+  },
+  {
+   "id": "cocofit2_0395",
+   "src": "n1",
+   "draft": "a person is sitting on a bench near the street and reading while writing.",
+   "word": "person",
+   "obj": "bench",
+   "n": 8,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.125,
+   "object_detector": 1.0,
+   "pbox": [
+    0.0435,
+    0.5745208333333333,
+    0.23125,
+    0.9284791666666666
+   ],
+   "reg": [
+    0.05624999850988388,
+    0.5833333134651184,
+    0.22968749701976776,
+    0.9104166626930237
+   ],
+   "big": [
+    0.0435,
+    0.5745208333333333,
+    0.23125,
+    0.9284791666666666
+   ]
+  },
+  {
+   "id": "cocofit2_0443",
+   "src": "n1",
+   "draft": "a boy rides his skateboard through the road at a skate park.",
+   "word": "boy",
+   "obj": "skateboard",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.46885937499999997,
+    0.659859375,
+    0.657875,
+    0.9001875
+   ],
+   "reg": [
+    0.47343748807907104,
+    0.6640625,
+    0.6390625238418579,
+    0.8421875238418579
+   ],
+   "big": [
+    0.46885937499999997,
+    0.659859375,
+    0.657875,
+    0.9001875
+   ]
+  },
+  {
+   "id": "cocofit2_0597",
+   "src": "n1",
+   "draft": "a woman talks on her cellphone while seated at a table at a restaurant.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 6,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.16666666666666666,
+   "object_detector": 1.0,
+   "pbox": [
+    0.14918,
+    0.015825825825825826,
+    0.8272200000000001,
+    0.9864264264264263
+   ],
+   "reg": [
+    0.15000000596046448,
+    0.057057056576013565,
+    0.8140000104904175,
+    1.0
+   ],
+   "big": [
+    0.14918,
+    0.015825825825825826,
+    0.8272200000000001,
+    0.9864264264264263
+   ]
+  },
+  {
+   "id": "cocofit2_0606",
+   "src": "n1",
+   "draft": "a man in a coat is standing at a corner with an umbrella.",
+   "word": "man",
+   "obj": "umbrella",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.4878125,
+    0.3261985018726592,
+    0.721234375,
+    0.8971161048689139
+   ],
+   "reg": [
+    0.4671874940395355,
+    0.28651684522628784,
+    0.6937500238418579,
+    0.8951311111450195
+   ],
+   "big": [
+    0.4878125,
+    0.3261985018726592,
+    0.721234375,
+    0.8971161048689139
+   ]
+  },
+  {
+   "id": "cocofit2_0693",
+   "src": "n1",
+   "draft": "a man with no shirt is walking through a grassy field with a frisbee on his finger.",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.199984375,
+    0.014637002341920375,
+    0.6701406249999999,
+    0.9900234192037471
+   ],
+   "reg": [
+    0.20781250298023224,
+    0.011709601618349552,
+    0.551562488079071,
+    0.9906322956085205
+   ],
+   "big": [
+    0.199984375,
+    0.014637002341920375,
+    0.6701406249999999,
+    0.9900234192037471
+   ]
+  },
+  {
+   "id": "cocofit2_0772",
+   "src": "n1",
+   "draft": "a person wearing red is standing in front of a tree with a pink umbrella on her head.",
+   "word": "person",
+   "obj": "umbrella",
+   "n": 3,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.3333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.2678666666666667,
+    0.5445800000000001,
+    0.6591466666666667,
+    0.98476
+   ],
+   "reg": [
+    0.2720000147819519,
+    0.5339999794960022,
+    0.653333306312561,
+    1.0
+   ],
+   "big": [
+    0.2678666666666667,
+    0.5445800000000001,
+    0.6591466666666667,
+    0.98476
+   ]
+  },
+  {
+   "id": "cocofit2_0865",
+   "src": "n1",
+   "draft": "a person in a blue coat is holding an umbrella and standing in the snow.",
+   "word": "person",
+   "obj": "umbrella",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.24512499999999998,
+    0.3711709601873536,
+    0.37310937499999997,
+    0.8798829039812647
+   ],
+   "reg": [
+    0.24843749403953552,
+    0.37470725178718567,
+    0.37187498807907104,
+    0.8665105104446411
+   ],
+   "big": [
+    0.24512499999999998,
+    0.3711709601873536,
+    0.37310937499999997,
+    0.8798829039812647
+   ]
+  },
+  {
+   "id": "cocofit2_0877",
+   "src": "n1",
+   "draft": "a boy wearing blue and white skis smiles as he holds another boy ' s snowboards",
+   "word": "boy",
+   "obj": "snowboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.323109375,
+    0.1948130841121495,
+    0.5665625000000001,
+    0.9858411214953271
+   ],
+   "reg": [
+    0.3265624940395355,
+    0.19859813153743744,
+    0.6312500238418579,
+    1.0
+   ],
+   "big": [
+    0.323109375,
+    0.1948130841121495,
+    0.5665625000000001,
+    0.9858411214953271
+   ]
+  },
+  {
+   "id": "cocofit2_0904",
+   "src": "n1",
+   "draft": "a woman holds an umbrella over her head while sitting on a bench on the sidewalk.",
+   "word": "woman",
+   "obj": "umbrella",
+   "n": 9,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.1111111111111111,
+   "object_detector": 1.0,
+   "pbox": [
+    0.21525,
+    0.226453125,
+    0.9207708333333333,
+    0.9843125
+   ],
+   "reg": [
+    0.23125000298023224,
+    0.12968750298023224,
+    0.925000011920929,
+    0.9781249761581421
+   ],
+   "big": [
+    0.21525,
+    0.226453125,
+    0.9207708333333333,
+    0.9843125
+   ]
+  },
+  {
+   "id": "cocofit2_0935",
+   "src": "n1",
+   "draft": "a man on a police motorcycle at night.",
+   "word": "man",
+   "obj": "motorcycle",
+   "n": 10,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.1,
+   "object_detector": 1.0,
+   "pbox": [
+    0.5863125,
+    0.29324999999999996,
+    0.7960625,
+    0.7960416666666668
+   ],
+   "reg": [
+    0.5703125,
+    0.3020833432674408,
+    0.7875000238418579,
+    0.793749988079071
+   ],
+   "big": [
+    0.5863125,
+    0.29324999999999996,
+    0.7960625,
+    0.7960416666666668
+   ]
+  },
+  {
+   "id": "cocofit2_0936",
+   "src": "n1",
+   "draft": "a woman in a plaid shirt sits and talks on the phone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 5,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.2,
+   "object_detector": 1.0,
+   "pbox": [
+    0.11292,
+    0.0067466666666666664,
+    0.7803399999999999,
+    0.9887733333333333
+   ],
+   "reg": [
+    0.40799999237060547,
+    0.07733333110809326,
+    0.6119999885559082,
+    0.5146666765213013
+   ],
+   "big": [
+    0.11292,
+    0.0067466666666666664,
+    0.7803399999999999,
+    0.9887733333333333
+   ]
+  },
+  {
+   "id": "cocofit2_0945",
+   "src": "n1",
+   "draft": "a little boy wearing glasses is standing on a skateboard in his arms and is talking to a woman wearing a red shirt.",
+   "word": "boy",
+   "obj": "skateboard",
+   "n": 2,
+   "big_is_he": false,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.24684374999999997,
+    0.23002341920374708,
+    0.45146875,
+    0.9443559718969555
+   ],
+   "reg": [
+    0.234375,
+    0.2271662801504135,
+    0.4453125,
+    0.9601873755455017
+   ],
+   "big": [
+    0.36890625,
+    0.19817330210772835,
+    0.72915625,
+    0.9886651053864169
+   ]
+  },
+  {
+   "id": "cocofit2_0985",
+   "src": "n1",
+   "draft": "a man in a fireman ' s helmet is driving behind a horse drawn carriage.",
+   "word": "man",
+   "obj": "horse",
+   "n": 7,
+   "big_is_he": false,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.14285714285714285,
+   "object_detector": 1.0,
+   "pbox": [
+    0.3665807962529274,
+    0.2639375,
+    0.5476580796252928,
+    0.402640625
+   ],
+   "reg": [
+    0.3700234293937683,
+    0.26249998807907104,
+    0.5409836173057556,
+    0.4046874940395355
+   ],
+   "big": [
+    0.6992505854800937,
+    0.271625,
+    0.8718735362997657,
+    0.461890625
+   ]
+  },
+  {
+   "id": "cocofit2_0992",
+   "src": "n1",
+   "draft": "a boy rides a skateboard as his dad stands next to him.",
+   "word": "boy",
+   "obj": "skateboard",
+   "n": 2,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.335253164556962,
+    0.35146875,
+    0.626882911392405,
+    0.8594062499999999
+   ],
+   "reg": [
+    0.33544304966926575,
+    0.10468749701976776,
+    0.6867088675498962,
+    0.8109375238418579
+   ],
+   "big": [
+    0.3367879746835443,
+    0.10300000000000001,
+    0.6917879746835444,
+    0.83109375
+   ]
+  },
+  {
+   "id": "cocofit2_0057",
+   "src": "n2",
+   "draft": "a man dressed in blue shorts, in a t - shirt and black tennis shoes, hits the ball into the air for a tennis racket at the",
+   "word": "man",
+   "obj": "tennis racket",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.2744698544698545,
+    0.22443749999999998,
+    0.8711226611226611,
+    0.818609375
+   ],
+   "reg": [
+    0.2785862684249878,
+    0.22187499701976776,
+    0.7733888030052185,
+    0.8140624761581421
+   ],
+   "big": [
+    0.2744698544698545,
+    0.22443749999999998,
+    0.8711226611226611,
+    0.818609375
+   ]
+  },
+  {
+   "id": "cocofit2_0093",
+   "src": "n2",
+   "draft": "a man with a shirt is holding an umbrella.",
+   "word": "man",
+   "obj": "umbrella",
+   "n": 5,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.2,
+   "object_detector": 1.0,
+   "pbox": [
+    0.19038,
+    0.20674220963172807,
+    0.37760000000000005,
+    0.9146175637393769
+   ],
+   "reg": [
+    0.18799999356269836,
+    0.1983002871274948,
+    0.3580000102519989,
+    0.9036827087402344
+   ],
+   "big": [
+    0.19038,
+    0.20674220963172807,
+    0.37760000000000005,
+    0.9146175637393769
+   ]
+  },
+  {
+   "id": "cocofit2_0353",
+   "src": "n2",
+   "draft": "a man on a surfboard picks a rock from under water.",
+   "word": "man",
+   "obj": "surfboard",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.3078688524590164,
+    0.27659375,
+    0.8446370023419203,
+    0.74478125
+   ],
+   "reg": [
+    0.31147539615631104,
+    0.2796874940395355,
+    0.8337236642837524,
+    0.7484375238418579
+   ],
+   "big": [
+    0.3078688524590164,
+    0.27659375,
+    0.8446370023419203,
+    0.74478125
+   ]
+  },
+  {
+   "id": "cocofit2_0379",
+   "src": "n2",
+   "draft": "a man on a sailboat in a body of water, in the distance a bay",
+   "word": "man",
+   "obj": "boat",
+   "n": 2,
+   "big_is_he": false,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 0.0,
+   "detector": 0.0,
+   "chance": 0.5,
+   "object_detector": 0.0,
+   "pbox": [
+    0.48910937499999996,
+    0.7870781250000001,
+    0.546828125,
+    0.83990625
+   ],
+   "reg": [
+    0.590624988079071,
+    0.703125,
+    0.645312488079071,
+    0.8187500238418579
+   ],
+   "big": [
+    0.586046875,
+    0.7031562499999999,
+    0.638953125,
+    0.821265625
+   ]
+  },
+  {
+   "id": "cocofit2_0597",
+   "src": "n2",
+   "draft": "a woman talks on her phone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 6,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.16666666666666666,
+   "object_detector": 1.0,
+   "pbox": [
+    0.14918,
+    0.015825825825825826,
+    0.8272200000000001,
+    0.9864264264264263
+   ],
+   "reg": [
+    0.15000000596046448,
+    0.057057056576013565,
+    0.8140000104904175,
+    1.0
+   ],
+   "big": [
+    0.14918,
+    0.015825825825825826,
+    0.8272200000000001,
+    0.9864264264264263
+   ]
+  },
+  {
+   "id": "cocofit2_0606",
+   "src": "n2",
+   "draft": "a man in a coat is standing at a corner with an umbrella.",
+   "word": "man",
+   "obj": "umbrella",
+   "n": 4,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.25,
+   "object_detector": 1.0,
+   "pbox": [
+    0.4878125,
+    0.3261985018726592,
+    0.721234375,
+    0.8971161048689139
+   ],
+   "reg": [
+    0.4671874940395355,
+    0.28651684522628784,
+    0.6937500238418579,
+    0.8951311111450195
+   ],
+   "big": [
+    0.4878125,
+    0.3261985018726592,
+    0.721234375,
+    0.8971161048689139
+   ]
+  },
+  {
+   "id": "cocofit2_0693",
+   "src": "n2",
+   "draft": "a man with no shirt is catching a frisbee in the grass during summer",
+   "word": "man",
+   "obj": "frisbee",
+   "n": 2,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.5,
+   "object_detector": 1.0,
+   "pbox": [
+    0.199984375,
+    0.014637002341920375,
+    0.6701406249999999,
+    0.9900234192037471
+   ],
+   "reg": [
+    0.20781250298023224,
+    0.011709601618349552,
+    0.551562488079071,
+    0.9906322956085205
+   ],
+   "big": [
+    0.199984375,
+    0.014637002341920375,
+    0.6701406249999999,
+    0.9900234192037471
+   ]
+  },
+  {
+   "id": "cocofit2_0772",
+   "src": "n2",
+   "draft": "a asian man with a purple umbrella looks up at people near with both hands.",
+   "word": "man",
+   "obj": "umbrella",
+   "n": 3,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.3333333333333333,
+   "object_detector": 1.0,
+   "pbox": [
+    0.2678666666666667,
+    0.5445800000000001,
+    0.6591466666666667,
+    0.98476
+   ],
+   "reg": [
+    0.2720000147819519,
+    0.5339999794960022,
+    0.653333306312561,
+    1.0
+   ],
+   "big": [
+    0.2678666666666667,
+    0.5445800000000001,
+    0.6591466666666667,
+    0.98476
+   ]
+  },
+  {
+   "id": "cocofit2_0884",
+   "src": "n2",
+   "draft": "a boy is holding a colorful kite in the air while other kids walk in the distance.",
+   "word": "boy",
+   "obj": "kite",
+   "n": 14,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.07142857142857142,
+   "object_detector": 1.0,
+   "pbox": [
+    0.735125,
+    0.4266442953020134,
+    0.9358906250000001,
+    1.0
+   ],
+   "reg": [
+    0.7421875,
+    0.5055928230285645,
+    0.9359375238418579,
+    1.0
+   ],
+   "big": [
+    0.735125,
+    0.4266442953020134,
+    0.9358906250000001,
+    1.0
+   ]
+  },
+  {
+   "id": "cocofit2_0935",
+   "src": "n2",
+   "draft": "a man on a police motorcycle at night.",
+   "word": "man",
+   "obj": "motorcycle",
+   "n": 10,
+   "big_is_he": true,
+   "look": 1.0,
+   "look3": 1.0,
+   "biggest": 1.0,
+   "detector": 0.0,
+   "chance": 0.1,
+   "object_detector": 1.0,
+   "pbox": [
+    0.5863125,
+    0.29324999999999996,
+    0.7960625,
+    0.7960416666666668
+   ],
+   "reg": [
+    0.5703125,
+    0.3020833432674408,
+    0.7875000238418579,
+    0.793749988079071
+   ],
+   "big": [
+    0.5863125,
+    0.29324999999999996,
+    0.7960625,
+    0.7960416666666668
+   ]
+  },
+  {
+   "id": "cocofit2_0936",
+   "src": "n2",
+   "draft": "a woman dressed in a plaid shirt and jeans is talking on her cellphone.",
+   "word": "woman",
+   "obj": "cell phone",
+   "n": 5,
+   "big_is_he": true,
+   "look": 0.0,
+   "look3": 0.0,
+   "biggest": 1.0,
+   "detector": 1.0,
+   "chance": 0.2,
+   "object_detector": 1.0,
+   "pbox": [
+    0.11292,
+    0.0067466666666666664,
+    0.7803399999999999,
+    0.9887733333333333
+   ],
+   "reg": [
+    0.40799999237060547,
+    0.07733333110809326,
+    0.6119999885559082,
+    0.5146666765213013
+   ],
+   "big": [
+    0.11292,
+    0.0067466666666666664,
+    0.7803399999999999,
+    0.9887733333333333
+   ]
+  }
+ ]
+}

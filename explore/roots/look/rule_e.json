@@ -1,0 +1,762 @@
+{
+ "counts": {
+  "beam foreign": 29,
+  "beam sibling": 21,
+  "n1 foreign": 58,
+  "n1 sibling": 36,
+  "n2 foreign": 83,
+  "n2 sibling": 36
+ },
+ "beam": [
+  {
+   "id": "cocofit0_0043",
+   "word": "cow",
+   "o": "cow",
+   "name": "cup",
+   "sib": false,
+   "draft": "a man in a black jacket is standing in a field with a cow behind him.",
+   "look": [
+    0.37744140625,
+    0.6796875,
+    0.45166015625,
+    0.8564453125
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0122",
+   "word": "person",
+   "o": "person",
+   "name": "remote",
+   "sib": false,
+   "draft": "a person is holding a wii game controller.",
+   "look": [
+    0.0,
+    0.0,
+    1.0,
+    0.9973333477973938
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0127",
+   "word": "bus",
+   "o": "bus",
+   "name": "train",
+   "sib": true,
+   "draft": "a man is driving a bus through the woods.",
+   "look": [
+    0.57373046875,
+    0.3056640625,
+    0.94287109375,
+    0.59130859375
+   ],
+   "right": false
+  },
+  {
+   "id": "cocofit0_0159",
+   "word": "man",
+   "o": "person",
+   "name": "potted plant",
+   "sib": false,
+   "draft": "a man in a black vest and glasses is standing in front of a round mirror.",
+   "look": [
+    0.23125000298023224,
+    0.3843750059604645,
+    0.6166666746139526,
+    0.9546874761581421
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0223",
+   "word": "bike",
+   "o": "bicycle",
+   "name": "motorcycle",
+   "sib": true,
+   "draft": "a man on a dirt bike in the air.",
+   "look": [
+    0.228759765625,
+    0.271484375,
+    0.83349609375,
+    0.66162109375
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0278",
+   "word": "car",
+   "o": "car",
+   "name": "truck",
+   "sib": true,
+   "draft": "a yellow car is parked in front of a parking garage.",
+   "look": [
+    0.12408447265625,
+    0.458984375,
+    0.658203125,
+    0.6708984375
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0286",
+   "word": "man",
+   "o": "person",
+   "name": "skis",
+   "sib": false,
+   "draft": "a man and a woman pose for a picture on a snowy mountain.",
+   "look": [
+    0.3984375,
+    0.11241217702627182,
+    0.5718749761581421,
+    0.9648711681365967
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0367",
+   "word": "ball",
+   "o": "sports ball",
+   "name": "baseball glove",
+   "sib": true,
+   "draft": "a baseball player in a white uniform is throwing the ball.",
+   "look": [
+    0.1422119140625,
+    0.2099609375,
+    0.1802978515625,
+    0.2724609375
+   ],
+   "right": false
+  },
+  {
+   "id": "cocofit0_0370",
+   "word": "woman",
+   "o": "person",
+   "name": "car",
+   "sib": false,
+   "draft": "a woman is crossing the street in front of a tall building.",
+   "look": [
+    0.7395833134651184,
+    0.893750011920929,
+    1.0,
+    1.0
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0481",
+   "word": "chair",
+   "o": "chair",
+   "name": "teddy bear",
+   "sib": false,
+   "draft": "a woman is sitting in an office chair with a giant brown teddy.",
+   "look": [
+    0.087646484375,
+    0.23779296875,
+    0.9912109375,
+    0.96240234375
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0513",
+   "word": "chair",
+   "o": "chair",
+   "name": "couch",
+   "sib": true,
+   "draft": "a white chair and a computer desk in a white room.",
+   "look": [
+    0.0019378662109375,
+    0.69091796875,
+    0.21630859375,
+    0.99853515625
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0544",
+   "word": "chair",
+   "o": "chair",
+   "name": "bicycle",
+   "sib": false,
+   "draft": "a black and white cat is sitting on a chair.",
+   "look": [
+    0.0775146484375,
+    0.0037403106689453125,
+    0.71875,
+    0.9921875
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0569",
+   "word": "dog",
+   "o": "hot dog",
+   "name": "person",
+   "sib": false,
+   "draft": "a hand holding a hot dog with a stadium in the background.",
+   "look": [
+    0.1236572265625,
+    0.470703125,
+    0.83056640625,
+    0.9970703125
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0660",
+   "word": "horses",
+   "o": "horse",
+   "name": "sheep",
+   "sib": true,
+   "draft": "a group of horses graze in the snow.",
+   "look": [
+    0.487060546875,
+    0.560546875,
+    0.54052734375,
+    0.60595703125
+   ],
+   "right": false
+  },
+  {
+   "id": "cocofit0_0804",
+   "word": "bed",
+   "o": "bed",
+   "name": "suitcase",
+   "sib": false,
+   "draft": "a brown and black dog is laying in a brown and white dog bed.",
+   "look": [
+    0.2371826171875,
+    0.208740234375,
+    0.92138671875,
+    0.99609375
+   ],
+   "right": false
+  },
+  {
+   "id": "cocofit0_0853",
+   "word": "bed",
+   "o": "bed",
+   "name": "couch",
+   "sib": true,
+   "draft": "a black and white dog is sleeping in a green dog bed.",
+   "look": [
+    0.00470733642578125,
+    0.12115478515625,
+    0.98828125,
+    0.9462890625
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0863",
+   "word": "bicyclist",
+   "o": "person",
+   "name": "bicycle",
+   "sib": false,
+   "draft": "a bicyclist is riding down the road.",
+   "look": [
+    0.609375,
+    0.715990424156189,
+    0.6703125238418579,
+    0.940334141254425
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit0_0921",
+   "word": "ball",
+   "o": "sports ball",
+   "name": "baseball glove",
+   "sib": true,
+   "draft": "a baseball player in a white uniform prepares to throw the ball.",
+   "look": [
+    0.4912109375,
+    0.541015625,
+    0.521484375,
+    0.59375
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0047",
+   "word": "girl",
+   "o": "person",
+   "name": "dining table",
+   "sib": false,
+   "draft": "a little girl is playing a computer game.",
+   "look": [
+    0.11874999850988388,
+    0.40707963705062866,
+    0.926562488079071,
+    0.9882006049156189
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0140",
+   "word": "car",
+   "o": "car",
+   "name": "fire hydrant",
+   "sib": false,
+   "draft": "a red car is parked in front of a white building.",
+   "look": [
+    0.3662109375,
+    0.6748046875,
+    0.427490234375,
+    0.833984375
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0179",
+   "word": "man",
+   "o": "person",
+   "name": "remote",
+   "sib": false,
+   "draft": "a man is holding a piece of paper in his hand.",
+   "look": [
+    0.3059999942779541,
+    0.0,
+    0.7260000109672546,
+    0.7493333220481873
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0186",
+   "word": "table",
+   "o": "dining table",
+   "name": "pizza",
+   "sib": false,
+   "draft": "two older women sitting at a table in a restaurant.",
+   "look": [
+    0.11529541015625,
+    0.87109375,
+    0.8544921875,
+    1.0
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0229",
+   "word": "couch",
+   "o": "couch",
+   "name": "chair",
+   "sib": true,
+   "draft": "a living room with a tv and a couch.",
+   "look": [
+    0.0,
+    0.0,
+    0.98583984375,
+    0.9970703125
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0262",
+   "word": "cup",
+   "o": "cup",
+   "name": "bowl",
+   "sib": true,
+   "draft": "a white plate with a sandwich and a cup of coffee.",
+   "look": [
+    0.1815185546875,
+    0.35791015625,
+    0.4833984375,
+    0.6494140625
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0308",
+   "word": "dogs",
+   "o": "dog",
+   "name": "sheep",
+   "sib": true,
+   "draft": "a man is standing next to two dogs and a rake.",
+   "look": [
+    0.5341796875,
+    0.2705078125,
+    0.6806640625,
+    0.50341796875
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0410",
+   "word": "bike",
+   "o": "bicycle",
+   "name": "motorcycle",
+   "sib": true,
+   "draft": "a man is riding a dirt bike on the beach.",
+   "look": [
+    0.31298828125,
+    0.35107421875,
+    0.59619140625,
+    0.83837890625
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0510",
+   "word": "table",
+   "o": "dining table",
+   "name": "vase",
+   "sib": false,
+   "draft": "a bouquet of white roses sits on a table in front of a bookshelf.",
+   "look": [
+    0.01392364501953125,
+    0.88818359375,
+    0.85498046875,
+    1.0
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0564",
+   "word": "book",
+   "o": "book",
+   "name": "laptop",
+   "sib": false,
+   "draft": "a man is reading a book on a black couch in a white room.",
+   "look": [
+    0.417724609375,
+    0.462890625,
+    0.5146484375,
+    0.5087890625
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0636",
+   "word": "people",
+   "o": "person",
+   "name": "umbrella",
+   "sib": false,
+   "draft": "a busy street with a lot of people and a building in the background.",
+   "look": [
+    0.36800000071525574,
+    0.6426666378974915,
+    0.5899999737739563,
+    0.8159999847412109
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0797",
+   "word": "man",
+   "o": "person",
+   "name": "refrigerator",
+   "sib": false,
+   "draft": "a man in a pink shirt is holding a bottle of beer in a kitchen.",
+   "look": [
+    0.359375,
+    0.20208333432674408,
+    0.614062488079071,
+    0.9979166388511658
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit1_0802",
+   "word": "boat",
+   "o": "boat",
+   "name": "bird",
+   "sib": false,
+   "draft": "a boat with an american flag is in the middle of a body of water.",
+   "look": [
+    0.460693359375,
+    0.73583984375,
+    0.55078125,
+    0.8564453125
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0126",
+   "word": "person",
+   "o": "person",
+   "name": "hot dog",
+   "sib": false,
+   "draft": "a closeup of a person ' s hand holding a grilled meat sandwich.",
+   "look": [
+    0.0,
+    0.03747072443366051,
+    1.0,
+    0.9976580739021301
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0127",
+   "word": "ball",
+   "o": "sports ball",
+   "name": "baseball glove",
+   "sib": true,
+   "draft": "a baseball player prepares to hit the ball.",
+   "look": [
+    0.216796875,
+    0.6708984375,
+    0.272705078125,
+    0.78076171875
+   ],
+   "right": false
+  },
+  {
+   "id": "cocofit2_0172",
+   "word": "car",
+   "o": "car",
+   "name": "truck",
+   "sib": true,
+   "draft": "a group of people stand around a red car in front of a yellow building.",
+   "look": [
+    0.31982421875,
+    0.141845703125,
+    0.79541015625,
+    0.72900390625
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0199",
+   "word": "chair",
+   "o": "chair",
+   "name": "couch",
+   "sib": true,
+   "draft": "a teddy bear wearing a blue tie is sitting in a blue chair.",
+   "look": [
+    0.0008349418640136719,
+    0.0213470458984375,
+    0.95849609375,
+    1.0
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0294",
+   "word": "chair",
+   "o": "chair",
+   "name": "keyboard",
+   "sib": false,
+   "draft": "a desk with two computers and a chair.",
+   "look": [
+    0.47216796875,
+    0.6796875,
+    0.75927734375,
+    0.7744140625
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0351",
+   "word": "dog",
+   "o": "hot dog",
+   "name": "dining table",
+   "sib": false,
+   "draft": "a bottle of orange juice and a hot dog on a red tray.",
+   "look": [
+    0.00363922119140625,
+    0.07135009765625,
+    0.994140625,
+    0.9931640625
+   ],
+   "right": false
+  },
+  {
+   "id": "cocofit2_0376",
+   "word": "table",
+   "o": "dining table",
+   "name": "keyboard",
+   "sib": false,
+   "draft": "a laptop computer and a cellphone are on a table.",
+   "look": [
+    0.1632080078125,
+    0.337158203125,
+    0.994140625,
+    1.0
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0515",
+   "word": "man",
+   "o": "person",
+   "name": "bicycle",
+   "sib": false,
+   "draft": "a man is pushing a cart of bananas.",
+   "look": [
+    0.15000000596046448,
+    0.004683840554207563,
+    0.30937498807907104,
+    0.9953161478042603
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0532",
+   "word": "table",
+   "o": "dining table",
+   "name": "spoon",
+   "sib": false,
+   "draft": "a plate of vegetables and dips on a blue table cloth.",
+   "look": [
+    0.10540771484375,
+    0.07275390625,
+    0.80419921875,
+    0.8544921875
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0559",
+   "word": "person",
+   "o": "person",
+   "name": "scissors",
+   "sib": false,
+   "draft": "a person is holding a knife in their hand.",
+   "look": [
+    0.017142856493592262,
+    0.14571428298950195,
+    0.8428571224212646,
+    1.0
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0598",
+   "word": "woman",
+   "o": "person",
+   "name": "dog",
+   "sib": false,
+   "draft": "a woman in a black bikini is carrying a yellow surfboard in the ocean.",
+   "look": [
+    0.5619999766349792,
+    0.42042040824890137,
+    0.6620000004768372,
+    0.4834834933280945
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0627",
+   "word": "baby",
+   "o": "person",
+   "name": "giraffe",
+   "sib": false,
+   "draft": "a baby giraf is standing next to a large adult giraf.",
+   "look": [
+    0.39375001192092896,
+    0.2772466540336609,
+    0.6312500238418579,
+    0.9273422360420227
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0711",
+   "word": "chairs",
+   "o": "chair",
+   "name": "couch",
+   "sib": true,
+   "draft": "a man is sitting on a bean chairs in a living room.",
+   "look": [
+    0.374755859375,
+    0.62060546875,
+    0.65478515625,
+    0.93505859375
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0797",
+   "word": "dogs",
+   "o": "dog",
+   "name": "sheep",
+   "sib": true,
+   "draft": "a man is walking two dogs on a leash.",
+   "look": [
+    0.58056640625,
+    0.54541015625,
+    0.634765625,
+    0.60498046875
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0859",
+   "word": "bus",
+   "o": "bus",
+   "name": "truck",
+   "sib": true,
+   "draft": "a group of people are riding on the back of a bus down a mountain road.",
+   "look": [
+    0.133544921875,
+    0.5458984375,
+    0.32666015625,
+    0.7158203125
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0861",
+   "word": "ball",
+   "o": "sports ball",
+   "name": "baseball glove",
+   "sib": true,
+   "draft": "a baseball player in a red and white uniform is pitching a ball.",
+   "look": [
+    0.004467010498046875,
+    0.002899169921875,
+    0.99560546875,
+    0.9912109375
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0874",
+   "word": "man",
+   "o": "person",
+   "name": "motorcycle",
+   "sib": false,
+   "draft": "a man in a blue shirt is riding a cart with a cow on the back.",
+   "look": [
+    0.17812499403953552,
+    0.04470588266849518,
+    0.578125,
+    0.9905882477760315
+   ],
+   "right": true
+  },
+  {
+   "id": "cocofit2_0919",
+   "word": "bike",
+   "o": "bicycle",
+   "name": "motorcycle",
+   "sib": true,
+   "draft": "a person rides a bike down a dirt road.",
+   "look": [
+    0.55908203125,
+    0.5107421875,
+    0.65576171875,
+    0.671875
+   ],
+   "right": false
+  },
+  {
+   "id": "cocofit2_0922",
+   "word": "van",
+   "o": "car",
+   "name": "truck",
+   "sib": true,
+   "draft": "an orange van is parked in a parking lot.",
+   "look": [
+    0.04449462890625,
+    0.2081298828125,
+    0.7314453125,
+    0.99267578125
+   ],
+   "right": true
+  }
+ ]
+}

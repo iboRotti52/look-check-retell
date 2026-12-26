@@ -1,0 +1,802 @@
+{
+ "cocodev0-git|cocodev0_0007": {
+  "B0": "a young man is painting a doughnut box on the grass",
+  "LCR": "a man painting a box on the grass",
+  "trained": "a man is painting a pink object in the grass"
+ },
+ "cocodev0-git|cocodev0_0085": {
+  "B0": "a woman sitting on a couch holding a nintendo wii controller",
+  "LCR": "two little girls are sitting next to each other and watching something on a tv",
+  "trained": "two girls are sitting on the floor and watching tv"
+ },
+ "cocodev0-git|cocodev0_0146": {
+  "B0": "a man holding a cell phone in the rain",
+  "LCR": "a man is standing in the rain holding an umbrella",
+  "trained": "a man in a blue coat is standing in the rain"
+ },
+ "cocodev0-git|cocodev0_0157": {
+  "B0": "a kitchen with a stove microwave and refrigerator",
+  "LCR": "a kitchen with a table and chairs in it",
+  "trained": "a kitchen with a red and white rug on the floor"
+ },
+ "cocodev0-git|cocodev0_0250": {
+  "B0": "a woman laying on a bed with a spoon in her hand",
+  "LCR": "a woman wearing white is laying on a bed",
+  "trained": "a woman laying on a bed with a white blanket"
+ },
+ "cocodev0-git|cocodev0_0292": {
+  "B0": "a bunch of vegetables sitting on top of a table",
+  "LCR": "a display of fresh vegetables at a farmer s market",
+  "trained": "a bunch of vegetables sitting on top of each other"
+ },
+ "cocodev0-git|cocodev0_0353": {
+  "B0": "a piece of luggage sitting on top of a table",
+  "LCR": "a large black bag is on a white surface",
+  "trained": "a piece of luggage sitting on top of a white background"
+ },
+ "cocodev0-git|cocodev0_0360": {
+  "B0": "a baby sitting in front of a cake on a table",
+  "LCR": "a baby is sitting in front of a birthday cake",
+  "trained": "a baby sitting in front of a cake with candles on it"
+ },
+ "cocodev0-git|cocodev0_0382": {
+  "B0": "a bunch of yellow bananas sitting on top of a table",
+  "LCR": "a closeup of a bunch of bananas",
+  "trained": "a bunch of yellow bananas sitting on top of each other"
+ },
+ "cocodev0-git|cocodev0_0402": {
+  "B0": "a street with buildings and a stop sign",
+  "LCR": "a woman with a blue umbrella is walking down the street",
+  "trained": "a street with buildings in the background"
+ },
+ "cocodev0-git|cocodev0_0560": {
+  "B0": "a little girl wearing a cat mask and holding an umbrella",
+  "LCR": "a small child is wearing a helmet and holding an umbrella",
+  "trained": "a little girl in a blue coat is holding a blue and white umbrella"
+ },
+ "cocodev0-git|cocodev0_0604": {
+  "B0": "a chair with a keyboard and a mouse on it s back",
+  "LCR": "a computer keyboard sits on a chair next to a tree",
+  "trained": "a chair with a keyboard on it sits in front of a tree"
+ },
+ "cocodev0-git|cocodev0_0633": {
+  "B0": "a pile of sliced oranges sitting on top of a table",
+  "LCR": "a closeup of orange peels and oranges",
+  "trained": "a pile of sliced oranges sitting on top of a black cloth"
+ },
+ "cocodev0-git|cocodev0_0717": {
+  "B0": "a little girl in a yellow dress holding a frisbee",
+  "LCR": "a little girl in a yellow dress is holding a green toy",
+  "trained": "a little girl in a yellow dress is playing with a green toy in the grass"
+ },
+ "cocodev0-git|cocodev0_0754": {
+  "B0": "a teddy bear sitting on top of a couch next to a book",
+  "LCR": "a brown teddy bear is sitting on a brown couch with a bunch of photos and a picture of a beach",
+  "trained": "a teddy bear sitting on top of a couch next to pictures"
+ },
+ "cocodev0-git|cocodev0_0755": {
+  "B0": "a man in a black and white shirt and tie holding up a motorcycle helmet",
+  "LCR": "a black and white picture of a man wearing a helmet",
+  "trained": "a man in a white shirt and a black and white striped tie is making a sign with his hand"
+ },
+ "cocodev0-git|cocodev0_0789": {
+  "B0": "a silver tray filled with lots of cupcakes",
+  "LCR": "a tray of donuts is sitting on a table",
+  "trained": "a silver tray filled with lots of pastries"
+ },
+ "cocodev0-git|cocodev0_0843": {
+  "B0": "a man sitting on a suitcase with a picture of a cow on it",
+  "LCR": "a boy in a white shirt is sitting on a black and white box in a city street",
+  "trained": "a man sitting on a suitcase with a picture of a man on it"
+ },
+ "cocodev0-git|cocodev0_0849": {
+  "B0": "a picture of broccoli florets in a container",
+  "LCR": "a closeup of a piece of broccoli",
+  "trained": "a picture of broccoli florets at the bottom of a sign"
+ },
+ "cocodev0-git|cocodev0_0853": {
+  "B0": "a man sitting on a bench using a laptop",
+  "LCR": "a man in a suit and hat is sitting with an umbrella over his head",
+  "trained": "a man sitting on a wooden step with a black canopy over his head"
+ },
+ "cocodev0-git|cocodev0_0932": {
+  "B0": "a vase filled with flowers sitting on top of a table",
+  "LCR": "a vase of flowers sits on a window sill",
+  "trained": "a vase filled with flowers sitting on top of a window sill"
+ },
+ "cocodev0-git|cocodev0_0965": {
+  "B0": "a wooden desk with a green mouse pad on top of it",
+  "LCR": "an office desk with papers and a cup of coffee",
+  "trained": "a wooden desk with a green handle is sitting on a window sill"
+ },
+ "cocodev0|cocodev0_0085": {
+  "B0": "two girls are sitting on a couch and watching something on a television",
+  "LCR": "two little girls are sitting next to each other and watching something on a tv",
+  "trained": "two girls are sitting on the floor and watching tv"
+ },
+ "cocodev0|cocodev0_0270": {
+  "B0": "a man in a blue shirt is eating a hot dog",
+  "LCR": "a man in a blue shirt is eating a sandwich",
+  "trained": "a man in a blue shirt is eating a sandwich from a plate"
+ },
+ "cocodev0|cocodev0_0290": {
+  "B0": "a yellow toy boat filled with food",
+  "LCR": "a teddy bear is in a bowl of food",
+  "trained": "a toy animal is sitting in a yellow container"
+ },
+ "cocodev0|cocodev0_0381": {
+  "B0": "a toy cat is sitting on top of a broccoli",
+  "LCR": "a small toy is sitting on a piece of broccoli",
+  "trained": "a toy animal is sitting on top of a green plant"
+ },
+ "cocodev0|cocodev0_0464": {
+  "B0": "a stuffed animal is sitting on top of a toasted sandwich",
+  "LCR": "a stuffed teddy bear with a sign on a piece of bread sits on a silver plate",
+  "trained": "a stuffed animal is sitting on top of a glass plate"
+ },
+ "cocodev0|cocodev0_0484": {
+  "B0": "a hospital room with a bed and a chair",
+  "LCR": "a hospital room with beds and equipment",
+  "trained": "a hospital room with a bed and a shower curtain"
+ },
+ "cocodev0|cocodev0_0534": {
+  "B0": "a bag of chips sits on a counter next to a knife",
+  "LCR": "a packet of green salad vegetables sits on a counter near a pair of scissors",
+  "trained": "a bag of chips sits on a counter"
+ },
+ "cocodev0|cocodev0_0553": {
+  "B0": "a baseball player is getting ready to hit the ball",
+  "LCR": "a baseball game on the field",
+  "trained": "a baseball player is getting ready to hit the baseball"
+ },
+ "cocodev0|cocodev0_0610": {
+  "B0": "a woman with glasses is laying on a bed and holding a cup of tea",
+  "LCR": "a woman lying in bed with glasses on her head",
+  "trained": "a woman with glasses is laying on a bed"
+ },
+ "cocodev0|cocodev0_0766": {
+  "B0": "a living room with a brown couch and a table with a lamp on it",
+  "LCR": "a living room with a couch and a lamp on top of it",
+  "trained": "a living room with a brown couch and a yellow pillow"
+ },
+ "cocodev0|cocodev0_0785": {
+  "B0": "a white laptop computer is sitting on a desk with a bottle of water nearby",
+  "LCR": "a white laptop computer sitting on a desk",
+  "trained": "a white laptop computer is sitting on a desk next to a woman in a blue shirt"
+ },
+ "cocodev0|cocodev0_0813": {
+  "B0": "a street sign is lit by a street light",
+  "LCR": "the two street signs are on a pole at night",
+  "trained": "a street sign is lit at night"
+ },
+ "cocodev0|cocodev0_0821": {
+  "B0": "a baseball player in a blue shirt and red helmet prepares to hit the ball",
+  "LCR": "a young baseball player is looking at the catcher",
+  "trained": "a baseball player in a blue shirt and red helmet prepares to hit a baseball"
+ },
+ "cocodev0|cocodev0_0956": {
+  "B0": "a black and white dog is sitting on a park bench",
+  "LCR": "a black and white photo of a bench on a sidewalk",
+  "trained": "a black and white image of a bench on a sidewalk"
+ },
+ "cocodev0|cocodev0_0989": {
+  "B0": "a man is standing in front of a street sign",
+  "LCR": "a street with several signs attached to it",
+  "trained": "a sign is hanging on the side of a building"
+ },
+ "cocodev1-git|cocodev1_0017": {
+  "B0": "an orange and white cat sitting on top of a table",
+  "LCR": "an orange and white cat is looking in a mirror",
+  "trained": "an orange and white cat sitting on top of a green rug"
+ },
+ "cocodev1-git|cocodev1_0034": {
+  "B0": "a woman standing in a kitchen with a toaster",
+  "LCR": "a woman standing in a kitchen near a microwave",
+  "trained": "a woman standing in a kitchen next to a microwave"
+ },
+ "cocodev1-git|cocodev1_0059": {
+  "B0": "a clock sitting on top of a table next to a glass case",
+  "LCR": "a display of antique clocks in a glass display case",
+  "trained": "a gold clock is on display in a museum"
+ },
+ "cocodev1-git|cocodev1_0079": {
+  "B0": "a wicker basket sitting on top of a bed",
+  "LCR": "a stuffed animal with a basket on its head",
+  "trained": "a wicker basket sitting on top of a roof"
+ },
+ "cocodev1-git|cocodev1_0097": {
+  "B0": "a red trolley in a train station",
+  "LCR": "the red train is going down the stairs",
+  "trained": "a man is standing on the stairs next to a red train"
+ },
+ "cocodev1-git|cocodev1_0210": {
+  "B0": "a black and white photo of a horse standing next to a white wall",
+  "LCR": "a black and white photo of a man with a knife in his hand",
+  "trained": "a black and white photo of a muscular man"
+ },
+ "cocodev1-git|cocodev1_0278": {
+  "B0": "a close up of a pizza on a table",
+  "LCR": "a closeup of a pizza with spiny greens on top",
+  "trained": "a close up of a pizza with greens on top"
+ },
+ "cocodev1-git|cocodev1_0327": {
+  "B0": "a close up of a bed in a train",
+  "LCR": "a hospital room with a bed and a sign on the wall",
+  "trained": "a close up of a bed with a sign on it"
+ },
+ "cocodev1-git|cocodev1_0415": {
+  "B0": "a man in an orange shirt holding a yellow umbrella",
+  "LCR": "a man in an orange shirt is holding up a yellow kite",
+  "trained": "a man in an orange shirt is holding up a yellow sign in a kitchen"
+ },
+ "cocodev1-git|cocodev1_0506": {
+  "B0": "a man with glasses looking at his cell phone",
+  "LCR": "a man with glasses is looking at a camera on a city street",
+  "trained": "a man with glasses looking at his watch"
+ },
+ "cocodev1-git|cocodev1_0509": {
+  "B0": "a red truck is parked in front of a clock tower",
+  "LCR": "a group of people are standing outside a building with a tall tower with a clock",
+  "trained": "a crowd of people stand in front of a tall building"
+ },
+ "cocodev1-git|cocodev1_0526": {
+  "B0": "a red apple and two oranges on a table",
+  "LCR": "an apple an orange and a fork on a white surface",
+  "trained": "a red apple and two oranges are next to each other"
+ },
+ "cocodev1-git|cocodev1_0564": {
+  "B0": "two hot dogs with lettuce and lettuce on a plate",
+  "LCR": "two hotdogs with scrambled eggs on a white plate",
+  "trained": "two stuffed potatoes with scrambled eggs on a white plate"
+ },
+ "cocodev1-git|cocodev1_0565": {
+  "B0": "a man taking a selfie with his cell phone",
+  "LCR": "a man is holding a video game controller",
+  "trained": "a man taking a selfie with a white object in his hand"
+ },
+ "cocodev1-git|cocodev1_0571": {
+  "B0": "a traffic light on a pole with a boat in the background",
+  "LCR": "a traffic light against a blue sky",
+  "trained": "a traffic light on a pole in front of a city skyline"
+ },
+ "cocodev1-git|cocodev1_0599": {
+  "B0": "a pile of luggage sitting on top of a couch",
+  "LCR": "a woman sits in front of a pile of luggage",
+  "trained": "a pile of luggage sitting on top of a wooden floor"
+ },
+ "cocodev1-git|cocodev1_0613": {
+  "B0": "a vase filled with flowers sitting on top of a table",
+  "LCR": "a vase of flowers is hanging on a wall",
+  "trained": "a vase filled with flowers sitting on top of a wooden wall"
+ },
+ "cocodev1-git|cocodev1_0616": {
+  "B0": "a couple of birds standing on top of a metal chair",
+  "LCR": "two birds sitting on a bench",
+  "trained": "a couple of birds standing on top of a metal fence"
+ },
+ "cocodev1-git|cocodev1_0650": {
+  "B0": "a woman standing on a skateboard in a room",
+  "LCR": "a woman standing on a snowboard in a living room",
+  "trained": "a woman standing on a mat in front of a door"
+ },
+ "cocodev1-git|cocodev1_0662": {
+  "B0": "a man talking on a cell phone while holding a tennis racket",
+  "LCR": "a man in a suit is talking on the phone",
+  "trained": "a man talking on a cell phone while standing in front of a wooden wall"
+ },
+ "cocodev1-git|cocodev1_0691": {
+  "B0": "a female mallard duck swimming in a pond",
+  "LCR": "a bird is swimming in a body of water",
+  "trained": "a black and white duck swimming in the water"
+ },
+ "cocodev1-git|cocodev1_0731": {
+  "B0": "actor in costume on the set of tv teen drama",
+  "LCR": "a man in a black and red outfit is carrying a green bag",
+  "trained": "a couple dressed up for halloween"
+ },
+ "cocodev1-git|cocodev1_0748": {
+  "B0": "a plate of food that is on a table",
+  "LCR": "a plate with food and oranges on it",
+  "trained": "a plate of food that is sitting on a counter"
+ },
+ "cocodev1-git|cocodev1_0818": {
+  "B0": "a plate of vegetables and fruits on a table",
+  "LCR": "a bowl filled with sliced vegetables and pickles",
+  "trained": "a plate of vegetables and fruits covered in aluminum foil"
+ },
+ "cocodev1-git|cocodev1_0819": {
+  "B0": "a bathroom with a toilet sink and mirror",
+  "LCR": "a bathroom with a sink and a mirror",
+  "trained": "a bathroom stall with a sink and a mirror"
+ },
+ "cocodev1-git|cocodev1_0865": {
+  "B0": "two old toilets sitting side by side in a dirty room",
+  "LCR": "an old looking bathroom with a wall behind it",
+  "trained": "a dirty bathroom is shown in the middle of the picture"
+ },
+ "cocodev1-git|cocodev1_0931": {
+  "B0": "a group of young people sitting on a bench",
+  "LCR": "three boys pose for a picture with their skateboards",
+  "trained": "a group of young people sitting on a cement step"
+ },
+ "cocodev1-git|cocodev1_0943": {
+  "B0": "a woman standing next to a man sitting on a bench",
+  "LCR": "a woman in a brown dress is standing in a market",
+  "trained": "a woman standing next to a man sitting at an outdoor market"
+ },
+ "cocodev1|cocodev1_0294": {
+  "B0": "three men are eating pizza at a restaurant",
+  "LCR": "three men are eating at a restaurant table",
+  "trained": "three men are eating food at a restaurant"
+ },
+ "cocodev1|cocodev1_0418": {
+  "B0": "a white dog is sitting in the back of a dirty car",
+  "LCR": "a bunch of toys in the back of a van",
+  "trained": "a stuffed animal sits in the back of a vehicle"
+ },
+ "cocodev1|cocodev1_0430": {
+  "B0": "two pink roses in a brown pitcher on a counter",
+  "LCR": "two pink roses in a brown vase on a counter",
+  "trained": "two pink roses are sitting in a red vase"
+ },
+ "cocodev1|cocodev1_0442": {
+  "B0": "a gray cat is sitting in the passenger seat of a car",
+  "LCR": "a gray cat is looking out the window of a car",
+  "trained": "a gray cat is sitting on the dashboard of a vehicle"
+ },
+ "cocodev1|cocodev1_0447": {
+  "B0": "a woman is standing in a hotel room",
+  "LCR": "a hotel room with a couch and two television s on the wall",
+  "trained": "a black and white animal is sitting on top of a wooden platform"
+ },
+ "cocodev1|cocodev1_0449": {
+  "B0": "a black cat is in the background behind a row of colored eggs",
+  "LCR": "a closeup of a group of colored glass vases",
+  "trained": "a person is in the background at the bottom of the picture"
+ },
+ "cocodev1|cocodev1_0488": {
+  "B0": "a woman is standing in front of a bathroom mirror",
+  "LCR": "a bathroom with a sink and mirror",
+  "trained": "a bathroom sink with a mirror and a towel hanging on the wall"
+ },
+ "cocodev1|cocodev1_0506": {
+  "B0": "a man with glasses is looking at his cellphone",
+  "LCR": "a man with glasses is looking at a camera on a city street",
+  "trained": "a man with glasses is looking at his camera"
+ },
+ "cocodev1|cocodev1_0554": {
+  "B0": "a man is waiting for a train at a train station",
+  "LCR": "there is a train at the train station",
+  "trained": "a train pulls up to the station"
+ },
+ "cocodev1|cocodev1_0669": {
+  "B0": "a person is throwing a knife at a table full of food",
+  "LCR": "a woman preparing food at a table",
+  "trained": "a person is picking up some food from a bowl"
+ },
+ "cocodev1|cocodev1_0676": {
+  "B0": "a yellow bowl with two toothbrushes in it",
+  "LCR": "a white toothbrush in a yellow cup",
+  "trained": "a yellow bucket and a white and blue striped toothbrush are in a bathroom"
+ },
+ "cocodev1|cocodev1_0720": {
+  "B0": "a man is standing in front of a store with a clock on the front of it",
+  "LCR": "a clock is on the pole in front of a store",
+  "trained": "a black and white clock stands in front of a brick building"
+ },
+ "cocodev1|cocodev1_0766": {
+  "B0": "a white bird is standing next to a white bird in a field",
+  "LCR": "the white crane is standing under a tree with its head up",
+  "trained": "a white crane is standing next to a white crane in a field"
+ },
+ "cocodev1|cocodev1_0804": {
+  "B0": "a man in a black jacket and red tie sits on a red bench",
+  "LCR": "a man wearing a suit and tie is sitting down",
+  "trained": "a man in a black jacket and red tie sits at an event"
+ },
+ "cocodev1|cocodev1_0819": {
+  "B0": "a bathroom with a toilet and a sink",
+  "LCR": "a bathroom with a sink and a mirror",
+  "trained": "a bathroom stall with a sink and a mirror"
+ },
+ "cocodev1|cocodev1_0865": {
+  "B0": "a white toilet and a blue bathtub in a dirty bathroom",
+  "LCR": "an old looking bathroom with a wall behind it",
+  "trained": "a dirty bathroom is shown in the middle of the picture"
+ },
+ "cocodev1|cocodev1_0875": {
+  "B0": "a bathroom with a sink and a mirror above it",
+  "LCR": "a bathroom with a mirror and a yellow light above it",
+  "trained": "a bathroom stall with a yellow light on the ceiling"
+ },
+ "cocodev1|cocodev1_0931": {
+  "B0": "a group of boys sit on a bench with their skateboards in front of them",
+  "LCR": "three boys pose for a picture with their skateboards",
+  "trained": "a group of boys sit in front of a fence"
+ },
+ "cocodev1|cocodev1_0983": {
+  "B0": "a bathroom with a sink and a television on the wall",
+  "LCR": "a bathroom with a sink and a mirror on the wall",
+  "trained": "a bathroom with a sink and a mirror"
+ },
+ "validation-git|validation_0005": {
+  "B0": "a young boy in a bath with a yellow toothbrush in his mouth",
+  "LCR": "a little boy is smiling as he takes a bath",
+  "trained": "a young boy in a bath of water with a flower in his mouth"
+ },
+ "validation-git|validation_0007": {
+  "B0": "a group of young people playing a game of frisbee",
+  "LCR": "a group of children play in a field",
+  "trained": "a group of young people playing a game in the grass"
+ },
+ "validation-git|validation_0040": {
+  "B0": "a young boy smiles while playing with a remote",
+  "LCR": "a boy in a blue shirt is smiling",
+  "trained": "a young boy smiles while wearing a blue and white striped shirt"
+ },
+ "validation-git|validation_0062": {
+  "B0": "a man is sitting on a chair and writing on a red rug",
+  "LCR": "a man in a black hat is writing on a piece of paper",
+  "trained": "a man is sitting on the ground and writing chinese characters on paper"
+ },
+ "validation-git|validation_0070": {
+  "B0": "a man riding a skateboard on a ramp",
+  "LCR": "a man is riding his bike up a ramp",
+  "trained": "a man in a blue shirt is skateboarding on a white board"
+ },
+ "validation-git|validation_0088": {
+  "B0": "three dogs playing in the snow with a frisbee",
+  "LCR": "three dogs running in the snow",
+  "trained": "three dogs playing in the snow"
+ },
+ "validation-git|validation_0092": {
+  "B0": "two men sitting on a bench looking at something",
+  "LCR": "a man is sitting on the edge of a concrete pier",
+  "trained": "two men sitting on a ledge next to each other"
+ },
+ "validation-git|validation_0097": {
+  "B0": "a sculpture of a bull on a chain",
+  "LCR": "a brown dog is jumping through a chain fence",
+  "trained": "a sculpture of a dog jumping through a fence"
+ },
+ "validation-git|validation_0110": {
+  "B0": "a boy jumping into a pool with a surfboard",
+  "LCR": "a boy is jumping into a swimming pool",
+  "trained": "a boy jumping into a pool"
+ },
+ "validation-git|validation_0126": {
+  "B0": "a brown and white dog playing with a frisbee",
+  "LCR": "a brown and white dog is running in the grass",
+  "trained": "a brown and white dog is running on the grass"
+ },
+ "validation-git|validation_0134": {
+  "B0": "a train track with a small boat on it",
+  "LCR": "a person is standing on the railroad tracks",
+  "trained": "a train track with people walking on it"
+ },
+ "validation-git|validation_0152": {
+  "B0": "a man holding a frisbee while standing next to a dog",
+  "LCR": "a dog is standing in front of a man holding a gun",
+  "trained": "a man is shooting a target at a dog"
+ },
+ "validation-git|validation_0178": {
+  "B0": "a woman doing a trick on a skateboard near a body of water",
+  "LCR": "a woman is throwing a stick at sunset",
+  "trained": "a woman doing a trick in front of a sunset"
+ },
+ "validation-git|validation_0209": {
+  "B0": "a person riding a skateboard on a ramp",
+  "LCR": "a person is riding a bike down a ramp",
+  "trained": "a person is riding a ramp on a bike"
+ },
+ "validation-git|validation_0217": {
+  "B0": "a dog jumping in the air to catch a frisbee",
+  "LCR": "a brown dog is jumping in the air to catch a ball",
+  "trained": "a dog jumping in the air to catch a tennis ball"
+ },
+ "validation-git|validation_0229": {
+  "B0": "a person on a water ski in the air",
+  "LCR": "a man is being pulled high above the water",
+  "trained": "a person is wakeboarding on a board in the water"
+ },
+ "validation-git|validation_0241": {
+  "B0": "a dog catching a frisbee on a beach",
+  "LCR": "a black and white dog is jumping to catch a yellow ball on the beach",
+  "trained": "a dog jumps to catch a yellow toy in the water"
+ },
+ "validation-git|validation_0293": {
+  "B0": "a wet dog with a frisbee in it s mouth",
+  "LCR": "a brown dog with a tennis ball in its mouth is in the water",
+  "trained": "a wet dog is swimming with a yellow toy in its mouth"
+ },
+ "validation-git|validation_0301": {
+  "B0": "a man riding a skateboard on top of a wooden ramp",
+  "LCR": "a person on a bike is jumping off a ramp",
+  "trained": "a man is performing a stunt in the air"
+ },
+ "validation-git|validation_0327": {
+  "B0": "a little girl riding a pink bike down a street",
+  "LCR": "a little girl rides a pink scooter down the sidewalk",
+  "trained": "a little girl on a pink scooter in front of a house"
+ },
+ "validation-git|validation_0337": {
+  "B0": "a boy sitting on the ground with a cell phone in his hands",
+  "LCR": "a boy is taking a picture in the woods",
+  "trained": "a boy sitting on the ground with his hands on his face"
+ },
+ "validation-git|validation_0339": {
+  "B0": "a man and woman sitting next to each other on a bench",
+  "LCR": "a man and woman sitting next to each other at a table in front of a store",
+  "trained": "a man and woman sitting next to each other"
+ },
+ "validation-git|validation_0341": {
+  "B0": "a dog chasing a bull in the sand",
+  "LCR": "two black dogs are running in the sand",
+  "trained": "a dog is running on the sand next to a tree line"
+ },
+ "validation-git|validation_0346": {
+  "B0": "a person riding a snowboard down a snow covered slope",
+  "LCR": "a person is skiing down a snowy mountain",
+  "trained": "a person is skiing down a snowy hill"
+ },
+ "validation-git|validation_0366": {
+  "B0": "a man flying through the air while riding a snowboard",
+  "LCR": "a person jumps in the air on a dirt ramp",
+  "trained": "a man flying through the air while onlookers watch"
+ },
+ "validation-git|validation_0375": {
+  "B0": "a man in a military uniform sitting on a couch",
+  "LCR": "a man in a military uniform is sitting on the floor",
+  "trained": "a man in a military uniform sitting on the floor"
+ },
+ "validation-git|validation_0382": {
+  "B0": "a young man and a woman sitting on a subway train",
+  "LCR": "a boy and girl are looking at each other",
+  "trained": "a young man and a woman sitting together"
+ },
+ "validation-git|validation_0388": {
+  "B0": "a man standing on top of a field holding a baseball glove",
+  "LCR": "a man standing on top of a field with a soccer ball in his hand",
+  "trained": "a man standing on top of a field of grass with a soccer goal in the background"
+ },
+ "validation-git|validation_0391": {
+  "B0": "a group of people playing a game of frisbee",
+  "LCR": "two girls are playing basketball on a court",
+  "trained": "a group of people playing a game of basketball"
+ },
+ "validation-git|validation_0399": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "LCR": "a person jumping off a dock into the water",
+  "trained": "a man flying through the air while onlookers watch"
+ },
+ "validation-git|validation_0408": {
+  "B0": "a close up of a traffic light on a pole",
+  "LCR": "people are riding an amusement ride",
+  "trained": "a close up of a roller coaster"
+ },
+ "validation-git|validation_0424": {
+  "B0": "a young girl in a pink dress playing with a blue frisbee",
+  "LCR": "a little girl in a pink dress is playing with a blue hula hoop",
+  "trained": "a young girl in a pink dress is playing with a blue hula hoop"
+ },
+ "validation-git|validation_0425": {
+  "B0": "two dogs playing in the snow with a frisbee",
+  "LCR": "two dogs running in the snow",
+  "trained": "two dogs playing in the snow"
+ },
+ "validation-git|validation_0435": {
+  "B0": "a group of children playing a game of frisbee",
+  "LCR": "a group of children playing baseball",
+  "trained": "a group of children playing a game in a field"
+ },
+ "validation-git|validation_0445": {
+  "B0": "a man standing on a platform looking at a cell phone",
+  "LCR": "a man is standing on a bridge looking at the sky",
+  "trained": "a man standing on a platform looking at the sky"
+ },
+ "validation-git|validation_0456": {
+  "B0": "a young man walking down a street holding a skateboard",
+  "LCR": "a young man walking down a street wearing a black jacket and a black beanie",
+  "trained": "a young man walking down a street with a pair of socks on his feet"
+ },
+ "validation-git|validation_0459": {
+  "B0": "a young man doing a trick on a skateboard",
+  "LCR": "a man is jumping in the air at sunset",
+  "trained": "a young man doing a trick in front of a sunset"
+ },
+ "validation-git|validation_0488": {
+  "B0": "a cable car going up a mountain in the winter",
+  "LCR": "a mountain covered in snow",
+  "trained": "a mountain is covered in snow"
+ },
+ "validation-git|validation_0515": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "LCR": "a man flying through the air while riding a bike",
+  "trained": "a man flying through the air while onlookers watch"
+ },
+ "validation-git|validation_0520": {
+  "B0": "a sculpture made of black plastic balls",
+  "LCR": "two people are carrying black balloons on a rocky hill",
+  "trained": "a sculpture made of black balloons is being held up in the air"
+ },
+ "validation-git|validation_0523": {
+  "B0": "actor on the set of tv teen drama",
+  "LCR": "a woman is walking down a city street holding a cup of coffee",
+  "trained": "a woman in a black coat is standing on the street"
+ },
+ "validation-git|validation_0527": {
+  "B0": "a man sleeping on a chair in a train station",
+  "LCR": "a man is sleeping on a chair",
+  "trained": "a man sleeping on a chair in a classroom"
+ },
+ "validation-git|validation_0568": {
+  "B0": "a man doing a trick on a skateboard in a park",
+  "LCR": "a man is doing a handstand in the air",
+  "trained": "a man doing a trick in front of a crowd"
+ },
+ "validation-git|validation_0581": {
+  "B0": "a man riding a skateboard down a set of stairs",
+  "LCR": "a man is riding a bike down a ramp",
+  "trained": "a man is riding a ramp down a ramp"
+ },
+ "validation-git|validation_0658": {
+  "B0": "a man sitting on a bench with other people in the background",
+  "LCR": "a man in a black shirt is sitting on the grass",
+  "trained": "a man sitting on the ground with another man in the background"
+ },
+ "validation-git|validation_0696": {
+  "B0": "an older woman and a little girl sitting on a bench",
+  "LCR": "an older woman and a young girl are sitting in front of a store window",
+  "trained": "an older woman and a little girl sitting next to each other"
+ },
+ "validation-git|validation_0703": {
+  "B0": "a dog with a frisbee in its mouth",
+  "LCR": "a brown dog is playing with a toy in its mouth",
+  "trained": "a dog is playing with a toy in its mouth"
+ },
+ "validation-git|validation_0724": {
+  "B0": "a dog carrying a frisbee in its mouth",
+  "LCR": "a dog is running with a ball in its mouth",
+  "trained": "a dog is running with a toy in its mouth"
+ },
+ "validation-git|validation_0733": {
+  "B0": "a group of horses running around a race track",
+  "LCR": "a group of greyhound dogs racing in a race",
+  "trained": "a group of greyhounds racing on a track"
+ },
+ "validation-git|validation_0742": {
+  "B0": "a dog holding a frisbee in its mouth",
+  "LCR": "a brown and black dog is carrying a toy in its mouth",
+  "trained": "a dog carrying a toy in its mouth"
+ },
+ "validation-git|validation_0750": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "LCR": "a man in blue is jumping in the air",
+  "trained": "a man flying through the air while in midair"
+ },
+ "validation-git|validation_0763": {
+  "B0": "a dog jumping in the air to catch a frisbee",
+  "LCR": "a brown dog is running on the beach",
+  "trained": "a dog jumping in the air to catch a toy in front of the ocean"
+ },
+ "validation-git|validation_0770": {
+  "B0": "actor and person share a kiss on the set of tv teen drama",
+  "LCR": "a man and a woman standing together in the street",
+  "trained": "a couple kissing in front of a building"
+ },
+ "validation-git|validation_0823": {
+  "B0": "two black dogs fighting over a frisbee in a grassy field",
+  "LCR": "two black dogs are playing in the grass",
+  "trained": "two black dogs fighting each other"
+ },
+ "validation-git|validation_0828": {
+  "B0": "a man in a yellow jacket is holding a skateboard",
+  "LCR": "a man in a yellow shirt and blue shorts is smiling",
+  "trained": "a man in a yellow jacket is holding a colorful object in his hand"
+ },
+ "validation-git|validation_0845": {
+  "B0": "a little girl in a red kimono holding a kite",
+  "LCR": "a little girl in a red and gold dress in front of a crowd of people",
+  "trained": "a little girl in a red kimono dress is standing in front of a crowd"
+ },
+ "validation-git|validation_0859": {
+  "B0": "a man playing frisbee with a dog on a field",
+  "LCR": "a man is playing with a dog",
+  "trained": "a man is playing with a german shepherd in a fenced area"
+ },
+ "validation-git|validation_0892": {
+  "B0": "a dog jumping in the air to catch a frisbee",
+  "LCR": "a brown and white dog is running on the road",
+  "trained": "a dog jumping in the air to catch a toy"
+ },
+ "validation-git|validation_0906": {
+  "B0": "a dog with its mouth open and a frisbee in the air",
+  "LCR": "a brown dog is looking up at an object with its mouth wide open",
+  "trained": "a dog with its mouth open is standing on its hind legs"
+ },
+ "validation-git|validation_0907": {
+  "B0": "two women sitting on a bench taking a selfie",
+  "LCR": "two women sitting on a wall and one is taking a picture",
+  "trained": "two women sitting on a ledge one is holding a camera"
+ },
+ "validation-git|validation_0924": {
+  "B0": "a woman playing frisbee with her dog in the woods",
+  "LCR": "a woman in a red jacket is running with a dog in a field",
+  "trained": "a woman in a red jacket is playing with a black and brown dog in a wooded area"
+ },
+ "validation-git|validation_0925": {
+  "B0": "a group of women playing a game of frisbee",
+  "LCR": "a group of women playing a game on the beach",
+  "trained": "a group of women playing a game of volleyball on the beach"
+ },
+ "validation-git|validation_0933": {
+  "B0": "a group of people holding up a kite",
+  "LCR": "a group of children holding onto something in the air",
+  "trained": "a group of people holding up a large white object"
+ },
+ "validation-git|validation_0979": {
+  "B0": "a man riding a skateboard on a city street",
+  "LCR": "a man is standing in the middle of a street with a little girl on his lap in the foreground",
+  "trained": "a man in a brown coat is dancing with a little girl in a black dress"
+ },
+ "validation-git|validation_0990": {
+  "B0": "a dog running with a frisbee in its mouth",
+  "LCR": "a white and brown dog is running through the grass with a stick in its mouth",
+  "trained": "a dog running with a stick in its mouth"
+ },
+ "validation-git|validation_0994": {
+  "B0": "a man riding a kite board on top of a body of water",
+  "LCR": "a man is wind surfing in the ocean",
+  "trained": "a man is parasailing on a red and black sail"
+ },
+ "validation|validation_0163": {
+  "B0": "a person is riding a skateboard on a red rim",
+  "LCR": "a boy is riding a red and black bike",
+  "trained": "a person is riding a rollerblader in front of a graffiti covered wall"
+ },
+ "validation|validation_0217": {
+  "B0": "a brown dog is jumping in the air to catch a white frisbee",
+  "LCR": "a brown dog is jumping in the air to catch a ball",
+  "trained": "a brown dog is jumping in the air to catch a tennis ball"
+ },
+ "validation|validation_0488": {
+  "B0": "a person is climbing a snowy mountain",
+  "LCR": "a mountain covered in snow",
+  "trained": "a mountain is covered in snow"
+ },
+ "validation|validation_0530": {
+  "B0": "a man in a black coat and a white headdress is sitting on a blue bench",
+  "LCR": "a group of people gather under a canopy",
+  "trained": "a man in a black coat and a white headdress is sitting on a blue platform"
+ },
+ "validation|validation_0592": {
+  "B0": "a woman is sitting on a park bench reading a book",
+  "LCR": "a woman is sitting on a park bench reading a paper",
+  "trained": "a woman is sitting on a park bench reading a newspaper"
+ },
+ "validation|validation_0696": {
+  "B0": "an old woman and a young girl are sitting on a bench",
+  "LCR": "an older woman and a young girl are sitting in front of a store window",
+  "trained": "an old woman and a young girl are sitting together"
+ },
+ "validation|validation_0725": {
+  "B0": "a little girl is laying on a blue and black inflatable bed",
+  "LCR": "a little girl laying on an inflatable mattress",
+  "trained": "a little girl is laying on her stomach on a blue mattress"
+ },
+ "validation|validation_0893": {
+  "B0": "a woman in a red jacket is looking at her cellphone",
+  "LCR": "a woman in a red jacket is holding a camera",
+  "trained": "a woman in a red jacket is looking up at the sky"
+ },
+ "validation|validation_0948": {
+  "B0": "a black bird is sitting on top of a white sheep s head",
+  "LCR": "a dog is standing in the middle of a herd of sheep",
+  "trained": "a dog is surrounded by sheep in a field"
+ },
+ "validation|validation_0962": {
+  "B0": "three white and black puppies are eating food from a white bowl",
+  "LCR": "three white and black puppies are eating food out of a plastic bag",
+  "trained": "three white and black puppies are eating food from a plastic bag"
+ }
+}

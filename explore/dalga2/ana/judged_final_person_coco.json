@@ -1,0 +1,154 @@
+{
+ "all": {
+  "n": 82,
+  "better": 59,
+  "worse": 2,
+  "tie": 21,
+  "mean": 1.18,
+  "ci95": [
+   0.98,
+   1.38
+  ],
+  "absent": [
+   54,
+   4
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "cocodev0": {
+  "n": 13,
+  "better": 10,
+  "worse": 0,
+  "tie": 3,
+  "mean": 1.38,
+  "ci95": [
+   0.92,
+   1.77
+  ],
+  "absent": [
+   9,
+   0
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "cocodev0-git": {
+  "n": 8,
+  "better": 6,
+  "worse": 1,
+  "tie": 1,
+  "mean": 1.12,
+  "ci95": [
+   0.12,
+   1.88
+  ],
+  "absent": [
+   6,
+   1
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "cocodev1": {
+  "n": 16,
+  "better": 12,
+  "worse": 0,
+  "tie": 4,
+  "mean": 1.25,
+  "ci95": [
+   0.81,
+   1.62
+  ],
+  "absent": [
+   10,
+   0
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "cocodev1-git": {
+  "n": 12,
+  "better": 8,
+  "worse": 1,
+  "tie": 3,
+  "mean": 1.08,
+  "ci95": [
+   0.5,
+   1.67
+  ],
+  "absent": [
+   8,
+   0
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "cocofit0": {
+  "n": 12,
+  "better": 7,
+  "worse": 0,
+  "tie": 5,
+  "mean": 1.08,
+  "ci95": [
+   0.5,
+   1.58
+  ],
+  "absent": [
+   7,
+   0
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "cocofit1": {
+  "n": 12,
+  "better": 9,
+  "worse": 0,
+  "tie": 3,
+  "mean": 1.33,
+  "ci95": [
+   0.83,
+   1.75
+  ],
+  "absent": [
+   9,
+   2
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "cocofit2": {
+  "n": 9,
+  "better": 7,
+  "worse": 0,
+  "tie": 2,
+  "mean": 0.89,
+  "ci95": [
+   0.56,
+   1.22
+  ],
+  "absent": [
+   5,
+   1
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ }
+}

@@ -1,0 +1,587 @@
+{
+ "beam|cocodev0_0007": {
+  "draft": "a man in a white t shirt is painting a pink boat on the grass",
+  "today": "a man in a white t shirt is painting a pink boat on the grass",
+  "stack": "a man is working on a pink object in the grass"
+ },
+ "beam|cocodev0_0017": {
+  "draft": "a green car parking sign is in a field of cows",
+  "today": "a green car parking sign is in a field of cows",
+  "stack": "a green sign is in front of two cows in a field"
+ },
+ "beam|cocodev0_0209": {
+  "draft": "a baseball player is hitting the ball at home plate",
+  "today": "a man swings a bat at a baseball game",
+  "stack": "a baseball player is hitting the ball at home plate"
+ },
+ "beam|cocodev0_0311": {
+  "draft": "three men are sitting at a table and one is reading a book",
+  "today": "three men are sitting at a table and one is reading a newspaper",
+  "stack": "three men are sitting at a table and one is reading a book"
+ },
+ "beam|cocodev0_0381": {
+  "draft": "a toy cat is sitting on top of a broccoli",
+  "today": "a toy cat is sitting on top of a broccoli",
+  "stack": "a little animal is sitting on top of some broccoli"
+ },
+ "beam|cocodev0_0553": {
+  "draft": "a baseball player is getting ready to hit the ball",
+  "today": "a baseball player takes a swing at home plate",
+  "stack": "a baseball player is getting ready to hit the ball"
+ },
+ "beam|cocodev0_0611": {
+  "draft": "a female tennis player prepares to hit the ball",
+  "today": "a female tennis player prepares to hit the ball",
+  "stack": "a woman is holding a tennis racket on a court"
+ },
+ "beam|cocodev0_0728": {
+  "draft": "a black and white dog is sitting on a table in a living room",
+  "today": "a black and white dog is sitting on a table in a living room",
+  "stack": "a black and white cat sits on the wooden table in the living room"
+ },
+ "beam|cocodev0_0753": {
+  "draft": "a man in a blue shirt stands in front of a herd of cows",
+  "today": "a man in a blue shirt stands in front of a herd of cows",
+  "stack": "a man is standing in a field holding a knife and looking at the camera"
+ },
+ "beam|cocodev0_0762": {
+  "draft": "a bunch of red tomatoes onions and garlic on a table",
+  "today": "a bunch of red tomatoes onions and garlic on a table",
+  "stack": "a bunch of red tomatoes onions and garlic"
+ },
+ "beam|cocodev0_0868": {
+  "draft": "a baseball player is swinging at a ball",
+  "today": "a baseball player is swinging a bat",
+  "stack": "a baseball player is swinging at a ball"
+ },
+ "beam|cocodev0_0881": {
+  "draft": "a man in a yellow shirt is sleeping on a blue pillow while holding a cellphone",
+  "today": "a man in a yellow shirt is sleeping on a blue pillow while holding a cellphone",
+  "stack": "a man in a yellow shirt is sleeping on a blue pillow while reading a book"
+ },
+ "beam|cocodev1_0071": {
+  "draft": "a baseball player prepares to hit the ball",
+  "today": "a baseball player holding a bat during a game",
+  "stack": "a baseball player prepares to hit the ball"
+ },
+ "beam|cocodev1_0131": {
+  "draft": "a wooden bench with a window behind it",
+  "today": "a wooden bench with a window behind it",
+  "stack": "a bathroom with a large window and a wooden shelf in the middle of the wall"
+ },
+ "beam|cocodev1_0138": {
+  "draft": "a blue bird is sitting on the face of a brick building",
+  "today": "a blue bird is sitting on the face of a brick building",
+  "stack": "a clock is on the side of a brick building"
+ },
+ "beam|cocodev1_0144": {
+  "draft": "a black and white cat is laying on a chair in a living room",
+  "today": "a black and white cat is laying on a chair in a living room",
+  "stack": "a black and white dog is sitting on a chair in a living room"
+ },
+ "beam|cocodev1_0616": {
+  "draft": "two birds are standing on a bench",
+  "today": "two birds are standing on a bench",
+  "stack": "two birds are standing on a fence"
+ },
+ "beam|cocodev1_0689": {
+  "draft": "an orange train car is parked on the tracks",
+  "today": "two trains at a train yard",
+  "stack": "an orange train car is parked on the tracks"
+ },
+ "beam|cocodev1_0699": {
+  "draft": "a baseball player prepares to hit the ball",
+  "today": "a baseball player is at bat on the field",
+  "stack": "a baseball player prepares to hit the ball"
+ },
+ "beam|cocodev1_0735": {
+  "draft": "a white dog is swimming in the water",
+  "today": "a white dog is swimming in the water",
+  "stack": "a white polar is playing in the water"
+ },
+ "beam|cocodev1_0766": {
+  "draft": "a white bird is standing next to a white bird in a field",
+  "today": "a white bird is standing next to a white bird in a field",
+  "stack": "two white girafs standing in the grass near a tree"
+ },
+ "beam|cocodev1_0833": {
+  "draft": "a black cat is walking on the ground in front of a television",
+  "today": "a black cat is walking on the ground in front of a television",
+  "stack": "a brown dog is standing in front of a television screen"
+ },
+ "beam|cocodev1_0854": {
+  "draft": "a boy is standing in front of a bed and talking on a cellphone",
+  "today": "a boy is standing in front of a bed and talking on a cellphone",
+  "stack": "a boy is standing in a bedroom"
+ },
+ "beam|cocodev1_0931": {
+  "draft": "a group of boys sit on a bench with their skateboards in front of them",
+  "today": "a group of boys sit on a bench with their skateboards in front of them",
+  "stack": "a group of boys sit with their skateboards in front of them"
+ },
+ "beam|cocodev1_0968": {
+  "draft": "two cats are sitting on a blue chair",
+  "today": "two cats are sitting on a blue couch",
+  "stack": "two cats are sitting on a blue chair"
+ },
+ "git|cocodev0_0109": {
+  "draft": "a desk with a computer and a phone on it",
+  "today": "a white desk with a computer and a monitor on top of it",
+  "stack": "a desk with a computer and a phone on it"
+ },
+ "git|cocodev0_0366": {
+  "draft": "a pair of blue scissors sitting on top of a table",
+  "today": "a pair of blue scissors sitting on top of a table",
+  "stack": "a pair of blue scissors sitting on top of a christmas wrapping"
+ },
+ "git|cocodev0_0370": {
+  "draft": "a bird sitting on top of a table in a restaurant",
+  "today": "a bird sitting on top of a table in a restaurant",
+  "stack": "a group of people sit at a table under umbrellas"
+ },
+ "git|cocodev0_0402": {
+  "draft": "a street with buildings and a stop sign",
+  "today": "a street with buildings and a stop sign",
+  "stack": "a street with buildings and a person holding a blue umbrella"
+ },
+ "git|cocodev0_0534": {
+  "draft": "a pair of scissors sitting on top of a table",
+  "today": "a pair of scissors sitting on top of a table",
+  "stack": "a pair of scissors sitting on top of a bag of chips"
+ },
+ "git|cocodev0_0561": {
+  "draft": "two small dogs sitting on a bench in a store window",
+  "today": "two small dogs sitting on a bench in a store window",
+  "stack": "two small dogs sitting on a red couch"
+ },
+ "git|cocodev0_0569": {
+  "draft": "an old wooden clock sitting on top of a table",
+  "today": "an old wooden clock sitting on top of a table",
+  "stack": "an old wooden clock sitting on top of a shelf"
+ },
+ "git|cocodev0_0717": {
+  "draft": "a little girl in a yellow dress holding a frisbee",
+  "today": "a little girl in a yellow dress",
+  "stack": "a little girl in a yellow dress holding a frisbee"
+ },
+ "git|cocodev0_0762": {
+  "draft": "a variety of fruits and vegetables on a table",
+  "today": "a variety of fruits and vegetables on a table",
+  "stack": "a variety of vegetables on display at a farmers market"
+ },
+ "git|cocodev0_0881": {
+  "draft": "a man and a woman laying on a bed looking at a tablet",
+  "today": "a man and a woman laying on a bed looking at a tablet",
+  "stack": "a man and a woman laying on a desk"
+ },
+ "git|cocodev0_0883": {
+  "draft": "a man flying a kite in front of a building",
+  "today": "a man is standing on the grass in front of a train",
+  "stack": "a man flying a kite in front of a building"
+ },
+ "git|cocodev0_0927": {
+  "draft": "a man standing in the snow using a cell phone",
+  "today": "a man standing in the snow using a cell phone",
+  "stack": "a man standing in the snow"
+ },
+ "git|cocodev1_0048": {
+  "draft": "two women sitting on a bench in front of an ice cream van",
+  "today": "two women sitting at a table in front of a food truck",
+  "stack": "two women sitting on a bench in front of an ice cream van"
+ },
+ "git|cocodev1_0102": {
+  "draft": "a boy in a white shirt holding a baseball glove",
+  "today": "a boy in a white shirt holding a baseball glove",
+  "stack": "a boy in a white shirt is playing with a toy dog"
+ },
+ "git|cocodev1_0156": {
+  "draft": "a baseball player swinging a bat at a ball",
+  "today": "a baseball player swinging a bat at home plate",
+  "stack": "a baseball player swinging a bat at a ball"
+ },
+ "git|cocodev1_0198": {
+  "draft": "a cat sitting on the floor next to a bottle of water",
+  "today": "a cat sitting on the floor next to a bottle of water",
+  "stack": "a grey and white cat is standing under a table"
+ },
+ "git|cocodev1_0278": {
+  "draft": "a close up of a pizza on a table",
+  "today": "a close up of a pizza on a table",
+  "stack": "a close up of a pizza with spiny greens on top"
+ },
+ "git|cocodev1_0327": {
+  "draft": "a close up of a bed in a train",
+  "today": "a close up of a bed in a train",
+  "stack": "a close up of a bed in a hospital room"
+ },
+ "git|cocodev1_0506": {
+  "draft": "a man with glasses looking at his cell phone",
+  "today": "a man with glasses looking at his cell phone",
+  "stack": "a man in glasses is looking at a camera"
+ },
+ "git|cocodev1_0522": {
+  "draft": "a woman in a pink sweater holding a cell phone",
+  "today": "a woman in a pink sweater holding a cell phone",
+  "stack": "a woman in a pink sweater is taking a picture on a camera"
+ },
+ "git|cocodev1_0565": {
+  "draft": "a man taking a selfie with his cell phone",
+  "today": "a man taking a selfie with his cell phone",
+  "stack": "a man taking a selfie picture"
+ },
+ "git|cocodev1_0599": {
+  "draft": "a pile of luggage sitting on top of a couch",
+  "today": "a pile of luggage sitting on top of a couch",
+  "stack": "a man is holding a red and blue duffel bag"
+ },
+ "git|cocodev1_0650": {
+  "draft": "a woman standing on a skateboard in a room",
+  "today": "a woman standing on a skateboard in a room",
+  "stack": "a woman standing on a snowboard in a living room"
+ },
+ "git|cocodev1_0662": {
+  "draft": "a man talking on a cell phone while holding a tennis racket",
+  "today": "a man talking on a cell phone while holding an umbrella",
+  "stack": "a man talking on a cell phone while holding a tennis racket"
+ },
+ "git|cocodev1_0722": {
+  "draft": "a woman taking a picture of a man holding a cell phone",
+  "today": "a woman taking a picture of a man holding a cell phone",
+  "stack": "a woman taking a picture of a man with a camera"
+ },
+ "git|cocodev1_0748": {
+  "draft": "a plate of food that is on a table",
+  "today": "a plate of food that is sitting on a counter",
+  "stack": "a plate of food that is on a table"
+ },
+ "git|cocodev1_0763": {
+  "draft": "a man standing next to a table with a red umbrella",
+  "today": "a man standing next to a table with a red umbrella",
+  "stack": "a man standing in front of a yellow building with a red umbrella"
+ },
+ "git|cocodev1_0764": {
+  "draft": "a man sitting on a bench with a suitcase",
+  "today": "a man sitting on a bench with a suitcase",
+  "stack": "a group of people sit on a sidewalk with luggage"
+ },
+ "git|cocodev1_0788": {
+  "draft": "a white pitcher filled with yellow flowers next to a white cup",
+  "today": "a white pitcher filled with yellow flowers next to a white cup",
+  "stack": "a white pitcher filled with yellow flowers sits on a table"
+ },
+ "git|cocodev1_0812": {
+  "draft": "a tennis player jumping in the air to hit the ball",
+  "today": "a tennis player jumping in the air to hit the ball",
+  "stack": "a man in a white shirt is playing tennis on a green court"
+ },
+ "git|cocodev1_0818": {
+  "draft": "a plate of vegetables and fruits on a table",
+  "today": "a plate of vegetables and fruits on a table",
+  "stack": "a plate of vegetables and fruits covered in aluminum foil"
+ },
+ "git|cocodev1_0833": {
+  "draft": "a tv screen with a cow on it",
+  "today": "a tv screen with a cow on it",
+  "stack": "a tv screen with a picture of a dog and a cat on it"
+ },
+ "git|cocodev1_0930": {
+  "draft": "a herd of white horses running across a green field",
+  "today": "a herd of white horses running across a green field",
+  "stack": "a herd of sheep grazes in a field"
+ },
+ "git|cocodev1_0956": {
+  "draft": "a pizza sitting on top of a plate on a table",
+  "today": "a pizza sitting on top of a plate on a table",
+  "stack": "a pizza sitting on top of a plate with a fork and knife next to it"
+ },
+ "git|cocodev1_0968": {
+  "draft": "a cat sitting on top of a blue chair",
+  "today": "two cats are sitting on a blue couch",
+  "stack": "a cat sitting on top of a blue chair"
+ },
+ "n1|cocodev0_0007": {
+  "draft": "a man wearing a white shirt and blue jeans is rolling up a pink and white boat shaped cake",
+  "today": "a man wearing a white shirt and blue jeans is rolling up a pink and white boat shaped cake",
+  "stack": "a man wearing a white shirt and blue jeans is rolling down a pink and white cardboard structure"
+ },
+ "n1|cocodev0_0017": {
+  "draft": "a green car parking sign with two brown cows",
+  "today": "a green car parking sign with two brown cows",
+  "stack": "a green sign is in front of two cows in a field"
+ },
+ "n1|cocodev0_0381": {
+  "draft": "a gray kitten is climbing on a plant",
+  "today": "a gray kitten is climbing on a plant",
+  "stack": "a little animal is sitting on top of some broccoli"
+ },
+ "n1|cocodev0_0477": {
+  "draft": "a boy sits on a brick bench while being handed a piece of chocolate by an adult",
+  "today": "a boy sits on a brick bench while being handed a piece of chocolate by an adult",
+  "stack": "a boy sits at a table with a plate of food"
+ },
+ "n1|cocodev0_0519": {
+  "draft": "the man is ready to hit the ball while the batter is standing behind",
+  "today": "the man is ready to hit the ball while the batter is standing behind",
+  "stack": "the man is ready to hit the baseball"
+ },
+ "n1|cocodev0_0602": {
+  "draft": "a snowboard that has been blown off on a snowy street",
+  "today": "a snowboard that has been blown off on a snowy street",
+  "stack": "a pink stop sign sticking out of the snow"
+ },
+ "n1|cocodev0_0689": {
+  "draft": "a young girl in a pink shirt writes down some paperwork while sitting in a purple chair",
+  "today": "a young girl in a pink shirt writes down some paperwork while sitting in a library",
+  "stack": "a young girl in a pink shirt writes down some paperwork while sitting in a purple chair"
+ },
+ "n1|cocodev0_0728": {
+  "draft": "two white and brown striped cats in a brown living room",
+  "today": "two white and brown striped cats in a brown living room",
+  "stack": "two white and brown striped dogs play on a table"
+ },
+ "n1|cocodev0_0797": {
+  "draft": "an old pink vase with flowers and a clock on a table",
+  "today": "an old pink vase with flowers and a clock on a table",
+  "stack": "an old pink vase with flowers and a clock on a window sill"
+ },
+ "n1|cocodev0_0969": {
+  "draft": "a messy bedroom with a messy bed and a chair",
+  "today": "a messy bedroom with a messy bed and a chair",
+  "stack": "a messy bedroom with a messy bed"
+ },
+ "n1|cocodev1_0138": {
+  "draft": "a bird sitting on a clock face in a brick structure",
+  "today": "a bird sitting on a clock face in a brick structure",
+  "stack": "a clock is on the side of a brick building"
+ },
+ "n1|cocodev1_0144": {
+  "draft": "a cat and a living room",
+  "today": "a cat and a living room",
+  "stack": "a black and white dog is sitting on a chair in a living room"
+ },
+ "n1|cocodev1_0262": {
+  "draft": "a table filled with a chandelier and other items",
+  "today": "a table filled with a chandelier and other items",
+  "stack": "a woman sits on the floor in front of a store display"
+ },
+ "n1|cocodev1_0275": {
+  "draft": "a brown leather chair is next to the wall behind a television that says the golden logo on it",
+  "today": "a living room with a brown couch and a television set",
+  "stack": "a brown leather chair is next to the wall behind a television that says the golden logo on it"
+ },
+ "n1|cocodev1_0283": {
+  "draft": "the man is sitting at a table with a cup of coffee and the donutte",
+  "today": "the man is sitting at a table with a box of donuts",
+  "stack": "the man is sitting at a table with a cup of coffee and the donutte"
+ },
+ "n1|cocodev1_0483": {
+  "draft": "five women are sitting on a picnic table outdoors",
+  "today": "five women are sitting on a picnic table outdoors",
+  "stack": "a group of women sitting on a blanket in a park"
+ },
+ "n1|cocodev1_0616": {
+  "draft": "two brown birds standing on a metal bench",
+  "today": "two brown birds standing on a metal bench",
+  "stack": "two brown birds standing on a fence"
+ },
+ "n1|cocodev1_0663": {
+  "draft": "the family room with a fireplace and an old man sitting in a chair and a fireplace",
+  "today": "the family room with a fireplace and an old man sitting on a couch",
+  "stack": "the family room with a fireplace and an old man sitting in a chair and a fireplace"
+ },
+ "n1|cocodev1_0689": {
+  "draft": "a rusty red train car is parked on the tracks",
+  "today": "two trains at a train yard",
+  "stack": "a rusty red train car is parked on the tracks"
+ },
+ "n1|cocodev1_0735": {
+  "draft": "the dog is standing in the water and licking its nose",
+  "today": "the dog is standing in the water and licking its nose",
+  "stack": "a white polar is playing in the water"
+ },
+ "n1|cocodev1_0746": {
+  "draft": "a woman in white clothing and a scarf sits on an outdoor table covered with a red and white striped umbrella",
+  "today": "a woman in white clothing and a scarf sits on an outdoor table covered with a red and white striped umbrella",
+  "stack": "a woman in white clothing and a scarf sits in a chair with a red and white striped umbrella"
+ },
+ "n1|cocodev1_0764": {
+  "draft": "several people are sitting on a sidewalk and waiting for their bus",
+  "today": "several people are sitting on a sidewalk and waiting for their bus",
+  "stack": "several people are sitting on a sidewalk and waiting for their luggage"
+ },
+ "n1|cocodev1_0804": {
+  "draft": "a man with a red and black striped neck tie sits near a red chair",
+  "today": "a man with a red and black striped neck tie sits",
+  "stack": "a man with a red and black striped neck tie sits near a red chair"
+ },
+ "n1|cocodev1_0833": {
+  "draft": "a cat is walking on the grass on the television screen",
+  "today": "a cat is walking on the grass on the television screen",
+  "stack": "a brown dog is standing in front of a television screen"
+ },
+ "n1|cocodev1_0839": {
+  "draft": "a professional baseball player on the field getting ready to hit the ball",
+  "today": "a baseball game is being played in a stadium",
+  "stack": "a professional baseball player on the field getting ready to hit the ball"
+ },
+ "n1|cocodev1_0854": {
+  "draft": "a child is talking on a cellphone in his bedroom",
+  "today": "a child is talking on a cellphone in his bedroom",
+  "stack": "a boy is standing in a bedroom"
+ },
+ "n1|cocodev1_0968": {
+  "draft": "the orange cat is looking at the cat laying on the arm of the chair",
+  "today": "two cats are sitting on a blue couch",
+  "stack": "the orange cat is looking at the cat laying on the arm of the chair"
+ },
+ "n2|cocodev0_0102": {
+  "draft": "man riding bicycle by waterway in sunny day",
+  "today": "man riding bicycle by waterway in sunny day",
+  "stack": "man pushing a child in a stroller down a city street"
+ },
+ "n2|cocodev0_0111": {
+  "draft": "a lone person skateboards on a sidewalk during night",
+  "today": "a lone person skateboards on a sidewalk during night",
+  "stack": "a man rides a snowboard at night"
+ },
+ "n2|cocodev0_0112": {
+  "draft": "two people at a booth eat pizza and beer from beer bottles",
+  "today": "two people at a booth eat pizza and beer from beer bottles",
+  "stack": "two people at a booth eat pizza and beer"
+ },
+ "n2|cocodev0_0332": {
+  "draft": "a carry all from a book collection packed in black and brown",
+  "today": "a carry all from a book collection packed in black and brown",
+  "stack": "a carry all of the snacks and snacks in a bag"
+ },
+ "n2|cocodev0_0427": {
+  "draft": "three wooden deck chairs are near the water",
+  "today": "a row of white wooden benches on a dock",
+  "stack": "three wooden deck chairs are near the water"
+ },
+ "n2|cocodev0_0465": {
+  "draft": "a man holds his hand up to his face looking at his cellphone",
+  "today": "a man holds his hand up to his face looking at his cellphone",
+  "stack": "a man holds his hand up to his face looking at the camera"
+ },
+ "n2|cocodev0_0558": {
+  "draft": "a large group of people all looking around a table with one man making something to watch",
+  "today": "a large group of people all looking around a table with one man making something to watch",
+  "stack": "a large group of people all looking at something in a kitchen"
+ },
+ "n2|cocodev0_0588": {
+  "draft": "a brown dog sleeps under the table",
+  "today": "a brown dog sleeps under the table",
+  "stack": "a brown dog is peeking out from under a chair"
+ },
+ "n2|cocodev0_0728": {
+  "draft": "two white and grey striped cats in a brown living room and a television and sofa are shown on one end in front of the couch and window coyote",
+  "today": "two white and grey striped cats in a brown living room and a television and sofa are shown on one end in front of the couch and window coyote",
+  "stack": "two dogs are sitting on a table in front of a flat screen television in a living room"
+ },
+ "n2|cocodev0_0762": {
+  "draft": "a display of red white and red ripe bananas on a table surrounded by vegetables and garlic",
+  "today": "a display of red white and red ripe bananas on a table surrounded by vegetables and garlic",
+  "stack": "a display of red white and red ripe bananas and other vegetables"
+ },
+ "n2|cocodev0_0881": {
+  "draft": "man with one eye closed laying down on the desk looking at a cellphone",
+  "today": "man with one eye closed laying down on the desk looking at a cellphone",
+  "stack": "man with one eye closed laying down on the desk looking at a book"
+ },
+ "n2|cocodev0_0925": {
+  "draft": "there is a man pouring into a bottle of perfume",
+  "today": "there is a man pouring into a bottle of perfume",
+  "stack": "there is a man pouring liquid onto a candle"
+ },
+ "n2|cocodev1_0080": {
+  "draft": "an office at night with two computers and an office chair by the wall",
+  "today": "an office at night with two computers on the desk",
+  "stack": "an office at night with two computers and an office chair by the wall"
+ },
+ "n2|cocodev1_0082": {
+  "draft": "an overloaded building with blue skies lots of people on beach chairs and people standing on the beach",
+  "today": "an overloaded building with blue skies lots of people are on the beach",
+  "stack": "an overloaded building with blue skies lots of people on beach chairs and people standing on the beach"
+ },
+ "n2|cocodev1_0135": {
+  "draft": "an area with a couch two chairs a window and a table",
+  "today": "an area with a couch two chairs a window and a table",
+  "stack": "an area with a couch two chairs a window and a rug"
+ },
+ "n2|cocodev1_0138": {
+  "draft": "a huge gray bird is sitting on the top of a round building",
+  "today": "a huge gray bird is sitting on the top of a round building",
+  "stack": "a clock is on the side of a brick building"
+ },
+ "n2|cocodev1_0198": {
+  "draft": "the small grey and white cat walks underneath the chair",
+  "today": "the small grey and white cat walks underneath the chair",
+  "stack": "the small grey and white cat walks underneath a table"
+ },
+ "n2|cocodev1_0213": {
+  "draft": "train cars in the distance on a track near a fenced rail area",
+  "today": "train cars in the distance on a track near a fenced rail area",
+  "stack": "a black and red train is passing by a building"
+ },
+ "n2|cocodev1_0222": {
+  "draft": "a red table top is resting on top of a fireplace in a green room and a person wearing a gold necklace is sitting in the window while watching video",
+  "today": "a red table top is resting on top of a fireplace in a green room and a person wearing a gold necklace is sitting in the window while watching video",
+  "stack": "a picture of a tv is on the fireplace in the middle of a living room"
+ },
+ "n2|cocodev1_0262": {
+  "draft": "a table filled with a chandelier and other items",
+  "today": "a table filled with a chandelier and other items",
+  "stack": "a woman sits on the floor in front of a store display"
+ },
+ "n2|cocodev1_0374": {
+  "draft": "the man has the white glove on and crouch holding down a yellow bottle while others in striped pants gather the shopping floor",
+  "today": "the man has the white glove on and crouch holding down a yellow bottle while others in striped pants gather the shopping floor",
+  "stack": "the man has the white glove on and crouching down to touch the yellow object"
+ },
+ "n2|cocodev1_0663": {
+  "draft": "the family room with a fireplace and an old man sitting in a chair and a tv",
+  "today": "the family room with a fireplace and an old man sitting on a couch",
+  "stack": "the family room with a fireplace and an old man sitting in a chair and a tv"
+ },
+ "n2|cocodev1_0689": {
+  "draft": "a rusty red train car is parked on top of the gravel covered ground",
+  "today": "a couple of trains traveling down a track",
+  "stack": "a rusty red train car is parked on top of the gravel covered ground"
+ },
+ "n2|cocodev1_0707": {
+  "draft": "two girls stand and play with a yellow one holding a blue and orange ball",
+  "today": "two girls stand and play with a yellow one holding a blue and orange ball",
+  "stack": "two girls stand and play with a yellow one and a blue one"
+ },
+ "n2|cocodev1_0709": {
+  "draft": "the tan haired dog is laying on a bed with a soft furry head resting",
+  "today": "the tan haired dog is laying on a bed with a soft furry head resting",
+  "stack": "the tan haired dog is laying on a tan blanket"
+ },
+ "n2|cocodev1_0730": {
+  "draft": "a staircase in a bedroom with a desk and books",
+  "today": "a staircase in a bedroom with a desk and books",
+  "stack": "a staircase in a bedroom with a desk and chair"
+ },
+ "n2|cocodev1_0733": {
+  "draft": "a young ball state player swings his bat on the baseball field course course",
+  "today": "a young ball state player swings his bat on the baseball field course course",
+  "stack": "a young boy in a red shirt is playing baseball"
+ },
+ "n2|cocodev1_0735": {
+  "draft": "the dog is enjoying a treat and drinking water",
+  "today": "the dog is enjoying a treat and drinking water",
+  "stack": "a white polar is playing in the water"
+ },
+ "n2|cocodev1_0785": {
+  "draft": "two men in the snow with skis and paraglires",
+  "today": "two men in the snow with skis and paraglires",
+  "stack": "two men in the snow with a green and yellow parachute"
+ },
+ "n2|cocodev1_0833": {
+  "draft": "a cat is walking across the grass on the television screen",
+  "today": "a cat is walking across the grass on the television screen",
+  "stack": "a brown dog is standing in front of a television screen"
+ }
+}

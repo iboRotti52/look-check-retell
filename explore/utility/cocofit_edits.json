@@ -1,0 +1,4948 @@
+{
+ "U-full": [
+  {
+   "id": "cocofit0_0053",
+   "draft": "a statue of a man in a hat and coat is sitting on a bench.",
+   "out": "a statue of a man in a hat and coat is sitting",
+   "edits": [
+    [
+     "cut",
+     "bench",
+     null,
+     0.4523309744422995
+    ]
+   ],
+   "truth": [
+    "car",
+    "clock",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0063",
+   "draft": "a can of campbell campbell and a banana on a table.",
+   "out": "a can of campbell campbell and a banana",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.9201428298768493
+    ]
+   ],
+   "truth": [
+    "banana"
+   ]
+  },
+  {
+   "id": "cocofit0_0104",
+   "draft": "a man in jeans is sitting on a wooden bench.",
+   "out": "a man is sitting on a wooden bench",
+   "edits": [
+    [
+     "cut",
+     "pants",
+     null,
+     0.24483111155252735
+    ]
+   ],
+   "truth": [
+    "bench",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0105",
+   "draft": "a woman is holding an umbrella over a table covered with a black cloth.",
+   "out": "a woman is holding an umbrella covered with a black cloth",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.06169014883902857
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0127",
+   "draft": "a man is driving a bus through the woods.",
+   "out": "a man is driving a train through the woods",
+   "edits": [
+    [
+     "swap",
+     "bus",
+     "train",
+     0.47787668703262165
+    ]
+   ],
+   "truth": [
+    "chair",
+    "person",
+    "train"
+   ]
+  },
+  {
+   "id": "cocofit0_0135",
+   "draft": "a woman in a striped dress is holding an umbrella.",
+   "out": "a woman is holding an umbrella",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.3529812469874275
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "car",
+    "handbag",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0146",
+   "draft": "a blue and red parking meter with a picture of two dogs on it.",
+   "out": "a blue and red parking meter with a picture of two cats on it",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cat",
+     1.3199316232560245
+    ]
+   ],
+   "truth": [
+    "cat",
+    "parking meter"
+   ]
+  },
+  {
+   "id": "cocofit0_0159",
+   "draft": "a man in a black vest and glasses is standing in front of a round mirror.",
+   "out": "a man in glasses is standing in front of a round mirror",
+   "edits": [
+    [
+     "cut",
+     "vest",
+     null,
+     0.6060279628715841
+    ]
+   ],
+   "truth": [
+    "person",
+    "potted plant",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit0_0216",
+   "draft": "a little girl is sitting on a striped chair with a stuffed animal.",
+   "out": "a little girl is sitting on a striped couch with a stuffed animal",
+   "edits": [
+    [
+     "swap",
+     "chair",
+     "couch",
+     0.5684532764140685
+    ]
+   ],
+   "truth": [
+    "bear",
+    "chair",
+    "person",
+    "teddy bear"
+   ]
+  },
+  {
+   "id": "cocofit0_0229",
+   "draft": "a woman is playing with a yellow ball on the beach.",
+   "out": "a woman is playing on the beach",
+   "edits": [
+    [
+     "cut",
+     "ball",
+     null,
+     0.3173437739039656
+    ]
+   ],
+   "truth": [
+    "frisbee",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0244",
+   "draft": "two elephants wearing red hats and carrying red umbrellas on their heads.",
+   "out": "two elephants and carrying red umbrellas on their heads",
+   "edits": [
+    [
+     "cut",
+     "hat",
+     null,
+     0.16602396236695094
+    ]
+   ],
+   "truth": [
+    "bench",
+    "elephant",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0298",
+   "draft": "a boy in a sweater is drinking from a bottle.",
+   "out": "a boy in a sweater is drinking",
+   "edits": [
+    [
+     "cut",
+     "bottle",
+     null,
+     0.2967414301417226
+    ]
+   ],
+   "truth": [
+    "bed",
+    "book",
+    "person",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit0_0309",
+   "draft": "two cats are sleeping on a couch in front of a blue wall.",
+   "out": "two cats are sleeping on a bed in front of a blue wall",
+   "edits": [
+    [
+     "swap",
+     "couch",
+     "bed",
+     0.052580681028188136
+    ]
+   ],
+   "truth": [
+    "bed",
+    "cat",
+    "chair"
+   ]
+  },
+  {
+   "id": "cocofit0_0319",
+   "draft": "a black and white dog is laying on a table with a red leash in its mouth.",
+   "out": "a black and white dog is laying with a red leash in its mouth",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.29501022579322644
+    ]
+   ],
+   "truth": [
+    "bench",
+    "dog"
+   ]
+  },
+  {
+   "id": "cocofit0_0421",
+   "draft": "a pizza is sitting on a wooden table.",
+   "out": "a pizza is sitting",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.6034702791265937
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit0_0507",
+   "draft": "a bathroom with a white sink and a black dog on the wall.",
+   "out": "a bathroom with a white sink and a black horse on the wall",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "horse",
+     0.3962237923667722
+    ]
+   ],
+   "truth": [
+    "bottle",
+    "cup",
+    "horse",
+    "person",
+    "sink",
+    "toilet",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit0_0547",
+   "draft": "a brown dog is standing on a rock wall.",
+   "out": "a brown sheep is standing on a rock wall",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "sheep",
+     0.36406654131754823
+    ]
+   ],
+   "truth": [
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit0_0549",
+   "draft": "a little boy is sitting in a chair and playing with a green toy.",
+   "out": "a little boy is sitting and playing with a green toy",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.9494695087087069
+    ]
+   ],
+   "truth": [
+    "couch",
+    "person",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit0_0591",
+   "draft": "a white dog is running down a dirt path in a grassy field.",
+   "out": "a white sheep is running down a dirt path in a grassy field",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "sheep",
+     1.725939452314917
+    ]
+   ],
+   "truth": [
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit0_0610",
+   "draft": "a man in a blue shirt is sitting on a bench with a tennis racket and a helmet.",
+   "out": "a man in a blue shirt is sitting on a bench with a tennis racket",
+   "edits": [
+    [
+     "cut",
+     "helmet",
+     null,
+     0.8490883530477797
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "bench",
+    "bottle",
+    "cup",
+    "person",
+    "tennis racket"
+   ]
+  },
+  {
+   "id": "cocofit0_0623",
+   "draft": "a brown dog is sitting on a couch.",
+   "out": "a brown dog is sitting",
+   "edits": [
+    [
+     "cut",
+     "couch",
+     null,
+     0.5251816562824605
+    ]
+   ],
+   "truth": [
+    "chair",
+    "couch",
+    "dog",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit0_0646",
+   "draft": "a woman in a white shirt is riding a bike with a dog on her back.",
+   "out": "a woman in a white shirt is riding a bike with a cat on her back",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cat",
+     0.8738903940366866
+    ]
+   ],
+   "truth": [
+    "bicycle",
+    "cat",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0660",
+   "draft": "a group of horses graze in the snow.",
+   "out": "a group of sheep graze in the snow",
+   "edits": [
+    [
+     "swap",
+     "horse",
+     "sheep",
+     0.656042906716095
+    ]
+   ],
+   "truth": [
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit0_0673",
+   "draft": "a man in a black wetsuit is carrying a surfboard on the beach.",
+   "out": "a man is carrying a surfboard on the beach",
+   "edits": [
+    [
+     "cut",
+     "swimsuit",
+     null,
+     0.3015369510055077
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit0_0712",
+   "draft": "a woman in a gray dress is holding a tennis racket.",
+   "out": "a woman is holding a tennis racket",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.6858430630135472
+    ]
+   ],
+   "truth": [
+    "person",
+    "tennis racket"
+   ]
+  },
+  {
+   "id": "cocofit0_0714",
+   "draft": "a white fence and a blue bag are in front of a white fenced yard.",
+   "out": "a white fence are in front of a white fenced yard",
+   "edits": [
+    [
+     "cut",
+     "bag",
+     null,
+     0.06810033986368702
+    ]
+   ],
+   "truth": [
+    "chair",
+    "refrigerator",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit0_0740",
+   "draft": "a man in a blue shirt is standing in a kitchen.",
+   "out": "a man is standing in a kitchen",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.49340997096178807
+    ]
+   ],
+   "truth": [
+    "bench",
+    "bottle",
+    "microwave",
+    "oven",
+    "person",
+    "refrigerator",
+    "sink"
+   ]
+  },
+  {
+   "id": "cocofit0_0781",
+   "draft": "a woman in a green shirt is throwing a red frisbee at a little girl in a pink dress.",
+   "out": "a woman in a green shirt is throwing a red frisbee at a little girl",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.44591626047366795
+    ]
+   ],
+   "truth": [
+    "bench",
+    "frisbee",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0984",
+   "draft": "a man is standing in front of a white house with a brown dog in front of him.",
+   "out": "a man is standing in front of a white house in front of him",
+   "edits": [
+    [
+     "cut",
+     "dog",
+     null,
+     0.9205211126573322
+    ]
+   ],
+   "truth": [
+    "cat",
+    "kite",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit1_0033",
+   "draft": "a cake shaped like a train is sitting on a table.",
+   "out": "a cake shaped like a train is sitting",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.391676269807848
+    ]
+   ],
+   "truth": [
+    "cake",
+    "train"
+   ]
+  },
+  {
+   "id": "cocofit1_0195",
+   "draft": "a grey cat is licking its lips while sitting on a chair.",
+   "out": "a grey cat is licking its lips while sitting on a couch",
+   "edits": [
+    [
+     "swap",
+     "chair",
+     "couch",
+     0.4206110848332233
+    ]
+   ],
+   "truth": [
+    "bottle",
+    "cat"
+   ]
+  },
+  {
+   "id": "cocofit1_0229",
+   "draft": "a living room with a tv and a couch.",
+   "out": "a living room with a tv and a chair",
+   "edits": [
+    [
+     "swap",
+     "couch",
+     "chair",
+     0.021714465460967114
+    ]
+   ],
+   "truth": [
+    "apple",
+    "backpack",
+    "banana",
+    "bed",
+    "book",
+    "bowl",
+    "chair",
+    "couch",
+    "dining table",
+    "orange",
+    "remote",
+    "tv"
+   ]
+  },
+  {
+   "id": "cocofit1_0242",
+   "draft": "a fluffy cat is sitting in a stuffed animal chair.",
+   "out": "a fluffy cat is sitting",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.8745490692968536
+    ]
+   ],
+   "truth": [
+    "cat",
+    "chair",
+    "couch",
+    "elephant"
+   ]
+  },
+  {
+   "id": "cocofit1_0292",
+   "draft": "a street sign with a picture of a horse on it.",
+   "out": "a street sign with a picture of an elephant on it",
+   "edits": [
+    [
+     "swap",
+     "horse",
+     "elephant",
+     0.48550502210030566
+    ]
+   ],
+   "truth": [
+    "bus",
+    "dog",
+    "person",
+    "traffic light"
+   ]
+  },
+  {
+   "id": "cocofit1_0328",
+   "draft": "a plate of food with a book and a lemon on it.",
+   "out": "a plate of food with a lemon on it",
+   "edits": [
+    [
+     "cut",
+     "book",
+     null,
+     0.1917912492907663
+    ]
+   ],
+   "truth": [
+    "bowl",
+    "dining table",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit1_0381",
+   "draft": "a woman in a blue shirt is setting a table full of food.",
+   "out": "a woman is setting a table full of food",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.7126252847748042
+    ]
+   ],
+   "truth": [
+    "apple",
+    "bottle",
+    "bowl",
+    "cake",
+    "chair",
+    "dining table",
+    "fork",
+    "knife",
+    "microwave",
+    "person",
+    "pizza",
+    "spoon"
+   ]
+  },
+  {
+   "id": "cocofit1_0441",
+   "draft": "a group of trucks parked in a parking lot.",
+   "out": "a group of buses parked in a parking lot",
+   "edits": [
+    [
+     "swap",
+     "truck",
+     "bus",
+     0.04472331464404844
+    ]
+   ],
+   "truth": [
+    "bus",
+    "car",
+    "person",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit1_0481",
+   "draft": "a man in a black wetsuit is surfing on a white surfboard.",
+   "out": "a man is surfing on a white surfboard",
+   "edits": [
+    [
+     "cut",
+     "swimsuit",
+     null,
+     0.3139265564869378
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit1_0500",
+   "draft": "a girl in a pink shirt and a girl in a white headband are sitting at a table with two slices of pizza.",
+   "out": "a girl in a pink shirt and a girl are sitting at a table with two slices of pizza",
+   "edits": [
+    [
+     "cut",
+     "headband",
+     null,
+     0.8328266581774444
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "person",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit1_0579",
+   "draft": "a man wearing a white shirt and a white shirt with a red chair in the background.",
+   "out": "a man wearing a white shirt and a white shirt in the background",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.15377127032256788
+    ]
+   ],
+   "truth": [
+    "book",
+    "chair",
+    "person",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit1_0653",
+   "draft": "a group of people are sitting at a table on a train.",
+   "out": "a group of people are sitting at a table on a car",
+   "edits": [
+    [
+     "swap",
+     "train",
+     "car",
+     0.16976447764986147
+    ]
+   ],
+   "truth": [
+    "chair",
+    "cup",
+    "dining table",
+    "person",
+    "train",
+    "wine glass"
+   ]
+  },
+  {
+   "id": "cocofit1_0698",
+   "draft": "a woman in a brown dress is holding an orange and white umbrella.",
+   "out": "a woman is holding an orange and white umbrella",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.10213920028540158
+    ]
+   ],
+   "truth": [
+    "handbag",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit1_0772",
+   "draft": "a man in a white shirt is sleeping on a bed.",
+   "out": "a man is sleeping on a bed",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.38277888706979557
+    ]
+   ],
+   "truth": [
+    "bed",
+    "cell phone",
+    "cup",
+    "dining table"
+   ]
+  },
+  {
+   "id": "cocofit1_0789",
+   "draft": "a brown teddy bear is sitting on a brown chair in front of a blue and white wave wall.",
+   "out": "a brown teddy bear is sitting in front of a blue and white wave wall",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.10723680276166958
+    ]
+   ],
+   "truth": [
+    "bear",
+    "chair",
+    "surfboard",
+    "teddy bear",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit1_0791",
+   "draft": "a man in a black shirt rides a red surfboard on a green wave.",
+   "out": "a man rides a red surfboard on a green wave",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.11422677752744481
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit1_0809",
+   "draft": "a man wearing glasses and a white shirt is smoking a cigarette.",
+   "out": "a man wearing glasses and a white shirt",
+   "edits": [
+    [
+     "cut",
+     "cigarette",
+     null,
+     0.25339140897061396
+    ]
+   ],
+   "truth": [
+    "person",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit1_0847",
+   "draft": "two brown horses wearing purple sweaters stand behind a stone wall.",
+   "out": "two brown horses wearing purple shirts stand",
+   "edits": [
+    [
+     "swap",
+     "sweater",
+     "shirt",
+     1.5050572554997648
+    ],
+    [
+     "cut",
+     "wall",
+     null,
+     0.3293190052646505
+    ]
+   ],
+   "truth": [
+    "horse",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit1_0903",
+   "draft": "a little girl in a red dress is smiling and holding a toothbrush.",
+   "out": "a little girl is smiling and holding a toothbrush",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.5663803091389541
+    ]
+   ],
+   "truth": [
+    "chair",
+    "person",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit1_0910",
+   "draft": "a person is doing a trick in the air on a skateboard.",
+   "out": "a person is doing a trick in the air",
+   "edits": [
+    [
+     "cut",
+     "skateboard",
+     null,
+     0.06552949667944186
+    ]
+   ],
+   "truth": [
+    "airplane",
+    "car"
+   ]
+  },
+  {
+   "id": "cocofit1_0924",
+   "draft": "a room with a couch and a computer desk.",
+   "out": "a room with a bed and a computer desk",
+   "edits": [
+    [
+     "swap",
+     "couch",
+     "bed",
+     0.7474674671426204
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "bed",
+    "book",
+    "bottle",
+    "chair",
+    "dining table",
+    "handbag",
+    "person",
+    "suitcase"
+   ]
+  },
+  {
+   "id": "cocofit1_0930",
+   "draft": "a man is riding a white horse with a dog on a leash.",
+   "out": "a man is riding a white horse with a dog",
+   "edits": [
+    [
+     "cut",
+     "leash",
+     null,
+     0.5183975349641415
+    ]
+   ],
+   "truth": [
+    "dog",
+    "horse",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit1_0961",
+   "draft": "two zebras stand in front of purple flowers.",
+   "out": "two zebras stand in front of purple trees",
+   "edits": [
+    [
+     "swap",
+     "flower",
+     "tree",
+     1.479553176206653
+    ]
+   ],
+   "truth": [
+    "zebra"
+   ]
+  },
+  {
+   "id": "cocofit1_0978",
+   "draft": "a white cat is sitting on a white chair next to a flowering tree.",
+   "out": "a white cat is sitting on a white chair",
+   "edits": [
+    [
+     "cut",
+     "tree",
+     null,
+     0.6382268020929129
+    ]
+   ],
+   "truth": [
+    "cat",
+    "chair",
+    "potted plant",
+    "vase"
+   ]
+  },
+  {
+   "id": "cocofit2_0078",
+   "draft": "a man in a black wetsuit is surfing on a yellow surfboard.",
+   "out": "a man is surfing on a yellow surfboard",
+   "edits": [
+    [
+     "cut",
+     "swimsuit",
+     null,
+     0.44578496702401305
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0081",
+   "draft": "an old woman with a green plaid umbrella is standing on a stone wall.",
+   "out": "an old woman with a green plaid umbrella is standing",
+   "edits": [
+    [
+     "cut",
+     "wall",
+     null,
+     0.5303625487822535
+    ]
+   ],
+   "truth": [
+    "handbag",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit2_0110",
+   "draft": "a rack of donuts with chocolate frosting and sprinklers.",
+   "out": "a rack of donuts with chocolate frosting",
+   "edits": [
+    [
+     "cut",
+     "sprinkler",
+     null,
+     0.790378523487123
+    ]
+   ],
+   "truth": [
+    "donut"
+   ]
+  },
+  {
+   "id": "cocofit2_0182",
+   "draft": "a bedroom with a bed and a chair.",
+   "out": "a bedroom with a bed",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.21734211317765306
+    ]
+   ],
+   "truth": [
+    "bed",
+    "chair",
+    "person",
+    "refrigerator"
+   ]
+  },
+  {
+   "id": "cocofit2_0187",
+   "draft": "two horses graze in a field with a mountain in the background.",
+   "out": "two cows graze in a field with a mountain in the background",
+   "edits": [
+    [
+     "swap",
+     "horse",
+     "cow",
+     1.2299392081267595
+    ]
+   ],
+   "truth": [
+    "cow",
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit2_0193",
+   "draft": "a man in a black shirt and white shorts stands next to a white surfboard.",
+   "out": "a man in white shorts stands next to a white surfboard",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.6179410145943247
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0225",
+   "draft": "a white peacock and a peacock on a white bench.",
+   "out": "a white peacock and a peacock on a white chair",
+   "edits": [
+    [
+     "swap",
+     "bench",
+     "chair",
+     0.18529551772569763
+    ]
+   ],
+   "truth": [
+    "bench",
+    "bird",
+    "chair",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0333",
+   "draft": "a man in a blue hoodie is sitting on a bench and using a laptop.",
+   "out": "a man in a blue jacket is sitting on a bench and using a laptop",
+   "edits": [
+    [
+     "swap",
+     "sweater",
+     "jacket",
+     0.02812053545363491
+    ]
+   ],
+   "truth": [
+    "bench",
+    "handbag",
+    "laptop",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0337",
+   "draft": "a black bus is driving down the road in front of a mountain.",
+   "out": "a black truck is driving down the road in front of a mountain",
+   "edits": [
+    [
+     "swap",
+     "bus",
+     "truck",
+     1.7928492163399734
+    ]
+   ],
+   "truth": [
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0386",
+   "draft": "a group of old motorcycles parked in a garage.",
+   "out": "a group of old bicycles parked in a garage",
+   "edits": [
+    [
+     "swap",
+     "motorcycle",
+     "bicycle",
+     0.11093637373676613
+    ]
+   ],
+   "truth": [
+    "bicycle",
+    "motorcycle",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0431",
+   "draft": "a man in a white shirt is standing next to a blue and yellow street sign.",
+   "out": "a man is standing next to a blue and yellow street sign",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.4815013887015387
+    ]
+   ],
+   "truth": [
+    "bicycle"
+   ]
+  },
+  {
+   "id": "cocofit2_0445",
+   "draft": "a woman in an orange shirt is preparing to cut up a piece of meat.",
+   "out": "a woman is preparing to cut up a piece of meat",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.13214011971348516
+    ]
+   ],
+   "truth": [
+    "chair",
+    "dining table",
+    "knife",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0533",
+   "draft": "an orange cat is sitting on a white paper towel.",
+   "out": "an orange cat is sitting",
+   "edits": [
+    [
+     "cut",
+     "towel",
+     null,
+     0.5354595486874997
+    ]
+   ],
+   "truth": [
+    "banana",
+    "cat",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit2_0595",
+   "draft": "a woman in a black dress is standing on the beach at sunset.",
+   "out": "a woman is standing on the beach at sunset",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.4753027133536746
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0605",
+   "draft": "a man in a wheel chair is helping a boy in a wheelchair get ready to play baseball.",
+   "out": "a man is helping a boy in a wheelchair get ready to play baseball",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.53237357395028
+    ]
+   ],
+   "truth": [
+    "baseball bat",
+    "bench",
+    "bus",
+    "car",
+    "chair",
+    "person",
+    "sports ball",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0624",
+   "draft": "a group of people standing around a red truck with luggage on the bed.",
+   "out": "a group of people standing around a red truck with luggage",
+   "edits": [
+    [
+     "cut",
+     "bed",
+     null,
+     0.8036096344200405
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "car",
+    "person",
+    "suitcase",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0721",
+   "draft": "a white plate with a pizza and a green leaf on top.",
+   "out": "a white plate with a pizza on top",
+   "edits": [
+    [
+     "cut",
+     "leaf",
+     null,
+     0.767958384366199
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "fork",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit2_0775",
+   "draft": "a black laptop computer is open on a bed.",
+   "out": "a black laptop computer is open",
+   "edits": [
+    [
+     "cut",
+     "bed",
+     null,
+     0.3659919447364721
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "laptop",
+    "person",
+    "tv"
+   ]
+  },
+  {
+   "id": "cocofit2_0798",
+   "draft": "a man in a yellow vest is sitting on a motorcycle.",
+   "out": "a man is sitting on a motorcycle",
+   "edits": [
+    [
+     "cut",
+     "vest",
+     null,
+     0.04799907127476011
+    ]
+   ],
+   "truth": [
+    "car",
+    "motorcycle",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0859",
+   "draft": "a group of people are riding on the back of a bus down a mountain road.",
+   "out": "a group of people are riding on the back of a truck down a mountain road",
+   "edits": [
+    [
+     "swap",
+     "bus",
+     "truck",
+     1.3296952339012345
+    ]
+   ],
+   "truth": [
+    "bus",
+    "car",
+    "person",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0885",
+   "draft": "a little girl in a pink dress is riding a blue motorcycle.",
+   "out": "a little girl is riding a blue motorcycle",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.6090651743116762
+    ]
+   ],
+   "truth": [
+    "motorcycle",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0991",
+   "draft": "a black and white dog is jumping over a fence.",
+   "out": "a black and white cow is jumping over a fence",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cow",
+     0.1391500118941913
+    ]
+   ],
+   "truth": [
+    "cow",
+    "dog",
+    "horse"
+   ]
+  }
+ ],
+ "U-cut": [
+  {
+   "id": "cocofit0_0053",
+   "draft": "a statue of a man in a hat and coat is sitting on a bench.",
+   "out": "a statue of a man in a hat and coat is sitting",
+   "edits": [
+    [
+     "cut",
+     "bench",
+     null,
+     0.4523309744422995
+    ]
+   ],
+   "truth": [
+    "car",
+    "clock",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0063",
+   "draft": "a can of campbell campbell and a banana on a table.",
+   "out": "a can of campbell campbell and a banana",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.9201428298768493
+    ]
+   ],
+   "truth": [
+    "banana"
+   ]
+  },
+  {
+   "id": "cocofit0_0104",
+   "draft": "a man in jeans is sitting on a wooden bench.",
+   "out": "a man is sitting on a wooden bench",
+   "edits": [
+    [
+     "cut",
+     "pants",
+     null,
+     0.24483111155252735
+    ]
+   ],
+   "truth": [
+    "bench",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0105",
+   "draft": "a woman is holding an umbrella over a table covered with a black cloth.",
+   "out": "a woman is holding an umbrella covered with a black cloth",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.06169014883902857
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0135",
+   "draft": "a woman in a striped dress is holding an umbrella.",
+   "out": "a woman is holding an umbrella",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.3529812469874275
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "car",
+    "handbag",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0159",
+   "draft": "a man in a black vest and glasses is standing in front of a round mirror.",
+   "out": "a man in glasses is standing in front of a round mirror",
+   "edits": [
+    [
+     "cut",
+     "vest",
+     null,
+     0.6060279628715841
+    ]
+   ],
+   "truth": [
+    "person",
+    "potted plant",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit0_0216",
+   "draft": "a little girl is sitting on a striped chair with a stuffed animal.",
+   "out": "a little girl is sitting with a stuffed animal",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.4731495051522806
+    ]
+   ],
+   "truth": [
+    "bear",
+    "chair",
+    "person",
+    "teddy bear"
+   ]
+  },
+  {
+   "id": "cocofit0_0229",
+   "draft": "a woman is playing with a yellow ball on the beach.",
+   "out": "a woman is playing on the beach",
+   "edits": [
+    [
+     "cut",
+     "ball",
+     null,
+     0.3173437739039656
+    ]
+   ],
+   "truth": [
+    "frisbee",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0244",
+   "draft": "two elephants wearing red hats and carrying red umbrellas on their heads.",
+   "out": "two elephants and carrying red umbrellas on their heads",
+   "edits": [
+    [
+     "cut",
+     "hat",
+     null,
+     0.16602396236695094
+    ]
+   ],
+   "truth": [
+    "bench",
+    "elephant",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0298",
+   "draft": "a boy in a sweater is drinking from a bottle.",
+   "out": "a boy in a sweater is drinking",
+   "edits": [
+    [
+     "cut",
+     "bottle",
+     null,
+     0.2967414301417226
+    ]
+   ],
+   "truth": [
+    "bed",
+    "book",
+    "person",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit0_0319",
+   "draft": "a black and white dog is laying on a table with a red leash in its mouth.",
+   "out": "a black and white dog is laying with a red leash in its mouth",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.29501022579322644
+    ]
+   ],
+   "truth": [
+    "bench",
+    "dog"
+   ]
+  },
+  {
+   "id": "cocofit0_0421",
+   "draft": "a pizza is sitting on a wooden table.",
+   "out": "a pizza is sitting",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.6034702791265937
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit0_0507",
+   "draft": "a bathroom with a white sink and a black dog on the wall.",
+   "out": "a bathroom with a white sink on the wall",
+   "edits": [
+    [
+     "cut",
+     "dog",
+     null,
+     0.3326530632322602
+    ]
+   ],
+   "truth": [
+    "bottle",
+    "cup",
+    "horse",
+    "person",
+    "sink",
+    "toilet",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit0_0549",
+   "draft": "a little boy is sitting in a chair and playing with a green toy.",
+   "out": "a little boy is sitting and playing with a green toy",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.9494695087087069
+    ]
+   ],
+   "truth": [
+    "couch",
+    "person",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit0_0610",
+   "draft": "a man in a blue shirt is sitting on a bench with a tennis racket and a helmet.",
+   "out": "a man in a blue shirt is sitting on a bench with a tennis racket",
+   "edits": [
+    [
+     "cut",
+     "helmet",
+     null,
+     0.8490883530477797
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "bench",
+    "bottle",
+    "cup",
+    "person",
+    "tennis racket"
+   ]
+  },
+  {
+   "id": "cocofit0_0623",
+   "draft": "a brown dog is sitting on a couch.",
+   "out": "a brown dog is sitting",
+   "edits": [
+    [
+     "cut",
+     "couch",
+     null,
+     0.5251816562824605
+    ]
+   ],
+   "truth": [
+    "chair",
+    "couch",
+    "dog",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit0_0646",
+   "draft": "a woman in a white shirt is riding a bike with a dog on her back.",
+   "out": "a woman in a white shirt is riding a bike on her back",
+   "edits": [
+    [
+     "cut",
+     "dog",
+     null,
+     0.4215383798556468
+    ]
+   ],
+   "truth": [
+    "bicycle",
+    "cat",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0673",
+   "draft": "a man in a black wetsuit is carrying a surfboard on the beach.",
+   "out": "a man is carrying a surfboard on the beach",
+   "edits": [
+    [
+     "cut",
+     "swimsuit",
+     null,
+     0.3015369510055077
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit0_0712",
+   "draft": "a woman in a gray dress is holding a tennis racket.",
+   "out": "a woman is holding a tennis racket",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.6858430630135472
+    ]
+   ],
+   "truth": [
+    "person",
+    "tennis racket"
+   ]
+  },
+  {
+   "id": "cocofit0_0714",
+   "draft": "a white fence and a blue bag are in front of a white fenced yard.",
+   "out": "a white fence are in front of a white fenced yard",
+   "edits": [
+    [
+     "cut",
+     "bag",
+     null,
+     0.06810033986368702
+    ]
+   ],
+   "truth": [
+    "chair",
+    "refrigerator",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit0_0740",
+   "draft": "a man in a blue shirt is standing in a kitchen.",
+   "out": "a man is standing in a kitchen",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.49340997096178807
+    ]
+   ],
+   "truth": [
+    "bench",
+    "bottle",
+    "microwave",
+    "oven",
+    "person",
+    "refrigerator",
+    "sink"
+   ]
+  },
+  {
+   "id": "cocofit0_0781",
+   "draft": "a woman in a green shirt is throwing a red frisbee at a little girl in a pink dress.",
+   "out": "a woman in a green shirt is throwing a red frisbee at a little girl",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.44591626047366795
+    ]
+   ],
+   "truth": [
+    "bench",
+    "frisbee",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0984",
+   "draft": "a man is standing in front of a white house with a brown dog in front of him.",
+   "out": "a man is standing in front of a white house in front of him",
+   "edits": [
+    [
+     "cut",
+     "dog",
+     null,
+     0.9205211126573322
+    ]
+   ],
+   "truth": [
+    "cat",
+    "kite",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit1_0033",
+   "draft": "a cake shaped like a train is sitting on a table.",
+   "out": "a cake shaped like a train is sitting",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.391676269807848
+    ]
+   ],
+   "truth": [
+    "cake",
+    "train"
+   ]
+  },
+  {
+   "id": "cocofit1_0195",
+   "draft": "a grey cat is licking its lips while sitting on a chair.",
+   "out": "a grey cat is licking its lips while sitting",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.28459889101497937
+    ]
+   ],
+   "truth": [
+    "bottle",
+    "cat"
+   ]
+  },
+  {
+   "id": "cocofit1_0242",
+   "draft": "a fluffy cat is sitting in a stuffed animal chair.",
+   "out": "a fluffy cat is sitting",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.8745490692968536
+    ]
+   ],
+   "truth": [
+    "cat",
+    "chair",
+    "couch",
+    "elephant"
+   ]
+  },
+  {
+   "id": "cocofit1_0328",
+   "draft": "a plate of food with a book and a lemon on it.",
+   "out": "a plate of food with a lemon on it",
+   "edits": [
+    [
+     "cut",
+     "book",
+     null,
+     0.1917912492907663
+    ]
+   ],
+   "truth": [
+    "bowl",
+    "dining table",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit1_0381",
+   "draft": "a woman in a blue shirt is setting a table full of food.",
+   "out": "a woman is setting a table full of food",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.7126252847748042
+    ]
+   ],
+   "truth": [
+    "apple",
+    "bottle",
+    "bowl",
+    "cake",
+    "chair",
+    "dining table",
+    "fork",
+    "knife",
+    "microwave",
+    "person",
+    "pizza",
+    "spoon"
+   ]
+  },
+  {
+   "id": "cocofit1_0481",
+   "draft": "a man in a black wetsuit is surfing on a white surfboard.",
+   "out": "a man is surfing on a white surfboard",
+   "edits": [
+    [
+     "cut",
+     "swimsuit",
+     null,
+     0.3139265564869378
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit1_0500",
+   "draft": "a girl in a pink shirt and a girl in a white headband are sitting at a table with two slices of pizza.",
+   "out": "a girl in a pink shirt and a girl are sitting at a table with two slices of pizza",
+   "edits": [
+    [
+     "cut",
+     "headband",
+     null,
+     0.8328266581774444
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "person",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit1_0579",
+   "draft": "a man wearing a white shirt and a white shirt with a red chair in the background.",
+   "out": "a man wearing a white shirt and a white shirt in the background",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.15377127032256788
+    ]
+   ],
+   "truth": [
+    "book",
+    "chair",
+    "person",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit1_0698",
+   "draft": "a woman in a brown dress is holding an orange and white umbrella.",
+   "out": "a woman is holding an orange and white umbrella",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.10213920028540158
+    ]
+   ],
+   "truth": [
+    "handbag",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit1_0772",
+   "draft": "a man in a white shirt is sleeping on a bed.",
+   "out": "a man is sleeping on a bed",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.38277888706979557
+    ]
+   ],
+   "truth": [
+    "bed",
+    "cell phone",
+    "cup",
+    "dining table"
+   ]
+  },
+  {
+   "id": "cocofit1_0789",
+   "draft": "a brown teddy bear is sitting on a brown chair in front of a blue and white wave wall.",
+   "out": "a brown teddy bear is sitting in front of a blue and white wave wall",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.10723680276166958
+    ]
+   ],
+   "truth": [
+    "bear",
+    "chair",
+    "surfboard",
+    "teddy bear",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit1_0791",
+   "draft": "a man in a black shirt rides a red surfboard on a green wave.",
+   "out": "a man rides a red surfboard on a green wave",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.11422677752744481
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit1_0809",
+   "draft": "a man wearing glasses and a white shirt is smoking a cigarette.",
+   "out": "a man wearing glasses and a white shirt",
+   "edits": [
+    [
+     "cut",
+     "cigarette",
+     null,
+     0.25339140897061396
+    ]
+   ],
+   "truth": [
+    "person",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit1_0847",
+   "draft": "two brown horses wearing purple sweaters stand behind a stone wall.",
+   "out": "two brown horses stand",
+   "edits": [
+    [
+     "cut",
+     "sweater",
+     null,
+     0.7540701501949251
+    ],
+    [
+     "cut",
+     "wall",
+     null,
+     0.3293190052646505
+    ]
+   ],
+   "truth": [
+    "horse",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit1_0903",
+   "draft": "a little girl in a red dress is smiling and holding a toothbrush.",
+   "out": "a little girl is smiling and holding a toothbrush",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.5663803091389541
+    ]
+   ],
+   "truth": [
+    "chair",
+    "person",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit1_0910",
+   "draft": "a person is doing a trick in the air on a skateboard.",
+   "out": "a person is doing a trick in the air",
+   "edits": [
+    [
+     "cut",
+     "skateboard",
+     null,
+     0.06552949667944186
+    ]
+   ],
+   "truth": [
+    "airplane",
+    "car"
+   ]
+  },
+  {
+   "id": "cocofit1_0924",
+   "draft": "a room with a couch and a computer desk.",
+   "out": "a room with a computer desk",
+   "edits": [
+    [
+     "cut",
+     "couch",
+     null,
+     0.39674241158954804
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "bed",
+    "book",
+    "bottle",
+    "chair",
+    "dining table",
+    "handbag",
+    "person",
+    "suitcase"
+   ]
+  },
+  {
+   "id": "cocofit1_0930",
+   "draft": "a man is riding a white horse with a dog on a leash.",
+   "out": "a man is riding a white horse with a dog",
+   "edits": [
+    [
+     "cut",
+     "leash",
+     null,
+     0.5183975349641415
+    ]
+   ],
+   "truth": [
+    "dog",
+    "horse",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit1_0978",
+   "draft": "a white cat is sitting on a white chair next to a flowering tree.",
+   "out": "a white cat is sitting on a white chair",
+   "edits": [
+    [
+     "cut",
+     "tree",
+     null,
+     0.6382268020929129
+    ]
+   ],
+   "truth": [
+    "cat",
+    "chair",
+    "potted plant",
+    "vase"
+   ]
+  },
+  {
+   "id": "cocofit2_0078",
+   "draft": "a man in a black wetsuit is surfing on a yellow surfboard.",
+   "out": "a man is surfing on a yellow surfboard",
+   "edits": [
+    [
+     "cut",
+     "swimsuit",
+     null,
+     0.44578496702401305
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0081",
+   "draft": "an old woman with a green plaid umbrella is standing on a stone wall.",
+   "out": "an old woman with a green plaid umbrella is standing",
+   "edits": [
+    [
+     "cut",
+     "wall",
+     null,
+     0.5303625487822535
+    ]
+   ],
+   "truth": [
+    "handbag",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit2_0110",
+   "draft": "a rack of donuts with chocolate frosting and sprinklers.",
+   "out": "a rack of donuts with chocolate frosting",
+   "edits": [
+    [
+     "cut",
+     "sprinkler",
+     null,
+     0.790378523487123
+    ]
+   ],
+   "truth": [
+    "donut"
+   ]
+  },
+  {
+   "id": "cocofit2_0182",
+   "draft": "a bedroom with a bed and a chair.",
+   "out": "a bedroom with a bed",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.21734211317765306
+    ]
+   ],
+   "truth": [
+    "bed",
+    "chair",
+    "person",
+    "refrigerator"
+   ]
+  },
+  {
+   "id": "cocofit2_0193",
+   "draft": "a man in a black shirt and white shorts stands next to a white surfboard.",
+   "out": "a man in white shorts stands next to a white surfboard",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.6179410145943247
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0431",
+   "draft": "a man in a white shirt is standing next to a blue and yellow street sign.",
+   "out": "a man is standing next to a blue and yellow street sign",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.4815013887015387
+    ]
+   ],
+   "truth": [
+    "bicycle"
+   ]
+  },
+  {
+   "id": "cocofit2_0445",
+   "draft": "a woman in an orange shirt is preparing to cut up a piece of meat.",
+   "out": "a woman is preparing to cut up a piece of meat",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.13214011971348516
+    ]
+   ],
+   "truth": [
+    "chair",
+    "dining table",
+    "knife",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0533",
+   "draft": "an orange cat is sitting on a white paper towel.",
+   "out": "an orange cat is sitting",
+   "edits": [
+    [
+     "cut",
+     "towel",
+     null,
+     0.5354595486874997
+    ]
+   ],
+   "truth": [
+    "banana",
+    "cat",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit2_0595",
+   "draft": "a woman in a black dress is standing on the beach at sunset.",
+   "out": "a woman is standing on the beach at sunset",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.4753027133536746
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0605",
+   "draft": "a man in a wheel chair is helping a boy in a wheelchair get ready to play baseball.",
+   "out": "a man is helping a boy in a wheelchair get ready to play baseball",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.53237357395028
+    ]
+   ],
+   "truth": [
+    "baseball bat",
+    "bench",
+    "bus",
+    "car",
+    "chair",
+    "person",
+    "sports ball",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0624",
+   "draft": "a group of people standing around a red truck with luggage on the bed.",
+   "out": "a group of people standing around a red truck with luggage",
+   "edits": [
+    [
+     "cut",
+     "bed",
+     null,
+     0.8036096344200405
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "car",
+    "person",
+    "suitcase",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0721",
+   "draft": "a white plate with a pizza and a green leaf on top.",
+   "out": "a white plate with a pizza on top",
+   "edits": [
+    [
+     "cut",
+     "leaf",
+     null,
+     0.767958384366199
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "fork",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit2_0775",
+   "draft": "a black laptop computer is open on a bed.",
+   "out": "a black laptop computer is open",
+   "edits": [
+    [
+     "cut",
+     "bed",
+     null,
+     0.3659919447364721
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "laptop",
+    "person",
+    "tv"
+   ]
+  },
+  {
+   "id": "cocofit2_0798",
+   "draft": "a man in a yellow vest is sitting on a motorcycle.",
+   "out": "a man is sitting on a motorcycle",
+   "edits": [
+    [
+     "cut",
+     "vest",
+     null,
+     0.04799907127476011
+    ]
+   ],
+   "truth": [
+    "car",
+    "motorcycle",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0859",
+   "draft": "a group of people are riding on the back of a bus down a mountain road.",
+   "out": "a group of people are riding down a mountain road",
+   "edits": [
+    [
+     "cut",
+     "bus",
+     null,
+     0.39699146941685126
+    ]
+   ],
+   "truth": [
+    "bus",
+    "car",
+    "person",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0885",
+   "draft": "a little girl in a pink dress is riding a blue motorcycle.",
+   "out": "a little girl is riding a blue motorcycle",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.6090651743116762
+    ]
+   ],
+   "truth": [
+    "motorcycle",
+    "person"
+   ]
+  }
+ ],
+ "U-img": [
+  {
+   "id": "cocofit0_0053",
+   "draft": "a statue of a man in a hat and coat is sitting on a bench.",
+   "out": "a statue of a man in a hat and coat is sitting",
+   "edits": [
+    [
+     "cut",
+     "bench",
+     null,
+     0.4523309744422995
+    ]
+   ],
+   "truth": [
+    "car",
+    "clock",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0063",
+   "draft": "a can of campbell campbell and a banana on a table.",
+   "out": "a can of campbell campbell and a banana",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.9201428298768493
+    ]
+   ],
+   "truth": [
+    "banana"
+   ]
+  },
+  {
+   "id": "cocofit0_0104",
+   "draft": "a man in jeans is sitting on a wooden bench.",
+   "out": "a man is sitting on a wooden bench",
+   "edits": [
+    [
+     "cut",
+     "pants",
+     null,
+     0.24483111155252735
+    ]
+   ],
+   "truth": [
+    "bench",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0105",
+   "draft": "a woman is holding an umbrella over a table covered with a black cloth.",
+   "out": "a woman is holding an umbrella covered with a black cloth",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.06169014883902857
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0127",
+   "draft": "a man is driving a bus through the woods.",
+   "out": "a man is driving a train through the woods",
+   "edits": [
+    [
+     "swap",
+     "bus",
+     "train",
+     0.5039043388814184
+    ]
+   ],
+   "truth": [
+    "chair",
+    "person",
+    "train"
+   ]
+  },
+  {
+   "id": "cocofit0_0135",
+   "draft": "a woman in a striped dress is holding an umbrella.",
+   "out": "a woman in a striped suit is holding an umbrella",
+   "edits": [
+    [
+     "swap",
+     "dress",
+     "suit",
+     1.297880071700099
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "car",
+    "handbag",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0146",
+   "draft": "a blue and red parking meter with a picture of two dogs on it.",
+   "out": "a blue and red parking meter with a picture of two cats on it",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cat",
+     1.6450764143422671
+    ]
+   ],
+   "truth": [
+    "cat",
+    "parking meter"
+   ]
+  },
+  {
+   "id": "cocofit0_0159",
+   "draft": "a man in a black vest and glasses is standing in front of a round mirror.",
+   "out": "a man in glasses is standing in front of a round mirror",
+   "edits": [
+    [
+     "cut",
+     "vest",
+     null,
+     0.6060279628715841
+    ]
+   ],
+   "truth": [
+    "person",
+    "potted plant",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit0_0216",
+   "draft": "a little girl is sitting on a striped chair with a stuffed animal.",
+   "out": "a little girl is sitting on a striped couch with a stuffed animal",
+   "edits": [
+    [
+     "swap",
+     "chair",
+     "couch",
+     1.1061195806760664
+    ]
+   ],
+   "truth": [
+    "bear",
+    "chair",
+    "person",
+    "teddy bear"
+   ]
+  },
+  {
+   "id": "cocofit0_0229",
+   "draft": "a woman is playing with a yellow ball on the beach.",
+   "out": "a woman is playing on the beach",
+   "edits": [
+    [
+     "cut",
+     "ball",
+     null,
+     0.3173437739039656
+    ]
+   ],
+   "truth": [
+    "frisbee",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0244",
+   "draft": "two elephants wearing red hats and carrying red umbrellas on their heads.",
+   "out": "two elephants and carrying red umbrellas on their heads",
+   "edits": [
+    [
+     "cut",
+     "hat",
+     null,
+     0.16602396236695094
+    ]
+   ],
+   "truth": [
+    "bench",
+    "elephant",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0298",
+   "draft": "a boy in a sweater is drinking from a bottle.",
+   "out": "a boy in a sweater is drinking",
+   "edits": [
+    [
+     "cut",
+     "bottle",
+     null,
+     0.2967414301417226
+    ]
+   ],
+   "truth": [
+    "bed",
+    "book",
+    "person",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit0_0319",
+   "draft": "a black and white dog is laying on a table with a red leash in its mouth.",
+   "out": "a black and white dog is laying with a red leash in its mouth",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.29501022579322644
+    ]
+   ],
+   "truth": [
+    "bench",
+    "dog"
+   ]
+  },
+  {
+   "id": "cocofit0_0421",
+   "draft": "a pizza is sitting on a wooden table.",
+   "out": "a pizza is sitting",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.6034702791265937
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit0_0507",
+   "draft": "a bathroom with a white sink and a black dog on the wall.",
+   "out": "a bathroom with a white sink and a black horse on the wall",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "horse",
+     0.6783218108530249
+    ]
+   ],
+   "truth": [
+    "bottle",
+    "cup",
+    "horse",
+    "person",
+    "sink",
+    "toilet",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit0_0547",
+   "draft": "a brown dog is standing on a rock wall.",
+   "out": "a brown sheep is standing on a rock wall",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "sheep",
+     0.8443485995225244
+    ]
+   ],
+   "truth": [
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit0_0549",
+   "draft": "a little boy is sitting in a chair and playing with a green toy.",
+   "out": "a little boy is sitting and playing with a green toy",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.9494695087087069
+    ]
+   ],
+   "truth": [
+    "couch",
+    "person",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit0_0561",
+   "draft": "there is a train with a bunch of sheep on the tracks.",
+   "out": "there is a train with a bunch of horse on the tracks",
+   "edits": [
+    [
+     "swap",
+     "sheep",
+     "horse",
+     0.008223127799616536
+    ]
+   ],
+   "truth": [
+    "horse",
+    "person",
+    "sheep",
+    "train"
+   ]
+  },
+  {
+   "id": "cocofit0_0591",
+   "draft": "a white dog is running down a dirt path in a grassy field.",
+   "out": "a white sheep is running down a dirt path in a grassy field",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "sheep",
+     1.9201852516261024
+    ]
+   ],
+   "truth": [
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit0_0610",
+   "draft": "a man in a blue shirt is sitting on a bench with a tennis racket and a helmet.",
+   "out": "a man in a blue shirt is sitting on a bench with a tennis racket",
+   "edits": [
+    [
+     "cut",
+     "helmet",
+     null,
+     0.8490883530477797
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "bench",
+    "bottle",
+    "cup",
+    "person",
+    "tennis racket"
+   ]
+  },
+  {
+   "id": "cocofit0_0623",
+   "draft": "a brown dog is sitting on a couch.",
+   "out": "a brown dog is sitting",
+   "edits": [
+    [
+     "cut",
+     "couch",
+     null,
+     0.5251816562824605
+    ]
+   ],
+   "truth": [
+    "chair",
+    "couch",
+    "dog",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit0_0646",
+   "draft": "a woman in a white shirt is riding a bike with a dog on her back.",
+   "out": "a woman in a white shirt is riding a bike with a cat on her back",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cat",
+     1.1678644801774465
+    ]
+   ],
+   "truth": [
+    "bicycle",
+    "cat",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0660",
+   "draft": "a group of horses graze in the snow.",
+   "out": "a group of sheep graze in the snow",
+   "edits": [
+    [
+     "swap",
+     "horse",
+     "sheep",
+     1.202687585751434
+    ]
+   ],
+   "truth": [
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit0_0673",
+   "draft": "a man in a black wetsuit is carrying a surfboard on the beach.",
+   "out": "a man is carrying a surfboard on the beach",
+   "edits": [
+    [
+     "cut",
+     "swimsuit",
+     null,
+     0.3015369510055077
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit0_0712",
+   "draft": "a woman in a gray dress is holding a tennis racket.",
+   "out": "a woman is holding a tennis racket",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.6858430630135472
+    ]
+   ],
+   "truth": [
+    "person",
+    "tennis racket"
+   ]
+  },
+  {
+   "id": "cocofit0_0714",
+   "draft": "a white fence and a blue bag are in front of a white fenced yard.",
+   "out": "a white fence are in front of a white fenced yard",
+   "edits": [
+    [
+     "cut",
+     "bag",
+     null,
+     0.06810033986368702
+    ]
+   ],
+   "truth": [
+    "chair",
+    "refrigerator",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit0_0740",
+   "draft": "a man in a blue shirt is standing in a kitchen.",
+   "out": "a man is standing in a kitchen",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.49340997096178807
+    ]
+   ],
+   "truth": [
+    "bench",
+    "bottle",
+    "microwave",
+    "oven",
+    "person",
+    "refrigerator",
+    "sink"
+   ]
+  },
+  {
+   "id": "cocofit0_0781",
+   "draft": "a woman in a green shirt is throwing a red frisbee at a little girl in a pink dress.",
+   "out": "a woman in a green shirt is throwing a red frisbee at a little girl",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.44591626047366795
+    ]
+   ],
+   "truth": [
+    "bench",
+    "frisbee",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0984",
+   "draft": "a man is standing in front of a white house with a brown dog in front of him.",
+   "out": "a man is standing in front of a white house with a brown cat in front of him",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cat",
+     1.4227708951326279
+    ]
+   ],
+   "truth": [
+    "cat",
+    "kite",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit1_0033",
+   "draft": "a cake shaped like a train is sitting on a table.",
+   "out": "a cake shaped like a train is sitting",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.391676269807848
+    ]
+   ],
+   "truth": [
+    "cake",
+    "train"
+   ]
+  },
+  {
+   "id": "cocofit1_0195",
+   "draft": "a grey cat is licking its lips while sitting on a chair.",
+   "out": "a grey cat is licking its lips while sitting",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.28459889101497937
+    ]
+   ],
+   "truth": [
+    "bottle",
+    "cat"
+   ]
+  },
+  {
+   "id": "cocofit1_0229",
+   "draft": "a living room with a tv and a couch.",
+   "out": "a living room with a tv and a chair",
+   "edits": [
+    [
+     "swap",
+     "couch",
+     "chair",
+     0.007360360391173382
+    ]
+   ],
+   "truth": [
+    "apple",
+    "backpack",
+    "banana",
+    "bed",
+    "book",
+    "bowl",
+    "chair",
+    "couch",
+    "dining table",
+    "orange",
+    "remote",
+    "tv"
+   ]
+  },
+  {
+   "id": "cocofit1_0242",
+   "draft": "a fluffy cat is sitting in a stuffed animal chair.",
+   "out": "a fluffy cat is sitting",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.8745490692968536
+    ]
+   ],
+   "truth": [
+    "cat",
+    "chair",
+    "couch",
+    "elephant"
+   ]
+  },
+  {
+   "id": "cocofit1_0292",
+   "draft": "a street sign with a picture of a horse on it.",
+   "out": "a street sign with a picture of an elephant on it",
+   "edits": [
+    [
+     "swap",
+     "horse",
+     "elephant",
+     0.6460259370215
+    ]
+   ],
+   "truth": [
+    "bus",
+    "dog",
+    "person",
+    "traffic light"
+   ]
+  },
+  {
+   "id": "cocofit1_0328",
+   "draft": "a plate of food with a book and a lemon on it.",
+   "out": "a plate of food with a lemon on it",
+   "edits": [
+    [
+     "cut",
+     "book",
+     null,
+     0.1917912492907663
+    ]
+   ],
+   "truth": [
+    "bowl",
+    "dining table",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit1_0381",
+   "draft": "a woman in a blue shirt is setting a table full of food.",
+   "out": "a woman is setting a table full of food",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.7126252847748042
+    ]
+   ],
+   "truth": [
+    "apple",
+    "bottle",
+    "bowl",
+    "cake",
+    "chair",
+    "dining table",
+    "fork",
+    "knife",
+    "microwave",
+    "person",
+    "pizza",
+    "spoon"
+   ]
+  },
+  {
+   "id": "cocofit1_0441",
+   "draft": "a group of trucks parked in a parking lot.",
+   "out": "a group of buses parked in a parking lot",
+   "edits": [
+    [
+     "swap",
+     "truck",
+     "bus",
+     0.05445450008397357
+    ]
+   ],
+   "truth": [
+    "bus",
+    "car",
+    "person",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit1_0460",
+   "draft": "a woman is sitting in a chair in a living room.",
+   "out": "a woman is sitting in a couch in a living room",
+   "edits": [
+    [
+     "swap",
+     "chair",
+     "couch",
+     0.19319655481775255
+    ]
+   ],
+   "truth": [
+    "chair",
+    "couch",
+    "dining table",
+    "person",
+    "potted plant",
+    "vase"
+   ]
+  },
+  {
+   "id": "cocofit1_0481",
+   "draft": "a man in a black wetsuit is surfing on a white surfboard.",
+   "out": "a man is surfing on a white surfboard",
+   "edits": [
+    [
+     "cut",
+     "swimsuit",
+     null,
+     0.3139265564869378
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit1_0500",
+   "draft": "a girl in a pink shirt and a girl in a white headband are sitting at a table with two slices of pizza.",
+   "out": "a girl in a pink shirt and a girl are sitting at a table with two slices of pizza",
+   "edits": [
+    [
+     "cut",
+     "headband",
+     null,
+     0.8328266581774444
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "person",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit1_0525",
+   "draft": "a group of people gather around a jeep in the mountains.",
+   "out": "a group of people gather around a truck in the mountains",
+   "edits": [
+    [
+     "swap",
+     "car",
+     "truck",
+     0.00657266675325574
+    ]
+   ],
+   "truth": [
+    "bus",
+    "person",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit1_0579",
+   "draft": "a man wearing a white shirt and a white shirt with a red chair in the background.",
+   "out": "a man wearing a white shirt and a white shirt in the background",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.15377127032256788
+    ]
+   ],
+   "truth": [
+    "book",
+    "chair",
+    "person",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit1_0653",
+   "draft": "a group of people are sitting at a table on a train.",
+   "out": "a group of people are sitting at a table on a car",
+   "edits": [
+    [
+     "swap",
+     "train",
+     "car",
+     0.1231258607678789
+    ]
+   ],
+   "truth": [
+    "chair",
+    "cup",
+    "dining table",
+    "person",
+    "train",
+    "wine glass"
+   ]
+  },
+  {
+   "id": "cocofit1_0698",
+   "draft": "a woman in a brown dress is holding an orange and white umbrella.",
+   "out": "a woman in a brown suit is holding an orange and white umbrella",
+   "edits": [
+    [
+     "swap",
+     "dress",
+     "suit",
+     0.514528919872397
+    ]
+   ],
+   "truth": [
+    "handbag",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit1_0772",
+   "draft": "a man in a white shirt is sleeping on a bed.",
+   "out": "a man is sleeping on a bed",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.38277888706979557
+    ]
+   ],
+   "truth": [
+    "bed",
+    "cell phone",
+    "cup",
+    "dining table"
+   ]
+  },
+  {
+   "id": "cocofit1_0789",
+   "draft": "a brown teddy bear is sitting on a brown chair in front of a blue and white wave wall.",
+   "out": "a brown teddy bear is sitting in front of a blue and white wave wall",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.10723680276166958
+    ]
+   ],
+   "truth": [
+    "bear",
+    "chair",
+    "surfboard",
+    "teddy bear",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit1_0791",
+   "draft": "a man in a black shirt rides a red surfboard on a green wave.",
+   "out": "a man rides a red surfboard on a green wave",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.11422677752744481
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit1_0809",
+   "draft": "a man wearing glasses and a white shirt is smoking a cigarette.",
+   "out": "a man wearing glasses and a white shirt",
+   "edits": [
+    [
+     "cut",
+     "cigarette",
+     null,
+     0.25339140897061396
+    ]
+   ],
+   "truth": [
+    "person",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit1_0847",
+   "draft": "two brown horses wearing purple sweaters stand behind a stone wall.",
+   "out": "two brown horses wearing purple shirts stand",
+   "edits": [
+    [
+     "swap",
+     "sweater",
+     "shirt",
+     1.381977462483897
+    ],
+    [
+     "cut",
+     "wall",
+     null,
+     0.3293190052646505
+    ]
+   ],
+   "truth": [
+    "horse",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit1_0903",
+   "draft": "a little girl in a red dress is smiling and holding a toothbrush.",
+   "out": "a little girl in a red suit is smiling and holding a toothbrush",
+   "edits": [
+    [
+     "swap",
+     "dress",
+     "suit",
+     1.5241719247420347
+    ]
+   ],
+   "truth": [
+    "chair",
+    "person",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit1_0910",
+   "draft": "a person is doing a trick in the air on a skateboard.",
+   "out": "a person is doing a trick in the air",
+   "edits": [
+    [
+     "cut",
+     "skateboard",
+     null,
+     0.06552949667944186
+    ]
+   ],
+   "truth": [
+    "airplane",
+    "car"
+   ]
+  },
+  {
+   "id": "cocofit1_0924",
+   "draft": "a room with a couch and a computer desk.",
+   "out": "a room with a bed and a computer desk",
+   "edits": [
+    [
+     "swap",
+     "couch",
+     "bed",
+     0.7729707574273487
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "bed",
+    "book",
+    "bottle",
+    "chair",
+    "dining table",
+    "handbag",
+    "person",
+    "suitcase"
+   ]
+  },
+  {
+   "id": "cocofit1_0927",
+   "draft": "a man in a military uniform is holding up a white sign.",
+   "out": "a man in a military suit is holding up a white sign",
+   "edits": [
+    [
+     "swap",
+     "uniform",
+     "suit",
+     0.8282582498838973
+    ]
+   ],
+   "truth": [
+    "person",
+    "tie",
+    "traffic light"
+   ]
+  },
+  {
+   "id": "cocofit1_0930",
+   "draft": "a man is riding a white horse with a dog on a leash.",
+   "out": "a man is riding a white horse with a dog",
+   "edits": [
+    [
+     "cut",
+     "leash",
+     null,
+     0.5183975349641415
+    ]
+   ],
+   "truth": [
+    "dog",
+    "horse",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit1_0961",
+   "draft": "two zebras stand in front of purple flowers.",
+   "out": "two zebras stand in front of purple trees",
+   "edits": [
+    [
+     "swap",
+     "flower",
+     "tree",
+     1.484565454868661
+    ]
+   ],
+   "truth": [
+    "zebra"
+   ]
+  },
+  {
+   "id": "cocofit1_0978",
+   "draft": "a white cat is sitting on a white chair next to a flowering tree.",
+   "out": "a white cat is sitting on a white chair",
+   "edits": [
+    [
+     "cut",
+     "tree",
+     null,
+     0.6382268020929129
+    ]
+   ],
+   "truth": [
+    "cat",
+    "chair",
+    "potted plant",
+    "vase"
+   ]
+  },
+  {
+   "id": "cocofit2_0068",
+   "draft": "a man in a blue shirt is standing in a field with two cows.",
+   "out": "a man in a blue shirt is standing in a field with two dogs",
+   "edits": [
+    [
+     "swap",
+     "cow",
+     "dog",
+     0.0010052655303303126
+    ]
+   ],
+   "truth": [
+    "cow",
+    "dog",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0072",
+   "draft": "a green car is stopped at a stop on a city street.",
+   "out": "a green bus is stopped at a stop on a city street",
+   "edits": [
+    [
+     "swap",
+     "car",
+     "bus",
+     0.00907122526874482
+    ]
+   ],
+   "truth": [
+    "bus",
+    "car",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0078",
+   "draft": "a man in a black wetsuit is surfing on a yellow surfboard.",
+   "out": "a man is surfing on a yellow surfboard",
+   "edits": [
+    [
+     "cut",
+     "swimsuit",
+     null,
+     0.44578496702401305
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0081",
+   "draft": "an old woman with a green plaid umbrella is standing on a stone wall.",
+   "out": "an old woman with a green plaid umbrella is standing",
+   "edits": [
+    [
+     "cut",
+     "wall",
+     null,
+     0.5303625487822535
+    ]
+   ],
+   "truth": [
+    "handbag",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit2_0110",
+   "draft": "a rack of donuts with chocolate frosting and sprinklers.",
+   "out": "a rack of donuts with chocolate frosting",
+   "edits": [
+    [
+     "cut",
+     "sprinkler",
+     null,
+     0.790378523487123
+    ]
+   ],
+   "truth": [
+    "donut"
+   ]
+  },
+  {
+   "id": "cocofit2_0182",
+   "draft": "a bedroom with a bed and a chair.",
+   "out": "a bedroom with a bed",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.21734211317765306
+    ]
+   ],
+   "truth": [
+    "bed",
+    "chair",
+    "person",
+    "refrigerator"
+   ]
+  },
+  {
+   "id": "cocofit2_0187",
+   "draft": "two horses graze in a field with a mountain in the background.",
+   "out": "two cows graze in a field with a mountain in the background",
+   "edits": [
+    [
+     "swap",
+     "horse",
+     "cow",
+     1.1912429413129615
+    ]
+   ],
+   "truth": [
+    "cow",
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit2_0193",
+   "draft": "a man in a black shirt and white shorts stands next to a white surfboard.",
+   "out": "a man in white shorts stands next to a white surfboard",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.6179410145943247
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0225",
+   "draft": "a white peacock and a peacock on a white bench.",
+   "out": "a white peacock and a peacock on a white chair",
+   "edits": [
+    [
+     "swap",
+     "bench",
+     "chair",
+     0.18417528612677003
+    ]
+   ],
+   "truth": [
+    "bench",
+    "bird",
+    "chair",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0333",
+   "draft": "a man in a blue hoodie is sitting on a bench and using a laptop.",
+   "out": "a man in a blue jacket is sitting on a bench and using a laptop",
+   "edits": [
+    [
+     "swap",
+     "sweater",
+     "jacket",
+     0.4889546923074364
+    ]
+   ],
+   "truth": [
+    "bench",
+    "handbag",
+    "laptop",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0337",
+   "draft": "a black bus is driving down the road in front of a mountain.",
+   "out": "a black truck is driving down the road in front of a mountain",
+   "edits": [
+    [
+     "swap",
+     "bus",
+     "truck",
+     1.8166025982943201
+    ]
+   ],
+   "truth": [
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0386",
+   "draft": "a group of old motorcycles parked in a garage.",
+   "out": "a group of old bicycles parked in a garage",
+   "edits": [
+    [
+     "swap",
+     "motorcycle",
+     "bicycle",
+     0.12321692759019331
+    ]
+   ],
+   "truth": [
+    "bicycle",
+    "motorcycle",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0431",
+   "draft": "a man in a white shirt is standing next to a blue and yellow street sign.",
+   "out": "a man is standing next to a blue and yellow street sign",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.4815013887015387
+    ]
+   ],
+   "truth": [
+    "bicycle"
+   ]
+  },
+  {
+   "id": "cocofit2_0445",
+   "draft": "a woman in an orange shirt is preparing to cut up a piece of meat.",
+   "out": "a woman is preparing to cut up a piece of meat",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.13214011971348516
+    ]
+   ],
+   "truth": [
+    "chair",
+    "dining table",
+    "knife",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0533",
+   "draft": "an orange cat is sitting on a white paper towel.",
+   "out": "an orange cat is sitting",
+   "edits": [
+    [
+     "cut",
+     "towel",
+     null,
+     0.5354595486874997
+    ]
+   ],
+   "truth": [
+    "banana",
+    "cat",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit2_0595",
+   "draft": "a woman in a black dress is standing on the beach at sunset.",
+   "out": "a woman in a black suit is standing on the beach at sunset",
+   "edits": [
+    [
+     "swap",
+     "dress",
+     "suit",
+     1.1535958344670187
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0605",
+   "draft": "a man in a wheel chair is helping a boy in a wheelchair get ready to play baseball.",
+   "out": "a man is helping a boy in a wheelchair get ready to play baseball",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.53237357395028
+    ]
+   ],
+   "truth": [
+    "baseball bat",
+    "bench",
+    "bus",
+    "car",
+    "chair",
+    "person",
+    "sports ball",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0624",
+   "draft": "a group of people standing around a red truck with luggage on the bed.",
+   "out": "a group of people standing around a red truck with luggage",
+   "edits": [
+    [
+     "cut",
+     "bed",
+     null,
+     0.8036096344200405
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "car",
+    "person",
+    "suitcase",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0721",
+   "draft": "a white plate with a pizza and a green leaf on top.",
+   "out": "a white plate with a pizza on top",
+   "edits": [
+    [
+     "cut",
+     "leaf",
+     null,
+     0.767958384366199
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "fork",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit2_0775",
+   "draft": "a black laptop computer is open on a bed.",
+   "out": "a black laptop computer is open",
+   "edits": [
+    [
+     "cut",
+     "bed",
+     null,
+     0.3659919447364721
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "laptop",
+    "person",
+    "tv"
+   ]
+  },
+  {
+   "id": "cocofit2_0798",
+   "draft": "a man in a yellow vest is sitting on a motorcycle.",
+   "out": "a man is sitting on a motorcycle",
+   "edits": [
+    [
+     "cut",
+     "vest",
+     null,
+     0.04799907127476011
+    ]
+   ],
+   "truth": [
+    "car",
+    "motorcycle",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0859",
+   "draft": "a group of people are riding on the back of a bus down a mountain road.",
+   "out": "a group of people are riding on the back of a truck down a mountain road",
+   "edits": [
+    [
+     "swap",
+     "bus",
+     "truck",
+     1.380388596360105
+    ]
+   ],
+   "truth": [
+    "bus",
+    "car",
+    "person",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0885",
+   "draft": "a little girl in a pink dress is riding a blue motorcycle.",
+   "out": "a little girl is riding a blue motorcycle",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.6090651743116762
+    ]
+   ],
+   "truth": [
+    "motorcycle",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0919",
+   "draft": "a person rides a bike down a dirt road.",
+   "out": "a person rides a motorcycle down a dirt road",
+   "edits": [
+    [
+     "swap",
+     "bicycle",
+     "motorcycle",
+     0.15081458515760393
+    ]
+   ],
+   "truth": [
+    "motorcycle",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0991",
+   "draft": "a black and white dog is jumping over a fence.",
+   "out": "a black and white cow is jumping over a fence",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cow",
+     0.17037593505784665
+    ]
+   ],
+   "truth": [
+    "cow",
+    "dog",
+    "horse"
+   ]
+  }
+ ],
+ "U-det": [
+  {
+   "id": "cocofit0_0063",
+   "draft": "a can of campbell campbell and a banana on a table.",
+   "out": "a can of campbell campbell and a banana",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.8749189592452569
+    ]
+   ],
+   "truth": [
+    "banana"
+   ]
+  },
+  {
+   "id": "cocofit0_0096",
+   "draft": "a dog is sleeping on a bed covered with blankets.",
+   "out": "a cat is sleeping on a bed covered with blankets",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cat",
+     0.2722034408911662
+    ]
+   ],
+   "truth": [
+    "bed",
+    "clock"
+   ]
+  },
+  {
+   "id": "cocofit0_0104",
+   "draft": "a man in jeans is sitting on a wooden bench.",
+   "out": "a man is sitting on a wooden bench",
+   "edits": [
+    [
+     "cut",
+     "pants",
+     null,
+     0.5054708354896943
+    ]
+   ],
+   "truth": [
+    "bench",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0135",
+   "draft": "a woman in a striped dress is holding an umbrella.",
+   "out": "a woman is holding an umbrella",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.03961066726002971
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "car",
+    "handbag",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0146",
+   "draft": "a blue and red parking meter with a picture of two dogs on it.",
+   "out": "a blue and red parking meter with a picture of two cats on it",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cat",
+     1.1946729095153392
+    ]
+   ],
+   "truth": [
+    "cat",
+    "parking meter"
+   ]
+  },
+  {
+   "id": "cocofit0_0159",
+   "draft": "a man in a black vest and glasses is standing in front of a round mirror.",
+   "out": "a man in glasses is standing in front of a round mirror",
+   "edits": [
+    [
+     "cut",
+     "vest",
+     null,
+     0.4573385747639107
+    ]
+   ],
+   "truth": [
+    "person",
+    "potted plant",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit0_0216",
+   "draft": "a little girl is sitting on a striped chair with a stuffed animal.",
+   "out": "a little girl is sitting on a striped couch with a stuffed animal",
+   "edits": [
+    [
+     "swap",
+     "chair",
+     "couch",
+     0.9179240865816494
+    ]
+   ],
+   "truth": [
+    "bear",
+    "chair",
+    "person",
+    "teddy bear"
+   ]
+  },
+  {
+   "id": "cocofit0_0244",
+   "draft": "two elephants wearing red hats and carrying red umbrellas on their heads.",
+   "out": "two elephants and carrying red umbrellas on their heads",
+   "edits": [
+    [
+     "cut",
+     "hat",
+     null,
+     0.0655294709790486
+    ]
+   ],
+   "truth": [
+    "bench",
+    "elephant",
+    "person",
+    "umbrella"
+   ]
+  },
+  {
+   "id": "cocofit0_0319",
+   "draft": "a black and white dog is laying on a table with a red leash in its mouth.",
+   "out": "a black and white dog is laying with a red leash in its mouth",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.20203054230284023
+    ]
+   ],
+   "truth": [
+    "bench",
+    "dog"
+   ]
+  },
+  {
+   "id": "cocofit0_0421",
+   "draft": "a pizza is sitting on a wooden table.",
+   "out": "a pizza is sitting",
+   "edits": [
+    [
+     "cut",
+     "table",
+     null,
+     0.41107215624008364
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit0_0507",
+   "draft": "a bathroom with a white sink and a black dog on the wall.",
+   "out": "a bathroom with a white sink and a black horse on the wall",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "horse",
+     0.6065923257116012
+    ]
+   ],
+   "truth": [
+    "bottle",
+    "cup",
+    "horse",
+    "person",
+    "sink",
+    "toilet",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit0_0547",
+   "draft": "a brown dog is standing on a rock wall.",
+   "out": "a brown sheep is standing on a rock wall",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "sheep",
+     1.2458948898202455
+    ]
+   ],
+   "truth": [
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit0_0549",
+   "draft": "a little boy is sitting in a chair and playing with a green toy.",
+   "out": "a little boy is sitting and playing with a green toy",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.927917107064754
+    ]
+   ],
+   "truth": [
+    "couch",
+    "person",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit0_0591",
+   "draft": "a white dog is running down a dirt path in a grassy field.",
+   "out": "a white sheep is running down a dirt path in a grassy field",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "sheep",
+     1.3864552767723541
+    ]
+   ],
+   "truth": [
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit0_0610",
+   "draft": "a man in a blue shirt is sitting on a bench with a tennis racket and a helmet.",
+   "out": "a man in a blue shirt is sitting on a bench with a tennis racket",
+   "edits": [
+    [
+     "cut",
+     "helmet",
+     null,
+     0.6905264623800291
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "bench",
+    "bottle",
+    "cup",
+    "person",
+    "tennis racket"
+   ]
+  },
+  {
+   "id": "cocofit0_0623",
+   "draft": "a brown dog is sitting on a couch.",
+   "out": "a brown dog is sitting",
+   "edits": [
+    [
+     "cut",
+     "couch",
+     null,
+     0.31868538148394054
+    ]
+   ],
+   "truth": [
+    "chair",
+    "couch",
+    "dog",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit0_0646",
+   "draft": "a woman in a white shirt is riding a bike with a dog on her back.",
+   "out": "a woman in a white shirt is riding a bike with a cat on her back",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cat",
+     0.6390972502607246
+    ]
+   ],
+   "truth": [
+    "bicycle",
+    "cat",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit0_0660",
+   "draft": "a group of horses graze in the snow.",
+   "out": "a group of sheep graze in the snow",
+   "edits": [
+    [
+     "swap",
+     "horse",
+     "sheep",
+     1.2789793711409887
+    ]
+   ],
+   "truth": [
+    "sheep"
+   ]
+  },
+  {
+   "id": "cocofit0_0673",
+   "draft": "a man in a black wetsuit is carrying a surfboard on the beach.",
+   "out": "a man is carrying a surfboard on the beach",
+   "edits": [
+    [
+     "cut",
+     "swimsuit",
+     null,
+     0.18802561313897437
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit0_0712",
+   "draft": "a woman in a gray dress is holding a tennis racket.",
+   "out": "a woman in a gray suit is holding a tennis racket",
+   "edits": [
+    [
+     "swap",
+     "dress",
+     "suit",
+     0.41742584147055195
+    ]
+   ],
+   "truth": [
+    "person",
+    "tennis racket"
+   ]
+  },
+  {
+   "id": "cocofit0_0853",
+   "draft": "a black and white dog is sleeping in a green dog bed.",
+   "out": "a black and white dog is sleeping",
+   "edits": [
+    [
+     "cut",
+     "bed",
+     null,
+     0.09033431843324746
+    ]
+   ],
+   "truth": [
+    "bed",
+    "cat",
+    "couch",
+    "dog"
+   ]
+  },
+  {
+   "id": "cocofit0_0984",
+   "draft": "a man is standing in front of a white house with a brown dog in front of him.",
+   "out": "a man is standing in front of a white house with a brown cat in front of him",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cat",
+     1.3732719434138752
+    ]
+   ],
+   "truth": [
+    "cat",
+    "kite",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit1_0190",
+   "draft": "a brown dog is sticking its head out of the window of a silver truck.",
+   "out": "a brown bird is sticking its head out of the window of a silver truck",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "bird",
+     0.11402378316639661
+    ]
+   ],
+   "truth": [
+    "bird",
+    "car",
+    "person",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit1_0242",
+   "draft": "a fluffy cat is sitting in a stuffed animal chair.",
+   "out": "a fluffy cat is sitting",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.7468058583069344
+    ]
+   ],
+   "truth": [
+    "cat",
+    "chair",
+    "couch",
+    "elephant"
+   ]
+  },
+  {
+   "id": "cocofit1_0292",
+   "draft": "a street sign with a picture of a horse on it.",
+   "out": "a street sign with a picture of an elephant on it",
+   "edits": [
+    [
+     "swap",
+     "horse",
+     "elephant",
+     0.7991796029322731
+    ]
+   ],
+   "truth": [
+    "bus",
+    "dog",
+    "person",
+    "traffic light"
+   ]
+  },
+  {
+   "id": "cocofit1_0381",
+   "draft": "a woman in a blue shirt is setting a table full of food.",
+   "out": "a woman is setting a table full of food",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.2040246994356939
+    ]
+   ],
+   "truth": [
+    "apple",
+    "bottle",
+    "bowl",
+    "cake",
+    "chair",
+    "dining table",
+    "fork",
+    "knife",
+    "microwave",
+    "person",
+    "pizza",
+    "spoon"
+   ]
+  },
+  {
+   "id": "cocofit1_0500",
+   "draft": "a girl in a pink shirt and a girl in a white headband are sitting at a table with two slices of pizza.",
+   "out": "a girl in a pink shirt and a girl are sitting at a table with two slices of pizza",
+   "edits": [
+    [
+     "cut",
+     "headband",
+     null,
+     0.5352965103475281
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "person",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit1_0524",
+   "draft": "a man in a yellow shirt is holding a tennis racket.",
+   "out": "a man is holding a tennis racket",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.028498225033565028
+    ]
+   ],
+   "truth": [
+    "person",
+    "tennis racket"
+   ]
+  },
+  {
+   "id": "cocofit1_0781",
+   "draft": "a black backpack sits on a yellow chair next to a bicycle.",
+   "out": "a black backpack sits next to a bicycle",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.2933383650103889
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "bicycle",
+    "chair",
+    "couch",
+    "orange"
+   ]
+  },
+  {
+   "id": "cocofit1_0789",
+   "draft": "a brown teddy bear is sitting on a brown chair in front of a blue and white wave wall.",
+   "out": "a brown teddy bear is sitting in front of a blue and white wave wall",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.21570049172367445
+    ]
+   ],
+   "truth": [
+    "bear",
+    "chair",
+    "surfboard",
+    "teddy bear",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit1_0847",
+   "draft": "two brown horses wearing purple sweaters stand behind a stone wall.",
+   "out": "two brown horses stand",
+   "edits": [
+    [
+     "cut",
+     "wall",
+     null,
+     0.4669847034335073
+    ],
+    [
+     "cut",
+     "sweater",
+     null,
+     0.3650182043220688
+    ]
+   ],
+   "truth": [
+    "horse",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit1_0903",
+   "draft": "a little girl in a red dress is smiling and holding a toothbrush.",
+   "out": "a little girl in a red suit is smiling and holding a toothbrush",
+   "edits": [
+    [
+     "swap",
+     "dress",
+     "suit",
+     0.39763418756265845
+    ]
+   ],
+   "truth": [
+    "chair",
+    "person",
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "cocofit1_0924",
+   "draft": "a room with a couch and a computer desk.",
+   "out": "a room with a computer desk",
+   "edits": [
+    [
+     "cut",
+     "couch",
+     null,
+     0.13458263318818897
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "bed",
+    "book",
+    "bottle",
+    "chair",
+    "dining table",
+    "handbag",
+    "person",
+    "suitcase"
+   ]
+  },
+  {
+   "id": "cocofit1_0927",
+   "draft": "a man in a military uniform is holding up a white sign.",
+   "out": "a man in a military suit is holding up a white sign",
+   "edits": [
+    [
+     "swap",
+     "uniform",
+     "suit",
+     0.45384714819992156
+    ]
+   ],
+   "truth": [
+    "person",
+    "tie",
+    "traffic light"
+   ]
+  },
+  {
+   "id": "cocofit1_0961",
+   "draft": "two zebras stand in front of purple flowers.",
+   "out": "two zebras stand in front of purple bushes",
+   "edits": [
+    [
+     "swap",
+     "flower",
+     "bush",
+     0.21295222438175798
+    ]
+   ],
+   "truth": [
+    "zebra"
+   ]
+  },
+  {
+   "id": "cocofit1_0978",
+   "draft": "a white cat is sitting on a white chair next to a flowering tree.",
+   "out": "a white cat is sitting on a white chair",
+   "edits": [
+    [
+     "cut",
+     "tree",
+     null,
+     0.44747616154816405
+    ]
+   ],
+   "truth": [
+    "cat",
+    "chair",
+    "potted plant",
+    "vase"
+   ]
+  },
+  {
+   "id": "cocofit1_0983",
+   "draft": "a black and white dog is standing on top of a dirty table.",
+   "out": "a black and white cat is standing on top of a dirty table",
+   "edits": [
+    [
+     "swap",
+     "dog",
+     "cat",
+     1.0507308609865464
+    ]
+   ],
+   "truth": [
+    "bottle",
+    "bowl",
+    "cat",
+    "dining table",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0110",
+   "draft": "a rack of donuts with chocolate frosting and sprinklers.",
+   "out": "a rack of donuts with chocolate frosting",
+   "edits": [
+    [
+     "cut",
+     "sprinkler",
+     null,
+     0.85937006120677
+    ]
+   ],
+   "truth": [
+    "donut"
+   ]
+  },
+  {
+   "id": "cocofit2_0193",
+   "draft": "a man in a black shirt and white shorts stands next to a white surfboard.",
+   "out": "a man in white shorts stands next to a white surfboard",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.08014558489750034
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0199",
+   "draft": "a teddy bear wearing a blue tie is sitting in a blue chair.",
+   "out": "a teddy bear wearing a blue tie is sitting in a blue couch",
+   "edits": [
+    [
+     "swap",
+     "chair",
+     "couch",
+     0.9573916439256978
+    ]
+   ],
+   "truth": [
+    "chair",
+    "couch",
+    "laptop",
+    "teddy bear",
+    "tie"
+   ]
+  },
+  {
+   "id": "cocofit2_0333",
+   "draft": "a man in a blue hoodie is sitting on a bench and using a laptop.",
+   "out": "a man in a blue jacket is sitting on a bench and using a laptop",
+   "edits": [
+    [
+     "swap",
+     "sweater",
+     "jacket",
+     0.35424130344998317
+    ]
+   ],
+   "truth": [
+    "bench",
+    "handbag",
+    "laptop",
+    "person"
+   ]
+  },
+  {
+   "id": "cocofit2_0337",
+   "draft": "a black bus is driving down the road in front of a mountain.",
+   "out": "a black truck is driving down the road in front of a mountain",
+   "edits": [
+    [
+     "swap",
+     "bus",
+     "truck",
+     1.171469271378172
+    ]
+   ],
+   "truth": [
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0431",
+   "draft": "a man in a white shirt is standing next to a blue and yellow street sign.",
+   "out": "a man is standing next to a blue and yellow street sign",
+   "edits": [
+    [
+     "cut",
+     "shirt",
+     null,
+     0.0075915555987048355
+    ]
+   ],
+   "truth": [
+    "bicycle"
+   ]
+  },
+  {
+   "id": "cocofit2_0595",
+   "draft": "a woman in a black dress is standing on the beach at sunset.",
+   "out": "a woman in a black suit is standing on the beach at sunset",
+   "edits": [
+    [
+     "swap",
+     "dress",
+     "suit",
+     0.9956747114421455
+    ]
+   ],
+   "truth": [
+    "person",
+    "surfboard"
+   ]
+  },
+  {
+   "id": "cocofit2_0605",
+   "draft": "a man in a wheel chair is helping a boy in a wheelchair get ready to play baseball.",
+   "out": "a man is helping a boy in a wheelchair get ready to play baseball",
+   "edits": [
+    [
+     "cut",
+     "chair",
+     null,
+     0.46084950135634417
+    ]
+   ],
+   "truth": [
+    "baseball bat",
+    "bench",
+    "bus",
+    "car",
+    "chair",
+    "person",
+    "sports ball",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0624",
+   "draft": "a group of people standing around a red truck with luggage on the bed.",
+   "out": "a group of people standing around a red truck with luggage",
+   "edits": [
+    [
+     "cut",
+     "bed",
+     null,
+     0.7150556924786317
+    ]
+   ],
+   "truth": [
+    "backpack",
+    "car",
+    "person",
+    "suitcase",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0721",
+   "draft": "a white plate with a pizza and a green leaf on top.",
+   "out": "a white plate with a pizza on top",
+   "edits": [
+    [
+     "cut",
+     "leaf",
+     null,
+     0.40511588445573
+    ]
+   ],
+   "truth": [
+    "dining table",
+    "fork",
+    "pizza"
+   ]
+  },
+  {
+   "id": "cocofit2_0859",
+   "draft": "a group of people are riding on the back of a bus down a mountain road.",
+   "out": "a group of people are riding on the back of a truck down a mountain road",
+   "edits": [
+    [
+     "swap",
+     "bus",
+     "truck",
+     0.802382544228606
+    ]
+   ],
+   "truth": [
+    "bus",
+    "car",
+    "person",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit2_0885",
+   "draft": "a little girl in a pink dress is riding a blue motorcycle.",
+   "out": "a little girl is riding a blue motorcycle",
+   "edits": [
+    [
+     "cut",
+     "dress",
+     null,
+     0.7123814476682195
+    ]
+   ],
+   "truth": [
+    "motorcycle",
+    "person"
+   ]
+  }
+ ],
+ "U-cap": [
+  {
+   "id": "cocofit1_0441",
+   "draft": "a group of trucks parked in a parking lot.",
+   "out": "a group of buses parked in a parking lot",
+   "edits": [
+    [
+     "swap",
+     "truck",
+     "bus",
+     0.1267098975441352
+    ]
+   ],
+   "truth": [
+    "bus",
+    "car",
+    "person",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit1_0847",
+   "draft": "two brown horses wearing purple sweaters stand behind a stone wall.",
+   "out": "two brown horses wearing purple shirts stand behind a stone wall",
+   "edits": [
+    [
+     "swap",
+     "sweater",
+     "shirt",
+     0.12237015841413723
+    ]
+   ],
+   "truth": [
+    "horse",
+    "truck"
+   ]
+  },
+  {
+   "id": "cocofit1_0961",
+   "draft": "two zebras stand in front of purple flowers.",
+   "out": "two zebras stand in front of purple trees",
+   "edits": [
+    [
+     "swap",
+     "flower",
+     "tree",
+     0.18949122031285226
+    ]
+   ],
+   "truth": [
+    "zebra"
+   ]
+  },
+  {
+   "id": "cocofit2_0337",
+   "draft": "a black bus is driving down the road in front of a mountain.",
+   "out": "a black truck is driving down the road in front of a mountain",
+   "edits": [
+    [
+     "swap",
+     "bus",
+     "truck",
+     0.11960602535396792
+    ]
+   ],
+   "truth": [
+    "truck"
+   ]
+  }
+ ]
+}

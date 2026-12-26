@@ -1,0 +1,71 @@
+{
+ "bound": [
+  {
+   "auroc": 0.7,
+   "share": 0.132,
+   "caught": 0.287,
+   "precision": 0.412,
+   "faulty_after": 0.166
+  },
+  {
+   "auroc": 0.74,
+   "share": 0.209,
+   "caught": 0.452,
+   "precision": 0.412,
+   "faulty_after": 0.153
+  },
+  {
+   "auroc": 0.8,
+   "share": 0.307,
+   "caught": 0.666,
+   "precision": 0.412,
+   "faulty_after": 0.135
+  },
+  {
+   "auroc": 0.85,
+   "share": 0.37,
+   "caught": 0.802,
+   "precision": 0.412,
+   "faulty_after": 0.124
+  },
+  {
+   "auroc": 0.9,
+   "share": 0.416,
+   "caught": 0.902,
+   "precision": 0.412,
+   "faulty_after": 0.116
+  },
+  {
+   "auroc": 0.95,
+   "share": 0.447,
+   "caught": 0.969,
+   "precision": 0.412,
+   "faulty_after": 0.111
+  }
+ ],
+ "mhaldetect": {
+  "descriptions": 14143,
+  "images": 3454,
+  "segments": {
+   "ACCURATE": 51979,
+   "ANALYSIS": 22496,
+   "INACCURATE": 21554,
+   "UNSURE": 1690
+  },
+  "median_words": {
+   "all": 10.0,
+   "inaccurate": 10.0
+  },
+  "inaccurate_naming": {
+   "number": 0.232,
+   "colour": 0.079,
+   "position": 0.272,
+   "action": 0.128
+  },
+  "shared_images": {
+   "fit": 268,
+   "dev": 166
+  },
+  "expected_shared_with_test": 426
+ }
+}

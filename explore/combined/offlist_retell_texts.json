@@ -1,0 +1,266 @@
+{
+ "fit|cocofit0_0188": {
+  "draft": "a pan of chicken and vegetables cooking on a stove",
+  "primary": "a pan of chicken and vegetables cooking",
+  "cascade": "a pan of chicken and vegetables cooking",
+  "retold": "a pan of chicken and vegetables cooking"
+ },
+ "fit|cocofit0_0288": {
+  "draft": "a man is sitting in the driver seat of a white truck with a bunch of bananas on top",
+  "primary": "a man is sitting in the driver seat of a white truck with a bunch of bananas on top",
+  "cascade": "a man sits in a white truck with a bunch of bananas on his head",
+  "retold": "a man sits in a white truck with a bunch of bananas on his head"
+ },
+ "fit|cocofit0_0644": {
+  "draft": "a computer and a monitor are on a desk in front of a bookshelf",
+  "primary": "a computer and a monitor are sitting on a bookshelf",
+  "cascade": "a computer and a monitor are sitting on a bookshelf",
+  "retold": "a computer and a monitor are sitting on a bookshelf"
+ },
+ "fit|cocofit0_0828": {
+  "draft": "a picture of a kitchen with a stove and a sink",
+  "primary": "a picture of a kitchen with a stove",
+  "cascade": "a picture of a kitchen with a stove",
+  "retold": "a picture of a kitchen with a stove"
+ },
+ "fit|cocofit1_0222": {
+  "draft": "a bedroom with a messy bed and a messy desk",
+  "primary": "a bedroom with a messy bed",
+  "cascade": "a bedroom with a messy bed",
+  "retold": "a bedroom with a messy bed"
+ },
+ "fit|cocofit1_0278": {
+  "draft": "a red tray with food and a fork and knife",
+  "primary": "a red tray with food and a fork",
+  "cascade": "a red tray with food and a fork",
+  "retold": "a red tray with food and a fork"
+ },
+ "fit|cocofit1_0290": {
+  "draft": "a closeup of a laptop and a mouse on a desk",
+  "primary": "a closeup of a laptop and a mouse",
+  "cascade": "a closeup of a laptop and a mouse",
+  "retold": "a closeup of a laptop and a mouse"
+ },
+ "fit|cocofit1_0368": {
+  "draft": "a baby is sitting at a table with a plate of waffles and a bowl of ice cream",
+  "primary": "a baby is sitting at a table with a plate of waffles and a cup of tea",
+  "cascade": "a baby is sitting at a table with a plate of waffles and a cup of tea",
+  "retold": "a baby is sitting at a table with a plate of waffles and a cup of tea"
+ },
+ "fit|cocofit1_0399": {
+  "draft": "two dogs are sitting in the driver s seat of a white car",
+  "primary": "two dogs are sitting in the driver s seat of a white car",
+  "cascade": "two dogs look out the window of a white car",
+  "retold": "two dogs look out the window of a white car"
+ },
+ "fit|cocofit1_0727": {
+  "draft": "a woman with a purple bow sits in a black suitcase",
+  "primary": "a woman with a purple bow sits in a black suitcase",
+  "cascade": "a woman with black hair is sitting on a piece of luggage",
+  "retold": "a woman with black hair is sitting on a piece of luggage"
+ },
+ "fit|cocofit1_0757": {
+  "draft": "a blue plate with a loaf of bread on it and a bowl of butter and butter on the table",
+  "primary": "a blue plate with a loaf of bread on it",
+  "cascade": "a blue plate with a loaf of bread on it",
+  "retold": "a blue plate with a loaf of bread on it"
+ },
+ "fit|cocofit1_0924": {
+  "draft": "a room with a couch and a computer desk",
+  "primary": "a room with a couch and a computer desk",
+  "cascade": "a room that is cluttereded with clutter and is filled with stuff",
+  "retold": "a room that is cluttereded with clutter and is filled with stuff"
+ },
+ "fit|cocofit2_0009": {
+  "draft": "a woman is sitting on the curb next to a parking meter with a building in the background",
+  "primary": "a woman is sitting on the curb next to a street sign",
+  "cascade": "a woman is sitting on the curb next to a street sign",
+  "retold": "a woman is sitting on the curb next to a street sign"
+ },
+ "fit|cocofit2_0246": {
+  "draft": "a white toilet bowl is next to a white wheel",
+  "primary": "a white toilet bowl is next to a white wheel",
+  "cascade": "a white toilet sits on the sidewalk in front of a wooden building",
+  "retold": "a white toilet sits on the sidewalk in front of a wooden building"
+ },
+ "fit|cocofit2_0689": {
+  "draft": "a woman in a white shirt is holding a bowl of food",
+  "primary": "a woman in a white shirt is holding a bowl of food",
+  "cascade": "a woman is holding something in her hand",
+  "retold": "a woman is holding something in her hand"
+ },
+ "fit|cocofit2_0760": {
+  "draft": "a woman in a blue dress is putting a turkey into an oven",
+  "primary": "a woman in a blue dress is putting something in the oven",
+  "cascade": "a woman in a blue dress is putting something in the oven",
+  "retold": "a woman in a blue dress is putting something in the oven"
+ },
+ "fit|cocofit2_0846": {
+  "draft": "a brown teddy bear is sitting on a table next to a flower",
+  "primary": "a brown teddy bear is sitting on a table next to a flower",
+  "cascade": "a brown stuffed animal is holding something in its mouth",
+  "retold": "a brown stuffed animal is holding something in its mouth"
+ },
+ "dev|cocodev0_0238": {
+  "draft": "a man sits in the driver s seat of a blue and white truck",
+  "primary": "a man sits in the driver s seat of a blue and white truck",
+  "cascade": "a man is driving a blue and white truck",
+  "retold": "a man is driving a blue and white truck"
+ },
+ "dev|cocodev0_0277": {
+  "draft": "there is a parking meter on the side of a brick wall",
+  "primary": "there is a parking sign on a brick wall",
+  "cascade": "there is a parking sign on a brick wall",
+  "retold": "there is a parking sign on a brick wall"
+ },
+ "dev|cocodev1_0102": {
+  "draft": "a young boy in a tie dye shirt is playing with a baseball",
+  "primary": "a young boy in a tie dye shirt is playing with a baseball",
+  "cascade": "a young boy plays in the grass",
+  "retold": "a young boy plays in the grass"
+ },
+ "dev|cocodev1_0202": {
+  "draft": "a plate of food with a fork and a knife next to it",
+  "primary": "a plate of food with a fork next to it",
+  "cascade": "a plate of food with a fork next to it",
+  "retold": "a plate of food with a fork next to it"
+ },
+ "dev|cocodev1_0371": {
+  "draft": "a white computer keyboard and a mouse on a desk",
+  "primary": "a white computer keyboard and a mouse",
+  "cascade": "a white computer keyboard and a mouse",
+  "retold": "a white computer keyboard and a mouse"
+ },
+ "dev|cocodev1_0466": {
+  "draft": "a computer keyboard with a number of keys on it",
+  "primary": "a computer keyboard with a number of keys on it",
+  "cascade": "a close up of the letters on a silver keyboard",
+  "retold": "a close up of the letters on a silver keyboard"
+ },
+ "dev|cocodev1_0516": {
+  "draft": "two donuts in a plastic container",
+  "primary": "two donuts in a plastic container",
+  "cascade": "a clear plastic box holds two donuts",
+  "retold": "a clear plastic box holds two donuts"
+ },
+ "dev|cocodev1_0669": {
+  "draft": "a person is throwing a knife at a table full of food",
+  "primary": "a person is putting sauce on a plate of food",
+  "cascade": "a person is putting sauce on a plate of food",
+  "retold": "a person is putting sauce on a plate of food"
+ },
+ "dev|cocodev1_0826": {
+  "draft": "a desk with a computer and a bowl of food on it",
+  "primary": "a desk with a computer and a plate of food on it",
+  "cascade": "a desk with a computer and a plate of food on it",
+  "retold": "a desk with a computer and a plate of food on it"
+ },
+ "git|cocodev0_0007": {
+  "draft": "a young man is painting a doughnut box on the grass",
+  "primary": "a man in a white tshirt is painting a pink boat on the grass",
+  "cascade": "a man in a white tshirt is painting a pink boat on the grass",
+  "retold": "a man in a white tshirt is painting a pink boat on the grass"
+ },
+ "git|cocodev0_0250": {
+  "draft": "a woman laying on a bed with a spoon in her hand",
+  "primary": "a woman laying on a bed smiling",
+  "cascade": "a woman laying on a bed smiling",
+  "retold": "a woman laying on a bed smiling"
+ },
+ "git|cocodev0_0277": {
+  "draft": "a black parking meter next to a brick wall",
+  "primary": "there is a parking sign on a brick wall",
+  "cascade": "there is a parking sign on a brick wall",
+  "retold": "there is a parking sign on a brick wall"
+ },
+ "git|cocodev0_0560": {
+  "draft": "a little girl wearing a cat mask and holding an umbrella",
+  "primary": "a little girl in a blue raincoat is holding an umbrella",
+  "cascade": "a little girl in a blue raincoat is holding an umbrella",
+  "retold": "a little girl in a blue raincoat is holding an umbrella"
+ },
+ "git|cocodev0_0604": {
+  "draft": "a chair with a keyboard and a mouse on it s back",
+  "primary": "a chair with a keyboard on it sits on the sidewalk",
+  "cascade": "a chair with a keyboard on it sits on the sidewalk",
+  "retold": "a chair with a keyboard on it sits on the sidewalk"
+ },
+ "git|cocodev0_0642": {
+  "draft": "a cat laying on top of a couch next to a tv",
+  "primary": "a cat laying on top of a couch next to a remote control",
+  "cascade": "a cat laying on top of a couch next to a remote control",
+  "retold": "a cat laying on top of a couch next to a remote control"
+ },
+ "git|cocodev0_0689": {
+  "draft": "a young girl holding a knife in front of a kite",
+  "primary": "a young girl in a pink shirt is painting a picture on a canvas",
+  "cascade": "a young girl in a pink shirt is painting a picture on a canvas",
+  "retold": "a young girl in a pink shirt is painting a picture on a canvas"
+ },
+ "git|cocodev0_0755": {
+  "draft": "a man in a black and white shirt and tie holding up a motorcycle helmet",
+  "primary": "a man in a white shirt and black tie is wearing a black helmet",
+  "cascade": "a man in a white shirt and black tie is wearing a black helmet",
+  "retold": "a man in a white shirt and black tie is wearing a black helmet"
+ },
+ "git|cocodev0_0849": {
+  "draft": "a picture of broccoli florets in a container",
+  "primary": "a picture of broccoli florets on a plate",
+  "cascade": "a picture of broccoli florets on a plate",
+  "retold": "a picture of broccoli florets on a plate"
+ },
+ "git|cocodev0_0965": {
+  "draft": "a wooden desk with a green mouse pad on top of it",
+  "primary": "a wooden desk with a green teapot and a cup on it",
+  "cascade": "a wooden desk with a green teapot and a cup on it",
+  "retold": "a wooden desk with a green teapot and a cup on it"
+ },
+ "git|cocodev1_0034": {
+  "draft": "a woman standing in a kitchen with a toaster",
+  "primary": "a woman standing in a kitchen near a microwave",
+  "cascade": "a woman standing in a kitchen near a microwave",
+  "retold": "a woman standing in a kitchen near a microwave"
+ },
+ "git|cocodev1_0059": {
+  "draft": "a clock sitting on top of a table next to a glass case",
+  "primary": "a display of antique clocks and other items",
+  "cascade": "a display of antique clocks and other items",
+  "retold": "a display of antique clocks and other items"
+ },
+ "git|cocodev1_0178": {
+  "draft": "a man and a woman standing next to a cake",
+  "primary": "a man and a woman standing next to a stack of books",
+  "cascade": "a man and a woman standing next to a stack of books",
+  "retold": "a man and a woman standing next to a stack of books"
+ },
+ "git|cocodev1_0371": {
+  "draft": "a white computer keyboard sitting on top of a desk",
+  "primary": "a white computer keyboard sitting on top of a desk",
+  "cascade": "a close up of a computer keyboard and mouse",
+  "retold": "a close up of a computer keyboard and mouse"
+ },
+ "git|cocodev1_0449": {
+  "draft": "colorful vases sitting on a table next to each other",
+  "primary": "a closeup of a row of colored eggs",
+  "cascade": "a closeup of a row of colored eggs",
+  "retold": "a closeup of a row of colored eggs"
+ },
+ "git|cocodev1_0466": {
+  "draft": "a computer keyboard sitting on top of a wooden table",
+  "primary": "a computer keyboard sitting on top of a wooden table",
+  "cascade": "a close up of the letters on a silver keyboard",
+  "retold": "a close up of the letters on a silver keyboard"
+ },
+ "git|cocodev1_0516": {
+  "draft": "a bag of pastries in a plastic container",
+  "primary": "a bag of pastries with frosting and a sign on it",
+  "cascade": "a bag of pastries with frosting and a sign on it",
+  "retold": "a bag of pastries with frosting and a sign on it"
+ },
+ "git|cocodev1_0731": {
+  "draft": "actor in costume on the set of tv teen drama",
+  "primary": "a man in a leather outfit is holding a green bag",
+  "cascade": "a man in a leather outfit is holding a green bag",
+  "retold": "a man in a leather outfit is holding a green bag"
+ }
+}

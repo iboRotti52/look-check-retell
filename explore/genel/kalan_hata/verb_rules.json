@@ -1,0 +1,210 @@
+{
+ "verb_fit beam": {
+  "all": {
+   "n": 85,
+   "better": 50,
+   "worse": 18,
+   "mean": 0.58
+  },
+  "dropped by A generic": {
+   "n": 15,
+   "better": 7,
+   "worse": 7,
+   "mean": 0.07
+  },
+  "dropped by B keep": {
+   "n": 6,
+   "better": 1,
+   "worse": 3,
+   "mean": -0.83
+  },
+  "dropped by AB": {
+   "n": 20,
+   "better": 8,
+   "worse": 9,
+   "mean": -0.1
+  }
+ },
+ "verb_fit n1 n2": {
+  "all": {
+   "n": 36,
+   "better": 20,
+   "worse": 8,
+   "mean": 0.53
+  },
+  "dropped by A generic": {
+   "n": 7,
+   "better": 2,
+   "worse": 4,
+   "mean": -0.14
+  },
+  "dropped by B keep": {
+   "n": 3,
+   "better": 2,
+   "worse": 1,
+   "mean": 1.0
+  },
+  "dropped by AB": {
+   "n": 9,
+   "better": 4,
+   "worse": 4,
+   "mean": 0.33
+  }
+ },
+ "final_beam": {
+  "all": {
+   "n": 49,
+   "better": 24,
+   "worse": 10,
+   "mean": 0.43
+  },
+  "dropped by A generic": {
+   "n": 8,
+   "better": 1,
+   "worse": 3,
+   "mean": -0.5
+  },
+  "dropped by B keep": {
+   "n": 5,
+   "better": 0,
+   "worse": 3,
+   "mean": -0.8
+  },
+  "dropped by AB": {
+   "n": 12,
+   "better": 1,
+   "worse": 5,
+   "mean": -0.58
+  }
+ },
+ "final_git": {
+  "all": {
+   "n": 38,
+   "better": 24,
+   "worse": 3,
+   "mean": 0.66
+  },
+  "dropped by A generic": {
+   "n": 3,
+   "better": 2,
+   "worse": 1,
+   "mean": -0.33
+  },
+  "dropped by B keep": {
+   "n": 2,
+   "better": 1,
+   "worse": 1,
+   "mean": -0.5
+  },
+  "dropped by AB": {
+   "n": 5,
+   "better": 3,
+   "worse": 2,
+   "mean": -0.4
+  }
+ },
+ "final_flickr own": {
+  "all": {
+   "n": 38,
+   "better": 18,
+   "worse": 5,
+   "mean": 0.63
+  },
+  "dropped by A generic": {
+   "n": 4,
+   "better": 0,
+   "worse": 2,
+   "mean": -0.5
+  },
+  "dropped by B keep": {
+   "n": 3,
+   "better": 2,
+   "worse": 0,
+   "mean": 1.33
+  },
+  "dropped by AB": {
+   "n": 7,
+   "better": 2,
+   "worse": 2,
+   "mean": 0.29
+  }
+ },
+ "final_flickr git": {
+  "all": {
+   "n": 49,
+   "better": 27,
+   "worse": 14,
+   "mean": 0.49
+  },
+  "dropped by A generic": {
+   "n": 7,
+   "better": 2,
+   "worse": 4,
+   "mean": -0.71
+  },
+  "dropped by B keep": {
+   "n": 5,
+   "better": 2,
+   "worse": 3,
+   "mean": -0.2
+  },
+  "dropped by AB": {
+   "n": 11,
+   "better": 4,
+   "worse": 6,
+   "mean": -0.36
+  }
+ },
+ "ALL UNSEEN verb_fit": {
+  "all": {
+   "n": 121,
+   "better": 70,
+   "worse": 26,
+   "mean": 0.56
+  },
+  "dropped by A generic": {
+   "n": 22,
+   "better": 9,
+   "worse": 11,
+   "mean": 0.0
+  },
+  "dropped by B keep": {
+   "n": 9,
+   "better": 3,
+   "worse": 4,
+   "mean": -0.22
+  },
+  "dropped by AB": {
+   "n": 29,
+   "better": 12,
+   "worse": 13,
+   "mean": 0.03
+  }
+ },
+ "ALL SEEN final": {
+  "all": {
+   "n": 174,
+   "better": 93,
+   "worse": 32,
+   "mean": 0.54
+  },
+  "dropped by A generic": {
+   "n": 22,
+   "better": 5,
+   "worse": 10,
+   "mean": -0.55
+  },
+  "dropped by B keep": {
+   "n": 15,
+   "better": 5,
+   "worse": 7,
+   "mean": -0.13
+  },
+  "dropped by AB": {
+   "n": 35,
+   "better": 10,
+   "worse": 15,
+   "mean": -0.31
+  }
+ }
+}

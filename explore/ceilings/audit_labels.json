@@ -1,0 +1,1178 @@
+[
+{
+"n": 0,
+"id": "train_4373",
+"cls": "dog",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 1,
+"id": "train_0107",
+"cls": "bat",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 2,
+"id": "train_0022",
+"cls": "toy",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 3,
+"id": "train_2237",
+"cls": "backpack",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 4,
+"id": "train_1535",
+"cls": "bench",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 5,
+"id": "train_0290",
+"cls": "fence",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 6,
+"id": "train_3583",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 7,
+"id": "train_5800",
+"cls": "hurdle",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 8,
+"id": "train_2538",
+"cls": "surfboard",
+"label": "U",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 9,
+"id": "train_4186",
+"cls": "cigarette",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 10,
+"id": "train_2429",
+"cls": "motorcycle",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 11,
+"id": "train_5249",
+"cls": "wall",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 12,
+"id": "train_5828",
+"cls": "ball",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 13,
+"id": "train_4094",
+"cls": "phone",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 14,
+"id": "train_5656",
+"cls": "tube",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 15,
+"id": "train_4494",
+"cls": "ball",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 16,
+"id": "train_1832",
+"cls": "toy",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 17,
+"id": "train_4676",
+"cls": "bench",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 18,
+"id": "train_2796",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 19,
+"id": "train_2980",
+"cls": "slide",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 20,
+"id": "train_4101",
+"cls": "dress",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 21,
+"id": "train_0880",
+"cls": "field",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 22,
+"id": "train_0528",
+"cls": "dress",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 23,
+"id": "train_4964",
+"cls": "rock",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 24,
+"id": "train_2272",
+"cls": "toy",
+"label": "U",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 25,
+"id": "train_0457",
+"cls": "hat",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 26,
+"id": "train_5751",
+"cls": "mountain",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 27,
+"id": "train_2731",
+"cls": "dog",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 28,
+"id": "train_4004",
+"cls": "toy",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 29,
+"id": "train_2927",
+"cls": "jacket",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 30,
+"id": "train_5104",
+"cls": "path",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 31,
+"id": "train_4410",
+"cls": "shirt",
+"label": "U",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 32,
+"id": "train_0905",
+"cls": "toy",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 33,
+"id": "train_5732",
+"cls": "costume",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 34,
+"id": "train_1523",
+"cls": "jacket",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 35,
+"id": "train_5120",
+"cls": "dog",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 36,
+"id": "train_5160",
+"cls": "cat",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 37,
+"id": "train_1698",
+"cls": "jacket",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 38,
+"id": "train_2941",
+"cls": "bed",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 39,
+"id": "train_5955",
+"cls": "chair",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 40,
+"id": "train_4729",
+"cls": "surfboard",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 41,
+"id": "train_5522",
+"cls": "pants",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 42,
+"id": "train_0759",
+"cls": "dog",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 43,
+"id": "train_4466",
+"cls": "costume",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 44,
+"id": "train_0802",
+"cls": "grass",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 45,
+"id": "train_2206",
+"cls": "suit",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 46,
+"id": "train_4329",
+"cls": "dog",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 47,
+"id": "train_0462",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 48,
+"id": "train_4749",
+"cls": "jacket",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 49,
+"id": "train_0995",
+"cls": "water",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 50,
+"id": "train_1081",
+"cls": "shorts",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 51,
+"id": "train_5583",
+"cls": "hat",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 52,
+"id": "train_4734",
+"cls": "mountain",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 53,
+"id": "train_1814",
+"cls": "ocean",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 54,
+"id": "train_0445",
+"cls": "jacket",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 55,
+"id": "train_0596",
+"cls": "mountain",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 56,
+"id": "train_0429",
+"cls": "newspaper",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 57,
+"id": "train_3345",
+"cls": "harness",
+"label": "U",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 58,
+"id": "train_0179",
+"cls": "ramp",
+"label": "U",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 59,
+"id": "train_3959",
+"cls": "ramp",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 60,
+"id": "train_2669",
+"cls": "skirt",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 61,
+"id": "train_4893",
+"cls": "waterfall",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 62,
+"id": "train_4709",
+"cls": "ramp",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 63,
+"id": "train_3679",
+"cls": "headband",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 64,
+"id": "train_5961",
+"cls": "field",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 65,
+"id": "train_2349",
+"cls": "toy",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 66,
+"id": "train_2145",
+"cls": "dog",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 67,
+"id": "train_2067",
+"cls": "dog",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 68,
+"id": "train_0367",
+"cls": "jacket",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 69,
+"id": "train_3472",
+"cls": "street",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 70,
+"id": "train_3390",
+"cls": "backpack",
+"label": "W",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 71,
+"id": "train_2235",
+"cls": "rock",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 72,
+"id": "train_4572",
+"cls": "ramp",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 73,
+"id": "train_4983",
+"cls": "dress",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 74,
+"id": "train_3326",
+"cls": "chair",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 75,
+"id": "train_2650",
+"cls": "dress",
+"label": "U",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 76,
+"id": "train_3994",
+"cls": "uniform",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 77,
+"id": "train_2803",
+"cls": "toy",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 78,
+"id": "train_1354",
+"cls": "water",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 79,
+"id": "train_5861",
+"cls": "street",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 80,
+"id": "train_2746",
+"cls": "wall",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 81,
+"id": "train_0917",
+"cls": "train",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 82,
+"id": "train_4476",
+"cls": "swimsuit",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 83,
+"id": "train_5036",
+"cls": "boat",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 84,
+"id": "train_1091",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 85,
+"id": "train_3254",
+"cls": "street",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 86,
+"id": "train_0455",
+"cls": "horse",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 87,
+"id": "train_1025",
+"cls": "dock",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 88,
+"id": "train_3853",
+"cls": "mountain",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 89,
+"id": "train_3803",
+"cls": "dress",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 90,
+"id": "train_1825",
+"cls": "car",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 91,
+"id": "train_5119",
+"cls": "box",
+"label": "U",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 92,
+"id": "train_3680",
+"cls": "sidewalk",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 93,
+"id": "train_3919",
+"cls": "jacket",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 94,
+"id": "train_5912",
+"cls": "sidewalk",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 95,
+"id": "train_1318",
+"cls": "jacket",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 96,
+"id": "train_1445",
+"cls": "sand",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 97,
+"id": "train_5502",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 98,
+"id": "train_5429",
+"cls": "swimsuit",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 99,
+"id": "train_3869",
+"cls": "pool",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 100,
+"id": "train_5236",
+"cls": "field",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 101,
+"id": "train_4606",
+"cls": "beach",
+"label": "U",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 102,
+"id": "train_4056",
+"cls": "toy",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 103,
+"id": "train_3896",
+"cls": "bat",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 104,
+"id": "train_5404",
+"cls": "uniform",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 105,
+"id": "train_2951",
+"cls": "chair",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 106,
+"id": "train_3226",
+"cls": "ocean",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 107,
+"id": "train_1104",
+"cls": "door",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 108,
+"id": "train_5833",
+"cls": "airplane",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 109,
+"id": "train_4624",
+"cls": "bucket",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 110,
+"id": "train_2213",
+"cls": "water",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 111,
+"id": "train_4229",
+"cls": "forest",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 112,
+"id": "train_0020",
+"cls": "jacket",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 113,
+"id": "train_2192",
+"cls": "mask",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 114,
+"id": "train_3554",
+"cls": "hurdle",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 115,
+"id": "train_2756",
+"cls": "toy",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 116,
+"id": "train_0732",
+"cls": "cigarette",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 117,
+"id": "train_4935",
+"cls": "rock",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 118,
+"id": "train_3804",
+"cls": "door",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 119,
+"id": "train_5560",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 120,
+"id": "train_3654",
+"cls": "shorts",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 121,
+"id": "train_3150",
+"cls": "wave",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 122,
+"id": "train_5774",
+"cls": "beach",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 123,
+"id": "train_2917",
+"cls": "grass",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 124,
+"id": "train_2818",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 125,
+"id": "train_0509",
+"cls": "jacket",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 126,
+"id": "train_1076",
+"cls": "toy",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 127,
+"id": "train_3446",
+"cls": "bench",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 128,
+"id": "train_2341",
+"cls": "sprinkler",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 129,
+"id": "train_2442",
+"cls": "toy",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 130,
+"id": "train_4848",
+"cls": "shorts",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 131,
+"id": "train_3332",
+"cls": "pants",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 132,
+"id": "train_1726",
+"cls": "cart",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 133,
+"id": "train_5385",
+"cls": "path",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 134,
+"id": "train_1144",
+"cls": "floor",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 135,
+"id": "train_3605",
+"cls": "swimsuit",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 136,
+"id": "train_4535",
+"cls": "canoe",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 137,
+"id": "train_1404",
+"cls": "sweater",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 138,
+"id": "train_2404",
+"cls": "field",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 139,
+"id": "train_0832",
+"cls": "swing",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 140,
+"id": "train_1937",
+"cls": "tree",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 141,
+"id": "train_0159",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 142,
+"id": "train_3678",
+"cls": "snow",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 143,
+"id": "train_2293",
+"cls": "swing",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 144,
+"id": "train_3996",
+"cls": "lake",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 145,
+"id": "train_2326",
+"cls": "raft",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 146,
+"id": "train_4709",
+"cls": "helmet",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 147,
+"id": "train_0780",
+"cls": "bridge",
+"label": "U",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 148,
+"id": "train_5534",
+"cls": "cliff",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 149,
+"id": "train_1427",
+"cls": "collar",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 150,
+"id": "train_1651",
+"cls": "ramp",
+"label": "U",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 151,
+"id": "train_1282",
+"cls": "sweater",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 152,
+"id": "train_3292",
+"cls": "uniform",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 153,
+"id": "train_2220",
+"cls": "pond",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 154,
+"id": "train_1767",
+"cls": "dress",
+"label": "U",
+"stratum": "s4_acted"
+},
+{
+"n": 155,
+"id": "train_5125",
+"cls": "hat",
+"label": "W",
+"stratum": "s4_acted"
+},
+{
+"n": 156,
+"id": "train_2749",
+"cls": "dress",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 157,
+"id": "train_5989",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 158,
+"id": "train_5428",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 159,
+"id": "train_1710",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 160,
+"id": "train_0251",
+"cls": "dress",
+"label": "W",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 161,
+"id": "train_1168",
+"cls": "water",
+"label": "C",
+"stratum": "s4_acted"
+},
+{
+"n": 162,
+"id": "train_1720",
+"cls": "track",
+"label": "C",
+"stratum": "proxy_right"
+},
+{
+"n": 163,
+"id": "train_3341",
+"cls": "shirt",
+"label": "C",
+"stratum": "proxy_wrong_distrusted"
+},
+{
+"n": 164,
+"id": "train_1038",
+"cls": "suit",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 165,
+"id": "train_5817",
+"cls": "jacket",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 166,
+"id": "train_4953",
+"cls": "track",
+"label": "C",
+"stratum": "proxy_wrong_trusted"
+},
+{
+"n": 167,
+"id": "train_1051",
+"cls": "skirt",
+"label": "U",
+"stratum": "proxy_wrong_distrusted"
+}
+]

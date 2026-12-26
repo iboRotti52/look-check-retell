@@ -1,0 +1,10975 @@
+{
+ "stated_two": {
+  "cocodev0": 118,
+  "cocodev1": 148,
+  "cocodev0-git": 117,
+  "cocodev1-git": 125,
+  "no box": 1
+ },
+ "edits": [
+  {
+   "image": "cocodev0_0585",
+   "source": "cocodev0",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "two pizzas"
+   ],
+   "p": [
+    0.1459,
+    0.0675,
+    0.0275,
+    0.7592
+   ],
+   "p_stated": 0.0675,
+   "best": 3,
+   "p_best": 0.7592,
+   "old": "two pizzas on a pan on a stove.",
+   "new": "several pizzas on a pan on a stove."
+  },
+  {
+   "image": "cocodev0_0703",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.1033,
+    0.1269,
+    0.2031,
+    0.5667
+   ],
+   "p_stated": 0.1269,
+   "best": 3,
+   "p_best": 0.5667,
+   "old": "two people sit on a bench in a subway station.",
+   "new": "several people sit on a bench in a subway station."
+  },
+  {
+   "image": "cocodev0_0724",
+   "source": "cocodev0",
+   "cls": "chair",
+   "stated": [
+    2,
+    false,
+    "two chairs"
+   ],
+   "p": [
+    0.1532,
+    0.061,
+    0.0029,
+    0.7829
+   ],
+   "p_stated": 0.061,
+   "best": 3,
+   "p_best": 0.7829,
+   "old": "a living room with a couch and two chairs.",
+   "new": "a living room with a couch and several chairs."
+  },
+  {
+   "image": "cocodev0_0815",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.1253,
+    0.1129,
+    0.0498,
+    0.712
+   ],
+   "p_stated": 0.1129,
+   "best": 3,
+   "p_best": 0.712,
+   "old": "two men on horses are competing in a rodeo.",
+   "new": "several men on horses are competing in a rodeo."
+  },
+  {
+   "image": "cocodev0_0870",
+   "source": "cocodev0",
+   "cls": "motorcycle",
+   "stated": [
+    2,
+    false,
+    "two motorcycles"
+   ],
+   "p": [
+    0.0912,
+    0.0918,
+    0.0464,
+    0.7706
+   ],
+   "p_stated": 0.0918,
+   "best": 3,
+   "p_best": 0.7706,
+   "old": "two motorcycles parked in front of a building.",
+   "new": "several motorcycles parked in front of a building."
+  },
+  {
+   "image": "cocodev0_0991",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.3385,
+    0.0724,
+    0.001,
+    0.5881
+   ],
+   "p_stated": 0.0724,
+   "best": 3,
+   "p_best": 0.5881,
+   "old": "two people are flying a kite on the beach",
+   "new": "several people are flying a kite on the beach"
+  },
+  {
+   "image": "cocodev0_0282",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.2158,
+    0.0808,
+    0.0056,
+    0.6979
+   ],
+   "p_stated": 0.0808,
+   "best": 3,
+   "p_best": 0.6979,
+   "old": "two men playing volleyball on a sandy beach .",
+   "new": "several men playing volleyball on a sandy beach ."
+  },
+  {
+   "image": "cocodev0_0585",
+   "source": "cocodev0-git",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "couple of pizzas"
+   ],
+   "p": [
+    0.1459,
+    0.0675,
+    0.0275,
+    0.7592
+   ],
+   "p_stated": 0.0675,
+   "best": 3,
+   "p_best": 0.7592,
+   "old": "a couple of pizzas sitting on top of a stove .",
+   "new": "several pizzas sitting on top of a stove ."
+  },
+  {
+   "image": "cocodev0_0815",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.1253,
+    0.1129,
+    0.0498,
+    0.712
+   ],
+   "p_stated": 0.1129,
+   "best": 3,
+   "p_best": 0.712,
+   "old": "two people riding horses in a corral .",
+   "new": "several people riding horses in a corral ."
+  },
+  {
+   "image": "cocodev0_0870",
+   "source": "cocodev0-git",
+   "cls": "motorcycle",
+   "stated": [
+    2,
+    false,
+    "couple of motorcycles"
+   ],
+   "p": [
+    0.0912,
+    0.0918,
+    0.0464,
+    0.7706
+   ],
+   "p_stated": 0.0918,
+   "best": 3,
+   "p_best": 0.7706,
+   "old": "a couple of motorcycles parked next to each other .",
+   "new": "several motorcycles parked next to each other ."
+  },
+  {
+   "image": "cocodev0_0991",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.3385,
+    0.0724,
+    0.001,
+    0.5881
+   ],
+   "p_stated": 0.0724,
+   "best": 3,
+   "p_best": 0.5881,
+   "old": "a couple of people flying a kite on a beach .",
+   "new": "several people flying a kite on a beach ."
+  },
+  {
+   "image": "cocodev1_0048",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.2394,
+    0.1244,
+    0.0457,
+    0.5905
+   ],
+   "p_stated": 0.1244,
+   "best": 3,
+   "p_best": 0.5905,
+   "old": "two women sitting at a table in front of a food truck",
+   "new": "several women sitting at a table in front of a food truck"
+  },
+  {
+   "image": "cocodev1_0256",
+   "source": "cocodev1-git",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "couple of elephants"
+   ],
+   "p": [
+    0.0995,
+    0.0376,
+    0.741,
+    0.1219
+   ],
+   "p_stated": 0.0376,
+   "best": 2,
+   "p_best": 0.741,
+   "old": "a couple of elephants standing next to each other .",
+   "new": "three elephants standing next to each other ."
+  },
+  {
+   "image": "cocodev1_0432",
+   "source": "cocodev1-git",
+   "cls": "boat",
+   "stated": [
+    2,
+    false,
+    "couple of boats"
+   ],
+   "p": [
+    0.1239,
+    0.0933,
+    0.0481,
+    0.7346
+   ],
+   "p_stated": 0.0933,
+   "best": 3,
+   "p_best": 0.7346,
+   "old": "a couple of boats floating on top of a lake .",
+   "new": "several boats floating on top of a lake ."
+  },
+  {
+   "image": "cocodev1_0916",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.116,
+    0.0503,
+    0.0128,
+    0.8209
+   ],
+   "p_stated": 0.0503,
+   "best": 3,
+   "p_best": 0.8209,
+   "old": "a couple of people sitting on a trolley .",
+   "new": "several people sitting on a trolley ."
+  }
+ ],
+ "all_two": [
+  {
+   "image": "cocodev0_0008",
+   "source": "cocodev0",
+   "cls": "chair",
+   "stated": [
+    2,
+    false,
+    "two chairs"
+   ],
+   "p": [
+    0.6374,
+    0.3247,
+    0.005,
+    0.033
+   ],
+   "p_stated": 0.3247,
+   "best": 0,
+   "p_best": 0.6374,
+   "old": "a black leather couch and two chairs in a living room.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0011",
+   "source": "cocodev0",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "a baby elephant + an adult elephant"
+   ],
+   "p": [
+    0.721,
+    0.2369,
+    0.0092,
+    0.0329
+   ],
+   "p_stated": 0.2369,
+   "best": 0,
+   "p_best": 0.721,
+   "old": "a baby elephant is standing next to an adult elephant.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0018",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.4205,
+    0.2973,
+    0.0344,
+    0.2477
+   ],
+   "p_stated": 0.2973,
+   "best": 0,
+   "p_best": 0.4205,
+   "old": "two people sit on luggages on the sidewalk.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0023",
+   "source": "cocodev0",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "two horses"
+   ],
+   "p": [
+    0.8335,
+    0.1595,
+    0.0035,
+    0.0035
+   ],
+   "p_stated": 0.1595,
+   "best": 0,
+   "p_best": 0.8335,
+   "old": "two horses pulling a man in a harness.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0036",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a white chef"
+   ],
+   "p": [
+    0.8246,
+    0.1746,
+    0.0001,
+    0.0006
+   ],
+   "p_stated": 0.1746,
+   "best": 0,
+   "p_best": 0.8246,
+   "old": "a woman in a white chef ' s uniform is preparing food in a kitchen.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0041",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a man"
+   ],
+   "p": [
+    0.3021,
+    0.4336,
+    0.0279,
+    0.2364
+   ],
+   "p_stated": 0.4336,
+   "best": 0,
+   "p_best": 0.3021,
+   "old": "a woman takes a picture of a man with a cellphone.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0042",
+   "source": "cocodev0",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.1825,
+    0.7279,
+    0.0202,
+    0.0694
+   ],
+   "p_stated": 0.7279,
+   "best": 0,
+   "p_best": 0.1825,
+   "old": "two zebras stand in a grassy field.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0047",
+   "source": "cocodev0",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.3745,
+    0.522,
+    0.0414,
+    0.0622
+   ],
+   "p_stated": 0.522,
+   "best": 0,
+   "p_best": 0.3745,
+   "old": "two giraffes are sitting on the ground",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0053",
+   "source": "cocodev0",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two brown and white giraffes"
+   ],
+   "p": [
+    0.8058,
+    0.153,
+    0.0122,
+    0.029
+   ],
+   "p_stated": 0.153,
+   "best": 0,
+   "p_best": 0.8058,
+   "old": "two brown and white giraffes standing in a field",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0056",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a cowboy"
+   ],
+   "p": [
+    0.8914,
+    0.1081,
+    0.0001,
+    0.0004
+   ],
+   "p_stated": 0.1081,
+   "best": 0,
+   "p_best": 0.8914,
+   "old": "a woman in a cowboy hat is standing next to a horse.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0062",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2048,
+    0.6707,
+    0.0186,
+    0.106
+   ],
+   "p_stated": 0.6707,
+   "best": 0,
+   "p_best": 0.2048,
+   "old": "two people are standing in the snow and one is holding ski poles.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0063",
+   "source": "cocodev0",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a yellow train + a train"
+   ],
+   "p": [
+    0.8556,
+    0.1379,
+    0.004,
+    0.0024
+   ],
+   "p_stated": 0.1379,
+   "best": 0,
+   "p_best": 0.8556,
+   "old": "a yellow train is parked at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0071",
+   "source": "cocodev0",
+   "cls": "toilet",
+   "stated": [
+    2,
+    false,
+    "a white toilet + a yellow toilet"
+   ],
+   "p": [
+    0.0883,
+    0.7733,
+    0.1171,
+    0.0213
+   ],
+   "p_stated": 0.7733,
+   "best": 2,
+   "p_best": 0.1171,
+   "old": "a white toilet and a yellow toilet in a bathroom.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0073",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two skiers"
+   ],
+   "p": [
+    0.2165,
+    0.7402,
+    0.0065,
+    0.0368
+   ],
+   "p_stated": 0.7402,
+   "best": 0,
+   "p_best": 0.2165,
+   "old": "two skiers stand in the snow near a pine tree.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0078",
+   "source": "cocodev0",
+   "cls": "scissors",
+   "stated": [
+    2,
+    false,
+    "pair of scissors"
+   ],
+   "p": [
+    0.9143,
+    0.0805,
+    0.0015,
+    0.0036
+   ],
+   "p_stated": 0.0805,
+   "best": 0,
+   "p_best": 0.9143,
+   "old": "a blue pair of scissors sits on a piece of paper.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0085",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.4624,
+    0.5248,
+    0.0028,
+    0.01
+   ],
+   "p_stated": 0.5248,
+   "best": 0,
+   "p_best": 0.4624,
+   "old": "two girls in a white dress playing a video game",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0090",
+   "source": "cocodev0",
+   "cls": "boat",
+   "stated": [
+    2,
+    false,
+    "two boats"
+   ],
+   "p": [
+    0.2751,
+    0.4888,
+    0.0318,
+    0.2043
+   ],
+   "p_stated": 0.4888,
+   "best": 0,
+   "p_best": 0.2751,
+   "old": "two boats are docked at a dock.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0093",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.3923,
+    0.5131,
+    0.0383,
+    0.0564
+   ],
+   "p_stated": 0.5131,
+   "best": 0,
+   "p_best": 0.3923,
+   "old": "two people are waiting for a train to pass through the city.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0094",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.3283,
+    0.6292,
+    0.0015,
+    0.041
+   ],
+   "p_stated": 0.6292,
+   "best": 0,
+   "p_best": 0.3283,
+   "old": "two people in wetsuits stand on a blue surfboard in the water.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0100",
+   "source": "cocodev0",
+   "cls": "cow",
+   "stated": [
+    2,
+    false,
+    "a black and white cow + a black and white cow"
+   ],
+   "p": [
+    0.0978,
+    0.5582,
+    0.008,
+    0.336
+   ],
+   "p_stated": 0.5582,
+   "best": 3,
+   "p_best": 0.336,
+   "old": "a black and white cow is standing next to a black and white cow.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0112",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1398,
+    0.8356,
+    0.0047,
+    0.0199
+   ],
+   "p_stated": 0.8356,
+   "best": 0,
+   "p_best": 0.1398,
+   "old": "a man and a woman are eating pizza.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0119",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1743,
+    0.7942,
+    0.0076,
+    0.0239
+   ],
+   "p_stated": 0.7942,
+   "best": 0,
+   "p_best": 0.1743,
+   "old": "a man and a woman standing in front of a fireplace.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0145",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two snowboarders"
+   ],
+   "p": [
+    0.2165,
+    0.767,
+    0.0094,
+    0.0071
+   ],
+   "p_stated": 0.767,
+   "best": 0,
+   "p_best": 0.2165,
+   "old": "two snowboarders pose for a picture.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0148",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.8621,
+    0.1339,
+    0.0021,
+    0.0019
+   ],
+   "p_stated": 0.1339,
+   "best": 0,
+   "p_best": 0.8621,
+   "old": "two women sitting on a couch and one is holding a glass of water.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0152",
+   "source": "cocodev0",
+   "cls": "boat",
+   "stated": [
+    2,
+    false,
+    "two blue and white boats"
+   ],
+   "p": [
+    0.8308,
+    0.1616,
+    0.0003,
+    0.0073
+   ],
+   "p_stated": 0.1616,
+   "best": 0,
+   "p_best": 0.8308,
+   "old": "two blue and white boats are docked at a dock.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0161",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.465,
+    0.4329,
+    0.0172,
+    0.0848
+   ],
+   "p_stated": 0.4329,
+   "best": 0,
+   "p_best": 0.465,
+   "old": "a man in a black suit is using a computer while another man in a red tie watches.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0174",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.0757,
+    0.9001,
+    0.0099,
+    0.0143
+   ],
+   "p_stated": 0.9001,
+   "best": 0,
+   "p_best": 0.0757,
+   "old": "two people are riding horses on the beach.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0176",
+   "source": "cocodev0",
+   "cls": "truck",
+   "stated": [
+    2,
+    false,
+    "two trucks"
+   ],
+   "p": [
+    0.2482,
+    0.5389,
+    0.0896,
+    0.1233
+   ],
+   "p_stated": 0.5389,
+   "best": 0,
+   "p_best": 0.2482,
+   "old": "two trucks parked on the side of the road.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0179",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a bride + groom"
+   ],
+   "p": [
+    0.131,
+    0.8416,
+    0.0192,
+    0.0081
+   ],
+   "p_stated": 0.8416,
+   "best": 0,
+   "p_best": 0.131,
+   "old": "a bride and groom cut a wedding cake.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0183",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a bride + groom"
+   ],
+   "p": [
+    0.228,
+    0.1639,
+    0.1538,
+    0.4543
+   ],
+   "p_stated": 0.1639,
+   "best": 3,
+   "p_best": 0.4543,
+   "old": "a bride and groom cut into a wedding cake.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0184",
+   "source": "cocodev0",
+   "cls": "carrot",
+   "stated": [
+    2,
+    false,
+    "two carrots"
+   ],
+   "p": [
+    0.1515,
+    0.815,
+    0.0089,
+    0.0246
+   ],
+   "p_stated": 0.815,
+   "best": 0,
+   "p_best": 0.1515,
+   "old": "two carrots on a cutting board.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0196",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.2039,
+    0.7621,
+    0.0175,
+    0.0165
+   ],
+   "p_stated": 0.7621,
+   "best": 0,
+   "p_best": 0.2039,
+   "old": "two men sitting at a table with plates of food.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0199",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.1394,
+    0.4937,
+    0.0861,
+    0.2808
+   ],
+   "p_stated": 0.4937,
+   "best": 3,
+   "p_best": 0.2808,
+   "old": "two girls jumping on a bed.",
+   "new": "several girls jumping on a bed."
+  },
+  {
+   "image": "cocodev0_0206",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.0961,
+    0.8529,
+    0.0062,
+    0.0448
+   ],
+   "p_stated": 0.8529,
+   "best": 0,
+   "p_best": 0.0961,
+   "old": "a man in a military uniform is talking to another man in a suit.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0211",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.1855,
+    0.2362,
+    0.4058,
+    0.1725
+   ],
+   "p_stated": 0.2362,
+   "best": 2,
+   "p_best": 0.4058,
+   "old": "two men in white shirts and blue shorts stand next to their bikes.",
+   "new": "three men in white shirts and blue shorts stand next to their bikes."
+  },
+  {
+   "image": "cocodev0_0229",
+   "source": "cocodev0",
+   "cls": "cup",
+   "stated": [
+    2,
+    false,
+    "two cups"
+   ],
+   "p": [
+    0.0827,
+    0.7417,
+    0.1561,
+    0.0195
+   ],
+   "p_stated": 0.7417,
+   "best": 2,
+   "p_best": 0.1561,
+   "old": "a table with a white umbrella and two cups of coffee on it.",
+   "new": "a table with a white umbrella and three cups of coffee on it."
+  },
+  {
+   "image": "cocodev0_0236",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2157,
+    0.4639,
+    0.0741,
+    0.2463
+   ],
+   "p_stated": 0.4639,
+   "best": 3,
+   "p_best": 0.2463,
+   "old": "two people are walking on the beach with a large red and white kite.",
+   "new": "several people are walking on the beach with a large red and white kite."
+  },
+  {
+   "image": "cocodev0_0246",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.4012,
+    0.2212,
+    0.0095,
+    0.368
+   ],
+   "p_stated": 0.2212,
+   "best": 0,
+   "p_best": 0.4012,
+   "old": "a man and a woman look at a birthday cake.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0284",
+   "source": "cocodev0",
+   "cls": "cat",
+   "stated": [
+    2,
+    false,
+    "two gray cats"
+   ],
+   "p": [
+    0.1081,
+    0.8712,
+    0.0039,
+    0.0169
+   ],
+   "p_stated": 0.8712,
+   "best": 0,
+   "p_best": 0.1081,
+   "old": "two gray cats looking at each other in a mirror.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0288",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.3833,
+    0.5208,
+    0.0057,
+    0.0902
+   ],
+   "p_stated": 0.5208,
+   "best": 0,
+   "p_best": 0.3833,
+   "old": "a man and a woman are working on laptop computers.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0305",
+   "source": "cocodev0",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two brown and white giraffes"
+   ],
+   "p": [
+    0.2669,
+    0.6622,
+    0.0281,
+    0.0428
+   ],
+   "p_stated": 0.6622,
+   "best": 0,
+   "p_best": 0.2669,
+   "old": "two brown and white giraffes standing in front of a wooden fence",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0310",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a baby"
+   ],
+   "p": [
+    0.8755,
+    0.1189,
+    0.0016,
+    0.004
+   ],
+   "p_stated": 0.1189,
+   "best": 0,
+   "p_best": 0.8755,
+   "old": "a man is holding a baby in his arms while standing on top of a refrigerator.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0321",
+   "source": "cocodev0",
+   "cls": "refrigerator",
+   "stated": [
+    2,
+    false,
+    "a silver refrigerator + a black refrigerator"
+   ],
+   "p": [
+    0.2199,
+    0.7234,
+    0.029,
+    0.0277
+   ],
+   "p_stated": 0.7234,
+   "best": 0,
+   "p_best": 0.2199,
+   "old": "a silver refrigerator and a black refrigerator in a kitchen.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0324",
+   "source": "cocodev0",
+   "cls": "sheep",
+   "stated": [
+    2,
+    false,
+    "a black sheep + a white sheep"
+   ],
+   "p": [
+    0.0579,
+    0.9295,
+    0.0047,
+    0.0078
+   ],
+   "p_stated": 0.9295,
+   "best": 0,
+   "p_best": 0.0579,
+   "old": "a black sheep and a white sheep stand in front of a brick wall.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0335",
+   "source": "cocodev0",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a white high speed train + a train"
+   ],
+   "p": [
+    0.9022,
+    0.0969,
+    0.0003,
+    0.0006
+   ],
+   "p_stated": 0.0969,
+   "best": 0,
+   "p_best": 0.9022,
+   "old": "a white high speed train is parked at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0336",
+   "source": "cocodev0",
+   "cls": "tv",
+   "stated": [
+    2,
+    false,
+    "two monitors"
+   ],
+   "p": [
+    0.3294,
+    0.4366,
+    0.0818,
+    0.1522
+   ],
+   "p_stated": 0.4366,
+   "best": 0,
+   "p_best": 0.3294,
+   "old": "a computer desk with two monitors and a keyboard.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0347",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.1027,
+    0.8297,
+    0.0319,
+    0.0357
+   ],
+   "p_stated": 0.8297,
+   "best": 0,
+   "p_best": 0.1027,
+   "old": "two people are skiing down a snowy hill.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0356",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1957,
+    0.6437,
+    0.0026,
+    0.1579
+   ],
+   "p_stated": 0.6437,
+   "best": 0,
+   "p_best": 0.1957,
+   "old": "a man and a woman sitting on a bench.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0366",
+   "source": "cocodev0",
+   "cls": "scissors",
+   "stated": [
+    2,
+    false,
+    "pair of scissors"
+   ],
+   "p": [
+    0.6862,
+    0.2931,
+    0.0086,
+    0.0121
+   ],
+   "p_stated": 0.2931,
+   "best": 0,
+   "p_best": 0.6862,
+   "old": "a pair of scissors and a roll of tape on a table covered with wrapping.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0368",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.3182,
+    0.6647,
+    0.0021,
+    0.015
+   ],
+   "p_stated": 0.6647,
+   "best": 0,
+   "p_best": 0.3182,
+   "old": "two women are cooking food on a grill.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0370",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.1359,
+    0.3387,
+    0.0246,
+    0.5007
+   ],
+   "p_stated": 0.3387,
+   "best": 3,
+   "p_best": 0.5007,
+   "old": "two men sit at a table with chairs and umbrellas.",
+   "new": "several men sit at a table with chairs and umbrellas."
+  },
+  {
+   "image": "cocodev0_0375",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2069,
+    0.7763,
+    0.0055,
+    0.0113
+   ],
+   "p_stated": 0.7763,
+   "best": 0,
+   "p_best": 0.2069,
+   "old": "two people on a scooter at night.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0378",
+   "source": "cocodev0",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "two white birds"
+   ],
+   "p": [
+    0.1226,
+    0.8498,
+    0.0214,
+    0.0062
+   ],
+   "p_stated": 0.8498,
+   "best": 0,
+   "p_best": 0.1226,
+   "old": "two white birds are standing on the hood of a car.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0390",
+   "source": "cocodev0",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a green and black train + a train"
+   ],
+   "p": [
+    0.8605,
+    0.1258,
+    0.0035,
+    0.0102
+   ],
+   "p_stated": 0.1258,
+   "best": 0,
+   "p_best": 0.8605,
+   "old": "a green and black train is coming down the tracks at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0392",
+   "source": "cocodev0",
+   "cls": "cat",
+   "stated": [
+    2,
+    false,
+    "a cat + a cat"
+   ],
+   "p": [
+    0.1375,
+    0.8018,
+    0.0363,
+    0.0244
+   ],
+   "p_stated": 0.8018,
+   "best": 0,
+   "p_best": 0.1375,
+   "old": "a cat and a cat play together.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0397",
+   "source": "cocodev0",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "a baby zebra + an adult zebra"
+   ],
+   "p": [
+    0.7695,
+    0.216,
+    0.0023,
+    0.0122
+   ],
+   "p_stated": 0.216,
+   "best": 0,
+   "p_best": 0.7695,
+   "old": "a baby zebra is standing next to an adult zebra.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0399",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a boy"
+   ],
+   "p": [
+    0.2005,
+    0.732,
+    0.0249,
+    0.0426
+   ],
+   "p_stated": 0.732,
+   "best": 0,
+   "p_best": 0.2005,
+   "old": "a man and a boy play video games.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0410",
+   "source": "cocodev0",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "a bird + a bird"
+   ],
+   "p": [
+    0.7466,
+    0.2201,
+    0.0052,
+    0.0281
+   ],
+   "p_stated": 0.2201,
+   "best": 0,
+   "p_best": 0.7466,
+   "old": "a bird is eating from a bird feeder.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0414",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.4806,
+    0.3986,
+    0.0225,
+    0.0983
+   ],
+   "p_stated": 0.3986,
+   "best": 0,
+   "p_best": 0.4806,
+   "old": "a man and a woman are hugging under an umbrella.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0422",
+   "source": "cocodev0",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.3696,
+    0.5956,
+    0.013,
+    0.0218
+   ],
+   "p_stated": 0.5956,
+   "best": 0,
+   "p_best": 0.3696,
+   "old": "two zebras are standing in a field of grass.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0438",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2424,
+    0.5867,
+    0.0041,
+    0.1667
+   ],
+   "p_stated": 0.5867,
+   "best": 0,
+   "p_best": 0.2424,
+   "old": "two people under a red umbrella on the beach.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0440",
+   "source": "cocodev0",
+   "cls": "dog",
+   "stated": [
+    2,
+    false,
+    "two dogs"
+   ],
+   "p": [
+    0.5965,
+    0.3601,
+    0.0067,
+    0.0368
+   ],
+   "p_stated": 0.3601,
+   "best": 0,
+   "p_best": 0.5965,
+   "old": "two dogs are wading in the water.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0442",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1432,
+    0.6883,
+    0.0559,
+    0.1125
+   ],
+   "p_stated": 0.6883,
+   "best": 0,
+   "p_best": 0.1432,
+   "old": "a man and a woman stand by a fruit stand.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0444",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.2876,
+    0.5938,
+    0.0526,
+    0.066
+   ],
+   "p_stated": 0.5938,
+   "best": 0,
+   "p_best": 0.2876,
+   "old": "a man and a woman sit on a park bench.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0452",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a girl"
+   ],
+   "p": [
+    0.1018,
+    0.8316,
+    0.0085,
+    0.0582
+   ],
+   "p_stated": 0.8316,
+   "best": 0,
+   "p_best": 0.1018,
+   "old": "a man is holding a yellow bat while a girl watches.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0472",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.2008,
+    0.753,
+    0.0021,
+    0.0441
+   ],
+   "p_stated": 0.753,
+   "best": 0,
+   "p_best": 0.2008,
+   "old": "a man and a woman playing a video game.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0479",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a baseball player + a player"
+   ],
+   "p": [
+    0.1033,
+    0.1437,
+    0.5731,
+    0.18
+   ],
+   "p_stated": 0.1437,
+   "best": 2,
+   "p_best": 0.5731,
+   "old": "a baseball player is swinging a bat at a player who has just hit the ball.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0502",
+   "source": "cocodev0",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a yellow train + a train"
+   ],
+   "p": [
+    0.8593,
+    0.1399,
+    0.0002,
+    0.0006
+   ],
+   "p_stated": 0.1399,
+   "best": 0,
+   "p_best": 0.8593,
+   "old": "a yellow train at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0511",
+   "source": "cocodev0",
+   "cls": "chair",
+   "stated": [
+    2,
+    false,
+    "two chairs"
+   ],
+   "p": [
+    0.3442,
+    0.5901,
+    0.0147,
+    0.051
+   ],
+   "p_stated": 0.5901,
+   "best": 0,
+   "p_best": 0.3442,
+   "old": "a living room with two chairs and a rug on the floor.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0513",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.1683,
+    0.3059,
+    0.0664,
+    0.4594
+   ],
+   "p_stated": 0.3059,
+   "best": 3,
+   "p_best": 0.4594,
+   "old": "a man in a suit is eating a meal while another man looks on.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0566",
+   "source": "cocodev0",
+   "cls": "bowl",
+   "stated": [
+    2,
+    false,
+    "two black containers"
+   ],
+   "p": [
+    0.7416,
+    0.2405,
+    0.0022,
+    0.0156
+   ],
+   "p_stated": 0.2405,
+   "best": 0,
+   "p_best": 0.7416,
+   "old": "two black containers filled with food on a blue and white striped table cloth.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0583",
+   "source": "cocodev0",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two brown and white giraffes"
+   ],
+   "p": [
+    0.2885,
+    0.2952,
+    0.0315,
+    0.3847
+   ],
+   "p_stated": 0.2952,
+   "best": 3,
+   "p_best": 0.3847,
+   "old": "two brown and white giraffes standing next to each other",
+   "new": "several brown and white giraffes standing next to each other"
+  },
+  {
+   "image": "cocodev0_0584",
+   "source": "cocodev0",
+   "cls": "couch",
+   "stated": [
+    2,
+    false,
+    "two couches"
+   ],
+   "p": [
+    0.2623,
+    0.6234,
+    0.0101,
+    0.1042
+   ],
+   "p_stated": 0.6234,
+   "best": 0,
+   "p_best": 0.2623,
+   "old": "a living room with two couches and a fireplace.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0585",
+   "source": "cocodev0",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "two pizzas"
+   ],
+   "p": [
+    0.1459,
+    0.0675,
+    0.0275,
+    0.7592
+   ],
+   "p_stated": 0.0675,
+   "best": 3,
+   "p_best": 0.7592,
+   "old": "two pizzas on a pan on a stove.",
+   "new": "several pizzas on a pan on a stove."
+  },
+  {
+   "image": "cocodev0_0596",
+   "source": "cocodev0",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.1747,
+    0.7216,
+    0.0121,
+    0.0915
+   ],
+   "p_stated": 0.7216,
+   "best": 0,
+   "p_best": 0.1747,
+   "old": "two giraffes stand in a fenced area",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0600",
+   "source": "cocodev0",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.5243,
+    0.4462,
+    0.0076,
+    0.0218
+   ],
+   "p_stated": 0.4462,
+   "best": 0,
+   "p_best": 0.5243,
+   "old": "a bathroom with two sinks and a large mirror.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0614",
+   "source": "cocodev0",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.2333,
+    0.7287,
+    0.0231,
+    0.0149
+   ],
+   "p_stated": 0.7287,
+   "best": 0,
+   "p_best": 0.2333,
+   "old": "two giraffes stand in front of a building",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0616",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a chef"
+   ],
+   "p": [
+    0.8351,
+    0.1602,
+    0.0008,
+    0.004
+   ],
+   "p_stated": 0.1602,
+   "best": 0,
+   "p_best": 0.8351,
+   "old": "a man in a chef ' s uniform is putting a pizza into a pizza oven.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0616",
+   "source": "cocodev0",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "a pizza + a pizza"
+   ],
+   "p": [
+    0.2298,
+    0.1526,
+    0.0237,
+    0.5939
+   ],
+   "p_stated": 0.1526,
+   "best": 3,
+   "p_best": 0.5939,
+   "old": "a man in a chef ' s uniform is putting a pizza into a pizza oven.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0629",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a man"
+   ],
+   "p": [
+    0.7568,
+    0.2337,
+    0.0024,
+    0.0071
+   ],
+   "p_stated": 0.2337,
+   "best": 0,
+   "p_best": 0.7568,
+   "old": "a woman in a red and white floral shirt is sitting at a table with a man in the background.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0645",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a baby"
+   ],
+   "p": [
+    0.7014,
+    0.2895,
+    0.0039,
+    0.0052
+   ],
+   "p_stated": 0.2895,
+   "best": 0,
+   "p_best": 0.7014,
+   "old": "a man in a white shirt is holding a baby wearing a red, blue, and white striped tie.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0649",
+   "source": "cocodev0",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "a white horse + a brown horse"
+   ],
+   "p": [
+    0.4747,
+    0.5083,
+    0.0066,
+    0.0104
+   ],
+   "p_stated": 0.5083,
+   "best": 0,
+   "p_best": 0.4747,
+   "old": "a white horse and a brown horse graze in a field.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0656",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a child"
+   ],
+   "p": [
+    0.5005,
+    0.4795,
+    0.0027,
+    0.0173
+   ],
+   "p_stated": 0.4795,
+   "best": 0,
+   "p_best": 0.5005,
+   "old": "a man is cutting a child ' s hair.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0658",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.1014,
+    0.741,
+    0.0696,
+    0.088
+   ],
+   "p_stated": 0.741,
+   "best": 0,
+   "p_best": 0.1014,
+   "old": "two men pushing a cart with luggage in a parking garage.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0669",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two little girls"
+   ],
+   "p": [
+    0.1719,
+    0.7307,
+    0.0466,
+    0.0509
+   ],
+   "p_stated": 0.7307,
+   "best": 0,
+   "p_best": 0.1719,
+   "old": "two little girls in white dresses hold umbrellas on a rainy day.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0680",
+   "source": "cocodev0",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.8865,
+    0.1117,
+    0.0006,
+    0.0012
+   ],
+   "p_stated": 0.1117,
+   "best": 0,
+   "p_best": 0.8865,
+   "old": "a black and white photo of a train at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0702",
+   "source": "cocodev0",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "two birds"
+   ],
+   "p": [
+    0.1086,
+    0.6987,
+    0.1665,
+    0.0262
+   ],
+   "p_stated": 0.6987,
+   "best": 2,
+   "p_best": 0.1665,
+   "old": "two birds are drinking water from a bowl.",
+   "new": "three birds are drinking water from a bowl."
+  },
+  {
+   "image": "cocodev0_0703",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.1033,
+    0.1269,
+    0.2031,
+    0.5667
+   ],
+   "p_stated": 0.1269,
+   "best": 3,
+   "p_best": 0.5667,
+   "old": "two people sit on a bench in a subway station.",
+   "new": "several people sit on a bench in a subway station."
+  },
+  {
+   "image": "cocodev0_0724",
+   "source": "cocodev0",
+   "cls": "chair",
+   "stated": [
+    2,
+    false,
+    "two chairs"
+   ],
+   "p": [
+    0.1532,
+    0.061,
+    0.0029,
+    0.7829
+   ],
+   "p_stated": 0.061,
+   "best": 3,
+   "p_best": 0.7829,
+   "old": "a living room with a couch and two chairs.",
+   "new": "a living room with a couch and several chairs."
+  },
+  {
+   "image": "cocodev0_0732",
+   "source": "cocodev0",
+   "cls": "skis",
+   "stated": [
+    2,
+    false,
+    "pair of skis"
+   ],
+   "p": [
+    0.6336,
+    0.3438,
+    0.002,
+    0.0206
+   ],
+   "p_stated": 0.3438,
+   "best": 0,
+   "p_best": 0.6336,
+   "old": "a pair of skis and a blue bag sitting on the snow.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0735",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a boy + a man"
+   ],
+   "p": [
+    0.2831,
+    0.2949,
+    0.2123,
+    0.2097
+   ],
+   "p_stated": 0.2949,
+   "best": 0,
+   "p_best": 0.2831,
+   "old": "a boy in a red shirt is playing baseball with a man in a blue shirt behind him.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0751",
+   "source": "cocodev0",
+   "cls": "bear",
+   "stated": [
+    2,
+    false,
+    "two brown bears"
+   ],
+   "p": [
+    0.0638,
+    0.9321,
+    0.0023,
+    0.0018
+   ],
+   "p_stated": 0.9321,
+   "best": 0,
+   "p_best": 0.0638,
+   "old": "two brown bears are walking on a dirt path.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0756",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.0851,
+    0.8894,
+    0.0067,
+    0.0187
+   ],
+   "p_stated": 0.8894,
+   "best": 0,
+   "p_best": 0.0851,
+   "old": "two girls are skateboarding on the street.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0775",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.1639,
+    0.7562,
+    0.0339,
+    0.046
+   ],
+   "p_stated": 0.7562,
+   "best": 0,
+   "p_best": 0.1639,
+   "old": "a man with a blue toothbrush in his mouth is brushing another man s teeth",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0782",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two baseball players"
+   ],
+   "p": [
+    0.0633,
+    0.9244,
+    0.0034,
+    0.0088
+   ],
+   "p_stated": 0.9244,
+   "best": 0,
+   "p_best": 0.0633,
+   "old": "two baseball players in blue and white uniforms walk on the field.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0786",
+   "source": "cocodev0",
+   "cls": "motorcycle",
+   "stated": [
+    2,
+    false,
+    "a motorcycle + a motorcycle"
+   ],
+   "p": [
+    0.2793,
+    0.4392,
+    0.024,
+    0.2574
+   ],
+   "p_stated": 0.4392,
+   "best": 0,
+   "p_best": 0.2793,
+   "old": "a man sits on a motorcycle at a motorcycle show.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0815",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.1253,
+    0.1129,
+    0.0498,
+    0.712
+   ],
+   "p_stated": 0.1129,
+   "best": 3,
+   "p_best": 0.712,
+   "old": "two men on horses are competing in a rodeo.",
+   "new": "several men on horses are competing in a rodeo."
+  },
+  {
+   "image": "cocodev0_0826",
+   "source": "cocodev0",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "two pizzas"
+   ],
+   "p": [
+    0.0425,
+    0.9456,
+    0.0067,
+    0.0052
+   ],
+   "p_stated": 0.9456,
+   "best": 0,
+   "p_best": 0.0425,
+   "old": "two pizzas with mushrooms and onions on them are being put on a pan.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0830",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.0511,
+    0.8906,
+    0.0125,
+    0.0458
+   ],
+   "p_stated": 0.8906,
+   "best": 0,
+   "p_best": 0.0511,
+   "old": "two men are riding horses in the dirt.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0846",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.6437,
+    0.3289,
+    0.0157,
+    0.0117
+   ],
+   "p_stated": 0.3289,
+   "best": 0,
+   "p_best": 0.6437,
+   "old": "two men playing video games.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0850",
+   "source": "cocodev0",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.7622,
+    0.2248,
+    0.0015,
+    0.0115
+   ],
+   "p_stated": 0.2248,
+   "best": 0,
+   "p_best": 0.7622,
+   "old": "two giraffes stand in front of a building",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0870",
+   "source": "cocodev0",
+   "cls": "motorcycle",
+   "stated": [
+    2,
+    false,
+    "two motorcycles"
+   ],
+   "p": [
+    0.0912,
+    0.0918,
+    0.0464,
+    0.7706
+   ],
+   "p_stated": 0.0918,
+   "best": 3,
+   "p_best": 0.7706,
+   "old": "two motorcycles parked in front of a building.",
+   "new": "several motorcycles parked in front of a building."
+  },
+  {
+   "image": "cocodev0_0887",
+   "source": "cocodev0",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.8618,
+    0.1313,
+    0.0011,
+    0.0058
+   ],
+   "p_stated": 0.1313,
+   "best": 0,
+   "p_best": 0.8618,
+   "old": "a black and white photo of a train at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0889",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.4869,
+    0.2945,
+    0.0032,
+    0.2155
+   ],
+   "p_stated": 0.2945,
+   "best": 0,
+   "p_best": 0.4869,
+   "old": "a man and a woman are eating ice cream on a city street.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0890",
+   "source": "cocodev0",
+   "cls": "bus",
+   "stated": [
+    2,
+    false,
+    "a red and white bus + a bus"
+   ],
+   "p": [
+    0.8992,
+    0.1005,
+    0.0001,
+    0.0002
+   ],
+   "p_stated": 0.1005,
+   "best": 0,
+   "p_best": 0.8992,
+   "old": "a red and white bus is stopped at a bus stop.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0937",
+   "source": "cocodev0",
+   "cls": "scissors",
+   "stated": [
+    2,
+    false,
+    "pair of scissors"
+   ],
+   "p": [
+    0.8192,
+    0.1772,
+    0.0014,
+    0.0022
+   ],
+   "p_stated": 0.1772,
+   "best": 0,
+   "p_best": 0.8192,
+   "old": "a pair of scissors sits on a table in front of a painting.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0943",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.1124,
+    0.4734,
+    0.1918,
+    0.2224
+   ],
+   "p_stated": 0.4734,
+   "best": 3,
+   "p_best": 0.2224,
+   "old": "a man in a suit shaking hands with another man in a suit.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0944",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.1678,
+    0.75,
+    0.022,
+    0.0602
+   ],
+   "p_stated": 0.75,
+   "best": 0,
+   "p_best": 0.1678,
+   "old": "two men playing frisbee.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0951",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.3429,
+    0.6187,
+    0.0188,
+    0.0195
+   ],
+   "p_stated": 0.6187,
+   "best": 0,
+   "p_best": 0.3429,
+   "old": "two girls in maroon shirts are playing frisbee near the water.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0975",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.1424,
+    0.8033,
+    0.0311,
+    0.0231
+   ],
+   "p_stated": 0.8033,
+   "best": 0,
+   "p_best": 0.1424,
+   "old": "two people are walking in the snow.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0977",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.2506,
+    0.4503,
+    0.0416,
+    0.2575
+   ],
+   "p_stated": 0.4503,
+   "best": 3,
+   "p_best": 0.2575,
+   "old": "two women playing frisbee in a field.",
+   "new": "several women playing frisbee in a field."
+  },
+  {
+   "image": "cocodev0_0980",
+   "source": "cocodev0",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a blue and orange train + a train"
+   ],
+   "p": [
+    0.929,
+    0.0706,
+    0.0002,
+    0.0002
+   ],
+   "p_stated": 0.0706,
+   "best": 0,
+   "p_best": 0.929,
+   "old": "a blue and orange train is passing by a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0981",
+   "source": "cocodev0",
+   "cls": "bed",
+   "stated": [
+    2,
+    false,
+    "two beds"
+   ],
+   "p": [
+    0.3182,
+    0.6606,
+    0.008,
+    0.0132
+   ],
+   "p_stated": 0.6606,
+   "best": 0,
+   "p_best": 0.3182,
+   "old": "a hotel room with two beds and a flat screen tv.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0983",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a child + another child"
+   ],
+   "p": [
+    0.1834,
+    0.7213,
+    0.0095,
+    0.0858
+   ],
+   "p_stated": 0.7213,
+   "best": 0,
+   "p_best": 0.1834,
+   "old": "a child in a red jacket is helping another child in a yellow vest in the snow.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0991",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.3385,
+    0.0724,
+    0.001,
+    0.5881
+   ],
+   "p_stated": 0.0724,
+   "best": 3,
+   "p_best": 0.5881,
+   "old": "two people are flying a kite on the beach",
+   "new": "several people are flying a kite on the beach"
+  },
+  {
+   "image": "cocodev0_0995",
+   "source": "cocodev0",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a bride + groom"
+   ],
+   "p": [
+    0.2897,
+    0.6794,
+    0.0087,
+    0.0222
+   ],
+   "p_stated": 0.6794,
+   "best": 0,
+   "p_best": 0.2897,
+   "old": "a bride and groom cutting a wedding cake.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0996",
+   "source": "cocodev0",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "two elephants"
+   ],
+   "p": [
+    0.6724,
+    0.3083,
+    0.0099,
+    0.0094
+   ],
+   "p_stated": 0.3083,
+   "best": 0,
+   "p_best": 0.6724,
+   "old": "two elephants are standing in the grass near the water.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0999",
+   "source": "cocodev0",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.2497,
+    0.5674,
+    0.0769,
+    0.106
+   ],
+   "p_stated": 0.5674,
+   "best": 0,
+   "p_best": 0.2497,
+   "old": "two zebras in a field.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0000",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.1342,
+    0.725,
+    0.0153,
+    0.1254
+   ],
+   "p_stated": 0.725,
+   "best": 0,
+   "p_best": 0.1342,
+   "old": "two men sit on benches and talk.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0019",
+   "source": "cocodev1",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two black and white zebras"
+   ],
+   "p": [
+    0.1335,
+    0.8476,
+    0.0047,
+    0.0142
+   ],
+   "p_stated": 0.8476,
+   "best": 0,
+   "p_best": 0.1335,
+   "old": "two black and white zebras standing in a dry field.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0039",
+   "source": "cocodev1",
+   "cls": "bear",
+   "stated": [
+    2,
+    false,
+    "two black bears"
+   ],
+   "p": [
+    0.1241,
+    0.2483,
+    0.5362,
+    0.0915
+   ],
+   "p_stated": 0.2483,
+   "best": 2,
+   "p_best": 0.5362,
+   "old": "two black bears are walking on rocks near the water.",
+   "new": "three black bears are walking on rocks near the water."
+  },
+  {
+   "image": "cocodev1_0041",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.2221,
+    0.2645,
+    0.0981,
+    0.4152
+   ],
+   "p_stated": 0.2645,
+   "best": 3,
+   "p_best": 0.4152,
+   "old": "two girls are sitting on a bus and one is holding a soccer ball.",
+   "new": "several girls are sitting on a bus and one is holding a soccer ball."
+  },
+  {
+   "image": "cocodev1_0044",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2532,
+    0.6934,
+    0.0037,
+    0.0497
+   ],
+   "p_stated": 0.6934,
+   "best": 0,
+   "p_best": 0.2532,
+   "old": "an orange clown fish is being flown by two people.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0056",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.1169,
+    0.7926,
+    0.0832,
+    0.0073
+   ],
+   "p_stated": 0.7926,
+   "best": 0,
+   "p_best": 0.1169,
+   "old": "a man in a blue shirt is talking on a cellphone while another man in a blue shirt sits behind him.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0061",
+   "source": "cocodev1",
+   "cls": "dog",
+   "stated": [
+    2,
+    false,
+    "two dogs"
+   ],
+   "p": [
+    0.5119,
+    0.4866,
+    0.0003,
+    0.0012
+   ],
+   "p_stated": 0.4866,
+   "best": 0,
+   "p_best": 0.5119,
+   "old": "two dogs play with a child on the floor.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0063",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.0461,
+    0.9427,
+    0.0089,
+    0.0023
+   ],
+   "p_stated": 0.9427,
+   "best": 0,
+   "p_best": 0.0461,
+   "old": "two girls in a kitchen.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0077",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.093,
+    0.8407,
+    0.0468,
+    0.0196
+   ],
+   "p_stated": 0.8407,
+   "best": 0,
+   "p_best": 0.093,
+   "old": "two women are sitting on a brick wall and one is looking at her cellphone.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0081",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.2106,
+    0.4719,
+    0.1552,
+    0.1623
+   ],
+   "p_stated": 0.4719,
+   "best": 0,
+   "p_best": 0.2106,
+   "old": "a man and a woman are preparing a meal at a table.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0084",
+   "source": "cocodev1",
+   "cls": "cake",
+   "stated": [
+    2,
+    false,
+    "a cake + a green cake"
+   ],
+   "p": [
+    0.9095,
+    0.08,
+    0.0007,
+    0.0099
+   ],
+   "p_stated": 0.08,
+   "best": 0,
+   "p_best": 0.9095,
+   "old": "a closeup of a cake on a green cake stand.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0107",
+   "source": "cocodev1",
+   "cls": "toothbrush",
+   "stated": [
+    2,
+    false,
+    "two toothbrushs"
+   ],
+   "p": [
+    0.2619,
+    0.688,
+    0.015,
+    0.0351
+   ],
+   "p_stated": 0.688,
+   "best": 0,
+   "p_best": 0.2619,
+   "old": "two toothbrushs with a picture of a man on them.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0110",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a person + a man"
+   ],
+   "p": [
+    0.5005,
+    0.4702,
+    0.0149,
+    0.0143
+   ],
+   "p_stated": 0.4702,
+   "best": 0,
+   "p_best": 0.5005,
+   "old": "a person is taking a picture of a man on a cellphone.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0117",
+   "source": "cocodev1",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.0976,
+    0.5988,
+    0.0439,
+    0.2597
+   ],
+   "p_stated": 0.5988,
+   "best": 3,
+   "p_best": 0.2597,
+   "old": "two giraffes stand in a wooded area",
+   "new": "several giraffes stand in a wooded area"
+  },
+  {
+   "image": "cocodev1_0118",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a baby + a man"
+   ],
+   "p": [
+    0.5079,
+    0.4741,
+    0.0056,
+    0.0123
+   ],
+   "p_stated": 0.4741,
+   "best": 0,
+   "p_best": 0.5079,
+   "old": "a baby is being held by a man holding a remote control.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0123",
+   "source": "cocodev1",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "two white horses"
+   ],
+   "p": [
+    0.103,
+    0.5092,
+    0.3276,
+    0.0602
+   ],
+   "p_stated": 0.5092,
+   "best": 2,
+   "p_best": 0.3276,
+   "old": "two white horses wearing blue and red uniforms.",
+   "new": "three white horses wearing blue and red uniforms."
+  },
+  {
+   "image": "cocodev1_0124",
+   "source": "cocodev1",
+   "cls": "scissors",
+   "stated": [
+    2,
+    false,
+    "pair of scissors"
+   ],
+   "p": [
+    0.7311,
+    0.2271,
+    0.0093,
+    0.0325
+   ],
+   "p_stated": 0.2271,
+   "best": 0,
+   "p_best": 0.7311,
+   "old": "a green table with a white sheet of paper and a pair of scissors on it.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0129",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.3316,
+    0.5809,
+    0.0041,
+    0.0834
+   ],
+   "p_stated": 0.5809,
+   "best": 0,
+   "p_best": 0.3316,
+   "old": "two men in hats stand next to each other.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0130",
+   "source": "cocodev1",
+   "cls": "bus",
+   "stated": [
+    2,
+    false,
+    "a bus + a bus"
+   ],
+   "p": [
+    0.6037,
+    0.3946,
+    0.0005,
+    0.0013
+   ],
+   "p_stated": 0.3946,
+   "best": 0,
+   "p_best": 0.6037,
+   "old": "a bus is parked at a bus stop.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0135",
+   "source": "cocodev1",
+   "cls": "couch",
+   "stated": [
+    2,
+    false,
+    "two couches"
+   ],
+   "p": [
+    0.224,
+    0.727,
+    0.0099,
+    0.039
+   ],
+   "p_stated": 0.727,
+   "best": 0,
+   "p_best": 0.224,
+   "old": "a living room with two couches and a rug on the floor.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0146",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2321,
+    0.702,
+    0.0369,
+    0.0289
+   ],
+   "p_stated": 0.702,
+   "best": 0,
+   "p_best": 0.2321,
+   "old": "two people are playing a video game.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0152",
+   "source": "cocodev1",
+   "cls": "cow",
+   "stated": [
+    2,
+    false,
+    "two cows"
+   ],
+   "p": [
+    0.7197,
+    0.2574,
+    0.0051,
+    0.0178
+   ],
+   "p_stated": 0.2574,
+   "best": 0,
+   "p_best": 0.7197,
+   "old": "two cows laying on the beach at sunset.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0158",
+   "source": "cocodev1",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a blue and red train + a train"
+   ],
+   "p": [
+    0.8107,
+    0.1732,
+    0.0017,
+    0.0143
+   ],
+   "p_stated": 0.1732,
+   "best": 0,
+   "p_best": 0.8107,
+   "old": "a blue and red train is at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0164",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + children"
+   ],
+   "p": [
+    0.238,
+    0.1797,
+    0.0611,
+    0.5212
+   ],
+   "p_stated": 0.1797,
+   "best": 3,
+   "p_best": 0.5212,
+   "old": "a man stands on a tennis court while children play tennis.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0167",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a chef"
+   ],
+   "p": [
+    0.6779,
+    0.2911,
+    0.0002,
+    0.0309
+   ],
+   "p_stated": 0.2911,
+   "best": 0,
+   "p_best": 0.6779,
+   "old": "a man in a chef ' s uniform is holding a large pizza.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0172",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.3159,
+    0.6103,
+    0.0024,
+    0.0714
+   ],
+   "p_stated": 0.6103,
+   "best": 0,
+   "p_best": 0.3159,
+   "old": "two people are standing on a sandy beach.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0176",
+   "source": "cocodev1",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "two horses"
+   ],
+   "p": [
+    0.1468,
+    0.7649,
+    0.0333,
+    0.0549
+   ],
+   "p_stated": 0.7649,
+   "best": 0,
+   "p_best": 0.1468,
+   "old": "two horses stand in a field.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0178",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.2192,
+    0.7026,
+    0.0339,
+    0.0443
+   ],
+   "p_stated": 0.7026,
+   "best": 0,
+   "p_best": 0.2192,
+   "old": "a man and a woman pose for a picture.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0184",
+   "source": "cocodev1",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a yellow and red train + a train"
+   ],
+   "p": [
+    0.8348,
+    0.1508,
+    0.0057,
+    0.0087
+   ],
+   "p_stated": 0.1508,
+   "best": 0,
+   "p_best": 0.8348,
+   "old": "a yellow and red train is at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0189",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.1768,
+    0.4633,
+    0.1656,
+    0.1943
+   ],
+   "p_stated": 0.4633,
+   "best": 3,
+   "p_best": 0.1943,
+   "old": "two women in red aprons are preparing a cake.",
+   "new": "several women in red aprons are preparing a cake."
+  },
+  {
+   "image": "cocodev1_0191",
+   "source": "cocodev1",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.0477,
+    0.9045,
+    0.0258,
+    0.022
+   ],
+   "p_stated": 0.9045,
+   "best": 0,
+   "p_best": 0.0477,
+   "old": "two zebras are standing in a dry field.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0196",
+   "source": "cocodev1",
+   "cls": "dog",
+   "stated": [
+    2,
+    false,
+    "a black and white dog + a brown and white dog"
+   ],
+   "p": [
+    0.6703,
+    0.3209,
+    0.0051,
+    0.0037
+   ],
+   "p_stated": 0.3209,
+   "best": 0,
+   "p_best": 0.6703,
+   "old": "a black and white dog and a brown and white dog on a bed.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0203",
+   "source": "cocodev1",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.1402,
+    0.8431,
+    0.0004,
+    0.0163
+   ],
+   "p_stated": 0.8431,
+   "best": 0,
+   "p_best": 0.1402,
+   "old": "two giraffes stand in front of a brick building",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0212",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + her baby"
+   ],
+   "p": [
+    0.2257,
+    0.675,
+    0.0242,
+    0.0751
+   ],
+   "p_stated": 0.675,
+   "best": 0,
+   "p_best": 0.2257,
+   "old": "a woman is brushing her baby ' s teeth.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0221",
+   "source": "cocodev1",
+   "cls": "cow",
+   "stated": [
+    2,
+    false,
+    "a black cow + a brown cow"
+   ],
+   "p": [
+    0.8285,
+    0.1061,
+    0.0056,
+    0.0599
+   ],
+   "p_stated": 0.1061,
+   "best": 0,
+   "p_best": 0.8285,
+   "old": "a black cow and a brown cow in a fenced in area.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0234",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1059,
+    0.8589,
+    0.0192,
+    0.0159
+   ],
+   "p_stated": 0.8589,
+   "best": 0,
+   "p_best": 0.1059,
+   "old": "a man and a woman playing a video game.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0242",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.1175,
+    0.4759,
+    0.2641,
+    0.1426
+   ],
+   "p_stated": 0.4759,
+   "best": 2,
+   "p_best": 0.2641,
+   "old": "a man in a green shirt is looking at his cellphone while another man in a green shirt watches.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0244",
+   "source": "cocodev1",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two brown and white giraffes"
+   ],
+   "p": [
+    0.8155,
+    0.1209,
+    0.0002,
+    0.0634
+   ],
+   "p_stated": 0.1209,
+   "best": 0,
+   "p_best": 0.8155,
+   "old": "two brown and white giraffes stand in a fenced area",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0250",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.323,
+    0.6503,
+    0.0082,
+    0.0185
+   ],
+   "p_stated": 0.6503,
+   "best": 0,
+   "p_best": 0.323,
+   "old": "two men pose for a picture.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0252",
+   "source": "cocodev1",
+   "cls": "cat",
+   "stated": [
+    2,
+    false,
+    "two black cats"
+   ],
+   "p": [
+    0.8805,
+    0.1005,
+    0.0026,
+    0.0163
+   ],
+   "p_stated": 0.1005,
+   "best": 0,
+   "p_best": 0.8805,
+   "old": "two black cats watch a tv screen.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0264",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.659,
+    0.2925,
+    0.0267,
+    0.0218
+   ],
+   "p_stated": 0.2925,
+   "best": 0,
+   "p_best": 0.659,
+   "old": "two men are setting up a black refrigerator.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0269",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.158,
+    0.8202,
+    0.0012,
+    0.0207
+   ],
+   "p_stated": 0.8202,
+   "best": 0,
+   "p_best": 0.158,
+   "old": "two men shaking hands in a room",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0277",
+   "source": "cocodev1",
+   "cls": "laptop",
+   "stated": [
+    2,
+    false,
+    "a laptop computer + a computer"
+   ],
+   "p": [
+    0.0807,
+    0.8708,
+    0.0343,
+    0.0142
+   ],
+   "p_stated": 0.8708,
+   "best": 0,
+   "p_best": 0.0807,
+   "old": "a laptop computer sits on top of a computer desk.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0286",
+   "source": "cocodev1",
+   "cls": "motorcycle",
+   "stated": [
+    2,
+    false,
+    "two motorcycles"
+   ],
+   "p": [
+    0.5515,
+    0.3081,
+    0.0195,
+    0.121
+   ],
+   "p_stated": 0.3081,
+   "best": 0,
+   "p_best": 0.5515,
+   "old": "two motorcycles are parked in a parking lot.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0289",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1025,
+    0.8123,
+    0.0345,
+    0.0507
+   ],
+   "p_stated": 0.8123,
+   "best": 0,
+   "p_best": 0.1025,
+   "old": "a man and a woman are playing a video game.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0290",
+   "source": "cocodev1",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "a baby zebra + a larger zebra"
+   ],
+   "p": [
+    0.6979,
+    0.292,
+    0.0037,
+    0.0063
+   ],
+   "p_stated": 0.292,
+   "best": 0,
+   "p_best": 0.6979,
+   "old": "a baby zebra is standing next to a larger zebra.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0300",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1093,
+    0.8701,
+    0.001,
+    0.0196
+   ],
+   "p_stated": 0.8701,
+   "best": 0,
+   "p_best": 0.1093,
+   "old": "a man and a woman standing next to a car.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0307",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.108,
+    0.8514,
+    0.022,
+    0.0186
+   ],
+   "p_stated": 0.8514,
+   "best": 0,
+   "p_best": 0.108,
+   "old": "a man and a woman pose for a picture at a restaurant table.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0311",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1299,
+    0.0233,
+    0.0351,
+    0.8118
+   ],
+   "p_stated": 0.0233,
+   "best": 3,
+   "p_best": 0.8118,
+   "old": "a man and a woman hold up a sign on a train.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0323",
+   "source": "cocodev1",
+   "cls": "dog",
+   "stated": [
+    2,
+    false,
+    "two brown dogs"
+   ],
+   "p": [
+    0.1205,
+    0.7743,
+    0.0808,
+    0.0244
+   ],
+   "p_stated": 0.7743,
+   "best": 0,
+   "p_best": 0.1205,
+   "old": "two brown dogs playing with each other.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0325",
+   "source": "cocodev1",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a silver train + a train"
+   ],
+   "p": [
+    0.8628,
+    0.1282,
+    0.0064,
+    0.0026
+   ],
+   "p_stated": 0.1282,
+   "best": 0,
+   "p_best": 0.8628,
+   "old": "a silver train is at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0328",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.195,
+    0.7769,
+    0.0135,
+    0.0147
+   ],
+   "p_stated": 0.7769,
+   "best": 0,
+   "p_best": 0.195,
+   "old": "a man and a woman pose for a picture on a red motorcycle.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0331",
+   "source": "cocodev1",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "two birds"
+   ],
+   "p": [
+    0.0871,
+    0.7365,
+    0.1075,
+    0.0689
+   ],
+   "p_stated": 0.7365,
+   "best": 2,
+   "p_best": 0.1075,
+   "old": "two birds are standing on the sand.",
+   "new": "three birds are standing on the sand."
+  },
+  {
+   "image": "cocodev1_0337",
+   "source": "cocodev1",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.1822,
+    0.8142,
+    0.0018,
+    0.0018
+   ],
+   "p_stated": 0.8142,
+   "best": 0,
+   "p_best": 0.1822,
+   "old": "two zebras are standing in the shade of a tree.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0338",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1132,
+    0.8728,
+    0.0029,
+    0.0111
+   ],
+   "p_stated": 0.8728,
+   "best": 0,
+   "p_best": 0.1132,
+   "old": "a man and a woman at a table with drinks.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0366",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.3157,
+    0.4952,
+    0.0488,
+    0.1403
+   ],
+   "p_stated": 0.4952,
+   "best": 0,
+   "p_best": 0.3157,
+   "old": "a man and a woman are standing on the beach and looking at a colorful kite.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0372",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a white chef"
+   ],
+   "p": [
+    0.9153,
+    0.0819,
+    0.0006,
+    0.0021
+   ],
+   "p_stated": 0.0819,
+   "best": 0,
+   "p_best": 0.9153,
+   "old": "a woman wearing a white chef ' s hat is holding a box of donuts.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0374",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.4667,
+    0.3254,
+    0.0048,
+    0.203
+   ],
+   "p_stated": 0.3254,
+   "best": 0,
+   "p_best": 0.4667,
+   "old": "a man in a purple shirt is holding a yellow object while another man in a black shirt is sitting on the floor.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0382",
+   "source": "cocodev1",
+   "cls": "teddy bear",
+   "stated": [
+    2,
+    false,
+    "two brown teddy bears"
+   ],
+   "p": [
+    0.3772,
+    0.4672,
+    0.094,
+    0.0616
+   ],
+   "p_stated": 0.4672,
+   "best": 0,
+   "p_best": 0.3772,
+   "old": "two brown teddy bears wrestle in the dirt.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0386",
+   "source": "cocodev1",
+   "cls": "couch",
+   "stated": [
+    2,
+    false,
+    "two couches"
+   ],
+   "p": [
+    0.4301,
+    0.5264,
+    0.0066,
+    0.0369
+   ],
+   "p_stated": 0.5264,
+   "best": 0,
+   "p_best": 0.4301,
+   "old": "a living room with two couches and a fireplace.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0389",
+   "source": "cocodev1",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "a bird + a hanging bird"
+   ],
+   "p": [
+    0.8687,
+    0.1205,
+    0.0073,
+    0.0034
+   ],
+   "p_stated": 0.1205,
+   "best": 0,
+   "p_best": 0.8687,
+   "old": "a bird is eating from a hanging bird feeder.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0393",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a bride + groom"
+   ],
+   "p": [
+    0.1502,
+    0.7992,
+    0.0115,
+    0.0391
+   ],
+   "p_stated": 0.7992,
+   "best": 0,
+   "p_best": 0.1502,
+   "old": "a bride and groom pose for a picture.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0409",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1243,
+    0.844,
+    0.0154,
+    0.0163
+   ],
+   "p_stated": 0.844,
+   "best": 0,
+   "p_best": 0.1243,
+   "old": "a man and a woman sitting on a bench with a dog.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0433",
+   "source": "cocodev1",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two black and white striped zebras"
+   ],
+   "p": [
+    0.0749,
+    0.9034,
+    0.0078,
+    0.0139
+   ],
+   "p_stated": 0.9034,
+   "best": 0,
+   "p_best": 0.0749,
+   "old": "two black and white striped zebras are eating hay in a muddy field.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0438",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.0947,
+    0.8802,
+    0.0092,
+    0.0159
+   ],
+   "p_stated": 0.8802,
+   "best": 0,
+   "p_best": 0.0947,
+   "old": "a man in a black suit and a woman in a black dress pose for a picture.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0453",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a cowboy"
+   ],
+   "p": [
+    0.8719,
+    0.1249,
+    0.0007,
+    0.0025
+   ],
+   "p_stated": 0.1249,
+   "best": 0,
+   "p_best": 0.8719,
+   "old": "a man in a cowboy hat is milking a cow.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0464",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.0711,
+    0.9084,
+    0.0122,
+    0.0084
+   ],
+   "p_stated": 0.9084,
+   "best": 0,
+   "p_best": 0.0711,
+   "old": "a man and a woman are sitting on a yellow motorcycle.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0473",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a child"
+   ],
+   "p": [
+    0.6446,
+    0.2794,
+    0.0004,
+    0.0756
+   ],
+   "p_stated": 0.2794,
+   "best": 0,
+   "p_best": 0.6446,
+   "old": "a man is pushing a child on a swing on a city street.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0476",
+   "source": "cocodev1",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.3422,
+    0.6356,
+    0.0008,
+    0.0214
+   ],
+   "p_stated": 0.6356,
+   "best": 0,
+   "p_best": 0.3422,
+   "old": "two zebras are walking in a field",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0478",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.1256,
+    0.5435,
+    0.1605,
+    0.1703
+   ],
+   "p_stated": 0.5435,
+   "best": 3,
+   "p_best": 0.1703,
+   "old": "two men playing tennis on a court.",
+   "new": "several men playing tennis on a court."
+  },
+  {
+   "image": "cocodev1_0485",
+   "source": "cocodev1",
+   "cls": "boat",
+   "stated": [
+    2,
+    false,
+    "two boats"
+   ],
+   "p": [
+    0.6704,
+    0.251,
+    0.0276,
+    0.0509
+   ],
+   "p_stated": 0.251,
+   "best": 0,
+   "p_best": 0.6704,
+   "old": "two boats tied to a rope on the shore.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0504",
+   "source": "cocodev1",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "a black and white striped zebra + a smaller black and white striped zebra"
+   ],
+   "p": [
+    0.1307,
+    0.8498,
+    0.0039,
+    0.0156
+   ],
+   "p_stated": 0.8498,
+   "best": 0,
+   "p_best": 0.1307,
+   "old": "a black and white striped zebra is standing next to a smaller black and white striped zebra.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0514",
+   "source": "cocodev1",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two brown and white giraffes"
+   ],
+   "p": [
+    0.5313,
+    0.4279,
+    0.0197,
+    0.0211
+   ],
+   "p_stated": 0.4279,
+   "best": 0,
+   "p_best": 0.5313,
+   "old": "a closeup of two brown and white giraffes",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0516",
+   "source": "cocodev1",
+   "cls": "donut",
+   "stated": [
+    2,
+    false,
+    "two donuts"
+   ],
+   "p": [
+    0.1139,
+    0.4067,
+    0.0109,
+    0.4686
+   ],
+   "p_stated": 0.4067,
+   "best": 3,
+   "p_best": 0.4686,
+   "old": "two donuts in a plastic container.",
+   "new": "several donuts in a plastic container."
+  },
+  {
+   "image": "cocodev1_0531",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.19,
+    0.3175,
+    0.03,
+    0.4624
+   ],
+   "p_stated": 0.3175,
+   "best": 3,
+   "p_best": 0.4624,
+   "old": "a man in a green hat is playing the drums while another man in a green hat watches.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0539",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a child"
+   ],
+   "p": [
+    0.083,
+    0.91,
+    0.0043,
+    0.0027
+   ],
+   "p_stated": 0.91,
+   "best": 0,
+   "p_best": 0.083,
+   "old": "a man and a child on skis in the snow.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0554",
+   "source": "cocodev1",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + the train"
+   ],
+   "p": [
+    0.7489,
+    0.179,
+    0.0577,
+    0.0144
+   ],
+   "p_stated": 0.179,
+   "best": 0,
+   "p_best": 0.7489,
+   "old": "there is a train at the train station",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0556",
+   "source": "cocodev1",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.5318,
+    0.422,
+    0.029,
+    0.0171
+   ],
+   "p_stated": 0.422,
+   "best": 0,
+   "p_best": 0.5318,
+   "old": "a bathroom with two sinks and a bathtub.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0560",
+   "source": "cocodev1",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.0617,
+    0.8357,
+    0.0338,
+    0.0688
+   ],
+   "p_stated": 0.8357,
+   "best": 3,
+   "p_best": 0.0688,
+   "old": "two zebras stand next to each other.",
+   "new": "several zebras stand next to each other."
+  },
+  {
+   "image": "cocodev1_0561",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.0725,
+    0.5286,
+    0.3624,
+    0.0365
+   ],
+   "p_stated": 0.5286,
+   "best": 2,
+   "p_best": 0.3624,
+   "old": "a man and a woman pose for a picture.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0566",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.0888,
+    0.8772,
+    0.012,
+    0.022
+   ],
+   "p_stated": 0.8772,
+   "best": 0,
+   "p_best": 0.0888,
+   "old": "two people cross - country skiing in the snow.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0568",
+   "source": "cocodev1",
+   "cls": "bus",
+   "stated": [
+    2,
+    false,
+    "a green and white bus + a bus"
+   ],
+   "p": [
+    0.938,
+    0.0554,
+    0.0004,
+    0.0062
+   ],
+   "p_stated": 0.0554,
+   "best": 0,
+   "p_best": 0.938,
+   "old": "a green and white bus is stopped at a bus stop.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0580",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.3499,
+    0.4807,
+    0.0775,
+    0.0919
+   ],
+   "p_stated": 0.4807,
+   "best": 0,
+   "p_best": 0.3499,
+   "old": "a man in a red shirt is trying to play with another man in yellow shorts",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0600",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2149,
+    0.3972,
+    0.158,
+    0.2299
+   ],
+   "p_stated": 0.3972,
+   "best": 3,
+   "p_best": 0.2299,
+   "old": "two people are playing frisbee in a field.",
+   "new": "several people are playing frisbee in a field."
+  },
+  {
+   "image": "cocodev1_0608",
+   "source": "cocodev1",
+   "cls": "toilet",
+   "stated": [
+    2,
+    false,
+    "two toilets"
+   ],
+   "p": [
+    0.1097,
+    0.6623,
+    0.0625,
+    0.1655
+   ],
+   "p_stated": 0.6623,
+   "best": 3,
+   "p_best": 0.1655,
+   "old": "a bathroom with two toilets and a sign on the wall.",
+   "new": "a bathroom with several toilets and a sign on the wall."
+  },
+  {
+   "image": "cocodev1_0609",
+   "source": "cocodev1",
+   "cls": "motorcycle",
+   "stated": [
+    2,
+    false,
+    "two police motorcycles"
+   ],
+   "p": [
+    0.0736,
+    0.8907,
+    0.0176,
+    0.0181
+   ],
+   "p_stated": 0.8907,
+   "best": 0,
+   "p_best": 0.0736,
+   "old": "two police motorcycles parked in front of a building.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0612",
+   "source": "cocodev1",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "two elephants"
+   ],
+   "p": [
+    0.2258,
+    0.772,
+    0.0013,
+    0.0008
+   ],
+   "p_stated": 0.772,
+   "best": 0,
+   "p_best": 0.2258,
+   "old": "two elephants are standing in front of a fence.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0616",
+   "source": "cocodev1",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "two birds"
+   ],
+   "p": [
+    0.084,
+    0.8893,
+    0.0069,
+    0.0198
+   ],
+   "p_stated": 0.8893,
+   "best": 0,
+   "p_best": 0.084,
+   "old": "two birds are standing on a bench.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0620",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.2251,
+    0.2465,
+    0.0878,
+    0.4406
+   ],
+   "p_stated": 0.2465,
+   "best": 3,
+   "p_best": 0.4406,
+   "old": "two men in suits stand on surfboards on the beach.",
+   "new": "several men in suits stand on surfboards on the beach."
+  },
+  {
+   "image": "cocodev1_0622",
+   "source": "cocodev1",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.8627,
+    0.1341,
+    0.0014,
+    0.0018
+   ],
+   "p_stated": 0.1341,
+   "best": 0,
+   "p_best": 0.8627,
+   "old": "a train is stopped at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0641",
+   "source": "cocodev1",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "two elephants"
+   ],
+   "p": [
+    0.3421,
+    0.6515,
+    0.0055,
+    0.0009
+   ],
+   "p_stated": 0.6515,
+   "best": 0,
+   "p_best": 0.3421,
+   "old": "a man in a green shirt is standing in front of two elephants.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0642",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.096,
+    0.8635,
+    0.0202,
+    0.0203
+   ],
+   "p_stated": 0.8635,
+   "best": 0,
+   "p_best": 0.096,
+   "old": "two people cross - country skiing through the snow.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0643",
+   "source": "cocodev1",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.2125,
+    0.7769,
+    0.0045,
+    0.0061
+   ],
+   "p_stated": 0.7769,
+   "best": 0,
+   "p_best": 0.2125,
+   "old": "a bathroom with two sinks and a shower stall.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0647",
+   "source": "cocodev1",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.4235,
+    0.4902,
+    0.0034,
+    0.0828
+   ],
+   "p_stated": 0.4902,
+   "best": 0,
+   "p_best": 0.4235,
+   "old": "a bathroom with two sinks and a bathtub.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0654",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.0716,
+    0.8944,
+    0.0127,
+    0.0213
+   ],
+   "p_stated": 0.8944,
+   "best": 0,
+   "p_best": 0.0716,
+   "old": "two people sit on a bench under two green street signs.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0657",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.0723,
+    0.8886,
+    0.0152,
+    0.0239
+   ],
+   "p_stated": 0.8886,
+   "best": 0,
+   "p_best": 0.0723,
+   "old": "a man and a woman sitting on the floor with headphones on.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0668",
+   "source": "cocodev1",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two black and white striped zebras"
+   ],
+   "p": [
+    0.101,
+    0.7924,
+    0.0536,
+    0.053
+   ],
+   "p_stated": 0.7924,
+   "best": 0,
+   "p_best": 0.101,
+   "old": "two black and white striped zebras eating grass.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0671",
+   "source": "cocodev1",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.8711,
+    0.1111,
+    0.0065,
+    0.0113
+   ],
+   "p_stated": 0.1111,
+   "best": 0,
+   "p_best": 0.8711,
+   "old": "a train is passing by a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0673",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1517,
+    0.0465,
+    0.0269,
+    0.7749
+   ],
+   "p_stated": 0.0465,
+   "best": 3,
+   "p_best": 0.7749,
+   "old": "a man and a woman playing video games.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0680",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.0879,
+    0.8863,
+    0.0042,
+    0.0216
+   ],
+   "p_stated": 0.8863,
+   "best": 0,
+   "p_best": 0.0879,
+   "old": "two people stand on skis in front of a large building.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0683",
+   "source": "cocodev1",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a red and yellow train + a train"
+   ],
+   "p": [
+    0.8792,
+    0.1132,
+    0.0023,
+    0.0053
+   ],
+   "p_stated": 0.1132,
+   "best": 0,
+   "p_best": 0.8792,
+   "old": "a red and yellow train at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0684",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a baseball player"
+   ],
+   "p": [
+    0.8911,
+    0.1078,
+    0.0002,
+    0.0008
+   ],
+   "p_stated": 0.1078,
+   "best": 0,
+   "p_best": 0.8911,
+   "old": "a man dressed as a baseball player is holding a bat",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0685",
+   "source": "cocodev1",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "two pizzas"
+   ],
+   "p": [
+    0.1058,
+    0.7045,
+    0.1529,
+    0.0369
+   ],
+   "p_stated": 0.7045,
+   "best": 2,
+   "p_best": 0.1529,
+   "old": "two pizzas on a tray with a child in the background.",
+   "new": "three pizzas on a tray with a child in the background."
+  },
+  {
+   "image": "cocodev1_0692",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.3815,
+    0.3903,
+    0.0286,
+    0.1996
+   ],
+   "p_stated": 0.3903,
+   "best": 0,
+   "p_best": 0.3815,
+   "old": "a man and a woman sit on a bench in a park.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0694",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a baby + a baby boy"
+   ],
+   "p": [
+    0.9379,
+    0.0613,
+    0.0002,
+    0.0005
+   ],
+   "p_stated": 0.0613,
+   "best": 0,
+   "p_best": 0.9379,
+   "old": "a baby boy diaper cake with a teddy bear on top.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0707",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.3017,
+    0.4753,
+    0.0175,
+    0.2055
+   ],
+   "p_stated": 0.4753,
+   "best": 0,
+   "p_best": 0.3017,
+   "old": "two girls play frisbee in a field.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0710",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a girl + a woman"
+   ],
+   "p": [
+    0.328,
+    0.1112,
+    0.1673,
+    0.3935
+   ],
+   "p_stated": 0.1112,
+   "best": 3,
+   "p_best": 0.3935,
+   "old": "a girl in a blue shirt is playing tennis with a woman in a white shirt",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0722",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + another woman"
+   ],
+   "p": [
+    0.3437,
+    0.1593,
+    0.166,
+    0.3311
+   ],
+   "p_stated": 0.1593,
+   "best": 0,
+   "p_best": 0.3437,
+   "old": "a woman takes a picture of another woman with a camera.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0723",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1134,
+    0.8215,
+    0.0021,
+    0.063
+   ],
+   "p_stated": 0.8215,
+   "best": 0,
+   "p_best": 0.1134,
+   "old": "a man and a woman in black clothes stand under an umbrella.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0726",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.192,
+    0.5817,
+    0.1059,
+    0.1204
+   ],
+   "p_stated": 0.5817,
+   "best": 0,
+   "p_best": 0.192,
+   "old": "a man and a woman pose for a picture with a red frisbee in front of them.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0727",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.3523,
+    0.1153,
+    0.0034,
+    0.529
+   ],
+   "p_stated": 0.1153,
+   "best": 3,
+   "p_best": 0.529,
+   "old": "a man and a woman are sitting at a table with a plate of pizza in front of them.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0746",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.089,
+    0.8845,
+    0.0185,
+    0.008
+   ],
+   "p_stated": 0.8845,
+   "best": 0,
+   "p_best": 0.089,
+   "old": "two women sit under a red and white striped umbrella.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0762",
+   "source": "cocodev1",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.3256,
+    0.5672,
+    0.0026,
+    0.1045
+   ],
+   "p_stated": 0.5672,
+   "best": 0,
+   "p_best": 0.3256,
+   "old": "a bathroom with two sinks and a large mirror.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0784",
+   "source": "cocodev1",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "two horses"
+   ],
+   "p": [
+    0.3759,
+    0.5449,
+    0.0428,
+    0.0364
+   ],
+   "p_stated": 0.5449,
+   "best": 0,
+   "p_best": 0.3759,
+   "old": "two horses graze near a stream.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0785",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.0842,
+    0.8819,
+    0.0121,
+    0.0218
+   ],
+   "p_stated": 0.8819,
+   "best": 0,
+   "p_best": 0.0842,
+   "old": "two people are flying a green parachute over a snow covered mountain",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0795",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.4545,
+    0.2098,
+    0.0004,
+    0.3352
+   ],
+   "p_stated": 0.2098,
+   "best": 0,
+   "p_best": 0.4545,
+   "old": "two people in a boat on a canal.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0796",
+   "source": "cocodev1",
+   "cls": "motorcycle",
+   "stated": [
+    2,
+    false,
+    "two motorcycles"
+   ],
+   "p": [
+    0.0902,
+    0.3042,
+    0.0312,
+    0.5743
+   ],
+   "p_stated": 0.3042,
+   "best": 3,
+   "p_best": 0.5743,
+   "old": "two motorcycles parked in a wooded area.",
+   "new": "several motorcycles parked in a wooded area."
+  },
+  {
+   "image": "cocodev1_0798",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.8623,
+    0.1165,
+    0.0029,
+    0.0183
+   ],
+   "p_stated": 0.1165,
+   "best": 0,
+   "p_best": 0.8623,
+   "old": "two men sitting on couches in a living room.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0799",
+   "source": "cocodev1",
+   "cls": "cat",
+   "stated": [
+    2,
+    false,
+    "a black cat + a orange cat"
+   ],
+   "p": [
+    0.2634,
+    0.7167,
+    0.0054,
+    0.0146
+   ],
+   "p_stated": 0.7167,
+   "best": 0,
+   "p_best": 0.2634,
+   "old": "a black cat and a orange cat are sleeping on a bed.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0805",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a little boy + a man"
+   ],
+   "p": [
+    0.5662,
+    0.4046,
+    0.0067,
+    0.0225
+   ],
+   "p_stated": 0.4046,
+   "best": 0,
+   "p_best": 0.5662,
+   "old": "a little boy is playing with a man in a blue shirt.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0807",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.102,
+    0.8425,
+    0.0225,
+    0.0329
+   ],
+   "p_stated": 0.8425,
+   "best": 0,
+   "p_best": 0.102,
+   "old": "two people in orange jackets sit on a park bench.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0820",
+   "source": "cocodev1",
+   "cls": "dog",
+   "stated": [
+    2,
+    false,
+    "two white dogs"
+   ],
+   "p": [
+    0.0951,
+    0.7811,
+    0.0862,
+    0.0375
+   ],
+   "p_stated": 0.7811,
+   "best": 0,
+   "p_best": 0.0951,
+   "old": "two white dogs are pulling a red and yellow leash through the grass.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0846",
+   "source": "cocodev1",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two brown and white giraffes"
+   ],
+   "p": [
+    0.573,
+    0.3118,
+    0.0338,
+    0.0815
+   ],
+   "p_stated": 0.3118,
+   "best": 0,
+   "p_best": 0.573,
+   "old": "two brown and white giraffes standing in a field",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0852",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a boy + a girl"
+   ],
+   "p": [
+    0.2493,
+    0.5743,
+    0.0252,
+    0.1512
+   ],
+   "p_stated": 0.5743,
+   "best": 0,
+   "p_best": 0.2493,
+   "old": "a boy and a girl are preparing a pizza.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0856",
+   "source": "cocodev1",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "two horses"
+   ],
+   "p": [
+    0.7136,
+    0.224,
+    0.0005,
+    0.0619
+   ],
+   "p_stated": 0.224,
+   "best": 0,
+   "p_best": 0.7136,
+   "old": "two horses graze in a field.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0858",
+   "source": "cocodev1",
+   "cls": "donut",
+   "stated": [
+    2,
+    false,
+    "two donuts"
+   ],
+   "p": [
+    0.0821,
+    0.8819,
+    0.0071,
+    0.0288
+   ],
+   "p_stated": 0.8819,
+   "best": 0,
+   "p_best": 0.0821,
+   "old": "two donuts are sitting on a yellow table and one has a bite taken out of it.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0868",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two tennis players"
+   ],
+   "p": [
+    0.2455,
+    0.402,
+    0.0433,
+    0.3092
+   ],
+   "p_stated": 0.402,
+   "best": 3,
+   "p_best": 0.3092,
+   "old": "two tennis players sitting on a chair",
+   "new": "several tennis players sitting on a chair"
+  },
+  {
+   "image": "cocodev1_0877",
+   "source": "cocodev1",
+   "cls": "tv",
+   "stated": [
+    2,
+    false,
+    "two computer monitors"
+   ],
+   "p": [
+    0.3409,
+    0.5782,
+    0.0472,
+    0.0338
+   ],
+   "p_stated": 0.5782,
+   "best": 0,
+   "p_best": 0.3409,
+   "old": "a man is sitting at a desk in front of two computer monitors.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0890",
+   "source": "cocodev1",
+   "cls": "bear",
+   "stated": [
+    2,
+    false,
+    "two brown bears"
+   ],
+   "p": [
+    0.0785,
+    0.9107,
+    0.0042,
+    0.0067
+   ],
+   "p_stated": 0.9107,
+   "best": 0,
+   "p_best": 0.0785,
+   "old": "two brown bears wrestle in front of some trees.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0902",
+   "source": "cocodev1",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "a baby elephant + an adult elephant"
+   ],
+   "p": [
+    0.6392,
+    0.3158,
+    0.0223,
+    0.0227
+   ],
+   "p_stated": 0.3158,
+   "best": 0,
+   "p_best": 0.6392,
+   "old": "a baby elephant is standing next to an adult elephant.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0904",
+   "source": "cocodev1",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a yellow and white train + a train"
+   ],
+   "p": [
+    0.854,
+    0.1406,
+    0.0011,
+    0.0043
+   ],
+   "p_stated": 0.1406,
+   "best": 0,
+   "p_best": 0.854,
+   "old": "a yellow and white train is parked at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0918",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a little girl"
+   ],
+   "p": [
+    0.1217,
+    0.786,
+    0.0119,
+    0.0803
+   ],
+   "p_stated": 0.786,
+   "best": 0,
+   "p_best": 0.1217,
+   "old": "a man and a little girl are standing on the beach looking at the ocean.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0921",
+   "source": "cocodev1",
+   "cls": "teddy bear",
+   "stated": [
+    2,
+    false,
+    "two brown teddy bears"
+   ],
+   "p": [
+    0.0706,
+    0.877,
+    0.0076,
+    0.0448
+   ],
+   "p_stated": 0.877,
+   "best": 0,
+   "p_best": 0.0706,
+   "old": "two brown teddy bears dressed in hawaiian clothing.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0924",
+   "source": "cocodev1",
+   "cls": "laptop",
+   "stated": [
+    2,
+    false,
+    "a computer + a laptop"
+   ],
+   "p": [
+    0.2169,
+    0.553,
+    0.0203,
+    0.2098
+   ],
+   "p_stated": 0.553,
+   "best": 0,
+   "p_best": 0.2169,
+   "old": "a desk with a computer and a laptop on it.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0927",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.2531,
+    0.3921,
+    0.0332,
+    0.3215
+   ],
+   "p_stated": 0.3921,
+   "best": 3,
+   "p_best": 0.3215,
+   "old": "a man in a green jacket is talking while another man in a green jacket watches",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0936",
+   "source": "cocodev1",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.0602,
+    0.9168,
+    0.0068,
+    0.0162
+   ],
+   "p_stated": 0.9168,
+   "best": 0,
+   "p_best": 0.0602,
+   "old": "two giraffes stand near a body of water",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0940",
+   "source": "cocodev1",
+   "cls": "tv",
+   "stated": [
+    2,
+    false,
+    "a monitor + monitor"
+   ],
+   "p": [
+    0.7324,
+    0.2558,
+    0.0009,
+    0.0109
+   ],
+   "p_stated": 0.2558,
+   "best": 0,
+   "p_best": 0.7324,
+   "old": "a desk with a monitor, keyboard, mouse, and monitor screen.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0951",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a man"
+   ],
+   "p": [
+    0.2748,
+    0.5424,
+    0.0112,
+    0.1716
+   ],
+   "p_stated": 0.5424,
+   "best": 0,
+   "p_best": 0.2748,
+   "old": "a woman in a floral dress is handing food to a man in a blue shirt.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0955",
+   "source": "cocodev1",
+   "cls": "bed",
+   "stated": [
+    2,
+    false,
+    "a bed + the bed"
+   ],
+   "p": [
+    0.2266,
+    0.2288,
+    0.3739,
+    0.1706
+   ],
+   "p_stated": 0.2288,
+   "best": 2,
+   "p_best": 0.3739,
+   "old": "a bedroom with a bed and two lamps on either side of the bed.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0966",
+   "source": "cocodev1",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.1768,
+    0.7608,
+    0.0186,
+    0.0438
+   ],
+   "p_stated": 0.7608,
+   "best": 0,
+   "p_best": 0.1768,
+   "old": "a public bathroom with two sinks and two mirrors.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0968",
+   "source": "cocodev1",
+   "cls": "cat",
+   "stated": [
+    2,
+    false,
+    "two cats"
+   ],
+   "p": [
+    0.117,
+    0.8449,
+    0.0275,
+    0.0107
+   ],
+   "p_stated": 0.8449,
+   "best": 0,
+   "p_best": 0.117,
+   "old": "two cats are sitting on a blue chair.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0970",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + two children"
+   ],
+   "p": [
+    0.2561,
+    0.2039,
+    0.0078,
+    0.5322
+   ],
+   "p_stated": 0.2039,
+   "best": 3,
+   "p_best": 0.5322,
+   "old": "a man and two children play with a colorful kite.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0976",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a baseball player + another player"
+   ],
+   "p": [
+    0.3837,
+    0.1835,
+    0.0109,
+    0.4219
+   ],
+   "p_stated": 0.1835,
+   "best": 3,
+   "p_best": 0.4219,
+   "old": "a baseball player is talking to another player on the field.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0977",
+   "source": "cocodev1",
+   "cls": "tv",
+   "stated": [
+    2,
+    false,
+    "two monitors"
+   ],
+   "p": [
+    0.3538,
+    0.6093,
+    0.0124,
+    0.0245
+   ],
+   "p_stated": 0.6093,
+   "best": 0,
+   "p_best": 0.3538,
+   "old": "a computer desk with two monitors and a chair in front of it.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0978",
+   "source": "cocodev1",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.3962,
+    0.5876,
+    0.0026,
+    0.0135
+   ],
+   "p_stated": 0.5876,
+   "best": 0,
+   "p_best": 0.3962,
+   "old": "a man is standing on the back of a truck while another man is standing on the back of the truck.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0978",
+   "source": "cocodev1",
+   "cls": "truck",
+   "stated": [
+    2,
+    false,
+    "a truck + the truck"
+   ],
+   "p": [
+    0.8803,
+    0.1062,
+    0.0008,
+    0.0127
+   ],
+   "p_stated": 0.1062,
+   "best": 0,
+   "p_best": 0.8803,
+   "old": "a man is standing on the back of a truck while another man is standing on the back of the truck.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0982",
+   "source": "cocodev1",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two black and white zebras"
+   ],
+   "p": [
+    0.5191,
+    0.4334,
+    0.0185,
+    0.029
+   ],
+   "p_stated": 0.4334,
+   "best": 0,
+   "p_best": 0.5191,
+   "old": "two black and white zebras standing in a grassy field.",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0993",
+   "source": "cocodev1",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a red and yellow train + a train"
+   ],
+   "p": [
+    0.8929,
+    0.1054,
+    0.0003,
+    0.0014
+   ],
+   "p_stated": 0.1054,
+   "best": 0,
+   "p_best": 0.8929,
+   "old": "a red and yellow train is parked at a train station.",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0001",
+   "source": "cocodev0-git",
+   "cls": "clock",
+   "stated": [
+    2,
+    false,
+    "a tall clock + a clock"
+   ],
+   "p": [
+    0.3283,
+    0.6539,
+    0.003,
+    0.0148
+   ],
+   "p_stated": 0.6539,
+   "best": 0,
+   "p_best": 0.3283,
+   "old": "a tall clock tower with a clock on it s side .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0011",
+   "source": "cocodev0-git",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "a baby elephant + an adult elephant"
+   ],
+   "p": [
+    0.721,
+    0.2369,
+    0.0092,
+    0.0329
+   ],
+   "p_stated": 0.2369,
+   "best": 0,
+   "p_best": 0.721,
+   "old": "a baby elephant standing next to an adult elephant .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0018",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of women"
+   ],
+   "p": [
+    0.4205,
+    0.2973,
+    0.0344,
+    0.2477
+   ],
+   "p_stated": 0.2973,
+   "best": 0,
+   "p_best": 0.4205,
+   "old": "a couple of women sitting on top of luggage .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0023",
+   "source": "cocodev0-git",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "two horses"
+   ],
+   "p": [
+    0.8335,
+    0.1595,
+    0.0035,
+    0.0035
+   ],
+   "p_stated": 0.1595,
+   "best": 0,
+   "p_best": 0.8335,
+   "old": "two horses pulling a man in a harness .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0053",
+   "source": "cocodev0-git",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.8058,
+    0.153,
+    0.0122,
+    0.029
+   ],
+   "p_stated": 0.153,
+   "best": 0,
+   "p_best": 0.8058,
+   "old": "two giraffes standing in a grassy area next to trees .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0056",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a cowboy"
+   ],
+   "p": [
+    0.8914,
+    0.1081,
+    0.0001,
+    0.0004
+   ],
+   "p_stated": 0.1081,
+   "best": 0,
+   "p_best": 0.8914,
+   "old": "a man in a cowboy hat is kissing a horse .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0059",
+   "source": "cocodev0-git",
+   "cls": "stop sign",
+   "stated": [
+    2,
+    false,
+    "two red stop signs"
+   ],
+   "p": [
+    0.0958,
+    0.7227,
+    0.0364,
+    0.1452
+   ],
+   "p_stated": 0.7227,
+   "best": 3,
+   "p_best": 0.1452,
+   "old": "two red stop signs sitting next to each other .",
+   "new": "several red stop signs sitting next to each other ."
+  },
+  {
+   "image": "cocodev0_0062",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.2048,
+    0.6707,
+    0.0186,
+    0.106
+   ],
+   "p_stated": 0.6707,
+   "best": 0,
+   "p_best": 0.2048,
+   "old": "a couple of people on skis in the snow .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0067",
+   "source": "cocodev0-git",
+   "cls": "laptop",
+   "stated": [
+    2,
+    false,
+    "a computer + a laptop"
+   ],
+   "p": [
+    0.9408,
+    0.038,
+    0.0031,
+    0.0181
+   ],
+   "p_stated": 0.038,
+   "best": 0,
+   "p_best": 0.9408,
+   "old": "a desk with a computer and a laptop on it .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0073",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2165,
+    0.7402,
+    0.0065,
+    0.0368
+   ],
+   "p_stated": 0.7402,
+   "best": 0,
+   "p_best": 0.2165,
+   "old": "two people cross country skiing in the snow .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0078",
+   "source": "cocodev0-git",
+   "cls": "scissors",
+   "stated": [
+    2,
+    false,
+    "pair of blue scissors"
+   ],
+   "p": [
+    0.9143,
+    0.0805,
+    0.0015,
+    0.0036
+   ],
+   "p_stated": 0.0805,
+   "best": 0,
+   "p_best": 0.9143,
+   "old": "a pair of blue scissors sitting on top of a piece of paper .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0082",
+   "source": "cocodev0-git",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.3306,
+    0.6442,
+    0.0052,
+    0.02
+   ],
+   "p_stated": 0.6442,
+   "best": 0,
+   "p_best": 0.3306,
+   "old": "two giraffes that are laying down in the grass .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0085",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.4624,
+    0.5248,
+    0.0028,
+    0.01
+   ],
+   "p_stated": 0.5248,
+   "best": 0,
+   "p_best": 0.4624,
+   "old": "two girls in a white dress playing a video game",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0094",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.3283,
+    0.6292,
+    0.0015,
+    0.041
+   ],
+   "p_stated": 0.6292,
+   "best": 0,
+   "p_best": 0.3283,
+   "old": "two people standing on a surfboard in the water .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0112",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1398,
+    0.8356,
+    0.0047,
+    0.0199
+   ],
+   "p_stated": 0.8356,
+   "best": 0,
+   "p_best": 0.1398,
+   "old": "a man and a woman eating pizza at a table .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0119",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1743,
+    0.7942,
+    0.0076,
+    0.0239
+   ],
+   "p_stated": 0.7942,
+   "best": 0,
+   "p_best": 0.1743,
+   "old": "a man standing next to a woman in a living room .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0130",
+   "source": "cocodev0-git",
+   "cls": "refrigerator",
+   "stated": [
+    2,
+    false,
+    "a white refrigerator + a white refrigerator freezer"
+   ],
+   "p": [
+    0.8383,
+    0.1611,
+    0.0002,
+    0.0004
+   ],
+   "p_stated": 0.1611,
+   "best": 0,
+   "p_best": 0.8383,
+   "old": "a white refrigerator freezer sitting in a kitchen .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0145",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.2165,
+    0.767,
+    0.0094,
+    0.0071
+   ],
+   "p_stated": 0.767,
+   "best": 0,
+   "p_best": 0.2165,
+   "old": "a couple of people standing on top of a snow covered slope .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0148",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a pregnant woman + a baby"
+   ],
+   "p": [
+    0.8621,
+    0.1339,
+    0.0021,
+    0.0019
+   ],
+   "p_stated": 0.1339,
+   "best": 0,
+   "p_best": 0.8621,
+   "old": "a pregnant woman sitting on a couch with a baby .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0164",
+   "source": "cocodev0-git",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "couple of horses"
+   ],
+   "p": [
+    0.0512,
+    0.8669,
+    0.0315,
+    0.0504
+   ],
+   "p_stated": 0.8669,
+   "best": 0,
+   "p_best": 0.0512,
+   "old": "a couple of horses pulling a carriage through a park .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0174",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.0757,
+    0.9001,
+    0.0099,
+    0.0143
+   ],
+   "p_stated": 0.9001,
+   "best": 0,
+   "p_best": 0.0757,
+   "old": "two people riding horses on a beach near the ocean .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0176",
+   "source": "cocodev0-git",
+   "cls": "truck",
+   "stated": [
+    2,
+    false,
+    "two large trucks"
+   ],
+   "p": [
+    0.2482,
+    0.5389,
+    0.0896,
+    0.1233
+   ],
+   "p_stated": 0.5389,
+   "best": 0,
+   "p_best": 0.2482,
+   "old": "two large trucks parked on the side of a road .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0179",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a bride + groom"
+   ],
+   "p": [
+    0.131,
+    0.8416,
+    0.0192,
+    0.0081
+   ],
+   "p_stated": 0.8416,
+   "best": 0,
+   "p_best": 0.131,
+   "old": "a bride and groom cutting their wedding cake .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0180",
+   "source": "cocodev0-git",
+   "cls": "toilet",
+   "stated": [
+    2,
+    false,
+    "a urinal + a urinal"
+   ],
+   "p": [
+    0.8824,
+    0.113,
+    0.0005,
+    0.0041
+   ],
+   "p_stated": 0.113,
+   "best": 0,
+   "p_best": 0.8824,
+   "old": "a bathroom stall with a urinal and a urinal .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0183",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.228,
+    0.1639,
+    0.1538,
+    0.4543
+   ],
+   "p_stated": 0.1639,
+   "best": 3,
+   "p_best": 0.4543,
+   "old": "a man and a woman standing next to each other at a table with a cake .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0196",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.2039,
+    0.7621,
+    0.0175,
+    0.0165
+   ],
+   "p_stated": 0.7621,
+   "best": 0,
+   "p_best": 0.2039,
+   "old": "two men sitting in a booth at a restaurant .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0197",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.0843,
+    0.8998,
+    0.0052,
+    0.0107
+   ],
+   "p_stated": 0.8998,
+   "best": 0,
+   "p_best": 0.0843,
+   "old": "two men sitting on surfboards on the beach",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0199",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.1394,
+    0.4937,
+    0.0861,
+    0.2808
+   ],
+   "p_stated": 0.4937,
+   "best": 3,
+   "p_best": 0.2808,
+   "old": "two women jumping on a bed .",
+   "new": "several women jumping on a bed ."
+  },
+  {
+   "image": "cocodev0_0216",
+   "source": "cocodev0-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.8285,
+    0.1652,
+    0.0042,
+    0.0021
+   ],
+   "p_stated": 0.1652,
+   "best": 0,
+   "p_best": 0.8285,
+   "old": "a train on the tracks at a train station .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0229",
+   "source": "cocodev0-git",
+   "cls": "dining table",
+   "stated": [
+    2,
+    false,
+    "a table + a table"
+   ],
+   "p": [
+    0.8384,
+    0.1437,
+    0.0005,
+    0.0174
+   ],
+   "p_stated": 0.1437,
+   "best": 0,
+   "p_best": 0.8384,
+   "old": "an umbrella on a table next to a table and chairs .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0236",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.2157,
+    0.4639,
+    0.0741,
+    0.2463
+   ],
+   "p_stated": 0.4639,
+   "best": 3,
+   "p_best": 0.2463,
+   "old": "a couple of people on a beach with a kite .",
+   "new": "several people on a beach with a kite ."
+  },
+  {
+   "image": "cocodev0_0257",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a baby"
+   ],
+   "p": [
+    0.2524,
+    0.5176,
+    0.1079,
+    0.122
+   ],
+   "p_stated": 0.5176,
+   "best": 0,
+   "p_best": 0.2524,
+   "old": "a man holding a baby .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0282",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.2158,
+    0.0808,
+    0.0056,
+    0.6979
+   ],
+   "p_stated": 0.0808,
+   "best": 3,
+   "p_best": 0.6979,
+   "old": "two men playing volleyball on a sandy beach .",
+   "new": "several men playing volleyball on a sandy beach ."
+  },
+  {
+   "image": "cocodev0_0288",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.3833,
+    0.5208,
+    0.0057,
+    0.0902
+   ],
+   "p_stated": 0.5208,
+   "best": 0,
+   "p_best": 0.3833,
+   "old": "a man and a woman working on a laptop computer .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0291",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1488,
+    0.2881,
+    0.1657,
+    0.3974
+   ],
+   "p_stated": 0.2881,
+   "best": 3,
+   "p_best": 0.3974,
+   "old": "a man and a woman playing a video game .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0300",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a child"
+   ],
+   "p": [
+    0.1015,
+    0.7816,
+    0.051,
+    0.0658
+   ],
+   "p_stated": 0.7816,
+   "best": 0,
+   "p_best": 0.1015,
+   "old": "a man and a child on skis in the snow .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0305",
+   "source": "cocodev0-git",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.2669,
+    0.6622,
+    0.0281,
+    0.0428
+   ],
+   "p_stated": 0.6622,
+   "best": 0,
+   "p_best": 0.2669,
+   "old": "two giraffes standing next to a wooden fence .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0306",
+   "source": "cocodev0-git",
+   "cls": "bench",
+   "stated": [
+    2,
+    false,
+    "couple of park benches"
+   ],
+   "p": [
+    0.2347,
+    0.3196,
+    0.0883,
+    0.3574
+   ],
+   "p_stated": 0.3196,
+   "best": 3,
+   "p_best": 0.3574,
+   "old": "a couple of park benches sitting in the middle of a park .",
+   "new": "several park benches sitting in the middle of a park ."
+  },
+  {
+   "image": "cocodev0_0317",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.6127,
+    0.3741,
+    0.0023,
+    0.011
+   ],
+   "p_stated": 0.3741,
+   "best": 0,
+   "p_best": 0.6127,
+   "old": "two women walking across a crosswalk holding umbrellas .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0324",
+   "source": "cocodev0-git",
+   "cls": "sheep",
+   "stated": [
+    2,
+    false,
+    "couple of sheep"
+   ],
+   "p": [
+    0.0579,
+    0.9295,
+    0.0047,
+    0.0078
+   ],
+   "p_stated": 0.9295,
+   "best": 0,
+   "p_best": 0.0579,
+   "old": "a couple of sheep standing next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0336",
+   "source": "cocodev0-git",
+   "cls": "tv",
+   "stated": [
+    2,
+    false,
+    "two monitors"
+   ],
+   "p": [
+    0.3294,
+    0.4366,
+    0.0818,
+    0.1522
+   ],
+   "p_stated": 0.4366,
+   "best": 0,
+   "p_best": 0.3294,
+   "old": "a computer desk with two monitors and a keyboard .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0347",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.1027,
+    0.8297,
+    0.0319,
+    0.0357
+   ],
+   "p_stated": 0.8297,
+   "best": 0,
+   "p_best": 0.1027,
+   "old": "a couple of people skiing down a snow covered slope .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0356",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1957,
+    0.6437,
+    0.0026,
+    0.1579
+   ],
+   "p_stated": 0.6437,
+   "best": 0,
+   "p_best": 0.1957,
+   "old": "a man and a woman sitting on a bench .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0366",
+   "source": "cocodev0-git",
+   "cls": "scissors",
+   "stated": [
+    2,
+    false,
+    "pair of blue scissors"
+   ],
+   "p": [
+    0.6862,
+    0.2931,
+    0.0086,
+    0.0121
+   ],
+   "p_stated": 0.2931,
+   "best": 0,
+   "p_best": 0.6862,
+   "old": "a pair of blue scissors sitting on top of a table .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0375",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a child"
+   ],
+   "p": [
+    0.2069,
+    0.7763,
+    0.0055,
+    0.0113
+   ],
+   "p_stated": 0.7763,
+   "best": 0,
+   "p_best": 0.2069,
+   "old": "a man and a child on a scooter at night .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0378",
+   "source": "cocodev0-git",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "two white birds"
+   ],
+   "p": [
+    0.1226,
+    0.8498,
+    0.0214,
+    0.0062
+   ],
+   "p_stated": 0.8498,
+   "best": 0,
+   "p_best": 0.1226,
+   "old": "two white birds sitting on the hood of a car .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0390",
+   "source": "cocodev0-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a green train + a train"
+   ],
+   "p": [
+    0.8605,
+    0.1258,
+    0.0035,
+    0.0102
+   ],
+   "p_stated": 0.1258,
+   "best": 0,
+   "p_best": 0.8605,
+   "old": "a green train engine pulling into a train station .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0392",
+   "source": "cocodev0-git",
+   "cls": "cat",
+   "stated": [
+    2,
+    false,
+    "two orange cats"
+   ],
+   "p": [
+    0.1375,
+    0.8018,
+    0.0363,
+    0.0244
+   ],
+   "p_stated": 0.8018,
+   "best": 0,
+   "p_best": 0.1375,
+   "old": "two orange cats sitting next to a pair of shoes .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0397",
+   "source": "cocodev0-git",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.7695,
+    0.216,
+    0.0023,
+    0.0122
+   ],
+   "p_stated": 0.216,
+   "best": 0,
+   "p_best": 0.7695,
+   "old": "two zebras standing next to each other on a dirt ground .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0399",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a young boy"
+   ],
+   "p": [
+    0.2005,
+    0.732,
+    0.0249,
+    0.0426
+   ],
+   "p_stated": 0.732,
+   "best": 0,
+   "p_best": 0.2005,
+   "old": "a man and a young boy playing a video game .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0410",
+   "source": "cocodev0-git",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "a bird + a bird"
+   ],
+   "p": [
+    0.7466,
+    0.2201,
+    0.0052,
+    0.0281
+   ],
+   "p_stated": 0.2201,
+   "best": 0,
+   "p_best": 0.7466,
+   "old": "a bird is eating food from a bird feeder .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0416",
+   "source": "cocodev0-git",
+   "cls": "toilet",
+   "stated": [
+    2,
+    false,
+    "two toilets"
+   ],
+   "p": [
+    0.0459,
+    0.7136,
+    0.1622,
+    0.0783
+   ],
+   "p_stated": 0.7136,
+   "best": 2,
+   "p_best": 0.1622,
+   "old": "two toilets in a bathroom with black and white walls .",
+   "new": "three toilets in a bathroom with black and white walls ."
+  },
+  {
+   "image": "cocodev0_0421",
+   "source": "cocodev0-git",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.8194,
+    0.148,
+    0.008,
+    0.0247
+   ],
+   "p_stated": 0.148,
+   "best": 0,
+   "p_best": 0.8194,
+   "old": "two zebras standing next to each other on a field .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0427",
+   "source": "cocodev0-git",
+   "cls": "bench",
+   "stated": [
+    2,
+    false,
+    "couple of benches"
+   ],
+   "p": [
+    0.5879,
+    0.3808,
+    0.0079,
+    0.0234
+   ],
+   "p_stated": 0.3808,
+   "best": 0,
+   "p_best": 0.5879,
+   "old": "a couple of benches sitting on top of a boat .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0429",
+   "source": "cocodev0-git",
+   "cls": "dog",
+   "stated": [
+    2,
+    false,
+    "two dogs"
+   ],
+   "p": [
+    0.1163,
+    0.5159,
+    0.0534,
+    0.3144
+   ],
+   "p_stated": 0.5159,
+   "best": 3,
+   "p_best": 0.3144,
+   "old": "two dogs playing with a frisbee in a park .",
+   "new": "several dogs playing with a frisbee in a park ."
+  },
+  {
+   "image": "cocodev0_0435",
+   "source": "cocodev0-git",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "couple of elephants"
+   ],
+   "p": [
+    0.1731,
+    0.7721,
+    0.0299,
+    0.0249
+   ],
+   "p_stated": 0.7721,
+   "best": 0,
+   "p_best": 0.1731,
+   "old": "a couple of elephants standing next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0438",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2424,
+    0.5867,
+    0.0041,
+    0.1667
+   ],
+   "p_stated": 0.5867,
+   "best": 0,
+   "p_best": 0.2424,
+   "old": "two people laying on a beach under a red umbrella .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0440",
+   "source": "cocodev0-git",
+   "cls": "dog",
+   "stated": [
+    2,
+    false,
+    "couple of dogs"
+   ],
+   "p": [
+    0.5965,
+    0.3601,
+    0.0067,
+    0.0368
+   ],
+   "p_stated": 0.3601,
+   "best": 0,
+   "p_best": 0.5965,
+   "old": "a couple of dogs standing in the water .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0442",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1432,
+    0.6883,
+    0.0559,
+    0.1125
+   ],
+   "p_stated": 0.6883,
+   "best": 0,
+   "p_best": 0.1432,
+   "old": "a man and a woman selling fruit at a fruit stand .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0444",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a child"
+   ],
+   "p": [
+    0.2876,
+    0.5938,
+    0.0526,
+    0.066
+   ],
+   "p_stated": 0.5938,
+   "best": 0,
+   "p_best": 0.2876,
+   "old": "a woman sitting on a bench next to a child .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0452",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1018,
+    0.8316,
+    0.0085,
+    0.0582
+   ],
+   "p_stated": 0.8316,
+   "best": 0,
+   "p_best": 0.1018,
+   "old": "a man and a woman holding a bat in a living room .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0472",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.2008,
+    0.753,
+    0.0021,
+    0.0441
+   ],
+   "p_stated": 0.753,
+   "best": 0,
+   "p_best": 0.2008,
+   "old": "a man and a woman playing a video game .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0493",
+   "source": "cocodev0-git",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "a pizza + a pizza"
+   ],
+   "p": [
+    0.4612,
+    0.5138,
+    0.0073,
+    0.0177
+   ],
+   "p_stated": 0.5138,
+   "best": 0,
+   "p_best": 0.4612,
+   "old": "a man is preparing a pizza in a pizza oven .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0502",
+   "source": "cocodev0-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a yellow train + a train"
+   ],
+   "p": [
+    0.8593,
+    0.1399,
+    0.0002,
+    0.0006
+   ],
+   "p_stated": 0.1399,
+   "best": 0,
+   "p_best": 0.8593,
+   "old": "a yellow train is pulling into a train station .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0526",
+   "source": "cocodev0-git",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "two birds"
+   ],
+   "p": [
+    0.2512,
+    0.4773,
+    0.1843,
+    0.0872
+   ],
+   "p_stated": 0.4773,
+   "best": 0,
+   "p_best": 0.2512,
+   "old": "two birds perched on the side of a mirror .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0531",
+   "source": "cocodev0-git",
+   "cls": "toilet",
+   "stated": [
+    2,
+    false,
+    "a toilet + toilet"
+   ],
+   "p": [
+    0.7219,
+    0.2586,
+    0.0046,
+    0.0149
+   ],
+   "p_stated": 0.2586,
+   "best": 0,
+   "p_best": 0.7219,
+   "old": "a toilet with the lid up and a roll of toilet paper on it .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0534",
+   "source": "cocodev0-git",
+   "cls": "scissors",
+   "stated": [
+    2,
+    false,
+    "pair of scissors"
+   ],
+   "p": [
+    0.9319,
+    0.0646,
+    0.0004,
+    0.0031
+   ],
+   "p_stated": 0.0646,
+   "best": 0,
+   "p_best": 0.9319,
+   "old": "a pair of scissors sitting on top of a table .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0561",
+   "source": "cocodev0-git",
+   "cls": "dog",
+   "stated": [
+    2,
+    false,
+    "two small dogs"
+   ],
+   "p": [
+    0.3404,
+    0.5702,
+    0.029,
+    0.0604
+   ],
+   "p_stated": 0.5702,
+   "best": 0,
+   "p_best": 0.3404,
+   "old": "two small dogs sitting on a bench in a store window .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0573",
+   "source": "cocodev0-git",
+   "cls": "teddy bear",
+   "stated": [
+    2,
+    false,
+    "a teddy bear + a teddy bear"
+   ],
+   "p": [
+    0.5382,
+    0.4347,
+    0.0184,
+    0.0087
+   ],
+   "p_stated": 0.4347,
+   "best": 0,
+   "p_best": 0.5382,
+   "old": "a teddy bear laying on a blanket next to a teddy bear .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0585",
+   "source": "cocodev0-git",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "couple of pizzas"
+   ],
+   "p": [
+    0.1459,
+    0.0675,
+    0.0275,
+    0.7592
+   ],
+   "p_stated": 0.0675,
+   "best": 3,
+   "p_best": 0.7592,
+   "old": "a couple of pizzas sitting on top of a stove .",
+   "new": "several pizzas sitting on top of a stove ."
+  },
+  {
+   "image": "cocodev0_0586",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.4514,
+    0.4132,
+    0.0356,
+    0.0997
+   ],
+   "p_stated": 0.4132,
+   "best": 0,
+   "p_best": 0.4514,
+   "old": "old black and white photo of two men and a horse .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0590",
+   "source": "cocodev0-git",
+   "cls": "kite",
+   "stated": [
+    2,
+    false,
+    "couple of kites"
+   ],
+   "p": [
+    0.6809,
+    0.2998,
+    0.0031,
+    0.0162
+   ],
+   "p_stated": 0.2998,
+   "best": 0,
+   "p_best": 0.6809,
+   "old": "a couple of kites that are flying in the sky .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0596",
+   "source": "cocodev0-git",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.1747,
+    0.7216,
+    0.0121,
+    0.0915
+   ],
+   "p_stated": 0.7216,
+   "best": 0,
+   "p_best": 0.1747,
+   "old": "two giraffes in an enclosure at a zoo .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0600",
+   "source": "cocodev0-git",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.5243,
+    0.4462,
+    0.0076,
+    0.0218
+   ],
+   "p_stated": 0.4462,
+   "best": 0,
+   "p_best": 0.5243,
+   "old": "a bathroom with two sinks and a window .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0603",
+   "source": "cocodev0-git",
+   "cls": "sheep",
+   "stated": [
+    2,
+    false,
+    "couple of sheep"
+   ],
+   "p": [
+    0.5366,
+    0.42,
+    0.0195,
+    0.024
+   ],
+   "p_stated": 0.42,
+   "best": 0,
+   "p_best": 0.5366,
+   "old": "a couple of sheep standing on top of a lush green hillside .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0605",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a baby"
+   ],
+   "p": [
+    0.2716,
+    0.668,
+    0.0056,
+    0.0548
+   ],
+   "p_stated": 0.668,
+   "best": 0,
+   "p_best": 0.2716,
+   "old": "a woman brushing a baby s teeth in a bathroom .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0614",
+   "source": "cocodev0-git",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.2333,
+    0.7287,
+    0.0231,
+    0.0149
+   ],
+   "p_stated": 0.7287,
+   "best": 0,
+   "p_best": 0.2333,
+   "old": "two giraffes standing in front of a building .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0621",
+   "source": "cocodev0-git",
+   "cls": "toilet",
+   "stated": [
+    2,
+    false,
+    "a toilet + toilet"
+   ],
+   "p": [
+    0.8293,
+    0.1376,
+    0.0145,
+    0.0186
+   ],
+   "p_stated": 0.1376,
+   "best": 0,
+   "p_best": 0.8293,
+   "old": "a bathroom with a toilet and a roll of toilet paper .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0635",
+   "source": "cocodev0-git",
+   "cls": "microwave",
+   "stated": [
+    2,
+    false,
+    "a microwave + microwave"
+   ],
+   "p": [
+    0.8758,
+    0.1201,
+    0.0008,
+    0.0034
+   ],
+   "p_stated": 0.1201,
+   "best": 0,
+   "p_best": 0.8758,
+   "old": "a microwave and microwave sitting on the sidewalk .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0645",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a baby"
+   ],
+   "p": [
+    0.7014,
+    0.2895,
+    0.0039,
+    0.0052
+   ],
+   "p_stated": 0.2895,
+   "best": 0,
+   "p_best": 0.7014,
+   "old": "a man in a white shirt and tie holding a baby .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0649",
+   "source": "cocodev0-git",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "two horses"
+   ],
+   "p": [
+    0.4747,
+    0.5083,
+    0.0066,
+    0.0104
+   ],
+   "p_stated": 0.5083,
+   "best": 0,
+   "p_best": 0.4747,
+   "old": "two horses grazing in a field with trees in the background .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0656",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a little girl"
+   ],
+   "p": [
+    0.5005,
+    0.4795,
+    0.0027,
+    0.0173
+   ],
+   "p_stated": 0.4795,
+   "best": 0,
+   "p_best": 0.5005,
+   "old": "a man cutting a little girl s hair in a barber shop .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0669",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two little girls"
+   ],
+   "p": [
+    0.1719,
+    0.7307,
+    0.0466,
+    0.0509
+   ],
+   "p_stated": 0.7307,
+   "best": 0,
+   "p_best": 0.1719,
+   "old": "two little girls standing in the rain holding umbrellas .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0682",
+   "source": "cocodev0-git",
+   "cls": "clock",
+   "stated": [
+    2,
+    false,
+    "a tall clock + a clock"
+   ],
+   "p": [
+    0.2477,
+    0.7408,
+    0.0023,
+    0.0092
+   ],
+   "p_stated": 0.7408,
+   "best": 0,
+   "p_best": 0.2477,
+   "old": "a tall clock tower with a clock on it s side .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0687",
+   "source": "cocodev0-git",
+   "cls": "clock",
+   "stated": [
+    2,
+    false,
+    "a tall clock + a clock"
+   ],
+   "p": [
+    0.5706,
+    0.4129,
+    0.0076,
+    0.009
+   ],
+   "p_stated": 0.4129,
+   "best": 0,
+   "p_best": 0.5706,
+   "old": "a tall clock tower with a clock on it s side .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0702",
+   "source": "cocodev0-git",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "two birds"
+   ],
+   "p": [
+    0.1086,
+    0.6987,
+    0.1665,
+    0.0262
+   ],
+   "p_stated": 0.6987,
+   "best": 2,
+   "p_best": 0.1665,
+   "old": "two birds eating from a plate of food .",
+   "new": "three birds eating from a plate of food ."
+  },
+  {
+   "image": "cocodev0_0715",
+   "source": "cocodev0-git",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "a giraffe + a giraffe"
+   ],
+   "p": [
+    0.4279,
+    0.2659,
+    0.0957,
+    0.2105
+   ],
+   "p_stated": 0.2659,
+   "best": 0,
+   "p_best": 0.4279,
+   "old": "a giraffe and a giraffe standing in a field .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0719",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a child"
+   ],
+   "p": [
+    0.1707,
+    0.081,
+    0.0008,
+    0.7476
+   ],
+   "p_stated": 0.081,
+   "best": 3,
+   "p_best": 0.7476,
+   "old": "a man and a child under an umbrella .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0732",
+   "source": "cocodev0-git",
+   "cls": "skis",
+   "stated": [
+    2,
+    false,
+    "pair of skis"
+   ],
+   "p": [
+    0.6336,
+    0.3438,
+    0.002,
+    0.0206
+   ],
+   "p_stated": 0.3438,
+   "best": 0,
+   "p_best": 0.6336,
+   "old": "a pair of skis sitting on top of a snow covered slope .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0736",
+   "source": "cocodev0-git",
+   "cls": "airplane",
+   "stated": [
+    2,
+    false,
+    "two large commercial airplanes"
+   ],
+   "p": [
+    0.4975,
+    0.488,
+    0.0013,
+    0.0132
+   ],
+   "p_stated": 0.488,
+   "best": 0,
+   "p_best": 0.4975,
+   "old": "two large commercial airplanes on a runway at an airport .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0741",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a young boy + girl"
+   ],
+   "p": [
+    0.1588,
+    0.756,
+    0.0332,
+    0.052
+   ],
+   "p_stated": 0.756,
+   "best": 0,
+   "p_best": 0.1588,
+   "old": "a young boy and girl sitting at a table eating pizza .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0751",
+   "source": "cocodev0-git",
+   "cls": "bear",
+   "stated": [
+    2,
+    false,
+    "two large brown bears"
+   ],
+   "p": [
+    0.0638,
+    0.9321,
+    0.0023,
+    0.0018
+   ],
+   "p_stated": 0.9321,
+   "best": 0,
+   "p_best": 0.0638,
+   "old": "two large brown bears standing next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0756",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.0851,
+    0.8894,
+    0.0067,
+    0.0187
+   ],
+   "p_stated": 0.8894,
+   "best": 0,
+   "p_best": 0.0851,
+   "old": "two girls riding skateboards on a city street .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0782",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two baseball players"
+   ],
+   "p": [
+    0.0633,
+    0.9244,
+    0.0034,
+    0.0088
+   ],
+   "p_stated": 0.9244,
+   "best": 0,
+   "p_best": 0.0633,
+   "old": "two baseball players walking on a field with a bat .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0810",
+   "source": "cocodev0-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.9163,
+    0.0834,
+    0.0001,
+    0.0002
+   ],
+   "p_stated": 0.0834,
+   "best": 0,
+   "p_best": 0.9163,
+   "old": "a train station with a train at the end of the platform .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0815",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.1253,
+    0.1129,
+    0.0498,
+    0.712
+   ],
+   "p_stated": 0.1129,
+   "best": 3,
+   "p_best": 0.712,
+   "old": "two people riding horses in a corral .",
+   "new": "several people riding horses in a corral ."
+  },
+  {
+   "image": "cocodev0_0826",
+   "source": "cocodev0-git",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "two pizzas"
+   ],
+   "p": [
+    0.0425,
+    0.9456,
+    0.0067,
+    0.0052
+   ],
+   "p_stated": 0.9456,
+   "best": 0,
+   "p_best": 0.0425,
+   "old": "two pizzas sitting on top of a metal pan .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0827",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.1161,
+    0.8808,
+    0.0007,
+    0.0025
+   ],
+   "p_stated": 0.8808,
+   "best": 0,
+   "p_best": 0.1161,
+   "old": "two men sitting at a table with plates of food .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0830",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of men"
+   ],
+   "p": [
+    0.0511,
+    0.8906,
+    0.0125,
+    0.0458
+   ],
+   "p_stated": 0.8906,
+   "best": 0,
+   "p_best": 0.0511,
+   "old": "a couple of men riding on the backs of horses .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0846",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.6437,
+    0.3289,
+    0.0157,
+    0.0117
+   ],
+   "p_stated": 0.3289,
+   "best": 0,
+   "p_best": 0.6437,
+   "old": "two people playing a video game in a living room .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0864",
+   "source": "cocodev0-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a passenger train + a train"
+   ],
+   "p": [
+    0.9064,
+    0.077,
+    0.0122,
+    0.0044
+   ],
+   "p_stated": 0.077,
+   "best": 0,
+   "p_best": 0.9064,
+   "old": "a passenger train traveling under a bridge next to a train station .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0870",
+   "source": "cocodev0-git",
+   "cls": "motorcycle",
+   "stated": [
+    2,
+    false,
+    "couple of motorcycles"
+   ],
+   "p": [
+    0.0912,
+    0.0918,
+    0.0464,
+    0.7706
+   ],
+   "p_stated": 0.0918,
+   "best": 3,
+   "p_best": 0.7706,
+   "old": "a couple of motorcycles parked next to each other .",
+   "new": "several motorcycles parked next to each other ."
+  },
+  {
+   "image": "cocodev0_0871",
+   "source": "cocodev0-git",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.313,
+    0.6692,
+    0.0042,
+    0.0136
+   ],
+   "p_stated": 0.6692,
+   "best": 0,
+   "p_best": 0.313,
+   "old": "a bathroom with two sinks and a mirror .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0881",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.5438,
+    0.3813,
+    0.0214,
+    0.0535
+   ],
+   "p_stated": 0.3813,
+   "best": 0,
+   "p_best": 0.5438,
+   "old": "a man and a woman laying on a desk",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0887",
+   "source": "cocodev0-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.8618,
+    0.1313,
+    0.0011,
+    0.0058
+   ],
+   "p_stated": 0.1313,
+   "best": 0,
+   "p_best": 0.8618,
+   "old": "a black and white photo of a train at a train station .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0889",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.4869,
+    0.2945,
+    0.0032,
+    0.2155
+   ],
+   "p_stated": 0.2945,
+   "best": 0,
+   "p_best": 0.4869,
+   "old": "a couple of people that are standing in the street .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0901",
+   "source": "cocodev0-git",
+   "cls": "skis",
+   "stated": [
+    2,
+    false,
+    "pair of skis"
+   ],
+   "p": [
+    0.4714,
+    0.4718,
+    0.0049,
+    0.0519
+   ],
+   "p_stated": 0.4718,
+   "best": 0,
+   "p_best": 0.4714,
+   "old": "a man kneeling on the floor next to a pair of skis .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0931",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.3833,
+    0.5701,
+    0.0147,
+    0.0319
+   ],
+   "p_stated": 0.5701,
+   "best": 0,
+   "p_best": 0.3833,
+   "old": "a couple of people riding in a boat in the water .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0937",
+   "source": "cocodev0-git",
+   "cls": "scissors",
+   "stated": [
+    2,
+    false,
+    "pair of scissors"
+   ],
+   "p": [
+    0.8192,
+    0.1772,
+    0.0014,
+    0.0022
+   ],
+   "p_stated": 0.1772,
+   "best": 0,
+   "p_best": 0.8192,
+   "old": "a close up of a pair of scissors on a table .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0944",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of men"
+   ],
+   "p": [
+    0.1678,
+    0.75,
+    0.022,
+    0.0602
+   ],
+   "p_stated": 0.75,
+   "best": 0,
+   "p_best": 0.1678,
+   "old": "a couple of men playing a game of frisbee .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0951",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of women"
+   ],
+   "p": [
+    0.3429,
+    0.6187,
+    0.0188,
+    0.0195
+   ],
+   "p_stated": 0.6187,
+   "best": 0,
+   "p_best": 0.3429,
+   "old": "a couple of women standing on top of a lush green field .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0962",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.5904,
+    0.2162,
+    0.0017,
+    0.1917
+   ],
+   "p_stated": 0.2162,
+   "best": 0,
+   "p_best": 0.5904,
+   "old": "two women walking in the rain with umbrellas .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0969",
+   "source": "cocodev0-git",
+   "cls": "dining table",
+   "stated": [
+    2,
+    false,
+    "a desk + desk"
+   ],
+   "p": [
+    0.9423,
+    0.0575,
+    0.0,
+    0.0001
+   ],
+   "p_stated": 0.0575,
+   "best": 0,
+   "p_best": 0.9423,
+   "old": "a bedroom with a desk chair desk and bookshelf .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0975",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.1424,
+    0.8033,
+    0.0311,
+    0.0231
+   ],
+   "p_stated": 0.8033,
+   "best": 0,
+   "p_best": 0.1424,
+   "old": "a couple of people walking down a snow covered road .",
+   "new": null
+  },
+  {
+   "image": "cocodev0_0977",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2506,
+    0.4503,
+    0.0416,
+    0.2575
+   ],
+   "p_stated": 0.4503,
+   "best": 3,
+   "p_best": 0.2575,
+   "old": "two people playing frisbee in a park .",
+   "new": "several people playing frisbee in a park ."
+  },
+  {
+   "image": "cocodev0_0991",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.3385,
+    0.0724,
+    0.001,
+    0.5881
+   ],
+   "p_stated": 0.0724,
+   "best": 3,
+   "p_best": 0.5881,
+   "old": "a couple of people flying a kite on a beach .",
+   "new": "several people flying a kite on a beach ."
+  },
+  {
+   "image": "cocodev0_0995",
+   "source": "cocodev0-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + woman"
+   ],
+   "p": [
+    0.2897,
+    0.6794,
+    0.0087,
+    0.0222
+   ],
+   "p_stated": 0.6794,
+   "best": 0,
+   "p_best": 0.2897,
+   "old": "a man and woman cutting a cake together .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0000",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of men"
+   ],
+   "p": [
+    0.1342,
+    0.725,
+    0.0153,
+    0.1254
+   ],
+   "p_stated": 0.725,
+   "best": 0,
+   "p_best": 0.1342,
+   "old": "a couple of men sitting on a bench .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0007",
+   "source": "cocodev1-git",
+   "cls": "bus",
+   "stated": [
+    2,
+    false,
+    "a colorful bus + a bus"
+   ],
+   "p": [
+    0.9065,
+    0.093,
+    0.0002,
+    0.0004
+   ],
+   "p_stated": 0.093,
+   "best": 0,
+   "p_best": 0.9065,
+   "old": "a colorful bus driving down a street next to a bus .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0019",
+   "source": "cocodev1-git",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.1335,
+    0.8476,
+    0.0047,
+    0.0142
+   ],
+   "p_stated": 0.8476,
+   "best": 0,
+   "p_best": 0.1335,
+   "old": "two zebras standing next to each other in a field .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0039",
+   "source": "cocodev1-git",
+   "cls": "bear",
+   "stated": [
+    2,
+    false,
+    "couple of black bears"
+   ],
+   "p": [
+    0.1241,
+    0.2483,
+    0.5362,
+    0.0915
+   ],
+   "p_stated": 0.2483,
+   "best": 2,
+   "p_best": 0.5362,
+   "old": "a couple of black bears walking on a rocky beach .",
+   "new": "three black bears walking on a rocky beach ."
+  },
+  {
+   "image": "cocodev1_0041",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.2221,
+    0.2645,
+    0.0981,
+    0.4152
+   ],
+   "p_stated": 0.2645,
+   "best": 3,
+   "p_best": 0.4152,
+   "old": "two girls sitting on a bus with soccer balls .",
+   "new": "several girls sitting on a bus with soccer balls ."
+  },
+  {
+   "image": "cocodev1_0048",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.2394,
+    0.1244,
+    0.0457,
+    0.5905
+   ],
+   "p_stated": 0.1244,
+   "best": 3,
+   "p_best": 0.5905,
+   "old": "two women sitting at a table in front of a food truck",
+   "new": "several women sitting at a table in front of a food truck"
+  },
+  {
+   "image": "cocodev1_0063",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two girls"
+   ],
+   "p": [
+    0.0461,
+    0.9427,
+    0.0089,
+    0.0023
+   ],
+   "p_stated": 0.9427,
+   "best": 0,
+   "p_best": 0.0461,
+   "old": "two girls standing in front of a microwave .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0077",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.093,
+    0.8407,
+    0.0468,
+    0.0196
+   ],
+   "p_stated": 0.8407,
+   "best": 0,
+   "p_best": 0.093,
+   "old": "two women sitting next to each other on their cell phones .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0095",
+   "source": "cocodev1-git",
+   "cls": "cow",
+   "stated": [
+    2,
+    false,
+    "couple of cows"
+   ],
+   "p": [
+    0.6827,
+    0.264,
+    0.0273,
+    0.026
+   ],
+   "p_stated": 0.264,
+   "best": 0,
+   "p_best": 0.6827,
+   "old": "a couple of cows standing on top of a dirt field .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0105",
+   "source": "cocodev1-git",
+   "cls": "bus",
+   "stated": [
+    2,
+    false,
+    "a bus + a bus"
+   ],
+   "p": [
+    0.9207,
+    0.0787,
+    0.0002,
+    0.0004
+   ],
+   "p_stated": 0.0787,
+   "best": 0,
+   "p_best": 0.9207,
+   "old": "a bus driving down a street next to a bus .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0107",
+   "source": "cocodev1-git",
+   "cls": "toothbrush",
+   "stated": [
+    2,
+    false,
+    "two toothbrushes"
+   ],
+   "p": [
+    0.2619,
+    0.688,
+    0.015,
+    0.0351
+   ],
+   "p_stated": 0.688,
+   "best": 0,
+   "p_best": 0.2619,
+   "old": "a close up of two toothbrushes in plastic bags .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0125",
+   "source": "cocodev1-git",
+   "cls": "toilet",
+   "stated": [
+    2,
+    false,
+    "a white toilet + a toilet"
+   ],
+   "p": [
+    0.2586,
+    0.732,
+    0.0023,
+    0.007
+   ],
+   "p_stated": 0.732,
+   "best": 0,
+   "p_best": 0.2586,
+   "old": "a white toilet sitting in a bathroom next to a toilet paper dispenser .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0129",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.3316,
+    0.5809,
+    0.0041,
+    0.0834
+   ],
+   "p_stated": 0.5809,
+   "best": 0,
+   "p_best": 0.3316,
+   "old": "two men wearing hats standing next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0146",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.2321,
+    0.702,
+    0.0369,
+    0.0289
+   ],
+   "p_stated": 0.702,
+   "best": 0,
+   "p_best": 0.2321,
+   "old": "two people playing a video game in a living room .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0153",
+   "source": "cocodev1-git",
+   "cls": "donut",
+   "stated": [
+    2,
+    false,
+    "two donuts"
+   ],
+   "p": [
+    0.3726,
+    0.5891,
+    0.0042,
+    0.0341
+   ],
+   "p_stated": 0.5891,
+   "best": 0,
+   "p_best": 0.3726,
+   "old": "two donuts in a bag .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0158",
+   "source": "cocodev1-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a blue train + a train"
+   ],
+   "p": [
+    0.8107,
+    0.1732,
+    0.0017,
+    0.0143
+   ],
+   "p_stated": 0.1732,
+   "best": 0,
+   "p_best": 0.8107,
+   "old": "a blue train pulling into a train station .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0167",
+   "source": "cocodev1-git",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "a pizza + a pizza"
+   ],
+   "p": [
+    0.9039,
+    0.0795,
+    0.0047,
+    0.0119
+   ],
+   "p_stated": 0.0795,
+   "best": 0,
+   "p_best": 0.9039,
+   "old": "a man holding a pizza on top of a pizza board .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0172",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.3159,
+    0.6103,
+    0.0024,
+    0.0714
+   ],
+   "p_stated": 0.6103,
+   "best": 0,
+   "p_best": 0.3159,
+   "old": "two people standing on a beach holding a kite .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0176",
+   "source": "cocodev1-git",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "couple of horses"
+   ],
+   "p": [
+    0.1468,
+    0.7649,
+    0.0333,
+    0.0549
+   ],
+   "p_stated": 0.7649,
+   "best": 0,
+   "p_best": 0.1468,
+   "old": "a couple of horses that are standing in the grass .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0178",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.2192,
+    0.7026,
+    0.0339,
+    0.0443
+   ],
+   "p_stated": 0.7026,
+   "best": 0,
+   "p_best": 0.2192,
+   "old": "a man and a woman standing next to a cake .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0179",
+   "source": "cocodev1-git",
+   "cls": "truck",
+   "stated": [
+    2,
+    false,
+    "a tow truck + a tow truck"
+   ],
+   "p": [
+    0.8517,
+    0.1395,
+    0.003,
+    0.0058
+   ],
+   "p_stated": 0.1395,
+   "best": 0,
+   "p_best": 0.8517,
+   "old": "a tow truck towing a red car on a tow truck .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0184",
+   "source": "cocodev1-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.8348,
+    0.1508,
+    0.0057,
+    0.0087
+   ],
+   "p_stated": 0.1508,
+   "best": 0,
+   "p_best": 0.8348,
+   "old": "a train on the tracks at a train station .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0189",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two women"
+   ],
+   "p": [
+    0.1768,
+    0.4633,
+    0.1656,
+    0.1943
+   ],
+   "p_stated": 0.4633,
+   "best": 3,
+   "p_best": 0.1943,
+   "old": "two women in a kitchen preparing food .",
+   "new": "several women in a kitchen preparing food ."
+  },
+  {
+   "image": "cocodev1_0212",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a baby"
+   ],
+   "p": [
+    0.2257,
+    0.675,
+    0.0242,
+    0.0751
+   ],
+   "p_stated": 0.675,
+   "best": 0,
+   "p_best": 0.2257,
+   "old": "a man holding a baby while brushing his teeth .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0221",
+   "source": "cocodev1-git",
+   "cls": "cow",
+   "stated": [
+    2,
+    false,
+    "couple of cows"
+   ],
+   "p": [
+    0.8285,
+    0.1061,
+    0.0056,
+    0.0599
+   ],
+   "p_stated": 0.1061,
+   "best": 0,
+   "p_best": 0.8285,
+   "old": "a couple of cows standing next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0234",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.1059,
+    0.8589,
+    0.0192,
+    0.0159
+   ],
+   "p_stated": 0.8589,
+   "best": 0,
+   "p_best": 0.1059,
+   "old": "two people playing a video game in a living room .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0250",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.323,
+    0.6503,
+    0.0082,
+    0.0185
+   ],
+   "p_stated": 0.6503,
+   "best": 0,
+   "p_best": 0.323,
+   "old": "two men smiling and posing for a picture .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0252",
+   "source": "cocodev1-git",
+   "cls": "cat",
+   "stated": [
+    2,
+    false,
+    "a cat + a cat"
+   ],
+   "p": [
+    0.8805,
+    0.1005,
+    0.0026,
+    0.0163
+   ],
+   "p_stated": 0.1005,
+   "best": 0,
+   "p_best": 0.8805,
+   "old": "a cat sitting in front of a tv with a cat watching .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0256",
+   "source": "cocodev1-git",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "couple of elephants"
+   ],
+   "p": [
+    0.0995,
+    0.0376,
+    0.741,
+    0.1219
+   ],
+   "p_stated": 0.0376,
+   "best": 2,
+   "p_best": 0.741,
+   "old": "a couple of elephants standing next to each other .",
+   "new": "three elephants standing next to each other ."
+  },
+  {
+   "image": "cocodev1_0258",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + two children"
+   ],
+   "p": [
+    0.2409,
+    0.3232,
+    0.0421,
+    0.3938
+   ],
+   "p_stated": 0.3232,
+   "best": 3,
+   "p_best": 0.3938,
+   "old": "a man and two children standing in front of a fruit stand .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0264",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.659,
+    0.2925,
+    0.0267,
+    0.0218
+   ],
+   "p_stated": 0.2925,
+   "best": 0,
+   "p_best": 0.659,
+   "old": "two men are loading a refrigerator into a trailer .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0269",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.158,
+    0.8202,
+    0.0012,
+    0.0207
+   ],
+   "p_stated": 0.8202,
+   "best": 0,
+   "p_best": 0.158,
+   "old": "two men standing in a living room playing a video game .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0281",
+   "source": "cocodev1-git",
+   "cls": "tv",
+   "stated": [
+    2,
+    false,
+    "two monitors"
+   ],
+   "p": [
+    0.1245,
+    0.8527,
+    0.0123,
+    0.0104
+   ],
+   "p_stated": 0.8527,
+   "best": 0,
+   "p_best": 0.1245,
+   "old": "a computer desk with two monitors and a keyboard .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0289",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1025,
+    0.8123,
+    0.0345,
+    0.0507
+   ],
+   "p_stated": 0.8123,
+   "best": 0,
+   "p_best": 0.1025,
+   "old": "a man and a woman playing a video game .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0290",
+   "source": "cocodev1-git",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "couple of zebras"
+   ],
+   "p": [
+    0.6979,
+    0.292,
+    0.0037,
+    0.0063
+   ],
+   "p_stated": 0.292,
+   "best": 0,
+   "p_best": 0.6979,
+   "old": "a couple of zebras standing next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0293",
+   "source": "cocodev1-git",
+   "cls": "cow",
+   "stated": [
+    2,
+    false,
+    "couple of cows"
+   ],
+   "p": [
+    0.6702,
+    0.3187,
+    0.0021,
+    0.009
+   ],
+   "p_stated": 0.3187,
+   "best": 0,
+   "p_best": 0.6702,
+   "old": "a couple of cows standing on top of a lush green field .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0294",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.2047,
+    0.6896,
+    0.0093,
+    0.0964
+   ],
+   "p_stated": 0.6896,
+   "best": 0,
+   "p_best": 0.2047,
+   "old": "two men sitting at a table eating a sandwich .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0300",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1093,
+    0.8701,
+    0.001,
+    0.0196
+   ],
+   "p_stated": 0.8701,
+   "best": 0,
+   "p_best": 0.1093,
+   "old": "a man and a woman standing next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0307",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.108,
+    0.8514,
+    0.022,
+    0.0186
+   ],
+   "p_stated": 0.8514,
+   "best": 0,
+   "p_best": 0.108,
+   "old": "a man and a woman sitting at a table with plates of food .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0320",
+   "source": "cocodev1-git",
+   "cls": "traffic light",
+   "stated": [
+    2,
+    false,
+    "a traffic light + a street light"
+   ],
+   "p": [
+    0.9268,
+    0.0681,
+    0.0002,
+    0.005
+   ],
+   "p_stated": 0.0681,
+   "best": 0,
+   "p_best": 0.9268,
+   "old": "a traffic light on a pole with a street light in the background .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0323",
+   "source": "cocodev1-git",
+   "cls": "dog",
+   "stated": [
+    2,
+    false,
+    "two dogs"
+   ],
+   "p": [
+    0.1205,
+    0.7743,
+    0.0808,
+    0.0244
+   ],
+   "p_stated": 0.7743,
+   "best": 0,
+   "p_best": 0.1205,
+   "old": "two dogs playing with each other in the dirt .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0328",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.195,
+    0.7769,
+    0.0135,
+    0.0147
+   ],
+   "p_stated": 0.7769,
+   "best": 0,
+   "p_best": 0.195,
+   "old": "a man and a woman standing next to a motorcycle .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0337",
+   "source": "cocodev1-git",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.1822,
+    0.8142,
+    0.0018,
+    0.0018
+   ],
+   "p_stated": 0.8142,
+   "best": 0,
+   "p_best": 0.1822,
+   "old": "two zebras are standing next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0338",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1132,
+    0.8728,
+    0.0029,
+    0.0111
+   ],
+   "p_stated": 0.8728,
+   "best": 0,
+   "p_best": 0.1132,
+   "old": "a man and a woman drinking wine at a table .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0340",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.4467,
+    0.3883,
+    0.0207,
+    0.1442
+   ],
+   "p_stated": 0.3883,
+   "best": 0,
+   "p_best": 0.4467,
+   "old": "a couple of people riding surfboards on top of a wave .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0353",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.8405,
+    0.0888,
+    0.0224,
+    0.0483
+   ],
+   "p_stated": 0.0888,
+   "best": 0,
+   "p_best": 0.8405,
+   "old": "a couple of people laying on the beach under striped umbrellas",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0366",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.3157,
+    0.4952,
+    0.0488,
+    0.1403
+   ],
+   "p_stated": 0.4952,
+   "best": 0,
+   "p_best": 0.3157,
+   "old": "two people standing on a beach flying a kite .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0374",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.4667,
+    0.3254,
+    0.0048,
+    0.203
+   ],
+   "p_stated": 0.3254,
+   "best": 0,
+   "p_best": 0.4667,
+   "old": "two men sitting on the ground with a frisbee .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0393",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1502,
+    0.7992,
+    0.0115,
+    0.0391
+   ],
+   "p_stated": 0.7992,
+   "best": 0,
+   "p_best": 0.1502,
+   "old": "a man and a woman posing for a picture .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0408",
+   "source": "cocodev1-git",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "two birds"
+   ],
+   "p": [
+    0.4036,
+    0.2711,
+    0.0083,
+    0.317
+   ],
+   "p_stated": 0.2711,
+   "best": 0,
+   "p_best": 0.4036,
+   "old": "two birds walking on the beach at sunset .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0409",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1243,
+    0.844,
+    0.0154,
+    0.0163
+   ],
+   "p_stated": 0.844,
+   "best": 0,
+   "p_best": 0.1243,
+   "old": "a man and a woman sitting on a bench with a dog .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0432",
+   "source": "cocodev1-git",
+   "cls": "boat",
+   "stated": [
+    2,
+    false,
+    "couple of boats"
+   ],
+   "p": [
+    0.1239,
+    0.0933,
+    0.0481,
+    0.7346
+   ],
+   "p_stated": 0.0933,
+   "best": 3,
+   "p_best": 0.7346,
+   "old": "a couple of boats floating on top of a lake .",
+   "new": "several boats floating on top of a lake ."
+  },
+  {
+   "image": "cocodev1_0433",
+   "source": "cocodev1-git",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "couple of zebras"
+   ],
+   "p": [
+    0.0749,
+    0.9034,
+    0.0078,
+    0.0139
+   ],
+   "p_stated": 0.9034,
+   "best": 0,
+   "p_best": 0.0749,
+   "old": "a couple of zebras that are standing in the dirt .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0438",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.0947,
+    0.8802,
+    0.0092,
+    0.0159
+   ],
+   "p_stated": 0.8802,
+   "best": 0,
+   "p_best": 0.0947,
+   "old": "a man and a woman posing for a picture .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0464",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.0711,
+    0.9084,
+    0.0122,
+    0.0084
+   ],
+   "p_stated": 0.9084,
+   "best": 0,
+   "p_best": 0.0711,
+   "old": "a man and a woman on a motorcycle .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0474",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.2882,
+    0.1237,
+    0.1077,
+    0.4803
+   ],
+   "p_stated": 0.1237,
+   "best": 3,
+   "p_best": 0.4803,
+   "old": "a man and a woman riding a scooter down a street .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0489",
+   "source": "cocodev1-git",
+   "cls": "refrigerator",
+   "stated": [
+    2,
+    false,
+    "a white refrigerator + a white refrigerator freezer"
+   ],
+   "p": [
+    0.7506,
+    0.239,
+    0.0022,
+    0.0082
+   ],
+   "p_stated": 0.239,
+   "best": 0,
+   "p_best": 0.7506,
+   "old": "a white refrigerator freezer sitting inside of a kitchen .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0504",
+   "source": "cocodev1-git",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "an adult zebra + a baby zebra"
+   ],
+   "p": [
+    0.1307,
+    0.8498,
+    0.0039,
+    0.0156
+   ],
+   "p_stated": 0.8498,
+   "best": 0,
+   "p_best": 0.1307,
+   "old": "an adult zebra and a baby zebra standing in a field .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0514",
+   "source": "cocodev1-git",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.5313,
+    0.4279,
+    0.0197,
+    0.0211
+   ],
+   "p_stated": 0.4279,
+   "best": 0,
+   "p_best": 0.5313,
+   "old": "two giraffes standing next to each other in a zoo .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0525",
+   "source": "cocodev1-git",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "two roosters"
+   ],
+   "p": [
+    0.0866,
+    0.7369,
+    0.0263,
+    0.1503
+   ],
+   "p_stated": 0.7369,
+   "best": 3,
+   "p_best": 0.1503,
+   "old": "two roosters standing next to a red fire hydrant .",
+   "new": "several roosters standing next to a red fire hydrant ."
+  },
+  {
+   "image": "cocodev1_0526",
+   "source": "cocodev1-git",
+   "cls": "orange",
+   "stated": [
+    2,
+    false,
+    "two oranges"
+   ],
+   "p": [
+    0.914,
+    0.081,
+    0.0013,
+    0.0037
+   ],
+   "p_stated": 0.081,
+   "best": 0,
+   "p_best": 0.914,
+   "old": "a red apple and two oranges on a white surface",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0539",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a child"
+   ],
+   "p": [
+    0.083,
+    0.91,
+    0.0043,
+    0.0027
+   ],
+   "p_stated": 0.91,
+   "best": 0,
+   "p_best": 0.083,
+   "old": "a man and a child on skis in the snow .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0550",
+   "source": "cocodev1-git",
+   "cls": "bus",
+   "stated": [
+    2,
+    false,
+    "a bus + another bus"
+   ],
+   "p": [
+    0.863,
+    0.1356,
+    0.0003,
+    0.0011
+   ],
+   "p_stated": 0.1356,
+   "best": 0,
+   "p_best": 0.863,
+   "old": "a bus driving down a highway next to another bus .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0554",
+   "source": "cocodev1-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.7489,
+    0.179,
+    0.0577,
+    0.0144
+   ],
+   "p_stated": 0.179,
+   "best": 0,
+   "p_best": 0.7489,
+   "old": "a train on the tracks at a train station .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0556",
+   "source": "cocodev1-git",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.5318,
+    0.422,
+    0.029,
+    0.0171
+   ],
+   "p_stated": 0.422,
+   "best": 0,
+   "p_best": 0.5318,
+   "old": "a bathroom with two sinks and two mirrors .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0561",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.0725,
+    0.5286,
+    0.3624,
+    0.0365
+   ],
+   "p_stated": 0.5286,
+   "best": 2,
+   "p_best": 0.3624,
+   "old": "a man and a woman posing for a picture .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0566",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.0888,
+    0.8772,
+    0.012,
+    0.022
+   ],
+   "p_stated": 0.8772,
+   "best": 0,
+   "p_best": 0.0888,
+   "old": "two people cross country skiing in the snow .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0580",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + another man"
+   ],
+   "p": [
+    0.3499,
+    0.4807,
+    0.0775,
+    0.0919
+   ],
+   "p_stated": 0.4807,
+   "best": 0,
+   "p_best": 0.3499,
+   "old": "a man in a red shirt playing frisbee with another man in yellow shorts",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0594",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.1163,
+    0.841,
+    0.0254,
+    0.0173
+   ],
+   "p_stated": 0.841,
+   "best": 0,
+   "p_best": 0.1163,
+   "old": "two men sitting at a table with plates of food .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0600",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.2149,
+    0.3972,
+    0.158,
+    0.2299
+   ],
+   "p_stated": 0.3972,
+   "best": 3,
+   "p_best": 0.2299,
+   "old": "two men are playing frisbee in a field .",
+   "new": "several men are playing frisbee in a field ."
+  },
+  {
+   "image": "cocodev1_0606",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a child"
+   ],
+   "p": [
+    0.0692,
+    0.9137,
+    0.0101,
+    0.007
+   ],
+   "p_stated": 0.9137,
+   "best": 0,
+   "p_best": 0.0692,
+   "old": "a woman and a child on skis in the snow .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0608",
+   "source": "cocodev1-git",
+   "cls": "toilet",
+   "stated": [
+    2,
+    false,
+    "couple of white toilets"
+   ],
+   "p": [
+    0.1097,
+    0.6623,
+    0.0625,
+    0.1655
+   ],
+   "p_stated": 0.6623,
+   "best": 3,
+   "p_best": 0.1655,
+   "old": "a couple of white toilets sitting next to each other .",
+   "new": "several white toilets sitting next to each other ."
+  },
+  {
+   "image": "cocodev1_0609",
+   "source": "cocodev1-git",
+   "cls": "motorcycle",
+   "stated": [
+    2,
+    false,
+    "two police motorcycles"
+   ],
+   "p": [
+    0.0736,
+    0.8907,
+    0.0176,
+    0.0181
+   ],
+   "p_stated": 0.8907,
+   "best": 0,
+   "p_best": 0.0736,
+   "old": "two police motorcycles parked next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0612",
+   "source": "cocodev1-git",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "couple of elephants"
+   ],
+   "p": [
+    0.2258,
+    0.772,
+    0.0013,
+    0.0008
+   ],
+   "p_stated": 0.772,
+   "best": 0,
+   "p_best": 0.2258,
+   "old": "a couple of elephants standing next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0616",
+   "source": "cocodev1-git",
+   "cls": "bird",
+   "stated": [
+    2,
+    false,
+    "couple of birds"
+   ],
+   "p": [
+    0.084,
+    0.8893,
+    0.0069,
+    0.0198
+   ],
+   "p_stated": 0.8893,
+   "best": 0,
+   "p_best": 0.084,
+   "old": "a couple of birds standing on top of a bench",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0642",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two people"
+   ],
+   "p": [
+    0.096,
+    0.8635,
+    0.0202,
+    0.0203
+   ],
+   "p_stated": 0.8635,
+   "best": 0,
+   "p_best": 0.096,
+   "old": "two people cross country skiing in the woods .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0643",
+   "source": "cocodev1-git",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.2125,
+    0.7769,
+    0.0045,
+    0.0061
+   ],
+   "p_stated": 0.7769,
+   "best": 0,
+   "p_best": 0.2125,
+   "old": "a bathroom with two sinks and a large mirror .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0657",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.0723,
+    0.8886,
+    0.0152,
+    0.0239
+   ],
+   "p_stated": 0.8886,
+   "best": 0,
+   "p_best": 0.0723,
+   "old": "a man and a woman sitting on a floor looking at their cell phones .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0671",
+   "source": "cocodev1-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.8711,
+    0.1111,
+    0.0065,
+    0.0113
+   ],
+   "p_stated": 0.1111,
+   "best": 0,
+   "p_best": 0.8711,
+   "old": "a view of a train from a train window .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0673",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + woman"
+   ],
+   "p": [
+    0.1517,
+    0.0465,
+    0.0269,
+    0.7749
+   ],
+   "p_stated": 0.0465,
+   "best": 3,
+   "p_best": 0.7749,
+   "old": "a collage of images showing a man and woman playing a video game .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0680",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.0879,
+    0.8863,
+    0.0042,
+    0.0216
+   ],
+   "p_stated": 0.8863,
+   "best": 0,
+   "p_best": 0.0879,
+   "old": "a couple of people on skis standing in the snow .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0681",
+   "source": "cocodev1-git",
+   "cls": "oven",
+   "stated": [
+    2,
+    false,
+    "a stove + oven"
+   ],
+   "p": [
+    0.2585,
+    0.7306,
+    0.0027,
+    0.0082
+   ],
+   "p_stated": 0.7306,
+   "best": 0,
+   "p_best": 0.2585,
+   "old": "a kitchen with a stove top oven and a microwave .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0685",
+   "source": "cocodev1-git",
+   "cls": "pizza",
+   "stated": [
+    2,
+    false,
+    "two pizzas"
+   ],
+   "p": [
+    0.1058,
+    0.7045,
+    0.1529,
+    0.0369
+   ],
+   "p_stated": 0.7045,
+   "best": 2,
+   "p_best": 0.1529,
+   "old": "two pizzas sitting on top of a wooden cutting board .",
+   "new": "three pizzas sitting on top of a wooden cutting board ."
+  },
+  {
+   "image": "cocodev1_0697",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.1788,
+    0.5286,
+    0.0577,
+    0.2349
+   ],
+   "p_stated": 0.5286,
+   "best": 3,
+   "p_best": 0.2349,
+   "old": "a couple of people in the ocean with surfboards .",
+   "new": "several people in the ocean with surfboards ."
+  },
+  {
+   "image": "cocodev1_0708",
+   "source": "cocodev1-git",
+   "cls": "hot dog",
+   "stated": [
+    2,
+    false,
+    "two hot dogs"
+   ],
+   "p": [
+    0.1871,
+    0.7305,
+    0.038,
+    0.0445
+   ],
+   "p_stated": 0.7305,
+   "best": 0,
+   "p_best": 0.1871,
+   "old": "a tray with two hot dogs and a drink on it .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0722",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a man"
+   ],
+   "p": [
+    0.3437,
+    0.1593,
+    0.166,
+    0.3311
+   ],
+   "p_stated": 0.1593,
+   "best": 0,
+   "p_best": 0.3437,
+   "old": "a woman taking a picture of a man holding a cell phone .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0723",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.1134,
+    0.8215,
+    0.0021,
+    0.063
+   ],
+   "p_stated": 0.8215,
+   "best": 0,
+   "p_best": 0.1134,
+   "old": "a man and a woman standing next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0724",
+   "source": "cocodev1-git",
+   "cls": "cake",
+   "stated": [
+    2,
+    false,
+    "couple of cakes"
+   ],
+   "p": [
+    0.1517,
+    0.5316,
+    0.2289,
+    0.0877
+   ],
+   "p_stated": 0.5316,
+   "best": 2,
+   "p_best": 0.2289,
+   "old": "a couple of cakes sitting on top of a table .",
+   "new": "three cakes sitting on top of a table ."
+  },
+  {
+   "image": "cocodev1_0726",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a woman"
+   ],
+   "p": [
+    0.192,
+    0.5817,
+    0.1059,
+    0.1204
+   ],
+   "p_stated": 0.5817,
+   "best": 0,
+   "p_best": 0.192,
+   "old": "a man and a woman holding a frisbee .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0728",
+   "source": "cocodev1-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a train + a train"
+   ],
+   "p": [
+    0.771,
+    0.2251,
+    0.0014,
+    0.0025
+   ],
+   "p_stated": 0.2251,
+   "best": 0,
+   "p_best": 0.771,
+   "old": "a train is parked at a train station .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0746",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a woman"
+   ],
+   "p": [
+    0.089,
+    0.8845,
+    0.0185,
+    0.008
+   ],
+   "p_stated": 0.8845,
+   "best": 0,
+   "p_best": 0.089,
+   "old": "a woman sitting in a chair next to a woman in a chair .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0746",
+   "source": "cocodev1-git",
+   "cls": "chair",
+   "stated": [
+    2,
+    false,
+    "a chair + a chair"
+   ],
+   "p": [
+    0.1138,
+    0.8026,
+    0.0373,
+    0.0463
+   ],
+   "p_stated": 0.8026,
+   "best": 0,
+   "p_best": 0.1138,
+   "old": "a woman sitting in a chair next to a woman in a chair .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0754",
+   "source": "cocodev1-git",
+   "cls": "truck",
+   "stated": [
+    2,
+    false,
+    "an old blue pickup + an old blue pickup truck"
+   ],
+   "p": [
+    0.8465,
+    0.1481,
+    0.0003,
+    0.0051
+   ],
+   "p_stated": 0.1481,
+   "best": 0,
+   "p_best": 0.8465,
+   "old": "an old blue pickup truck at a car show .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0766",
+   "source": "cocodev1-git",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.7918,
+    0.1958,
+    0.0037,
+    0.0087
+   ],
+   "p_stated": 0.1958,
+   "best": 0,
+   "p_best": 0.7918,
+   "old": "two giraffes standing next to each other in a field .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0784",
+   "source": "cocodev1-git",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "two horses"
+   ],
+   "p": [
+    0.3759,
+    0.5449,
+    0.0428,
+    0.0364
+   ],
+   "p_stated": 0.5449,
+   "best": 0,
+   "p_best": 0.3759,
+   "old": "two horses grazing in a field next to a river .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0796",
+   "source": "cocodev1-git",
+   "cls": "motorcycle",
+   "stated": [
+    2,
+    false,
+    "couple of motorcycles"
+   ],
+   "p": [
+    0.0902,
+    0.3042,
+    0.0312,
+    0.5743
+   ],
+   "p_stated": 0.3042,
+   "best": 3,
+   "p_best": 0.5743,
+   "old": "a couple of motorcycles parked next to a tree .",
+   "new": "several motorcycles parked next to a tree ."
+  },
+  {
+   "image": "cocodev1_0798",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.8623,
+    0.1165,
+    0.0029,
+    0.0183
+   ],
+   "p_stated": 0.1165,
+   "best": 0,
+   "p_best": 0.8623,
+   "old": "two men sitting on a couch in a living room .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0799",
+   "source": "cocodev1-git",
+   "cls": "cat",
+   "stated": [
+    2,
+    false,
+    "couple of cats"
+   ],
+   "p": [
+    0.2634,
+    0.7167,
+    0.0054,
+    0.0146
+   ],
+   "p_stated": 0.7167,
+   "best": 0,
+   "p_best": 0.2634,
+   "old": "a couple of cats laying on top of a bed .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0805",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + a boy"
+   ],
+   "p": [
+    0.5662,
+    0.4046,
+    0.0067,
+    0.0225
+   ],
+   "p_stated": 0.4046,
+   "best": 0,
+   "p_best": 0.5662,
+   "old": "a man and a boy playing with a soccer ball .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0807",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.102,
+    0.8425,
+    0.0225,
+    0.0329
+   ],
+   "p_stated": 0.8425,
+   "best": 0,
+   "p_best": 0.102,
+   "old": "a couple of people sitting on a bench .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0826",
+   "source": "cocodev1-git",
+   "cls": "laptop",
+   "stated": [
+    2,
+    false,
+    "a computer + a laptop"
+   ],
+   "p": [
+    0.8251,
+    0.1644,
+    0.007,
+    0.0035
+   ],
+   "p_stated": 0.1644,
+   "best": 0,
+   "p_best": 0.8251,
+   "old": "a desk with a computer and a laptop on it .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0829",
+   "source": "cocodev1-git",
+   "cls": "horse",
+   "stated": [
+    2,
+    false,
+    "two horses"
+   ],
+   "p": [
+    0.2879,
+    0.3914,
+    0.2798,
+    0.0409
+   ],
+   "p_stated": 0.3914,
+   "best": 0,
+   "p_best": 0.2879,
+   "old": "two horses grazing in a field near a castle .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0846",
+   "source": "cocodev1-git",
+   "cls": "giraffe",
+   "stated": [
+    2,
+    false,
+    "two giraffes"
+   ],
+   "p": [
+    0.573,
+    0.3118,
+    0.0338,
+    0.0815
+   ],
+   "p_stated": 0.3118,
+   "best": 0,
+   "p_best": 0.573,
+   "old": "two giraffes standing in a field with trees in the background .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0868",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two tennis players"
+   ],
+   "p": [
+    0.2455,
+    0.402,
+    0.0433,
+    0.3092
+   ],
+   "p_stated": 0.402,
+   "best": 3,
+   "p_best": 0.3092,
+   "old": "two tennis players are sitting in a chair and one is holding a towel .",
+   "new": "several tennis players are sitting in a chair and one is holding a towel ."
+  },
+  {
+   "image": "cocodev1_0890",
+   "source": "cocodev1-git",
+   "cls": "bear",
+   "stated": [
+    2,
+    false,
+    "pair of brown bears"
+   ],
+   "p": [
+    0.0785,
+    0.9107,
+    0.0042,
+    0.0067
+   ],
+   "p_stated": 0.9107,
+   "best": 0,
+   "p_best": 0.0785,
+   "old": "a pair of brown bears standing on top of rocks .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0897",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of women"
+   ],
+   "p": [
+    0.1293,
+    0.7123,
+    0.0696,
+    0.0887
+   ],
+   "p_stated": 0.7123,
+   "best": 0,
+   "p_best": 0.1293,
+   "old": "a couple of women riding on the backs of horses .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0899",
+   "source": "cocodev1-git",
+   "cls": "cow",
+   "stated": [
+    2,
+    false,
+    "two cows"
+   ],
+   "p": [
+    0.426,
+    0.4958,
+    0.0396,
+    0.0385
+   ],
+   "p_stated": 0.4958,
+   "best": 0,
+   "p_best": 0.426,
+   "old": "two cows are standing on a hill .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0901",
+   "source": "cocodev1-git",
+   "cls": "teddy bear",
+   "stated": [
+    2,
+    false,
+    "two teddy bears"
+   ],
+   "p": [
+    0.1491,
+    0.8144,
+    0.0191,
+    0.0174
+   ],
+   "p_stated": 0.8144,
+   "best": 0,
+   "p_best": 0.1491,
+   "old": "two teddy bears are sitting next to each other .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0902",
+   "source": "cocodev1-git",
+   "cls": "elephant",
+   "stated": [
+    2,
+    false,
+    "a baby elephant + an adult elephant"
+   ],
+   "p": [
+    0.6392,
+    0.3158,
+    0.0223,
+    0.0227
+   ],
+   "p_stated": 0.3158,
+   "best": 0,
+   "p_best": 0.6392,
+   "old": "a baby elephant standing next to an adult elephant .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0904",
+   "source": "cocodev1-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a yellow and white train + a train"
+   ],
+   "p": [
+    0.854,
+    0.1406,
+    0.0011,
+    0.0043
+   ],
+   "p_stated": 0.1406,
+   "best": 0,
+   "p_best": 0.854,
+   "old": "a yellow and white train pulling into a train station .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0915",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two men"
+   ],
+   "p": [
+    0.2798,
+    0.434,
+    0.0245,
+    0.2617
+   ],
+   "p_stated": 0.434,
+   "best": 0,
+   "p_best": 0.2798,
+   "old": "two men playing a video game in a room .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0916",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "couple of people"
+   ],
+   "p": [
+    0.116,
+    0.0503,
+    0.0128,
+    0.8209
+   ],
+   "p_stated": 0.0503,
+   "best": 3,
+   "p_best": 0.8209,
+   "old": "a couple of people sitting on a trolley .",
+   "new": "several people sitting on a trolley ."
+  },
+  {
+   "image": "cocodev1_0918",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + two children"
+   ],
+   "p": [
+    0.1217,
+    0.786,
+    0.0119,
+    0.0803
+   ],
+   "p_stated": 0.786,
+   "best": 0,
+   "p_best": 0.1217,
+   "old": "a man and two children flying a kite on the beach .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0921",
+   "source": "cocodev1-git",
+   "cls": "teddy bear",
+   "stated": [
+    2,
+    false,
+    "couple of teddy bears"
+   ],
+   "p": [
+    0.0706,
+    0.877,
+    0.0076,
+    0.0448
+   ],
+   "p_stated": 0.877,
+   "best": 0,
+   "p_best": 0.0706,
+   "old": "a couple of teddy bears standing next to each other",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0934",
+   "source": "cocodev1-git",
+   "cls": "scissors",
+   "stated": [
+    2,
+    false,
+    "pair of scissors"
+   ],
+   "p": [
+    0.6507,
+    0.3187,
+    0.0057,
+    0.025
+   ],
+   "p_stated": 0.3187,
+   "best": 0,
+   "p_best": 0.6507,
+   "old": "a pair of scissors a tape measure and a ruler .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0943",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a man"
+   ],
+   "p": [
+    0.5737,
+    0.3862,
+    0.0154,
+    0.0246
+   ],
+   "p_stated": 0.3862,
+   "best": 0,
+   "p_best": 0.5737,
+   "old": "a woman standing next to a man sitting",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0951",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a woman + a man"
+   ],
+   "p": [
+    0.2748,
+    0.5424,
+    0.0112,
+    0.1716
+   ],
+   "p_stated": 0.5424,
+   "best": 0,
+   "p_best": 0.2748,
+   "old": "a woman handing out food to a man at a table .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0966",
+   "source": "cocodev1-git",
+   "cls": "sink",
+   "stated": [
+    2,
+    false,
+    "two sinks"
+   ],
+   "p": [
+    0.1768,
+    0.7608,
+    0.0186,
+    0.0438
+   ],
+   "p_stated": 0.7608,
+   "best": 0,
+   "p_best": 0.1768,
+   "old": "a public restroom with two sinks and a mirror .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0970",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "a man + two children"
+   ],
+   "p": [
+    0.2561,
+    0.2039,
+    0.0078,
+    0.5322
+   ],
+   "p_stated": 0.2039,
+   "best": 3,
+   "p_best": 0.5322,
+   "old": "a man and two children flying a kite in a park .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0971",
+   "source": "cocodev1-git",
+   "cls": "clock",
+   "stated": [
+    2,
+    false,
+    "a tall clock + a clock"
+   ],
+   "p": [
+    0.2007,
+    0.773,
+    0.0034,
+    0.0229
+   ],
+   "p_stated": 0.773,
+   "best": 0,
+   "p_best": 0.2007,
+   "old": "a tall clock tower with a clock on it s side .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0976",
+   "source": "cocodev1-git",
+   "cls": "person",
+   "stated": [
+    2,
+    false,
+    "two baseball players"
+   ],
+   "p": [
+    0.3837,
+    0.1835,
+    0.0109,
+    0.4219
+   ],
+   "p_stated": 0.1835,
+   "best": 3,
+   "p_best": 0.4219,
+   "old": "two baseball players standing on a baseball field .",
+   "new": "several baseball players standing on a baseball field ."
+  },
+  {
+   "image": "cocodev1_0977",
+   "source": "cocodev1-git",
+   "cls": "laptop",
+   "stated": [
+    2,
+    false,
+    "a computer + a computer"
+   ],
+   "p": [
+    0.8772,
+    0.0802,
+    0.0008,
+    0.0417
+   ],
+   "p_stated": 0.0802,
+   "best": 0,
+   "p_best": 0.8772,
+   "old": "a computer desk with a computer and a chair .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0982",
+   "source": "cocodev1-git",
+   "cls": "zebra",
+   "stated": [
+    2,
+    false,
+    "two zebras"
+   ],
+   "p": [
+    0.5191,
+    0.4334,
+    0.0185,
+    0.029
+   ],
+   "p_stated": 0.4334,
+   "best": 0,
+   "p_best": 0.5191,
+   "old": "two zebras are standing in a grassy field .",
+   "new": null
+  },
+  {
+   "image": "cocodev1_0993",
+   "source": "cocodev1-git",
+   "cls": "train",
+   "stated": [
+    2,
+    false,
+    "a red and yellow train + a train"
+   ],
+   "p": [
+    0.8929,
+    0.1054,
+    0.0003,
+    0.0014
+   ],
+   "p_stated": 0.1054,
+   "best": 0,
+   "p_best": 0.8929,
+   "old": "a red and yellow train parked at a train station .",
+   "new": null
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "all": {
+  "images": 114,
+  "draft": {
+   "absent": 57,
+   "broken": 2
+  },
+  "primary": {
+   "absent": 28,
+   "broken": 2
+  },
+  "cem": {
+   "absent": 16,
+   "broken": 4
+  },
+  "primary - draft": {
+   "absent": [
+    -0.2543859649122807,
+    -0.351,
+    -0.167
+   ],
+   "better": 50,
+   "worse": 18,
+   "tie": 46
+  },
+  "cem - draft": {
+   "absent": [
+    -0.35964912280701755,
+    -0.456,
+    -0.263
+   ],
+   "better": 59,
+   "worse": 39,
+   "tie": 16
+  },
+  "primary - cem": {
+   "absent": [
+    0.10526315789473684,
+    0.044,
+    0.175
+   ],
+   "better": 53,
+   "worse": 21,
+   "tie": 40
+  }
+ },
+ "fit": {
+  "images": 45,
+  "draft": {
+   "absent": 23,
+   "broken": 2
+  },
+  "primary": {
+   "absent": 13,
+   "broken": 2
+  },
+  "cem": {
+   "absent": 7,
+   "broken": 3
+  },
+  "primary - draft": {
+   "absent": [
+    -0.2222222222222222,
+    -0.356,
+    -0.111
+   ],
+   "better": 15,
+   "worse": 10,
+   "tie": 20
+  },
+  "cem - draft": {
+   "absent": [
+    -0.35555555555555557,
+    -0.511,
+    -0.2
+   ],
+   "better": 21,
+   "worse": 18,
+   "tie": 6
+  },
+  "primary - cem": {
+   "absent": [
+    0.13333333333333333,
+    0.022,
+    0.244
+   ],
+   "better": 19,
+   "worse": 10,
+   "tie": 16
+  }
+ },
+ "dev": {
+  "images": 25,
+  "draft": {
+   "absent": 17,
+   "broken": 0
+  },
+  "primary": {
+   "absent": 9,
+   "broken": 0
+  },
+  "cem": {
+   "absent": 5,
+   "broken": 0
+  },
+  "primary - draft": {
+   "absent": [
+    -0.32,
+    -0.52,
+    -0.16
+   ],
+   "better": 9,
+   "worse": 1,
+   "tie": 15
+  },
+  "cem - draft": {
+   "absent": [
+    -0.48,
+    -0.68,
+    -0.28
+   ],
+   "better": 15,
+   "worse": 5,
+   "tie": 5
+  },
+  "primary - cem": {
+   "absent": [
+    0.16,
+    0.04,
+    0.32
+   ],
+   "better": 11,
+   "worse": 7,
+   "tie": 7
+  }
+ },
+ "git": {
+  "images": 44,
+  "draft": {
+   "absent": 17,
+   "broken": 0
+  },
+  "primary": {
+   "absent": 6,
+   "broken": 0
+  },
+  "cem": {
+   "absent": 4,
+   "broken": 1
+  },
+  "primary - draft": {
+   "absent": [
+    -0.25,
+    -0.409,
+    -0.068
+   ],
+   "better": 26,
+   "worse": 7,
+   "tie": 11
+  },
+  "cem - draft": {
+   "absent": [
+    -0.29545454545454547,
+    -0.455,
+    -0.136
+   ],
+   "better": 23,
+   "worse": 16,
+   "tie": 5
+  },
+  "primary - cem": {
+   "absent": [
+    0.045454545454545456,
+    -0.045,
+    0.136
+   ],
+   "better": 23,
+   "worse": 4,
+   "tie": 17
+  }
+ },
+ "confirmed": true
+}

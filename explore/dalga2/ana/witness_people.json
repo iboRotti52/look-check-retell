@@ -1,0 +1,80 @@
+{
+ "cocofit/all": {
+  "n": 5638,
+  "faults": 1509,
+  "pictures": 268,
+  "auroc": 0.85,
+  "ci95": [
+   0.831,
+   0.869
+  ],
+  "doubted": 3071,
+  "precision": 0.441,
+  "caught": 0.898
+ },
+ "cocofit/object": {
+  "n": 3936,
+  "faults": 1041,
+  "pictures": 268,
+  "auroc": 0.885,
+  "ci95": [
+   0.867,
+   0.902
+  ],
+  "doubted": 2111,
+  "precision": 0.454,
+  "caught": 0.921
+ },
+ "cocofit/no_absent": {
+  "n": 5065,
+  "faults": 1136,
+  "pictures": 268,
+  "auroc": 0.822,
+  "ci95": [
+   0.799,
+   0.844
+  ],
+  "doubted": 2598,
+  "precision": 0.38,
+  "caught": 0.87
+ },
+ "cocodev/all": {
+  "n": 3263,
+  "faults": 854,
+  "pictures": 166,
+  "auroc": 0.861,
+  "ci95": [
+   0.841,
+   0.881
+  ],
+  "doubted": 1642,
+  "precision": 0.466,
+  "caught": 0.896
+ },
+ "cocodev/object": {
+  "n": 2243,
+  "faults": 574,
+  "pictures": 166,
+  "auroc": 0.893,
+  "ci95": [
+   0.869,
+   0.914
+  ],
+  "doubted": 1097,
+  "precision": 0.478,
+  "caught": 0.913
+ },
+ "cocodev/no_absent": {
+  "n": 2954,
+  "faults": 649,
+  "pictures": 166,
+  "auroc": 0.835,
+  "ci95": [
+   0.813,
+   0.857
+  ],
+  "doubted": 1390,
+  "precision": 0.405,
+  "caught": 0.867
+ }
+}

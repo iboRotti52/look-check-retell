@@ -1,0 +1,28 @@
+{
+ "action_log_loss": {
+  "before": 0.10463,
+  "after": 0.09267,
+  "difference95": [
+   -0.01543,
+   -0.00844
+  ]
+ },
+ "action_auroc": {
+  "before": 0.98226,
+  "after": 0.98887,
+  "difference95": [
+   0.00447,
+   0.00917
+  ]
+ },
+ "word_log_loss": {
+  "before": 0.01406,
+  "after": 0.01276,
+  "difference95": [
+   -0.00141,
+   -0.0012
+  ]
+ },
+ "gate": true,
+ "asked": 12746
+}

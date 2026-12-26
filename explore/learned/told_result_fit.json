@@ -1,0 +1,115 @@
+{
+ "claims": 110,
+ "right_names": 106,
+ "whole caption": {
+  "writes_right_name": [
+   0.377,
+   0.272,
+   0.486
+  ],
+  "writes_wrong_name_of_the_eye": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "writes_false_name": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "writes_it_untold": [
+   0.217,
+   0.135,
+   0.312
+  ],
+  "right_minus_false": [
+   0.377,
+   0.272,
+   0.486
+  ],
+  "right_minus_untold": [
+   0.16,
+   0.083,
+   0.245
+  ],
+  "keeps_doubted_word": {
+   "none": 0.0,
+   "told": 0.045,
+   "false": 0.009
+  }
+ },
+ "locked prefix": {
+  "writes_right_name": [
+   0.368,
+   0.267,
+   0.476
+  ],
+  "writes_wrong_name_of_the_eye": [
+   0.25,
+   0.0,
+   1.0
+  ],
+  "writes_false_name": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "writes_it_untold": [
+   0.236,
+   0.144,
+   0.333
+  ],
+  "right_minus_false": [
+   0.368,
+   0.267,
+   0.476
+  ],
+  "right_minus_untold": [
+   0.132,
+   0.064,
+   0.212
+  ],
+  "keeps_doubted_word": {
+   "none": 0.018,
+   "told": 0.082,
+   "false": 0.064
+  }
+ },
+ "U per edited caption": {
+  "eye (one word)": [
+   1.409,
+   1.2,
+   1.604
+  ],
+  "none": [
+   0.645,
+   0.38,
+   0.896
+  ],
+  "told": [
+   0.764,
+   0.504,
+   1.018
+  ],
+  "false": [
+   0.764,
+   0.518,
+   1.0
+  ],
+  "none_prefix": [
+   0.673,
+   0.418,
+   0.911
+  ],
+  "told_prefix": [
+   0.764,
+   0.527,
+   1.008
+  ],
+  "false_prefix": [
+   0.755,
+   0.527,
+   0.982
+  ]
+ }
+}

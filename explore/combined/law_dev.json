@@ -1,0 +1,162 @@
+{
+ "beam": {
+  "pi": 0.05393053016453382,
+  "predicted": 1.4097660812794865,
+  "U": 1.4,
+  "ci95": [
+   0.7,
+   2.2
+  ],
+  "inside": true,
+  "predicted_difference": [
+   -0.876,
+   0.914
+  ],
+  "label_free_difference": [
+   -0.789,
+   0.716
+  ],
+  "label_free": 1.4807094782198142,
+  "label_free_inside": true,
+  "doubted": 38,
+  "doubted_wrong": 30,
+  "removed": [
+   30,
+   10
+  ],
+  "added": [
+   3,
+   11
+  ],
+  "CHAIR_i": [
+   4.14794331144141,
+   3.1773743016759775
+  ]
+ },
+ "git": {
+  "pi": 0.061821219715956555,
+  "predicted": 1.8338618139873235,
+  "U": 1.65,
+  "ci95": [
+   0.55,
+   2.85
+  ],
+  "inside": true,
+  "predicted_difference": [
+   -1.451,
+   1.105
+  ],
+  "label_free_difference": [
+   -2.668,
+   -0.3
+  ],
+  "label_free": 3.159726265549132,
+  "label_free_inside": false,
+  "doubted": 72,
+  "doubted_wrong": 45,
+  "removed": [
+   45,
+   31
+  ],
+  "added": [
+   9,
+   28
+  ],
+  "CHAIR_i": [
+   3.452811575139757,
+   2.2984676882078614
+  ]
+ },
+ "n1": {
+  "pi": 0.08365019011406843,
+  "predicted": 3.0180706477550907,
+  "U": 2.85,
+  "ci95": [
+   1.75,
+   4.0
+  ],
+  "inside": true,
+  "predicted_difference": [
+   -1.409,
+   1.126
+  ],
+  "label_free_difference": [
+   -1.587,
+   0.783
+  ],
+  "label_free": 3.2973608467556472,
+  "label_free_inside": true,
+  "doubted": 66,
+  "doubted_wrong": 52,
+  "removed": [
+   53,
+   21
+  ],
+  "added": [
+   5,
+   30
+  ],
+  "CHAIR_i": [
+   6.70584168683028,
+   5.084151472650771
+  ]
+ },
+ "n2": {
+  "pi": 0.12396694214876033,
+  "predicted": 4.909263438665431,
+  "U": 5.35,
+  "ci95": [
+   3.75,
+   7.0
+  ],
+  "inside": true,
+  "predicted_difference": [
+   -1.372,
+   2.234
+  ],
+  "label_free_difference": [
+   -1.847,
+   1.46
+  ],
+  "label_free": 5.56406016183591,
+  "label_free_inside": true,
+  "doubted": 110,
+  "doubted_wrong": 87,
+  "removed": [
+   96,
+   29
+  ],
+  "added": [
+   7,
+   47
+  ],
+  "CHAIR_i": [
+   10.36957301758163,
+   7.23781388478582
+  ]
+ },
+ "same order": true,
+ "error rate order": true,
+ "inside": 4,
+ "label-free confirmed": true,
+ "confirmed": true,
+ "constant": 1.1666666666666667,
+ "reading": {
+  "predicted": {
+   "covers": 4,
+   "order": true,
+   "mae": 0.2006087760891173,
+   "mae_constant": 1.645833333333333,
+   "positive": true,
+   "holds": true
+  },
+  "label_free": {
+   "covers": 3,
+   "order": true,
+   "mae": 0.5629641880901259,
+   "mae_constant": 1.645833333333333,
+   "positive": true,
+   "holds": true
+  }
+ }
+}

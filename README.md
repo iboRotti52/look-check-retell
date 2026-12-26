@@ -1,5 +1,7 @@
 # Look–Check–Retell (CS415)
 
+> **Ekip için:** nerede kaldık, kim neye bakabilir → [`docs/EKIP_DEVIR.md`](docs/EKIP_DEVIR.md). Teslim 31 Aralık 2026.
+
 > **Devralan ekip için:** önce `docs/handoff/YOLCULUK.md` (hikâye + sıradaki adımlar), sonra `AGENTS.md` ve `docs/CALISMA_GUNLUGU.md`.
 
 ## Kurulum ve veri (büyük dosyalar repoda değil)
@@ -19,22 +21,31 @@ bash scripts/fetch_data.sh                   # data/cache: GitHub release `data-
 
 Proje kodu, deney scriptleri ve progress report kaynağı.
 
-## Güncel ana yol — Look → Check
+## Son sistem (26 Aralık 2026) — düz zincir
 
-**Tek giriş noktası: [`docs/LCR.md`](docs/LCR.md).** Kullanıcı kararıyla önce Look, sonra Check;
-Retell eğitimi bekliyor. Güncel kayıt `data/cache/pipeline/A_B_lcr.json`, ayarlar `results/lcr_bundle.json`.
-Küçük nesne filtresi B insan kutularıyla ölçülerek kaldırıldı. Attention'ın seçtiği üç aday ayrı skorlanır;
-bir adaydaki güçlü destek ortalamada kaybolmaz. Yeni bir doğrulayıcı eklenmedi.
+**Taslak → Check → Look → Retell → Check.** Kod: [`explore/learned/witness_system.py`](explore/learned/witness_system.py).
 
-Ölçümler: [`docs/generated/LCR_DEVELOPMENT.md`](docs/generated/LCR_DEVELOPMENT.md).
-Sıradaki ağır hesap için Claude brifi: [`docs/handoff/CLAUDE_LOOK_CHECK_GPU.md`](docs/handoff/CLAUDE_LOOK_CHECK_GPU.md).
-Hazır Colab defteri `colab/LOOK_CHECK_GPU_PILOT.ipynb`, girdi paketi `output/lcr_check_gpu_pilot.zip`.
-GPU işi başlatılmadı. Aşağıdaki v1–v4 ve Retell çalıştırma anlatımları tarihsel deneylerdir.
+1. **Taslak:** BLIP-base; metin çözücüsü Flickr8k eğitiminin A yarısıyla (3.000 fotoğraf) eğitildi.
+2. **Check:** hiç ayarlanmamış dış tanık (Qwen3-VL-8B-Instruct, sürümü sabit) cümleyi fotoğrafla okur: "her ayrıntı doğru mu?" P(hayır) > P(evet) ise şüphe; en küçük düzeltmesi hangi kelimeden şüphelendiğini söyler.
+3. **Look:** altyazıcının o kelimedeki dikkatinden, ortak arka plan çıkarılınca kalan yer.
+4. **Retell:** altyazıcı o kelimeden itibaren yere yakından bakarak yeniden yazar; kendi 50 örneğinden en olası 24'ü de adaydır. Tanığın inandığı adaylardan altyazıcının en olası bulduğu alınır, yoksa taslak kalır.
 
-**Look L1 (yalnız ölçüm, 2026-11-18):** dondurulmuş Look v4'ün neden öncesi taahhüt ettiği "uygun bölge yok"
-çekimserliğini B'de ölçmeye başlayan paralel bir çalışma; [`docs/LOOK_L1_PROTOKOL.md`](docs/LOOK_L1_PROTOKOL.md).
-Script 46/47 ve `lcr/look_referent.py` hazır ama henüz çalıştırılmadı (`data/cache` + proje `.venv`'i gerekir);
-hiçbir seçilen bölgeyi veya yukarıdaki ana yolu değiştirmez.
+Karşılaştırma sistemi (raporda "taught Check"): aynı düşünce, Check COCO/Flickr8k ile **eğitilmiş** gözlerle: [`explore/learned/lcr_rows.py`](explore/learned/lcr_rows.py).
+
+| Ne | Nerede |
+|---|---|
+| Bütün kararlar, öngörüler ve sonuçlar (tarih sırasıyla) | [`docs/RETELL_S4_PROTOKOL.md`](docs/RETELL_S4_PROTOKOL.md) |
+| Sayıların dizini | [`docs/SONUC_DIZINI.md`](docs/SONUC_DIZINI.md) |
+| Test: dondurma, koşu, puan, kör hakem | `explore/learned/exam.py`, `exam_witness.py`, `exam_judge.py`; `colab/run_exam_setup.sh`, `run_exam.sh` |
+| İkinci sürüm (yalnız yanlış kelimeyi değiştirme, tanıkla eğitim, küçük tanıklar, insan sayfası) | `explore/v2/` |
+| Kendi fotoğrafınla canlı deneme (≥ 22 GB GPU, ör. Colab L4) | `python scripts/64_demo_chain.py foto.jpg` |
+| Rapor | `cd report/final && make` (sayılar `scripts/62_report_numbers.py`, örnekler `63`) |
+| Slaytlar | `scripts/65_slide_images.py`, `scripts/66_slides.js` |
+
+Test bir kez okunur: `results/retell_frozen.json` yoksa test verisi açılmaz (`lcr/config.py: require_frozen`).
+
+## Tarihsel yol
+Aşağıdaki script listesi ve [`docs/LCR.md`](docs/LCR.md) Kasım–Aralık ara sürümlerini (detektörlü Check S2–S4, kapılı Retell) anlatır; raporda kıyas ve olumsuz sonuç olarak geçerler.
 
 ## Klasörler
 | Klasör | İçerik |

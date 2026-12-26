@@ -1,0 +1,48 @@
+{
+ "ours: claims before repair, belief >=.8": {
+  "right": 2593,
+  "wrong": 13
+ },
+ "ours: claims before repair, belief .5-.636": {
+  "wrong": 9,
+  "right": 7
+ },
+ "ours: claims before repair, belief <.5": {
+  "wrong": 71,
+  "right": 18
+ },
+ "ours: claims before repair, belief .636-.8": {
+  "right": 18,
+  "wrong": 10
+ },
+ "ours: final captions": {
+  "all": 2000,
+  "a doubted object left": 1,
+  "verb under .2 left": 69,
+  "object repaired": 87,
+  "object repaired and verb under .2 in the new caption": 10
+ },
+ "git: claims before repair, belief >=.8": {
+  "right": 2754,
+  "wrong": 16
+ },
+ "git: claims before repair, belief .5-.636": {
+  "wrong": 13,
+  "right": 9
+ },
+ "git: claims before repair, belief <.5": {
+  "wrong": 63,
+  "right": 17
+ },
+ "git: claims before repair, belief .636-.8": {
+  "right": 19,
+  "wrong": 7
+ },
+ "git: final captions": {
+  "all": 2000,
+  "a doubted object left": 0,
+  "verb under .2 left": 56,
+  "object repaired": 77,
+  "object repaired and verb under .2 in the new caption": 11
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "random max every": {
+  "auc": [
+   0.587,
+   0.486,
+   0.686
+  ],
+  "top": {
+   "10": 2,
+   "20": 4,
+   "40": 11
+  },
+  "n": 200,
+  "faulty": 38,
+  "kinds": {
+   "object": 0.63,
+   "action": 0.51,
+   "count": 0.7,
+   "attribute": 0.61,
+   "broken": 0.28
+  }
+ },
+ "random max number": {
+  "auc": [
+   0.61,
+   0.5,
+   0.719
+  ],
+  "top": {
+   "10": 6,
+   "20": 8,
+   "40": 11
+  },
+  "n": 200,
+  "faulty": 38,
+  "kinds": {
+   "object": 0.51,
+   "action": 0.6,
+   "count": 0.74,
+   "attribute": 0.6,
+   "broken": 0.33
+  }
+ },
+ "random max verb": {
+  "auc": [
+   0.491,
+   0.394,
+   0.594
+  ],
+  "top": {
+   "10": 2,
+   "20": 2,
+   "40": 10
+  },
+  "n": 200,
+  "faulty": 38,
+  "kinds": {
+   "object": 0.43,
+   "action": 0.64,
+   "count": 0.42,
+   "attribute": 0.72,
+   "broken": 0.16
+  }
+ },
+ "random max noun": {
+  "auc": [
+   0.566,
+   0.466,
+   0.666
+  ],
+  "top": {
+   "10": 1,
+   "20": 3,
+   "40": 9
+  },
+  "n": 200,
+  "faulty": 38,
+  "kinds": {
+   "object": 0.61,
+   "action": 0.54,
+   "count": 0.59,
+   "attribute": 0.67,
+   "broken": 0.38
+  }
+ },
+ "random max adjective": {
+  "auc": [
+   0.488,
+   0.398,
+   0.591
+  ],
+  "top": {
+   "10": 3,
+   "20": 5,
+   "40": 9
+  },
+  "n": 200,
+  "faulty": 38,
+  "kinds": {
+   "object": 0.47,
+   "action": 0.39,
+   "count": 0.56,
+   "attribute": 0.5,
+   "broken": 0.62
+  }
+ },
+ "random soft every": {
+  "auc": [
+   0.576,
+   0.469,
+   0.682
+  ],
+  "top": {
+   "10": 5,
+   "20": 5,
+   "40": 9
+  },
+  "n": 200,
+  "faulty": 38,
+  "kinds": {
+   "object": 0.6,
+   "action": 0.48,
+   "count": 0.67,
+   "attribute": 0.66,
+   "broken": 0.31
+  }
+ },
+ "random soft number": {
+  "auc": [
+   0.62,
+   0.508,
+   0.726
+  ],
+  "top": {
+   "10": 5,
+   "20": 9,
+   "40": 13
+  },
+  "n": 200,
+  "faulty": 38,
+  "kinds": {
+   "object": 0.53,
+   "action": 0.63,
+   "count": 0.72,
+   "attribute": 0.62,
+   "broken": 0.35
+  }
+ },
+ "random soft verb": {
+  "auc": [
+   0.485,
+   0.388,
+   0.582
+  ],
+  "top": {
+   "10": 1,
+   "20": 6,
+   "40": 7
+  },
+  "n": 200,
+  "faulty": 38,
+  "kinds": {
+   "object": 0.42,
+   "action": 0.64,
+   "count": 0.43,
+   "attribute": 0.7,
+   "broken": 0.16
+  }
+ },
+ "random soft noun": {
+  "auc": [
+   0.578,
+   0.477,
+   0.681
+  ],
+  "top": {
+   "10": 2,
+   "20": 5,
+   "40": 10
+  },
+  "n": 200,
+  "faulty": 38,
+  "kinds": {
+   "object": 0.55,
+   "action": 0.57,
+   "count": 0.59,
+   "attribute": 0.66,
+   "broken": 0.43
+  }
+ },
+ "random soft adjective": {
+  "auc": [
+   0.492,
+   0.399,
+   0.594
+  ],
+  "top": {
+   "10": 3,
+   "20": 5,
+   "40": 9
+  },
+  "n": 200,
+  "faulty": 38,
+  "kinds": {
+   "object": 0.48,
+   "action": 0.4,
+   "count": 0.53,
+   "attribute": 0.52,
+   "broken": 0.66
+  }
+ }
+}

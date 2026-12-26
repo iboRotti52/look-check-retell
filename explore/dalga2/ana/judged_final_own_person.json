@@ -1,0 +1,122 @@
+{
+ "all 72: LCR vs B0": {
+  "n": 50,
+  "better": 26,
+  "worse": 2,
+  "tie": 22,
+  "mean": 0.7,
+  "ci95": [
+   0.46,
+   0.94
+  ],
+  "absent": [
+   20,
+   4
+  ]
+ },
+ "all 72: again vs B0": {
+  "n": 72,
+  "better": 39,
+  "worse": 15,
+  "tie": 18,
+  "mean": 0.46,
+  "ci95": [
+   0.18,
+   0.74
+  ],
+  "absent": [
+   27,
+   8
+  ]
+ },
+ "all 72: LCR vs again": {
+  "n": 71,
+  "better": 22,
+  "worse": 23,
+  "tie": 26,
+  "mean": 0.03,
+  "ci95": [
+   -0.24,
+   0.3
+  ],
+  "absent": [
+   8,
+   11
+  ]
+ },
+ "both repairs act: LCR vs B0": {
+  "n": 50,
+  "better": 26,
+  "worse": 2,
+  "tie": 22,
+  "mean": 0.7,
+  "ci95": [
+   0.46,
+   0.94
+  ],
+  "absent": [
+   20,
+   4
+  ]
+ },
+ "both repairs act: again vs B0": {
+  "n": 50,
+  "better": 29,
+  "worse": 12,
+  "tie": 9,
+  "mean": 0.5,
+  "ci95": [
+   0.12,
+   0.86
+  ],
+  "absent": [
+   20,
+   7
+  ]
+ },
+ "both repairs act: LCR vs again": {
+  "n": 49,
+  "better": 19,
+  "worse": 13,
+  "tie": 17,
+  "mean": 0.2,
+  "ci95": [
+   -0.12,
+   0.51
+  ],
+  "absent": [
+   7,
+   4
+  ]
+ },
+ "only told again: again vs B0": {
+  "n": 22,
+  "better": 10,
+  "worse": 3,
+  "tie": 9,
+  "mean": 0.36,
+  "ci95": [
+   -0.05,
+   0.73
+  ],
+  "absent": [
+   7,
+   1
+  ]
+ },
+ "only told again: LCR vs again": {
+  "n": 22,
+  "better": 3,
+  "worse": 10,
+  "tie": 9,
+  "mean": -0.36,
+  "ci95": [
+   -0.73,
+   0.05
+  ],
+  "absent": [
+   1,
+   7
+  ]
+ }
+}

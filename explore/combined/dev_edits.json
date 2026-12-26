@@ -1,0 +1,338 @@
+[
+ {
+  "id": "cocodev0_0209",
+  "cls": "ball",
+  "p": 0.38114243175090334,
+  "wrong": false,
+  "draft": "a baseball player is hitting the ball at home plate.",
+  "new": "a baseball player is hitting the ball at home plate."
+ },
+ {
+  "id": "cocodev0_0290",
+  "cls": "boat",
+  "p": 0.15303722282552307,
+  "wrong": true,
+  "draft": "a yellow toy boat filled with food.",
+  "new": "a closeup of a bent up of a bent up of a brown and white animal"
+ },
+ {
+  "id": "cocodev0_0323",
+  "cls": "ball",
+  "p": 0.40601719167990213,
+  "wrong": false,
+  "draft": "a baseball player is sliding into home plate while the catcher tries to catch the ball.",
+  "new": "a baseball player is sliding into home plate while the catcher tries to catch the ball."
+ },
+ {
+  "id": "cocodev0_0381",
+  "cls": "cat",
+  "p": 0.3730311141612973,
+  "wrong": true,
+  "draft": "a toy cat is sitting on top of a broccoli.",
+  "new": "a closeup of a small animal"
+ },
+ {
+  "id": "cocodev0_0484",
+  "cls": "chair",
+  "p": 0.16356885301941304,
+  "wrong": true,
+  "draft": "a hospital room with a bed and a chair.",
+  "new": "a hospital room with a bed and a curtain"
+ },
+ {
+  "id": "cocodev0_0486",
+  "cls": "table",
+  "p": 0.44538940292588564,
+  "wrong": false,
+  "draft": "there is a vase and three cups on a table.",
+  "new": "there is a vase and three cups on a table."
+ },
+ {
+  "id": "cocodev0_0553",
+  "cls": "ball",
+  "p": 0.11590720335931871,
+  "wrong": false,
+  "draft": "a baseball player is getting ready to hit the ball.",
+  "new": "a baseball player is getting ready to hit a home run"
+ },
+ {
+  "id": "cocodev0_0562",
+  "cls": "phone",
+  "p": 0.16380067449540023,
+  "wrong": true,
+  "draft": "a man is sitting on the floor and talking on a cellphone.",
+  "new": "a man is sitting on the floor and talking"
+ },
+ {
+  "id": "cocodev0_0610",
+  "cls": "cup",
+  "p": 0.2831462431949806,
+  "wrong": true,
+  "draft": "a woman with glasses is laying on a bed and holding a cup of tea.",
+  "new": "a woman with glasses is laying on a bed"
+ },
+ {
+  "id": "cocodev0_0611",
+  "cls": "ball",
+  "p": 0.038832915933599776,
+  "wrong": false,
+  "draft": "a female tennis player prepares to hit the ball.",
+  "new": "a female tennis player prepares to hit the ball."
+ },
+ {
+  "id": "cocodev0_0638",
+  "cls": "dog",
+  "p": 0.021837841007272776,
+  "wrong": true,
+  "draft": "a dog is sleeping under a tree on the sidewalk.",
+  "new": "a dog is sleeping under a tree on the sidewalk."
+ },
+ {
+  "id": "cocodev0_0728",
+  "cls": "dog",
+  "p": 0.10899251949691327,
+  "wrong": true,
+  "draft": "a black and white dog is sitting on a table in a living room.",
+  "new": "a black and white animal is sitting"
+ },
+ {
+  "id": "cocodev0_0817",
+  "cls": "ball",
+  "p": 0.3084971907439687,
+  "wrong": false,
+  "draft": "a baseball player in a red and black uniform is pitching the ball.",
+  "new": "a baseball player in a red and black uniform is pitching a baseball"
+ },
+ {
+  "id": "cocodev0_0821",
+  "cls": "ball",
+  "p": 0.06365571179053862,
+  "wrong": true,
+  "draft": "a baseball player in a blue shirt and red helmet prepares to hit the ball.",
+  "new": "a baseball player in a blue shirt and red helmet prepares to hit a baseball"
+ },
+ {
+  "id": "cocodev0_0881",
+  "cls": "phone",
+  "p": 0.42899346780142616,
+  "wrong": true,
+  "draft": "a man in a yellow shirt is sleeping on a blue pillow while holding a cellphone.",
+  "new": "a man in a yellow shirt is sleeping on a blue pillow while another man in a black shirt is sleeping on a blue pillow"
+ },
+ {
+  "id": "cocodev0_0956",
+  "cls": "dog",
+  "p": 0.0022782715793622423,
+  "wrong": true,
+  "draft": "a black and white dog is sitting on a park bench.",
+  "new": "a black and white picture of a person sitting"
+ },
+ {
+  "id": "cocodev1_0040",
+  "cls": "dog",
+  "p": 0.17141761319035695,
+  "wrong": true,
+  "draft": "a man is holding two puppies.",
+  "new": "a man is holding a bunch of white fluffy fluffy fluffy fluffy fluffy fluffy fluffy fluffy fluffy fluffy fluffy fluffy fluffy"
+ },
+ {
+  "id": "cocodev1_0070",
+  "cls": "car",
+  "p": 0.1826220424530137,
+  "wrong": true,
+  "draft": "an orange trolley car is driving down the street.",
+  "new": "an orange trolley is parked in front of a building"
+ },
+ {
+  "id": "cocodev1_0071",
+  "cls": "ball",
+  "p": 0.0332073692967682,
+  "wrong": true,
+  "draft": "a baseball player prepares to hit the ball.",
+  "new": "a baseball player prepares to hit the ball."
+ },
+ {
+  "id": "cocodev1_0072",
+  "cls": "car",
+  "p": 0.09570270959403472,
+  "wrong": false,
+  "draft": "an old train car is parked on the side of the road.",
+  "new": "an old train car is parked on the side of the road."
+ },
+ {
+  "id": "cocodev1_0097",
+  "cls": "car",
+  "p": 0.010393751101236503,
+  "wrong": false,
+  "draft": "a red train car is parked on the stairs.",
+  "new": "a man is standing on the stairs next to a red and black train"
+ },
+ {
+  "id": "cocodev1_0098",
+  "cls": "boat",
+  "p": 0.19277448114915544,
+  "wrong": true,
+  "draft": "a little girl in a white dress is holding a toy boat.",
+  "new": "a little girl in a white dress is standing"
+ },
+ {
+  "id": "cocodev1_0138",
+  "cls": "bird",
+  "p": 0.022093790379362044,
+  "wrong": true,
+  "draft": "a blue bird is sitting on the face of a brick building.",
+  "new": "a closeup of the face of a man"
+ },
+ {
+  "id": "cocodev1_0144",
+  "cls": "cat",
+  "p": 0.15838195253498083,
+  "wrong": true,
+  "draft": "a black and white cat is laying on a chair in a living room.",
+  "new": "a black and white picture of a man in a living room"
+ },
+ {
+  "id": "cocodev1_0321",
+  "cls": "table",
+  "p": 0.027497562407330107,
+  "wrong": true,
+  "draft": "a blue and white striped table cloth is on the table in front of a stained glass window.",
+  "new": "a blue and white striped table cloth is in front of a blue and white patterned ceiling"
+ },
+ {
+  "id": "cocodev1_0418",
+  "cls": "dog",
+  "p": 0.2841695883281659,
+  "wrong": true,
+  "draft": "a white dog is sitting in the back of a dirty car.",
+  "new": "a person is sitting in the back of a vehicle"
+ },
+ {
+  "id": "cocodev1_0449",
+  "cls": "cat",
+  "p": 0.02703569065169742,
+  "wrong": true,
+  "draft": "a black cat is in the background behind a row of colored eggs.",
+  "new": "a person is walking in the background"
+ },
+ {
+  "id": "cocodev1_0506",
+  "cls": "phone",
+  "p": 0.0955682189028979,
+  "wrong": true,
+  "draft": "a man with glasses is looking at his cellphone.",
+  "new": "a man with glasses is looking at something"
+ },
+ {
+  "id": "cocodev1_0616",
+  "cls": "bench",
+  "p": 0.24103046432182526,
+  "wrong": false,
+  "draft": "two birds are standing on a bench.",
+  "new": "two birds are standing"
+ },
+ {
+  "id": "cocodev1_0625",
+  "cls": "bottle",
+  "p": 0.21218657422544887,
+  "wrong": true,
+  "draft": "a little girl is sitting on a couch with her mouth open and a bottle of water in front of her.",
+  "new": "a little girl is sitting on a couch with her mouth open"
+ },
+ {
+  "id": "cocodev1_0635",
+  "cls": "phone",
+  "p": 0.2570745966624178,
+  "wrong": false,
+  "draft": "a woman in a white hat and blue jacket is talking on a cellphone on the beach.",
+  "new": "a woman in a white hat and blue jacket is talking"
+ },
+ {
+  "id": "cocodev1_0689",
+  "cls": "car",
+  "p": 0.03273081159305233,
+  "wrong": false,
+  "draft": "an orange train car is parked on the tracks.",
+  "new": "an orange train car is parked on the tracks."
+ },
+ {
+  "id": "cocodev1_0699",
+  "cls": "ball",
+  "p": 0.12597855325969531,
+  "wrong": false,
+  "draft": "a baseball player prepares to hit the ball.",
+  "new": "a baseball player prepares to hit the ball."
+ },
+ {
+  "id": "cocodev1_0729",
+  "cls": "book",
+  "p": 0.0869950485762436,
+  "wrong": true,
+  "draft": "a woman in a blue dress is sitting on a chair and reading a book.",
+  "new": "a woman in a blue dress is sitting on a chair"
+ },
+ {
+  "id": "cocodev1_0735",
+  "cls": "dog",
+  "p": 0.24823536159391768,
+  "wrong": true,
+  "draft": "a white dog is swimming in the water.",
+  "new": "a white furry animal is swimming"
+ },
+ {
+  "id": "cocodev1_0766",
+  "cls": "bird",
+  "p": 0.20325215614382988,
+  "wrong": true,
+  "draft": "a white bird is standing next to a white bird in a field.",
+  "new": "a white and brown spotted animal is standing in front of a tree"
+ },
+ {
+  "id": "cocodev1_0786",
+  "cls": "phone",
+  "p": 0.05910551974741298,
+  "wrong": true,
+  "draft": "a woman in a pink shirt and a straw hat is holding a cellphone in the water.",
+  "new": "a woman in a pink shirt and a straw hat is standing in the ocean"
+ },
+ {
+  "id": "cocodev1_0804",
+  "cls": "bench",
+  "p": 0.13360385129450003,
+  "wrong": true,
+  "draft": "a man in a black jacket and red tie sits on a red bench.",
+  "new": "a man in a black jacket and red tie sits"
+ },
+ {
+  "id": "cocodev1_0833",
+  "cls": "cat",
+  "p": 0.1719422455928016,
+  "wrong": true,
+  "draft": "a black cat is walking on the ground in front of a television.",
+  "new": "a black and white animal is walking"
+ },
+ {
+  "id": "cocodev1_0854",
+  "cls": "phone",
+  "p": 0.08499337114447764,
+  "wrong": true,
+  "draft": "a boy is standing in front of a bed and talking on a cellphone.",
+  "new": "a boy is standing in front of a bed and talking"
+ },
+ {
+  "id": "cocodev1_0868",
+  "cls": "bench",
+  "p": 0.44203948894700595,
+  "wrong": true,
+  "draft": "two tennis players sit on a bench and look down.",
+  "new": "two tennis players sit"
+ },
+ {
+  "id": "cocodev1_0961",
+  "cls": "ball",
+  "p": 0.1056341063859531,
+  "wrong": false,
+  "draft": "a baseball player in a black and white uniform prepares to throw the ball.",
+  "new": "a baseball player in a black and white uniform prepares to throw a baseball"
+ }
+]

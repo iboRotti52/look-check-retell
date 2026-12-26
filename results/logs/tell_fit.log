@@ -1,0 +1,8 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 15302.96it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 4559.36it/s]
+cocofit0 41 doubted, 22 with a name, 19 pass Check, 5 with a choice for Look
+cocofit1 51 doubted, 20 with a name, 19 pass Check, 8 with a choice for Look
+cocofit2 41 doubted, 17 with a name, 17 pass Check, 2 with a choice for Look
+cocofit0-n1 77 doubted, 23 with a name, 18 pass Check, 5 with a choice for Look
+cocofit0-n2 114 doubted, 37 with a name, 33 pass Check, 7 with a choice for Look

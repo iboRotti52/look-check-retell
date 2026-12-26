@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 20824.69it/s]
+29347 pairs, 14687 with a wrong word; held out 443
+step 100/3000 loss 0.995 1.1 min
+step 200/3000 loss 0.908 2.2 min
+step 300/3000 loss 0.854 3.2 min
+step 400/3000 loss 0.848 4.5 min
+step 500/3000 loss 0.798 5.8 min
+step 600/3000 loss 0.819 7.1 min
+step 700/3000 loss 0.798 8.3 min
+step 800/3000 loss 0.788 9.4 min
+step 900/3000 loss 0.788 10.4 min
+step 1000/3000 loss 0.769 11.5 min
+   real {'wrong_word_gone': np.float64(0.74), 'no_wrong_object': np.float64(0.716), 'right_draft_kept_verbatim': np.float64(0.336), 'right_draft_spoiled': np.float64(0.004)}
+   none {'wrong_word_gone': np.float64(0.736), 'no_wrong_object': np.float64(0.712), 'right_draft_kept_verbatim': np.float64(0.374), 'right_draft_spoiled': np.float64(0.009)}
+   turned {'wrong_word_gone': np.float64(0.702), 'no_wrong_object': np.float64(0.673), 'right_draft_kept_verbatim': np.float64(0.328), 'right_draft_spoiled': np.float64(0.009)}
+step 1100/3000 loss 0.776 13.5 min
+step 1200/3000 loss 0.785 14.5 min
+step 1300/3000 loss 0.722 15.6 min
+step 1400/3000 loss 0.763 16.7 min
+step 1500/3000 loss 0.765 17.8 min
+step 1600/3000 loss 0.756 18.8 min
+step 1700/3000 loss 0.742 19.9 min
+step 1800/3000 loss 0.777 21.0 min
+step 1900/3000 loss 0.735 22.1 min
+step 2000/3000 loss 0.748 23.1 min
+   real {'wrong_word_gone': np.float64(0.755), 'no_wrong_object': np.float64(0.721), 'right_draft_kept_verbatim': np.float64(0.366), 'right_draft_spoiled': np.float64(0.009)}
+   none {'wrong_word_gone': np.float64(0.745), 'no_wrong_object': np.float64(0.716), 'right_draft_kept_verbatim': np.float64(0.409), 'right_draft_spoiled': np.float64(0.004)}
+   turned {'wrong_word_gone': np.float64(0.683), 'no_wrong_object': np.float64(0.644), 'right_draft_kept_verbatim': np.float64(0.362), 'right_draft_spoiled': np.float64(0.004)}
+step 2100/3000 loss 0.730 25.1 min
+step 2200/3000 loss 0.722 26.2 min
+step 2300/3000 loss 0.726 27.3 min
+step 2400/3000 loss 0.745 28.3 min
+step 2500/3000 loss 0.703 29.4 min
+step 2600/3000 loss 0.711 30.5 min
+step 2700/3000 loss 0.744 31.6 min
+step 2800/3000 loss 0.727 32.7 min
+step 2900/3000 loss 0.731 33.7 min
+step 3000/3000 loss 0.725 34.8 min
+   real {'wrong_word_gone': np.float64(0.774), 'no_wrong_object': np.float64(0.74), 'right_draft_kept_verbatim': np.float64(0.387), 'right_draft_spoiled': np.float64(0.004)}
+   none {'wrong_word_gone': np.float64(0.731), 'no_wrong_object': np.float64(0.702), 'right_draft_kept_verbatim': np.float64(0.396), 'right_draft_spoiled': np.float64(0.009)}
+   turned {'wrong_word_gone': np.float64(0.678), 'no_wrong_object': np.float64(0.63), 'right_draft_kept_verbatim': np.float64(0.37), 'right_draft_spoiled': np.float64(0.013)}

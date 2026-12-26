@@ -1,0 +1,375 @@
+diff --git a/colab/pack_final.sh b/colab/pack_final.sh
+index 1e5b260..9e33123 100644
+--- a/colab/pack_final.sh
++++ b/colab/pack_final.sh
+@@ -1,13 +1,25 @@
+ #!/usr/bin/env bash
+ # Builds the package of the final run (and of its rehearsal) from the working tree: code, small results, COCO splits. Weights travel as parts. Mac.
+-#   bash colab/pack_final.sh NAME       # -> output/colab_retell/NAME.tgz and parts/{rival,thing}.part-*
++#   bash colab/pack_final.sh NAME       # -> output/colab_retell/NAME.tgz and parts/{exam,rival,thing}.part-*; refuses if the package is not what was frozen
+ set -euo pipefail
+ cd "$(dirname "$0")/.."; N=${1:?name}; O=output/colab_retell; T=$(mktemp -d); mkdir -p "$T/job"; L="$T/list"
+ tar tzf $O/reh7b_job.tgz | sed 's#^job/##' | grep -v '/$' | grep . > "$L.old"
+-{ grep -vE '^A_B_lcr4.json.gz$' "$L.old"; find explore/learned explore/roots/eylem_sayi explore/combined explore/external explore/zoom explore/evidence explore/second_look explore/cem lcr scripts colab tests -maxdepth 2 \( -name '*.py' -o -name '*.sh' \); find explore/learned explore/combined explore/roots/eylem_sayi -maxdepth 1 -name '*.json' -size -400k; ls data/coco/kinds.json data/coco/lvis_answers.json.gz data/cache/learned/rival/names.json data/cache/learned/thing/names.json 2>/dev/null || true; } | sort -u > "$L"
++{ grep -vE '^A_B_lcr4.json.gz$' "$L.old"; find explore/learned explore/roots/eylem_sayi explore/combined explore/external explore/zoom explore/evidence explore/second_look explore/cem lcr scripts colab tests -maxdepth 2 \( -name '*.py' -o -name '*.sh' \); find explore/learned explore/combined explore/roots/eylem_sayi -maxdepth 1 -name '*.json' -size -400k; .venv/bin/python -c "import sys; sys.path[:0] = ['explore/learned']; import exam; print('\n'.join(f for f in exam.frozen_files() if not f.endswith('.pt') and not f.startswith('data/cache/owl/')))"; ls data/coco/kinds.json data/coco/lvis_answers.json.gz data/cache/learned/rival/names.json data/cache/learned/thing/names.json 2>/dev/null || true; } | sort -u > "$L"
+ while read -r f; do [[ -f $f ]] && echo "$f" || echo "gone: $f" >&2; done < "$L" > "$L.ok"
+ rsync -a --files-from="$L.ok" ./ "$T/job/"; tar xzf $O/reh7b_job.tgz -C "$T" job/A_B_lcr4.json.gz
+ rm -f "$T/job/results/retell_frozen.json" "$T"/job/results/lcr_final_*.json "$T"/job/results/lcr_ladder_test.json "$T"/job/results/lcr_law_*.json "$T"/job/results/lcr_eye_law_test.json
+ [[ -s results/retell_frozen.json ]] && cp results/retell_frozen.json "$T/job/results/" || true
++.venv/bin/python - "$T/job" <<'P'
++import hashlib, json, sys
++from pathlib import Path
++sys.path[:0] = ["explore/learned"]; import exam
++J, F = Path(sys.argv[1]), Path("results/retell_frozen.json"); sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
++here = {f: sha(Path(f)) for f in exam.frozen_files()}; then = json.loads(F.read_text())["sha256"] if F.exists() else here; big = {f for f in here if f.endswith(".pt") or f.startswith("data/cache/owl/")}      # these travel as parts or come from the release
++bad = sorted(f for f in {*here, *then} if here.get(f) != then.get(f) or f not in big and sha(J / f) != then.get(f))
++if bad:
++    raise SystemExit("the test would be refused on the machine; changed, missing or not in the package: " + ", ".join(bad))
++print(len(here), "files checked", "against the freeze" if F.exists() else "- NOT FROZEN: this package can only rehearse")
++P
+ COPYFILE_DISABLE=1 tar --no-xattrs -czf "$O/$N.tgz" -C "$T" job; for w in rival thing; do f=data/cache/learned/$w/tagger.pt; [[ -s $f ]] && { rm -f $O/parts/$w.part-*; split -b 9000000 "$f" "$O/parts/$w.part-"; echo "$w $(shasum -a 256 "$f" | cut -c1-16)"; } || true; done
++rm -f $O/parts/exam.part-*; split -b 9000000 "$O/$N.tgz" "$O/parts/exam.part-"; ls $O/parts/exam.part-*
+ ls -la "$O/$N.tgz" | awk '{print $5}'; shasum -a 256 "$O/$N.tgz" | cut -c1-12; rm -rf "$T"
+diff --git a/colab/run_exam.sh b/colab/run_exam.sh
+index 5334da2..ca78027 100644
+--- a/colab/run_exam.sh
++++ b/colab/run_exam.sh
+@@ -10,11 +10,11 @@ say() { echo "$(date +%T) [exam $W] $*"; }
+ run() { local l=results/logs/exam_$1.log; shift; "$@" > "$l" 2>&1 || { say "FAILED $l"; tail -n 15 "$l"; exit 1; }; }
+ for f in $L/tagger.pt $L/rival/tagger.pt data/cache/ckpt/retell_{b0plus_s4c,ours_cemplus}_lcr4_A.pt; do [[ -s $f ]] || { echo "$f is missing" >&2; exit 1; }; done
+ case $W in *rehearsal) ;; *) [[ -s results/retell_frozen.json ]] || { echo "freeze the method first" >&2; exit 1; }; python -c "import sys; sys.path[:0]=['explore/learned']; import exam; sys.path[:0]=['.']; exam.check_frozen()" ;; esac
+-J=$(( $(nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits | head -n 1) / 10000 )); [[ $J -ge 1 ]] || J=1      # about 8 GB per process
++J=${JOBS:-$(( $(nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits | head -n 1) / 10000 ))}; [[ $J -ge 1 ]] || J=1      # about 8 GB per process; the rehearsal had two parts, the test has five: if memory runs out, JOBS=2 and the same command
+ export -f run say; export W
+ each() { local tag=$1; shift; printf '%s\n' $S | xargs -P $J -I{} bash -c "set -euo pipefail; run ${tag}_{} $*"; }      # {}: one split
+ eyes() { for s in $S; do [[ -s $L/tag_$s.npz ]] || run tag_$s python explore/learned/tagger.py apply --split $s; [[ -s $L/rival/tag_$s.npz ]] || run rival_$s python explore/roots/eylem_sayi/rivaleye.py apply --split $s; done; }
+-pack() { tar -czf out/exam_$W.part $(ls results/lcr_exam_*.json results/lcr_eye_law_test.json explore/learned/eye_law_dev.json $P/lcr_exam_*_captions.json $P/coco_eval_*.json $P/retell_eval_*.json $O/{sys,verb}_*.json $L/tag_*.npz results/logs/exam_*.log results/logs/coco_*.log 2>/dev/null) $(for s in $S; do ls $P/A_$s*_lcr4.json; done); mv out/exam_$W.part out/exam_$W.tgz; }
++pack() { tar -czf out/exam_$W.part $(ls results/lcr_exam_*.json results/lcr_eye_law_test.json explore/learned/eye_law_dev.json $P/lcr_exam_*_captions.json $P/coco_eval_*.json $P/retell_eval_*.json $O/{sys,verb}_*.json $L/tag_*.npz $L/rival/tag_*.npz results/logs/exam_*.log results/logs/coco_*.log 2>/dev/null) $(for s in $S; do ls $P/A_$s*_lcr4.json; done); mv out/exam_$W.part out/exam_$W.tgz; }
+ case $W in
+   coco|rehearsal|law|law_rehearsal) if [[ $W == *rehearsal ]]; then S="cocodev0 cocodev1"; SPLIT=dev; R=--rehearse; F=results/lcr_exam_rehearsal.json; else S="coco0 coco1 coco2 coco3 coco4"; SPLIT=test; R=; F=results/lcr_exam_coco.json; fi ;;
+   flickr) S=test; F=results/lcr_exam_flickr_test.json ;;
+diff --git a/colab/run_exam_setup.sh b/colab/run_exam_setup.sh
+index d5fb9ff..c31710e 100644
+--- a/colab/run_exam_setup.sh
++++ b/colab/run_exam_setup.sh
+@@ -2,8 +2,8 @@
+ # A fresh folder on a machine: release data, uploaded weight parts, fingerprint; then the targets of run_exam.sh.
+ #   bash colab/run_exam_setup.sh rehearsal law_rehearsal flickr_rehearsal      # or: coco law flickr
+ cd "$(dirname "$0")/.."; mkdir -p results/logs data/cache/ckpt data/cache/learned/rival; say() { echo "$(date +%T) [exam setup] $*"; }
+-say setup; SETUP_ONLY=1 bash colab/run_retell_s4.sh > results/logs/setup.log 2>&1 || { say FAILED setup; tail -n 20 results/logs/setup.log; exit 1; }
+-join() { until cat /content/$1.part-* 2>/dev/null | sha256sum | grep -q ^$2; do sleep 5; done; cat /content/$1.part-* > $3; }
++say setup; for k in 1 2 3 4; do SETUP_ONLY=1 bash colab/run_retell_s4.sh > results/logs/setup.log 2>&1 && break; say "setup failed, try $k"; tail -n 5 results/logs/setup.log; [[ $k -lt 4 ]] || exit 1; sleep 30; done      # GitHub answers 504 now and then; the downloads resume
++join() { local k=0; until cat /content/$1.part-* 2>/dev/null | sha256sum | grep -q ^$2; do (( k++ % 12 )) || say "waiting for $1: $(ls /content/$1.part-* 2>/dev/null | wc -l) parts, $(cat /content/$1.part-* 2>/dev/null | wc -c) bytes, not yet $2"; sleep 5; done; cat /content/$1.part-* > $3; }
+ say weights; join cemplus 3980d04dc86177fb data/cache/ckpt/retell_ours_cemplus_lcr4_A.pt; join b0plus 42d9406e026a51e5 data/cache/ckpt/retell_b0plus_s4c_lcr4_A.pt; join tagger bbf50a9b943b416b data/cache/learned/tagger.pt; join rival 535c98b9e3322491 data/cache/learned/rival/tagger.pt
+ python -c "import sys,hashlib,json; sys.path[:0]=['explore/learned']; import exam; d=exam.digest(); print('fingerprint',len(d),hashlib.sha256(json.dumps(sorted(d.items())).encode()).hexdigest()[:16])"
+ for t in "$@"; do bash colab/run_exam.sh $t || { say "FAILED $t"; exit 1; }; done; say ALL DONE
+diff --git a/explore/learned/astra_judge.sh b/explore/learned/astra_judge.sh
+index 4778f6e..9e14c7e 100644
+--- a/explore/learned/astra_judge.sh
++++ b/explore/learned/astra_judge.sh
+@@ -2,7 +2,11 @@
+ # Blind judging by GPT-6.3 Astra: sheets of output/judge/TAG -> labels.json. It sees only the attached pictures and the instructions. Every finished call is kept in TAG/calls_B, so after a usage limit the same command goes on where it stopped.
+ #   bash explore/learned/astra_judge.sh TAG [sheets per call] [instructions]
+ set -uo pipefail
+-cd "$(dirname "$0")/../.."; T=${1:?tag}; B=${2:-5}; G=${3:-explore/learned/JUDGE.md}; O="$PWD/output/judge/$T"; S="$O/calls_$B"; mkdir -p "$S"; E=$(mktemp -d); N=$(ls "$O/sheets" | wc -l | tr -d ' '); M=$(.venv/bin/python -c "import json;print(len(json.load(open('$O/key.json'))['items']))")
++cd "$(dirname "$0")/../.."; T=${1:?tag}; B=${2:-5}; G=${3:-explore/learned/JUDGE.md}; O="$PWD/output/judge/$T"; S="$O/calls_$B"
++[[ -s "$O/key.json" ]] || { echo "no sheets: $O" >&2; exit 3; }
++[[ -s "$O/labels.json" && ! -d "$S" ]] && { echo "$O/labels.json is there, but not from this script with $B sheets per call: nothing done" >&2; exit 3; }
++mkdir -p "$S"; K=$(cat "$O/key.json" "$G" | shasum -a 256 | cut -c1-16); [[ -s "$S/key" ]] || echo "$K" > "$S/key"; [[ $(cat "$S/key") == "$K" ]] || { echo "the sheets or the instructions changed since the answers in $S were given: nothing done" >&2; exit 3; }
++E=$(mktemp -d); N=$(ls "$O/sheets" | wc -l | tr -d ' '); M=$(.venv/bin/python -c "import json;print(len(json.load(open('$O/key.json'))['items']))")
+ for ((b = 0; b * B < N; b++)); do
+   [[ -s "$S/a$b.json" ]] && continue
+   ( im=(); for ((k = b * B + 1; k <= (b + 1) * B && k <= N; k++)); do im+=(-i "$O/sheets/$(printf %02d $k).jpg"); done; a=$((b * B * 4 + 1)); z=$(( (b + 1) * B * 4 )); [[ $z -le $M ]] || z=$M
+@@ -13,15 +17,29 @@ You see sheets with the images #$a to #$z. The captions come from different syst
+ Answer with the JSON object only, no other text: {\"$a\": {\"A\": {\"absent\": 0, \"broken\": 0, \"score\": 5}, ...}, ...} with every number from $a to $z and exactly the letters printed for it."; fi; } | codex exec -m gpt-6.3-astra -c model_reasoning_effort="medium" -s read-only --skip-git-repo-check -C "$E" -o "$S/a$b.json" "${im[@]}" - > "$S/log$b.txt" 2>&1 ) &
+   (( (b + 1) % 5 )) || wait
+ done; wait
+-L=$(for ((b = 0; b * B < N; b++)); do [[ -s "$S/a$b.json" ]] || cat "$S/log$b.txt"; done | grep -m1 -o "hit your usage limit.*"); [[ -z $L ]] || { echo "STOPPED, no labels written: $L"; exit 2; }
++# an answer that does not hold exactly the printed letters with every number is set aside, so the same command asks again only for it
++.venv/bin/python - "$S" "$O" $((B * 4)) "$G" <<'P'
++import glob, json, os, re, sys
++K, B = json.load(open(sys.argv[2] + "/key.json"))["items"], int(sys.argv[3]); NEED = {"object", "action", "count", "attribute", "broken"} if sys.argv[4].endswith("FAULTS.md") else {"absent", "broken", "score"}
++for f in glob.glob(sys.argv[1] + "/a*.json"):
++    b = int(re.search(r"a(\d+)\.json$", f)[1]); want = {str(n + 1): set(K[n]["printed"]) for n in range(b * B, min((b + 1) * B, len(K)))}
++    try:
++        t = open(f).read(); q = json.loads(t[t.index("{"):t.rindex("}") + 1]); ok = {n: set(v) for n, v in q.items()} == want and all(isinstance(x.get(k), (int, float)) for v in q.values() for x in v.values() for k in NEED)
++    except (ValueError, TypeError, AttributeError):
++        ok = False
++    if not ok:
++        os.replace(f, f + ".bad"); print("unusable answer set aside:", f + ".bad")
++P
++rm -f "$O/labels.json"; L=$(for ((b = 0; b * B < N; b++)); do [[ -s "$S/a$b.json" ]] || cat "$S/log$b.txt" 2>/dev/null; done | grep -m1 -o "hit your usage limit.*"); [[ -z $L ]] || { echo "STOPPED, no labels written: $L"; exit 2; }
+ .venv/bin/python - "$S" "$O" <<'P'
+ import glob, json, sys
+ O = {}
+ for f in glob.glob(sys.argv[1] + "/a*.json"):
+     t = open(f).read(); O |= json.loads(t[t.index("{"):t.rindex("}") + 1])
+-K = json.load(open(sys.argv[2] + "/key.json"))["items"]; bad = [n + 1 for n, k in enumerate(K) if set(O.get(str(n + 1), {})) != set(k["printed"])]; print(len(O), "of", len(K), "judged; wrong letters:", bad)
++K = json.load(open(sys.argv[2] + "/key.json"))["items"]; bad = [n + 1 for n, k in enumerate(K) if set(O.get(str(n + 1), {})) != set(k["printed"])]; print(len(O), "of", len(K), "judged; missing:", bad, "-> run the same command again" if bad else "")
+ if not bad:
+     json.dump(O, open(sys.argv[2] + "/labels.json", "w"))
+ P
++for ((b = 0; b * B < N; b++)); do [[ -s "$S/a$b.json" ]] || { echo "call $b gave nothing usable:"; tail -n 2 "$S/log$b.txt"; break; }; done
+ grep -lE "^exec " "$S"/log*.txt | wc -l | sed 's/$/ calls ran a command/'
+ [[ -s "$O/labels.json" ]]
+diff --git a/explore/learned/exam.py b/explore/learned/exam.py
+index 8a92f73..2d15a3c 100644
+--- a/explore/learned/exam.py
++++ b/explore/learned/exam.py
+@@ -17,9 +17,9 @@ from pathlib import Path
+ import numpy as np
+ 
+ HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[1]
+-P, PRIMARY = ROOT / "data/cache/pipeline", "LCR"; TRAINED = {"B0+": "b0plus_s4c_lcr4", "retell": "ours_cemplus_lcr4"}; TEST, DEV = [f"coco{k}" for k in range(5)], ["cocodev0", "cocodev1"]
++P, PRIMARY, AGAINST = ROOT / "data/cache/pipeline", "LCR", "LCR@words"; TEST_1 = f"U({PRIMARY}) - U({AGAINST}) > 0: 95% bootstrap interval over the 5,000 COCO test images"; TRAINED = {"B0+": "b0plus_s4c_lcr4", "retell": "ours_cemplus_lcr4"}; TEST, DEV = [f"coco{k}" for k in range(5)], ["cocodev0", "cocodev1"]
+ FOLDERS = [ROOT / f"explore/{d}" for d in ("learned", "roots/eylem_sayi", "combined", "zoom", "cem", "evidence", "second_look", "external")]
+-RUN = [f"explore/learned/{f}.py" for f in ("exam", "eye_system", "verb_system", "lcr_rows", "eye_law", "tagger", "final_judge", "final_read", "judge_distinct")] + ["explore/roots/eylem_sayi/rivaleye.py", "explore/external/drafts.py"]
++RUN = [f"explore/learned/{f}.py" for f in ("exam", "eye_system", "verb_system", "lcr_rows", "eye_law", "tagger", "final_judge", "final_read", "judge_distinct", "exam_judge")] + ["explore/roots/eylem_sayi/rivaleye.py", "explore/external/drafts.py"]
+ CODE = ["lcr/*.py", *(f"scripts/{s}.py" for s in ("_common", "00_download", "02_cache_features", "06_train_retell", "21_caption_signals", "53_retell_eval", "55_coco_chair", "59_breakeven")), "colab/run_exam.sh", "colab/run_exam_setup.sh", "colab/run_coco.sh", "colab/run_retell_s4.sh", "explore/learned/astra_judge.sh", "explore/learned/JUDGE.md", "explore/learned/FAULTS.md"]
+ FILES = ["data/cache/learned/tagger.pt", "data/cache/learned/rival/tagger.pt", "data/cache/learned/rival/names.json", "explore/learned/seeing_belief.json", "explore/learned/lexicon.json", "explore/learned/eye_law_parameters.json", "results/lcr_check4_bundle.json", "results/confusion_table.json", "results/look_e3_selection.json",
+          "results/look_e3_boxes_selection.json", "data/coco/karpathy_test.json", "data/coco/chair_synonyms.txt", "data/cache/owl/class_queries_single.npy", "data/cache/ckpt/decoder_A.pt", *(f"data/cache/ckpt/retell_{n}_A.pt" for n in TRAINED.values())]
+@@ -60,7 +60,7 @@ def freeze():
+     path = config.RESULTS / "retell_frozen.json"
+     if path.exists():
+         raise SystemExit(f"{path} exists: the method is already frozen")
+-    cache.save_json(dict(date=datetime.datetime.now().astimezone().isoformat(timespec="seconds"), primary=PRIMARY, protocol="docs/RETELL_S4_PROTOKOL.md", sha256=digest(),
++    cache.save_json(dict(date=datetime.datetime.now().astimezone().isoformat(timespec="seconds"), primary=TEST_1, protocol="docs/RETELL_S4_PROTOKOL.md", sha256=digest(),
+                          recipe="draft (BLIP, half A) -> from a word that is none on, the captioner continues with real words only -> Check: P(object in the image) of learned/tagger.py for every COCO object named, the least believed one is doubted if P < 0.5 -> Look: the captioner's attention on that word picks a proposal -> Retell: the captioner continues the locked prefix from the full image and that region enlarged; "
+                                 "else the phrase is cut; else the most probable of its 50 own captions -> Check again: the first one whose objects are all believed and whose words are real, else the first that drops the word, else the draft -> captions without an object repair: a verb of a living subject with ?verb < 0.2 and a rival >= 0.5 (learned/rival): the captioner writes on after the rival, if Check believes the result -> a phrase said twice in a row (X and X) is said once"), path); print("frozen", len(digest()), "files")
+ 
+@@ -95,6 +95,11 @@ def coco_scores(S):
+     return R
+ 
+ 
++def verdict(R):
++    """The registered primary test (protocol, 25 Dec 09:38) and, as secondary, the older and easier one."""
++    q = lambda n: dict(difference=R[n]["LCR_U_minus_this"], holds=R[n]["LCR_U_minus_this"][1] > 0); return dict(primary=dict(test=TEST_1, **q(AGAINST)), secondary=dict(test=f"U({PRIMARY}) - U(B0) > 0", **q("B0")))
++
++
+ def main():
+     from lcr import cache, coco, config, data, metrics
+     ap = argparse.ArgumentParser(); ap.add_argument("target", choices=["freeze", "coco", "flickr"]); ap.add_argument("--split", default="test"); ap.add_argument("--rehearse", action="store_true"); a = ap.parse_args()
+@@ -109,13 +114,14 @@ def main():
+     if path.exists():
+         raise SystemExit(f"{path} exists: this data was already read once")
+     S = collect(splits); parts = {s: [cache.load_json(HERE.parent / "combined/out" / f"{k}_{s}.json") for k in ("sys", "verb")] for s in splits}; count = dict(images=len(S["B0"]), broken_words=sum(len(p[0]["spelt"]) for p in parts.values()), objects_judged=sum(len(q) for p in parts.values() for q in p[0]["judged"].values()), objects_doubted=sum(len(p[0]["doubted"]) for p in parts.values()), without_place=sum(v["box"] is None for p in parts.values() for v in p[0]["doubted"].values()), actions_doubted=sum(len(p[1]) for p in parts.values()))
++    V = {}
+     if a.target == "coco":
+-        R = coco_scores(S)
++        R = coco_scores(S); V = verdict(R)
+     else:
+         refs = {i: data.references(i) for i in S["B0"]}; R = {n: dict(metrics.caption_scores(c, refs), changed=sum(c[i] != S["B0"][i] for i in c)) for n, c in S.items()}
+     for n, r in R.items():
+         print(n, r)
+-    cache.save_json(S, P / f"{path.stem}_captions.json"); cache.save_json(dict(splits=splits, counts=count, systems=R), path); print(count)      # captions first: a crash must not block a re-run
++    cache.save_json(S, P / f"{path.stem}_captions.json"); cache.save_json(dict(splits=splits, counts=count, **V, systems=R), path); print(count); [print(k.upper(), v) for k, v in V.items()]      # captions first: a crash must not block a re-run
+ 
+ 
+ if __name__ == "__main__":
+diff --git b/explore/learned/exam_judge.py b/explore/learned/exam_judge.py
+new file mode 100644
+index 0000000..a741da8
+--- /dev/null
++++ b/explore/learned/exam_judge.py
+@@ -0,0 +1,96 @@
++"""The blind judge of the test (protocol, 25 Dec 09:38, "Test hakemi"), from the archives of colab/run_exam.sh. Mac, CPU; the judge itself is astra_judge.sh.
++
++    python explore/learned/exam_judge.py unpack ~/Downloads/exam_coco.tgz ~/Downloads/exam_law.tgz ~/Downloads/exam_flickr.tgz      # -> output/exam_test, scores to results/; nothing of the development data is touched
++    python explore/learned/exam_judge.py make [--rehearse]      # five sheets folders in output/judge, prints the commands of the judge; --rehearse: cocodev and Flickr8k validation from output/reh_exam
++    python explore/learned/exam_judge.py read [--rehearse]      # all labels -> results/lcr_exam_judge.json
++Rounds  COCO and Flickr8k test, our captioner and GIT: 200 random images (all, if fewer) on which two of draft / re-ranking / LCR differ. faults: 200 random Flickr8k images, changed or not, draft and LCR.
++Reading LCR - B0: better / worse, interval, absent objects. LCR - rerank: superiority is claimed only if the interval lies above 0.
++"""
++import argparse
++import tarfile
++from pathlib import Path
++
++import numpy as np
++
++import final_read as F
++import judge_distinct as J
++import lcr_rows as R
++from lcr import cache, config
++
++ARMS, MOST, KINDS = ("B0", "rerank", "LCR"), 200, ("object", "action", "count", "attribute", "broken")
++STEMS = {False: ([f"coco{k}" for k in range(5)], "test"), True: (["cocodev0", "cocodev1"], "validation")}
++
++
++def rounds(rehearse):
++    """{name: stems}"""
++    c, f = STEMS[rehearse]; n = "rehearse" if rehearse else "test"; return {f"{n}_coco_beam": c, f"{n}_coco_git": [f"{s}-git" for s in c], f"{n}_flickr_beam": [f], f"{n}_flickr_git": [f"{f}-git"]}
++
++
++def unpack(files, dst=None):
++    dst = dst or config.ROOT / "output/exam_test"
++    for f in files:
++        with tarfile.open(f) as t:
++            t.extractall(dst, filter="data")
++    for p in [dst / f"results/{n}.json" for n in ("lcr_exam_coco", "lcr_eye_law_test", "lcr_exam_flickr_test", "lcr_exam_flickr_test-git")]:
++        q = config.RESULTS / p.name
++        if not p.exists():
++            print("not in the archives yet:", p.name)
++        elif not q.exists():
++            q.write_bytes(p.read_bytes()); print("->", q)
++        elif q.read_bytes() != p.read_bytes():
++            raise SystemExit(f"{q} holds other numbers than the archive: a second reading of the test? Nothing replaced")
++
++
++def source(rehearse):
++    """All stored parts, the answers of the two eyes included, are read from the archive and not from the project."""
++    d = config.ROOT / ("output/reh_exam" if rehearse else "output/exam_test"); config.CACHE = d / "data/cache"; R.Y.P, R.Y.OUT = config.CACHE / "pipeline", d / "explore/combined/out"
++
++
++def texts(stems):
++    T, n = {}, R.Y.C.words
++    for s in stems:
++        raw, r = {x["id"]: x["draft"] for x in cache.load_json(R.Y.P / f"A_{s}_lcr4.json")}, R.rows(s); assert set(raw) == set(r["system"]), s
++        T |= {f"{s}|{i}": dict(B0=n(raw[i]), rerank=n(r["pool"][i]), LCR=n(r["system"][i])) for i in raw}
++    return T
++
++
++def sample(T, most=MOST):
++    """At most so many, a random part fixed in advance (as final_judge.py)."""
++    k = sorted(T); return {k[i]: T[k[i]] for i in sorted(np.random.default_rng(415).permutation(len(k))[:most])} if len(k) > most else T
++
++
++def make(rehearse):
++    import named
++    if not rehearse:
++        import exam
++        exam.check_frozen()
++    source(rehearse); fetch, jobs = named.fetch, {}
++    for name, stems in rounds(rehearse).items():
++        T = texts(stems); D = {i: t for i, t in T.items() if len(set(t.values())) > 1}; print(name, len(T), "captions,", len(D), "with a difference,", sum(t["LCR"] != t["rerank"] for t in D.values()), "between LCR and re-ranking"); jobs[f"final_{name}"] = (sample(D), ARMS)
++        if name.endswith("flickr_beam"):
++            jobs[f"all_{name}_faults"] = (sample(T), ("B0", "LCR"))
++    if there := [t for t in jobs if (config.ROOT / "output/judge" / t).exists()]:
++        raise SystemExit(f"already made: {there}; move the folders away first")
++    for tag, (T, arms) in jobs.items():
++        p = R.Y.OUT / f"judge_texts_{tag}.json"; cache.save_json(T, p); named.fetch = (lambda ids: None) if "flickr" in tag else fetch; J.make(tag, str(p), *arms)
++    print("\nNow, one after the other; after a limit the same command goes on:"); [print(f"bash explore/learned/astra_judge.sh {t}" + (" 5 explore/learned/FAULTS.md" if t.startswith("all_") else "")) for t in jobs]
++
++
++def faults(K, L):
++    """Share of captions with at least one fault, draft and LCR, in unselected images; and by kind."""
++    v = {a: np.array([[L[str(n + 1)][k["letters"][a]][f] > 0 for f in KINDS] for n, k in enumerate(K)]) for a in ("B0", "LCR")}; w = np.random.default_rng(415).multinomial(len(K), np.full(len(K), 1 / len(K)), 5000) / len(K); x, y = (100. * v[a].any(1) for a in ("B0", "LCR")); band = lambda q: [round(float(q.mean()), 2), *np.quantile(w @ q, [.025, .975]).round(2).tolist()]
++    return dict(images=len(K), changed=sum(k["B0"] != k["LCR"] for k in K), any_fault_percent=dict(B0=band(x), LCR=band(y), LCR_minus_B0=band(y - x)), repaired=int(((x > 0) & (y == 0)).sum()), spoiled=int(((x == 0) & (y > 0)).sum()), kinds={f: [int(v[a][:, j].sum()) for a in ("B0", "LCR")] for j, f in enumerate(KINDS)})
++
++
++def read(rehearse):
++    names = list(rounds(rehearse)); Q = {n: F.rows(n) for n in names}; O = {n: F.read(q) for n, q in Q.items()}
++    for d in ("coco", "flickr"):
++        O[f"{d} together"] = F.read([x for n in names if f"_{d}_" in n for x in Q[n]])
++    d = config.ROOT / "output/judge" / f"all_{names[2]}_faults"; K, L = cache.load_json(d / "key.json")["items"], cache.load_json(d / "labels.json"); assert all(set(L[str(n + 1)]) == set(k["printed"]) for n, k in enumerate(K)); O["faults"] = faults(K, L)
++    for n, o in O.items():
++        print(n); [print("  ", k, v) for k, v in o.items()]
++    cache.save_json(dict(judge="GPT-6.3 Astra, medium effort, blind (an AI judge)", rounds=O), config.RESULTS / ("lcr_exam_judge_rehearsal.json" if rehearse else "lcr_exam_judge.json"))
++
++
++if __name__ == "__main__":
++    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["unpack", "make", "read"]); ap.add_argument("files", nargs="*"); ap.add_argument("--rehearse", action="store_true"); a = ap.parse_args(); unpack(a.files) if a.cmd == "unpack" else dict(make=make, read=read)[a.cmd](a.rehearse)
+diff --git a/explore/learned/judge_distinct.py b/explore/learned/judge_distinct.py
+index e106554..8a024e8 100644
+--- a/explore/learned/judge_distinct.py
++++ b/explore/learned/judge_distinct.py
+@@ -23,7 +23,10 @@ def assign(k, arms, rng):
+ 
+ def make(tag, path, *arms):
+     import named as N
+-    coco.register(); out = config.ROOT / "output" / "judge" / tag; (out / "sheets").mkdir(parents=True, exist_ok=True); rng = np.random.default_rng(4156); K = [dict(key=i, id=i.split("|")[-1], source=i.split("|")[0], **{a: v[a] for a in arms}) for i, v in sorted(cache.load_json(path).items()) if tag.startswith("all") or len({v[a] for a in (arms if tag.startswith("final") else arms[-2:] if len(arms) < 4 else arms[1:])}) > 1]
++    coco.register(); out = config.ROOT / "output" / "judge" / tag
++    if (out / "key.json").exists():                                             # labels and stored answers of an older round would be read as answers to the new sheets
++        raise SystemExit(f"{out} exists: move it away or take another TAG")
++    (out / "sheets").mkdir(parents=True, exist_ok=True); rng = np.random.default_rng(4156); K = [dict(key=i, id=i.split("|")[-1], source=i.split("|")[0], **{a: v[a] for a in arms}) for i, v in sorted(cache.load_json(path).items()) if tag.startswith("all") or len({v[a] for a in (arms if tag.startswith("final") else arms[-2:] if len(arms) < 4 else arms[1:])}) > 1]
+     K = [K[i] for i in rng.permutation(len(K))]; N.fetch([k["id"] for k in K]); font = ImageFont.truetype("/System/Library/Fonts/Helvetica.ttc", 25)
+     for s in range(0, len(K), 4):
+         sheet = Image.new("RGB", (2 * W, 2 * H), "white"); d = ImageDraw.Draw(sheet)
+diff --git a/explore/learned/test_exam.py b/explore/learned/test_exam.py
+index 3138e83..6bda691 100644
+--- a/explore/learned/test_exam.py
++++ b/explore/learned/test_exam.py
+@@ -22,6 +22,11 @@ def test_test_data_is_shut_before_the_freeze(monkeypatch, tmp_path):
+             M.main()
+ 
+ 
++def test_verdict_is_the_registered_test():
++    """A system that only repairs spelling beats the drafts, but not @words."""
++    d = lambda *x: dict(LCR_U_minus_this=list(x)); V = M.verdict({"B0": d(1.5, .9, 2.1), "LCR@words": d(.1, -.2, .4)}); assert not V["primary"]["holds"] and V["secondary"]["holds"] and V["primary"]["difference"] == [.1, -.2, .4] and "LCR@words" in V["primary"]["test"]
++
++
+ def test_rows_and_drafts_cover_the_same_images(monkeypatch, tmp_path):
+     import lcr_rows as R
+     monkeypatch.setattr(M, "P", tmp_path); (tmp_path / "A_x_lcr4.json").write_text(json.dumps([dict(id="a", draft="a dog"), dict(id="b", draft="a cat")]))
+diff --git b/explore/learned/test_exam_judge.py b/explore/learned/test_exam_judge.py
+new file mode 100644
+index 0000000..4cfd932
+--- /dev/null
++++ b/explore/learned/test_exam_judge.py
+@@ -0,0 +1,67 @@
++"""The judge of the test on made-up files: names, sampling, the fault count, no mixing with older rounds."""
++import json
++import os
++import subprocess
++import sys
++import tarfile
++from pathlib import Path
++
++import pytest
++
++HERE = Path(__file__).resolve().parent; sys.path[:0] = [str(HERE)]
++import exam_judge as M  # noqa: E402
++
++
++def test_rounds_never_use_a_name_of_development():
++    r = M.rounds(False); assert r["test_flickr_git"] == ["test-git"] and r["test_coco_beam"] == [f"coco{k}" for k in range(5)] and not set(r) & set(M.rounds(True)) and all(n.startswith("test_") for n in r)
++
++
++def test_sample_is_fixed_and_as_in_final_judge():
++    T = {f"k{i:04d}": i for i in range(500)}; s = M.sample(T); assert len(s) == 200 and s == M.sample(dict(reversed(T.items()))) and M.sample({"a": 1}) == {"a": 1}
++
++
++def test_faults():
++    z = dict.fromkeys(M.KINDS, 0); K = [dict(B0="x", LCR="y", letters=dict(B0="A", LCR="B")), dict(B0="x", LCR="x", letters=dict(B0="A", LCR="A"))]; L = {"1": dict(A=dict(z, object=1), B=z), "2": dict(A=dict(z, count=1))}
++    r = M.faults(K, L); assert r["any_fault_percent"]["B0"][0] == 100 and r["any_fault_percent"]["LCR"][0] == 50 and (r["repaired"], r["spoiled"], r["changed"]) == (1, 0, 1) and r["kinds"]["object"] == [1, 0]
++
++
++def test_unpack_never_replaces_a_score(tmp_path, monkeypatch):
++    monkeypatch.setattr(M.config, "RESULTS", tmp_path / "results"); (tmp_path / "results").mkdir()
++    def archive(x):
++        d = tmp_path / x / "results"; d.mkdir(parents=True); (d / "lcr_exam_coco.json").write_text(x); f = tmp_path / f"{x}.tgz"
++        with tarfile.open(f, "w:gz") as t:
++            t.add(d / "lcr_exam_coco.json", "results/lcr_exam_coco.json")
++        return f
++    a, b = archive("a"), archive("b"); M.unpack([a], tmp_path / "out"); M.unpack([a], tmp_path / "out"); assert (tmp_path / "results/lcr_exam_coco.json").read_text() == "a"
++    with pytest.raises(SystemExit, match="second reading"):
++        M.unpack([b], tmp_path / "out")
++
++
++@pytest.fixture
++def judge(tmp_path):
++    """A stand-in project with six images on two sheets and a stand-in codex. -> call(mode) returns (exit code, number of calls)"""
++    root = HERE.parents[1]; (tmp_path / "explore").mkdir(); L = tmp_path / "explore/learned"; L.mkdir(); [(L / f).write_bytes((HERE / f).read_bytes()) for f in ("astra_judge.sh", "JUDGE.md")]; (tmp_path / ".venv").symlink_to(root / ".venv"); d = tmp_path / "output/judge/final_x"; (d / "sheets").mkdir(parents=True); [(d / f"sheets/0{k}.jpg").write_text("") for k in (1, 2)]; (d / "key.json").write_text(json.dumps(dict(items=[dict(printed=dict(A="a", B="b"))] * 6)))
++    c = tmp_path / "bin/codex"; c.parent.mkdir(); c.write_text(f"""#!/usr/bin/env python3
++import json, os, re, sys
++out, (lo, hi) = sys.argv[sys.argv.index("-o") + 1], map(int, re.search(r"images #(\\d+) to #(\\d+)", sys.stdin.read()).groups()); open({str(tmp_path / 'calls')!r}, "a").write("x")
++mode = os.environ["MODE"]
++if mode == "limit" and lo == 5: print("You've hit your usage limit."); sys.exit(1)
++open(out, "w").write("no" if mode == "text" and lo == 5 else json.dumps({{str(n): {{l: dict(absent=0, broken=0, **({{}} if mode == "keys" and lo == 5 else dict(score=1))) for l in "AB"}} for n in range(lo, hi + 1)}}))
++"""); c.chmod(0o755)
++
++    def call(mode):
++        (tmp_path / "calls").write_text(""); r = subprocess.run(["bash", str(L / "astra_judge.sh"), "final_x", "1"], env=dict(os.environ, MODE=mode, PATH=f"{c.parent}:{os.environ['PATH']}"), capture_output=True, text=True); return r.returncode, len((tmp_path / "calls").read_text())
++    call.dir = d; return call
++
++
++@pytest.mark.parametrize("mode", ["limit", "text", "keys"])
++def test_judge_goes_on_where_it_stopped(judge, mode):
++    code, _ = judge(mode); assert code != 0 and not (judge.dir / "labels.json").exists(); assert judge("") == (0, 1) and len(json.loads((judge.dir / "labels.json").read_text())) == 6
++
++
++def test_judge_refuses_answers_to_other_sheets(judge):
++    assert judge("")[0] == 0; (judge.dir / "key.json").write_text(json.dumps(dict(items=[dict(printed=dict(A="other", B="b"))] * 6))); assert judge("") == (3, 0)
++
++
++def test_judge_refuses_labels_of_another_route(judge):
++    (judge.dir / "labels.json").write_text("{}"); assert judge("") == (3, 0)

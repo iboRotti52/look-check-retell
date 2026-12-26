@@ -1,0 +1,15 @@
+beam: CHAIR_i 4.1 CIDEr 1.033
+   S-s4  U +0.15 [-0.10, +0.40] removed 5h/2r pi 0.054 TPR 0.37 FPR 0.014 break-even 0.035 predicted U +0.08
+   S-lp  U -0.15 [-0.40, +0.10] removed 2h/5r pi 0.054 TPR 0.08 FPR 0.030 break-even 0.261 predicted U -0.25
+   rand  U -0.25 [-0.55, +0.00] removed 1h/6r
+   S-s4 minus S-lp {'diff': 0.3, 'ci95': [-2.8449465006019597e-17, 0.65]}
+n1: CHAIR_i 6.7 CIDEr 0.644
+   S-s4  U +0.50 [+0.05, +0.95] removed 15h/5r pi 0.084 TPR 0.43 FPR 0.017 break-even 0.037 predicted U +0.19
+   S-lp  U -0.05 [-0.40, +0.35] removed 7h/8r pi 0.084 TPR 0.28 FPR 0.030 break-even 0.096 predicted U -0.21
+   rand  U -0.80 [-1.25, -0.40] removed 2h/18r
+   S-s4 minus S-lp {'diff': 0.55, 'ci95': [0.09874999999999999, 1.0]}
+n2: CHAIR_i 10.4 CIDEr 0.406
+   S-s4  U +1.15 [+0.70, +1.70] removed 25h/2r pi 0.124 TPR 0.53 FPR 0.021 break-even 0.038 predicted U +0.32
+   S-lp  U +0.60 [+0.10, +1.10] removed 19h/7r pi 0.124 TPR 0.35 FPR 0.047 break-even 0.119 predicted U -0.15
+   rand  U -0.35 [-0.90, +0.15] removed 10h/17r
+   S-s4 minus S-lp {'diff': 0.55, 'ci95': [0.04999999999999993, 1.0999999999999999]}

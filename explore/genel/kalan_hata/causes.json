@@ -1,0 +1,176 @@
+{
+ "survive": {
+  "never asked: number": {
+   "n": 8,
+   "items": [
+    10,
+    14,
+    134,
+    143,
+    155,
+    166,
+    180,
+    186
+   ]
+  },
+  "never asked: thing outside the 80": {
+   "n": 9,
+   "items": [
+    4,
+    29,
+    69,
+    93,
+    98,
+    112,
+    120,
+    138,
+    139
+   ]
+  },
+  "never asked: verb without a question (put, cover, parasail, pitch)": {
+   "n": 4,
+   "items": [
+    40,
+    79,
+    91,
+    142
+   ]
+  },
+  "never asked: language (repetition, a/an)": {
+   "n": 3,
+   "items": [
+    18,
+    28,
+    189
+   ]
+  },
+  "never asked: attribute, relation": {
+   "n": 2,
+   "items": [
+    30,
+    114
+   ]
+  },
+  "asked and believed": {
+   "n": 4,
+   "items": [
+    21,
+    38,
+    42,
+    187
+   ]
+  },
+  "doubted, no believed rival, so no repair": {
+   "n": 1,
+   "items": [
+    99
+   ]
+  },
+  "our repair was wrong": {
+   "n": 1,
+   "items": [
+    163
+   ]
+  },
+  "judge wrong or arguable": {
+   "n": 6,
+   "items": [
+    92,
+    94,
+    125,
+    129,
+    157,
+    192
+   ]
+  }
+ },
+ "spoiled": {
+  "true verb doubted: the rival is another true description": {
+   "n": 19,
+   "items": [
+    "b28",
+    "b39",
+    "b99",
+    "b123",
+    "b138",
+    "b180",
+    "g5",
+    "f17",
+    "f201",
+    "f23",
+    "f35",
+    "f47",
+    "f56",
+    "f58",
+    "f81",
+    "f133",
+    "f150",
+    "f165",
+    "f167"
+   ]
+  },
+  "true verb doubted: the rival belongs to somebody else in the picture": {
+   "n": 5,
+   "items": [
+    "b66",
+    "b159",
+    "b171",
+    "g108",
+    "f146"
+   ]
+  },
+  "fair doubt, the rest of the new sentence is wrong or poorer (verb)": {
+   "n": 6,
+   "items": [
+    "b27",
+    "g83",
+    "f6",
+    "f116",
+    "f136",
+    "f138"
+   ]
+  },
+  "true object doubted: the word means something else (street light, pitcher, trolley, cable car)": {
+   "n": 4,
+   "items": [
+    "b34",
+    "b57",
+    "g77",
+    "f164"
+   ]
+  },
+  "fair doubt, the new sentence is wrong or poorer (object)": {
+   "n": 6,
+   "items": [
+    "b167",
+    "g49",
+    "g57",
+    "g81",
+    "g96",
+    "g104"
+   ]
+  },
+  "word step: a real word called none (triathlon)": {
+   "n": 1,
+   "items": [
+    "f49"
+   ]
+  },
+  "word step: the new sentence is poorer": {
+   "n": 4,
+   "items": [
+    "b103",
+    "b115",
+    "b170",
+    "f189"
+   ]
+  },
+  "judge arguable": {
+   "n": 2,
+   "items": [
+    "f11",
+    "f32"
+   ]
+  }
+ }
+}

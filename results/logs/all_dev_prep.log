@@ -1,0 +1,9 @@
+name, memory.total [MiB]
+NVIDIA L4, 23034 MiB
+split: dev | shards: 0 1 | trained pathways: none
+19:40:05 +0 min  prepare
+dev 2000 images; 837 also in Visual Genome; 459 in LVIS v1 validation; 277 outside VG and in LVIS validation; 21 without instance annotations
+19:40:15 +0 min  features
+19:40:26 +0 min  records
+19:40:47 +0 min  signals
+19:40:52 +0 min  PREP DONE

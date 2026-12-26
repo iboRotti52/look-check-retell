@@ -1,0 +1,182 @@
+{
+ "beam K=1": {
+  "edited": 417,
+  "better": 127,
+  "worse": 240,
+  "agree_old": 0.597,
+  "agree_new": 0.339,
+  "CIDEr": [
+   1.0475,
+   1.0235
+  ],
+  "CIDEr_gain": [
+   -0.0314,
+   -0.0174
+  ]
+ },
+ "beam K=1.5": {
+  "edited": 334,
+  "better": 108,
+  "worse": 186,
+  "agree_old": 0.581,
+  "agree_new": 0.356,
+  "CIDEr": [
+   1.0475,
+   1.0281
+  ],
+  "CIDEr_gain": [
+   -0.0261,
+   -0.0132
+  ]
+ },
+ "beam K=2": {
+  "edited": 288,
+  "better": 99,
+  "worse": 153,
+  "agree_old": 0.561,
+  "agree_new": 0.379,
+  "CIDEr": [
+   1.0475,
+   1.0325
+  ],
+  "CIDEr_gain": [
+   -0.0211,
+   -0.0095
+  ]
+ },
+ "beam K=3": {
+  "edited": 227,
+  "better": 84,
+  "worse": 117,
+  "agree_old": 0.544,
+  "agree_new": 0.405,
+  "CIDEr": [
+   1.0475,
+   1.0378
+  ],
+  "CIDEr_gain": [
+   -0.0153,
+   -0.0047
+  ]
+ },
+ "beam K=5": {
+  "edited": 166,
+  "better": 64,
+  "worse": 81,
+  "agree_old": 0.529,
+  "agree_new": 0.429,
+  "CIDEr": [
+   1.0475,
+   1.0442
+  ],
+  "CIDEr_gain": [
+   -0.0076,
+   0.0006
+  ]
+ },
+ "beam K=8": {
+  "edited": 123,
+  "better": 50,
+  "worse": 59,
+  "agree_old": 0.513,
+  "agree_new": 0.455,
+  "CIDEr": [
+   1.0475,
+   1.0451
+  ],
+  "CIDEr_gain": [
+   -0.0063,
+   0.0013
+  ]
+ },
+ "n1 K=1": {
+  "edited": 454,
+  "better": 183,
+  "worse": 197,
+  "agree_old": 0.483,
+  "agree_new": 0.436,
+  "CIDEr": [
+   0.6506,
+   0.6455
+  ],
+  "CIDEr_gain": [
+   -0.01,
+   -0.0003
+  ]
+ },
+ "n1 K=1.5": {
+  "edited": 364,
+  "better": 157,
+  "worse": 149,
+  "agree_old": 0.459,
+  "agree_new": 0.461,
+  "CIDEr": [
+   0.6506,
+   0.6477
+  ],
+  "CIDEr_gain": [
+   -0.0074,
+   0.0016
+  ]
+ },
+ "n1 K=2": {
+  "edited": 318,
+  "better": 146,
+  "worse": 119,
+  "agree_old": 0.443,
+  "agree_new": 0.494,
+  "CIDEr": [
+   0.6506,
+   0.6504
+  ],
+  "CIDEr_gain": [
+   -0.0044,
+   0.004
+  ]
+ },
+ "n1 K=3": {
+  "edited": 261,
+  "better": 129,
+  "worse": 91,
+  "agree_old": 0.412,
+  "agree_new": 0.524,
+  "CIDEr": [
+   0.6506,
+   0.6522
+  ],
+  "CIDEr_gain": [
+   -0.0022,
+   0.0054
+  ]
+ },
+ "n1 K=5": {
+  "edited": 190,
+  "better": 104,
+  "worse": 57,
+  "agree_old": 0.363,
+  "agree_new": 0.567,
+  "CIDEr": [
+   0.6506,
+   0.6553
+  ],
+  "CIDEr_gain": [
+   0.0015,
+   0.0078
+  ]
+ },
+ "n1 K=8": {
+  "edited": 140,
+  "better": 80,
+  "worse": 39,
+  "agree_old": 0.33,
+  "agree_new": 0.594,
+  "CIDEr": [
+   0.6506,
+   0.655
+  ],
+  "CIDEr_gain": [
+   0.0017,
+   0.0071
+  ]
+ }
+}

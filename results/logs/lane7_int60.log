@@ -1,0 +1,10 @@
+ours_s4c_lcr4
+   false {'images': 49, 'changed': 0.0, 'masked_same_images': 28.57142857142857}
+   reverse {'images': 554, 'changed': 25.451263537906136, 'masked_same_images': 21.660649819494584}
+   keep {'claims': 866, 'in_caption': {'real': 83.37, 'reverse': 82.56, 'masked': 84.06}, 'reverse_minus_real': {'diff': -0.8083140877598153, 'ci95': [-2.2912143752545684, 0.5876658907000957]}, 'masked_minus_real': {'diff': 0.6928406466512702, 'ci95': [-0.5820891370949579, 2.050172336319457]}}
+   doubt {'claims': 50, 'in_caption': {'real': 70.0, 'reverse': 70.0, 'masked': 72.0}, 'reverse_minus_real': {'diff': 0.0, 'ci95': [0.0, 0.0]}, 'masked_minus_real': {'diff': 2.0, 'ci95': [0.0, 6.122448979591836]}}
+ours_cem_lcr4
+   false {'images': 49, 'changed': 42.857142857142854, 'masked_same_images': 81.63265306122449}
+   reverse {'images': 554, 'changed': 95.30685920577618, 'masked_same_images': 33.935018050541515}
+   keep {'claims': 866, 'in_caption': {'real': 82.45, 'reverse': 10.97, 'masked': 83.49}, 'reverse_minus_real': {'diff': -71.47806004618937, 'ci95': [-74.71896296256674, -68.28653558417903]}, 'masked_minus_real': {'diff': 1.0392609699769053, 'ci95': [-0.7269291306668108, 2.8806015079750713]}}
+   doubt {'claims': 50, 'in_caption': {'real': 34.0, 'reverse': 32.0, 'masked': 68.0}, 'reverse_minus_real': {'diff': -2.0, 'ci95': [-14.0, 10.0]}, 'masked_minus_real': {'diff': 34.0, 'ci95': [20.0, 48.0]}}

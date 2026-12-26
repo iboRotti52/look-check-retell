@@ -1,0 +1,128 @@
+{
+ "second": {
+  "LCR vs B0": {
+   "different": 100,
+   "better": 68,
+   "worse": 12,
+   "tie": 20,
+   "score": [
+    1.06,
+    0.804,
+    1.31
+   ],
+   "absent": [
+    46,
+    11
+   ],
+   "broken": [
+    5,
+    2
+   ]
+  },
+  "rerank vs B0": {
+   "different": 100,
+   "better": 67,
+   "worse": 12,
+   "tie": 21,
+   "score": [
+    1.11,
+    0.838,
+    1.386
+   ],
+   "absent": [
+    46,
+    10
+   ],
+   "broken": [
+    5,
+    2
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 40,
+   "better": 12,
+   "worse": 13,
+   "tie": 15,
+   "score": [
+    -0.125,
+    -0.5,
+    0.238
+   ],
+   "absent": [
+    4,
+    5
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "first_on_the_same": {
+  "LCR vs B0": {
+   "different": 100,
+   "better": 64,
+   "worse": 10,
+   "tie": 26,
+   "score": [
+    0.9,
+    0.673,
+    1.131
+   ],
+   "absent": [
+    43,
+    9
+   ],
+   "broken": [
+    4,
+    1
+   ]
+  },
+  "rerank vs B0": {
+   "different": 100,
+   "better": 62,
+   "worse": 12,
+   "tie": 26,
+   "score": [
+    0.87,
+    0.634,
+    1.111
+   ],
+   "absent": [
+    43,
+    9
+   ],
+   "broken": [
+    4,
+    1
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 40,
+   "better": 11,
+   "worse": 7,
+   "tie": 22,
+   "score": [
+    0.075,
+    -0.158,
+    0.294
+   ],
+   "absent": [
+    4,
+    4
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  }
+ },
+ "agreement": {
+  "pairs": 100,
+  "both_decided": 68,
+  "same_direction": 68,
+  "absent_labels": 240,
+  "absent_same": 0.929,
+  "absent_kappa": 0.808
+ }
+}

@@ -1,0 +1,33 @@
+3000 images, 2998 words that may be edited, 1680 judged, 150 wrong
+U per 100 images, edits really made, wording check by the captioner off:
+  S-s4         U +0.30 [-0.07, +0.63] changed   77 removed 19w/10r added 0w/0r
+  S-bel        U +0.57 [+0.03, +1.13] changed  315 removed 45w/28r added 0w/0r
+  S4 as P      U +0.67 [+0.13, +1.23] changed   84 removed 26w/10r added 6w/10r
+  U-full       U +0.73 [+0.10, +1.33] changed  108 removed 41w/24r added 9w/14r | minus twin +2.87 [+1.93, +3.80] | {'cut': 81, 'swap': 28}
+  U-cut        U +0.47 [+0.03, +0.90] changed   87 removed 30w/16r added 0w/0r | minus twin +1.40 [+0.80, +2.00] | {'cut': 88, 'swap': 0}
+  U-img        U +0.97 [+0.30, +1.63] changed  110 removed 42w/26r added 8w/21r | minus twin +3.40 [+2.37, +4.37] | {'cut': 73, 'swap': 38}
+  U-det        U +0.67 [+0.10, +1.23] changed   90 removed 29w/13r added 6w/10r | minus twin +2.03 [+1.17, +2.87] | {'cut': 69, 'swap': 22}
+  U-cap        U +0.00 [-0.30, +0.30] changed   30 removed 9w/11r added 1w/3r | minus twin +0.40 [-0.03, +0.87] | {'cut': 24, 'swap': 6}
+P_c out of fold, [mean P, share right, n]: [[0.039173463488205, 0.058823529411764705, 17], [0.19358236980129337, 0.3333333333333333, 30], [0.4013586667065822, 0.3870967741935484, 31], [0.617711191829866, 0.5645161290322581, 62], [0.8260712049463462, 0.8443396226415094, 212], [0.9767324723236435, 0.973644578313253, 1328]]
+P_j of the picked substitute: [[0.04065908561853581, 0.038876889848812095, 926], [0.17253581939360957, 0.16847826086956522, 184], [0.3914600930550574, 0.4909090909090909, 55], [0.5972250865824432, 0.6666666666666666, 24], [0.7853300305003367, 0.5555555555555556, 18], [0.9573953176145533, 0.8181818181818182, 11]]
+  U-full minus U-cut: +0.27 [-0.10, +0.67]
+  U-full minus U-img: -0.23 [-0.60, +0.10]
+  U-full minus U-det: +0.07 [-0.40, +0.50]
+  U-full minus U-cap: +0.73 [+0.13, +1.30]
+  U-full minus S-s4: +0.43 [-0.07, +0.93]
+  U-full minus S-bel: +0.17 [-0.43, +0.77]
+  U-cut minus S-s4: +0.17 [-0.13, +0.47]
+  U-cut minus S-bel: -0.10 [-0.50, +0.30]
+  U-full wrong costs 0.5: removed 30w/16r added 10w/16r
+  U-full wrong costs 1: removed 41w/24r added 9w/14r
+  U-full wrong costs 1.5: removed 47w/31r added 8w/13r
+  U-full wrong costs 2: removed 50w/38r added 8w/11r
+  U-full wrong costs 3: removed 58w/58r added 7w/11r
+  U-full wrong costs 5: removed 68w/87r added 6w/11r
+  U-cut wrong costs 0.5: removed 19w/8r added 0w/0r
+  U-cut wrong costs 1: removed 30w/16r added 0w/0r
+  U-cut wrong costs 1.5: removed 36w/23r added 0w/0r
+  U-cut wrong costs 2: removed 39w/32r added 0w/0r
+  U-cut wrong costs 3: removed 48w/52r added 0w/0r
+  U-cut wrong costs 5: removed 58w/82r added 0w/0r
+main arm U-full; dev run by the plan's rule: True

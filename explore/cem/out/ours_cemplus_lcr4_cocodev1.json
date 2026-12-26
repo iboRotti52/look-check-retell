@@ -1,0 +1,4231 @@
+{
+ "cocodev1_0000": {
+  "bench": {
+   "cem": "two older men sitting.",
+   "cem_none": "two men sit on a park bench.",
+   "cem_prefix": "two men sit and talk."
+  }
+ },
+ "cocodev1_0001": {
+  "kite": {
+   "cem": "a man is walking on the beach.",
+   "cem_none": "a man in a blue shirt is walking on the beach with a colorful kite.",
+   "cem_prefix": "a man in a blue shirt is walking on the beach."
+  }
+ },
+ "cocodev1_0002": {},
+ "cocodev1_0003": {
+  "bench": {
+   "cem": "an old woman is sitting.",
+   "cem_none": "an old woman sits on a bench in front of a crowd.",
+   "cem_prefix": "a woman sits in front of a crowd."
+  }
+ },
+ "cocodev1_0004": {
+  "bed": {
+   "cem": "a bedroom with a yellow duvett and a wooden headboard.",
+   "cem_none": "a bed with yellow sheets and a yellow blanket.",
+   "cem_prefix": "a bedroom with a yellow duvett and a wooden headboard."
+  }
+ },
+ "cocodev1_0005": {
+  "bird": {
+   "cem": "a small brown and white bird is sitting.",
+   "cem_none": "a bird sits on a white chair.",
+   "cem_prefix": "a small brown and white bird is sitting."
+  },
+  "chair": {
+   "cem": "a bird sits on a white metal chair.",
+   "cem_none": "a bird sits on a white chair.",
+   "cem_prefix": "a bird sits on the back of a white metal chair."
+  }
+ },
+ "cocodev1_0006": {
+  "car": {
+   "cem": "a group of people stand in a grassy area.",
+   "cem_none": "a blue car with a surfboard on top is parked in a grassy area.",
+   "cem_prefix": "a group of people stand in a grassy area."
+  },
+  "surfboard": {
+   "cem": "a group of people stand in a grassy area.",
+   "cem_none": "a blue car with a surfboard on top is parked in a grassy area.",
+   "cem_prefix": "a blue car with a surfboard on top."
+  }
+ },
+ "cocodev1_0007": {
+  "truck": {
+   "cem": "a man is driving a purple and orange truck.",
+   "cem_none": "a purple and orange truck is driving down the street.",
+   "cem_prefix": "a man is driving a purple and orange truck."
+  }
+ },
+ "cocodev1_0008": {
+  "boat": {
+   "cem": "a boat is sitting on the shore.",
+   "cem_none": "a canoe rests on the shore of a lake.",
+   "cem_prefix": "a boat is sitting on the shore."
+  }
+ },
+ "cocodev1_0009": {},
+ "cocodev1_0010": {
+  "horse": {
+   "cem": "a brown horse is standing in a grassy field.",
+   "cem_none": "a brown horse is standing in a grassy field.",
+   "cem_prefix": "a brown horse is standing in a grassy field."
+  }
+ },
+ "cocodev1_0011": {},
+ "cocodev1_0012": {
+  "elephant": {
+   "cem": "a woman takes a picture of an elephant.",
+   "cem_none": "a woman is taking a picture of an elephant.",
+   "cem_prefix": "a woman is taking a picture of an elephant."
+  }
+ },
+ "cocodev1_0013": {
+  "motorcycle": {
+   "cem": "a little boy stands in front of a row of parked vehicles.",
+   "cem_none": "a little boy stands in front of a row of parked motorcycles.",
+   "cem_prefix": "a little boy stands in front of a row of parked vehicles."
+  }
+ },
+ "cocodev1_0014": {
+  "car": {
+   "cem": "a closeup of the steerings and steerings of a green and black racing.",
+   "cem_none": "a green race car sits parked in the grass.",
+   "cem_prefix": "a closeup of the steerings and steerings of a green and black racing."
+  }
+ },
+ "cocodev1_0015": {},
+ "cocodev1_0016": {
+  "table": {
+   "cem": "a man in a striped shirt is sitting at a restaurant.",
+   "cem_none": "a man in a striped shirt is sitting at a table with a plate of food.",
+   "cem_prefix": "a man in a striped shirt is sitting at a restaurant."
+  }
+ },
+ "cocodev1_0017": {
+  "cat": {
+   "cem": "a brown and white cat is standing on its hind legs.",
+   "cem_none": "an orange and white cat is standing on its hind legs.",
+   "cem_prefix": "a brown and white cat is standing on its hind legs."
+  }
+ },
+ "cocodev1_0018": {
+  "bed": {
+   "cem": "a bedroom with a large headboard and a white and brown blanket.",
+   "cem_none": "a bed with a white and brown comforter is in a hotel room.",
+   "cem_prefix": "a bedroom with a large headboard and a white and brown blanket."
+  }
+ },
+ "cocodev1_0019": {},
+ "cocodev1_0020": {
+  "dog": {
+   "cem": "a brown and black laying.",
+   "cem_none": "a brown dog is chewing on a bottle of beer.",
+   "cem_prefix": "a brown and black laying."
+  },
+  "bottle": {
+   "cem": "a brown dog is laying on the carpet with a bottle of beer in its mouth.",
+   "cem_none": "a brown dog is chewing on a bottle of beer.",
+   "cem_prefix": "a brown dog is chewing on a bottle of beer."
+  }
+ },
+ "cocodev1_0021": {},
+ "cocodev1_0022": {
+  "boat": {
+   "cem": "a group of people are standing on the side of a body of water.",
+   "cem_none": "a group of boats are parked on the side of the water.",
+   "cem_prefix": "a group of people are standing on the side of a body of water."
+  }
+ },
+ "cocodev1_0023": {},
+ "cocodev1_0024": {
+  "table": {
+   "cem": "a white plate with three small desserts on top of it.",
+   "cem_none": "a white table with three small desserts and a candle.",
+   "cem_prefix": "a white plate with three small desserts on top of it."
+  }
+ },
+ "cocodev1_0025": {
+  "cat": {
+   "cem": "a brown and white striped cat is laying.",
+   "cem_none": "a cat is laying on a bed with a computer in the background.",
+   "cem_prefix": "a brown and white striped cat is laying."
+  }
+ },
+ "cocodev1_0026": {
+  "bench": {
+   "cem": "a little girl in a flowered dress is sitting.",
+   "cem_none": "a little girl in a pink dress is sitting on a bench with a black cat.",
+   "cem_prefix": "a little girl in a pink dress is sitting."
+  },
+  "cat": {
+   "cem": "a little girl in a pink dress is sitting on a wooden bench.",
+   "cem_none": "a little girl in a pink dress is sitting on a bench with a black cat.",
+   "cem_prefix": "a little girl in a pink dress is sitting on a bench."
+  }
+ },
+ "cocodev1_0027": {
+  "bed": {
+   "cem": "a woman is sitting in a bedroom.",
+   "cem_none": "a woman is sitting on a bed with a laptop and a laptop on her lap.",
+   "cem_prefix": "a woman is sitting in a bedroom."
+  }
+ },
+ "cocodev1_0028": {
+  "table": {
+   "cem": "a glass of orange juice sits on a black and white checkered surface.",
+   "cem_none": "a glass of orange juice sits on a black and white checkered table.",
+   "cem_prefix": "a glass of orange juice sits on a black and white checkered surface."
+  }
+ },
+ "cocodev1_0029": {},
+ "cocodev1_0030": {},
+ "cocodev1_0031": {},
+ "cocodev1_0032": {},
+ "cocodev1_0033": {},
+ "cocodev1_0034": {},
+ "cocodev1_0035": {},
+ "cocodev1_0036": {},
+ "cocodev1_0037": {},
+ "cocodev1_0038": {},
+ "cocodev1_0039": {},
+ "cocodev1_0040": {
+  "dog": {
+   "cem": "a man is holding a small white animal.",
+   "cem_none": "a man is holding two puppies.",
+   "cem_prefix": "a man is holding a small white animal."
+  }
+ },
+ "cocodev1_0041": {
+  "bus": {
+   "cem": "two women and a child are sitting on a bus.",
+   "cem_none": "two women and a child are sitting on a bus.",
+   "cem_prefix": "two girls are sitting on a bus."
+  },
+  "ball": {
+   "cem": "a woman and a young girl are sitting on a bus.",
+   "cem_none": "two women and a child are sitting on a bus.",
+   "cem_prefix": "two girls are sitting on a bus and one is holding a soccer ball."
+  }
+ },
+ "cocodev1_0042": {},
+ "cocodev1_0043": {
+  "cat": {
+   "cem": "a black and white cat is laying.",
+   "cem_none": "a black and white cat with a red bow.",
+   "cem_prefix": "a black and white cat is laying."
+  },
+  "couch": {
+   "cem": "a black and white cat with a red bow.",
+   "cem_none": "a black and white cat with a red bow.",
+   "cem_prefix": "a black and white cat with a red bow on its head is laying."
+  }
+ },
+ "cocodev1_0044": {},
+ "cocodev1_0045": {
+  "table": {
+   "cem": "a vase of dried flowers.",
+   "cem_none": "a vase of dried flowers sits on a table.",
+   "cem_prefix": "a vase of dried flowers sits."
+  }
+ },
+ "cocodev1_0046": {},
+ "cocodev1_0047": {
+  "skateboard": {
+   "cem": "a girl in a blue shirt is doing a trick on a skateboard.",
+   "cem_none": "a girl in a blue shirt is riding a skateboard.",
+   "cem_prefix": "a girl in a blue shirt is riding a skateboard."
+  }
+ },
+ "cocodev1_0048": {
+  "table": {
+   "cem": "a group of people sit outside a blue and white ice cream truck.",
+   "cem_none": "a group of people sit outside a blue and white ice cream truck.",
+   "cem_prefix": "a group of people sit outside a blue and white ice cream truck."
+  },
+  "truck": {
+   "cem": "a group of people sit.",
+   "cem_none": "a group of people sit outside a blue and white ice cream truck.",
+   "cem_prefix": "a group of people sit at a table in front of a blue and white ice cream truck."
+  }
+ },
+ "cocodev1_0049": {},
+ "cocodev1_0050": {},
+ "cocodev1_0051": {
+  "bus": {
+   "cem": "a white and blue bus is parked on the side of the road.",
+   "cem_none": "a white bus is parked in a parking lot.",
+   "cem_prefix": "a white and blue bus is parked on the side of the road."
+  }
+ },
+ "cocodev1_0052": {
+  "table": {
+   "cem": "a pile of clutters and other items.",
+   "cem_none": "a table full of clutters and clutters.",
+   "cem_prefix": "a pile of clutters and other items."
+  }
+ },
+ "cocodev1_0053": {
+  "motorcycle": {
+   "cem": "a man in a black and red outfit is riding a red and black motorcycle.",
+   "cem_none": "a man in a helmet is riding a red motorcycle.",
+   "cem_prefix": "a man in a helmet is riding a red and black motorcycle."
+  }
+ },
+ "cocodev1_0054": {
+  "table": {
+   "cem": "a person is sitting at a table with a plate of food and a salad.",
+   "cem_none": "a table with a pizza, salad, and salad plates.",
+   "cem_prefix": "a person is sitting at a table with a plate of food and a salad."
+  }
+ },
+ "cocodev1_0055": {
+  "train": {
+   "cem": "a subway car is parked on the side of the road.",
+   "cem_none": "a silver and red subway car is parked on the side of the road.",
+   "cem_prefix": "a subway car is parked on the side of the road."
+  }
+ },
+ "cocodev1_0056": {
+  "phone": {
+   "cem": "a man in a blue shirt is sitting next to a man in a black shirt.",
+   "cem_none": "a man in a blue shirt is talking on a cellphone while another man in a blue shirt sits in the background.",
+   "cem_prefix": "a man in a blue shirt is talking."
+  }
+ },
+ "cocodev1_0057": {
+  "motorcycle": {
+   "cem": "a group of bikers are lined up.",
+   "cem_none": "a group of motorcycles parked in a parking lot.",
+   "cem_prefix": "a group of bikers are lined up."
+  }
+ },
+ "cocodev1_0058": {
+  "cow": {
+   "cem": "a group of black and white cows.",
+   "cem_none": "a black and white cow is standing in hay.",
+   "cem_prefix": "a group of black and white cows."
+  }
+ },
+ "cocodev1_0059": {},
+ "cocodev1_0060": {},
+ "cocodev1_0061": {
+  "dog": {
+   "cem": "a man is playing with a small child and a large brown and white animal.",
+   "cem_none": "a small child is playing with a dog.",
+   "cem_prefix": "a man is playing with a small child and a large brown and white animal."
+  }
+ },
+ "cocodev1_0062": {
+  "table": {
+   "cem": "a bunch of green bananas.",
+   "cem_none": "a bunch of bananas is being sold.",
+   "cem_prefix": "a bunch of green bananas."
+  }
+ },
+ "cocodev1_0063": {},
+ "cocodev1_0064": {},
+ "cocodev1_0065": {},
+ "cocodev1_0066": {},
+ "cocodev1_0067": {
+  "boat": {
+   "cem": "a group of people are standing on a dock.",
+   "cem_none": "a group of boats are docked at night.",
+   "cem_prefix": "a group of people are standing on a dock."
+  }
+ },
+ "cocodev1_0068": {},
+ "cocodev1_0069": {
+  "motorcycle": {
+   "cem": "a group of people are racing.",
+   "cem_none": "two people on motorcycles are racing around a curve.",
+   "cem_prefix": "a group of people are racing on a racetrack."
+  }
+ },
+ "cocodev1_0070": {
+  "car": {
+   "cem": "an orange trolley is parked on the side of the road.",
+   "cem_none": "an orange tram car is parked on a city street.",
+   "cem_prefix": "an orange trolley is parked on the side of the road."
+  }
+ },
+ "cocodev1_0071": {
+  "ball": {
+   "cem": "a baseball player is at bat.",
+   "cem_none": "a baseball player prepares to hit the ball.",
+   "cem_prefix": "a baseball player prepares to hit the ball."
+  }
+ },
+ "cocodev1_0072": {
+  "car": {
+   "cem": "a train car is parked on the side of the road.",
+   "cem_none": "a train car is parked on the side of the road.",
+   "cem_prefix": "a train car is parked on the side of the road."
+  }
+ },
+ "cocodev1_0073": {
+  "bench": {
+   "cem": "a group of people are walking along a path beside a body of water.",
+   "cem_none": "a row of park benches overlooking a lake.",
+   "cem_prefix": "a row of park benches overlooking a lake."
+  }
+ },
+ "cocodev1_0074": {},
+ "cocodev1_0075": {},
+ "cocodev1_0076": {
+  "snowboard": {
+   "cem": "a group of people are standing.",
+   "cem_none": "a man in a black snowsuit and a woman in a blue snowsuit are standing on a snowy hill.",
+   "cem_prefix": "a man in a black jacket is standing."
+  }
+ },
+ "cocodev1_0077": {
+  "phone": {
+   "cem": "a woman and a woman sitting.",
+   "cem_none": "a woman and a woman sitting on a brick wall looking at a cellphone.",
+   "cem_prefix": "two women are sitting on a brick wall and one is looking at her cellphone."
+  }
+ },
+ "cocodev1_0078": {},
+ "cocodev1_0079": {},
+ "cocodev1_0080": {},
+ "cocodev1_0081": {
+  "table": {
+   "cem": "a man and a woman are smiling at the camera.",
+   "cem_none": "a man and a woman are preparing a meal.",
+   "cem_prefix": "a man and a woman are preparing a meal."
+  }
+ },
+ "cocodev1_0082": {},
+ "cocodev1_0083": {
+  "cat": {
+   "cem": "a cat looks at a penguin.",
+   "cem_none": "a cat looks at a penguin.",
+   "cem_prefix": "a cat looks at a penguin."
+  }
+ },
+ "cocodev1_0084": {},
+ "cocodev1_0085": {},
+ "cocodev1_0086": {},
+ "cocodev1_0087": {},
+ "cocodev1_0088": {},
+ "cocodev1_0089": {
+  "truck": {
+   "cem": "a black and white dog is sitting in front of a camper.",
+   "cem_none": "a black and white dog is laying on the ground next to a camper.",
+   "cem_prefix": "a black and white dog is sitting in front of a camper."
+  },
+  "dog": {
+   "cem": "a man is sitting in the shade.",
+   "cem_none": "a black and white dog is laying on the ground next to a camper.",
+   "cem_prefix": "a truck is parked next to a tent."
+  }
+ },
+ "cocodev1_0090": {
+  "dog": {
+   "cem": "a brown and white are laying on a red and white striped blanket.",
+   "cem_none": "a dog is laying under a bed.",
+   "cem_prefix": "a brown and white are laying on a red and white striped blanket."
+  },
+  "bed": {
+   "cem": "a dog is laying on its side.",
+   "cem_none": "a dog is laying under a bed.",
+   "cem_prefix": "a dog is laying on its side."
+  }
+ },
+ "cocodev1_0091": {},
+ "cocodev1_0092": {},
+ "cocodev1_0093": {
+  "table": {
+   "cem": "a group of people are sitting at a restaurant.",
+   "cem_none": "a group of people sitting around a table with a pizza on it.",
+   "cem_prefix": "a group of people sitting at a restaurant."
+  }
+ },
+ "cocodev1_0094": {
+  "bed": {
+   "cem": "a woman is laying on a bed.",
+   "cem_none": "a woman is laying on a bed.",
+   "cem_prefix": "a woman is laying on a bed."
+  }
+ },
+ "cocodev1_0095": {
+  "cow": {
+   "cem": "a brown cow is looking at the camera.",
+   "cem_none": "a brown cow is standing next to a brown cow.",
+   "cem_prefix": "a brown cow is looking at the camera."
+  }
+ },
+ "cocodev1_0096": {},
+ "cocodev1_0097": {
+  "car": {
+   "cem": "a man is standing on the stairs next to a red and black train.",
+   "cem_none": "a red train car is parked on some stairs.",
+   "cem_prefix": "a man is standing on the stairs next to a red and black train."
+  }
+ },
+ "cocodev1_0098": {
+  "boat": {
+   "cem": "a little girl in a white dress is holding a white wheelbarrow.",
+   "cem_none": "a little girl in a white dress is holding a white wheelbarrow.",
+   "cem_prefix": "a little girl in a white dress is holding a white wheelbarrow."
+  }
+ },
+ "cocodev1_0099": {},
+ "cocodev1_0100": {
+  "elephant": {
+   "cem": "a group of people are sitting on top of their heads.",
+   "cem_none": "a group of elephants are standing in a line.",
+   "cem_prefix": "a group of people are sitting on top of their heads."
+  }
+ },
+ "cocodev1_0101": {
+  "cow": {
+   "cem": "a brown and white animal is standing in the grass.",
+   "cem_none": "a brown cow is standing in a field.",
+   "cem_prefix": "a brown and white animal is standing in the grass."
+  }
+ },
+ "cocodev1_0102": {},
+ "cocodev1_0103": {},
+ "cocodev1_0104": {
+  "surfboard": {
+   "cem": "a woman with a surfboard walking on a wooden bridge.",
+   "cem_none": "a woman with a surfboard walks on a pier.",
+   "cem_prefix": "a woman in a blue bathing suit is carrying a yellow surfboard."
+  }
+ },
+ "cocodev1_0105": {},
+ "cocodev1_0106": {
+  "motorcycle": {
+   "cem": "a man and a dog are sitting.",
+   "cem_none": "a man and a dog are sitting on a motorcycle.",
+   "cem_prefix": "a man sits with a white dog."
+  },
+  "dog": {
+   "cem": "a man is sitting on the back of a black and white animal.",
+   "cem_none": "a man and a dog are sitting on a motorcycle.",
+   "cem_prefix": "a man sits on a motorcycle."
+  }
+ },
+ "cocodev1_0107": {},
+ "cocodev1_0108": {},
+ "cocodev1_0109": {
+  "table": {
+   "cem": "a table with a plate of food and a glass of orange juice.",
+   "cem_none": "a table with plates of food and glasses of beer.",
+   "cem_prefix": "a table with a plate of food and a glass of orange juice."
+  }
+ },
+ "cocodev1_0110": {
+  "phone": {
+   "cem": "a person is taking a picture.",
+   "cem_none": "a closeup of a person holding a silver cellphone.",
+   "cem_prefix": "a person is taking a picture of a man."
+  }
+ },
+ "cocodev1_0111": {
+  "sign": {
+   "cem": "a stop sign in front of a body of water.",
+   "cem_none": "a stop sign in front of a crowded beach.",
+   "cem_prefix": "a stop sign in front of a body of water."
+  }
+ },
+ "cocodev1_0112": {},
+ "cocodev1_0113": {},
+ "cocodev1_0114": {},
+ "cocodev1_0115": {
+  "couch": {
+   "cem": "a woman is sitting on a couch on the side of the road.",
+   "cem_none": "a woman is sitting on a couch on the side of the road.",
+   "cem_prefix": "a woman is sitting on a couch on the side of the road."
+  }
+ },
+ "cocodev1_0116": {},
+ "cocodev1_0117": {},
+ "cocodev1_0118": {},
+ "cocodev1_0119": {},
+ "cocodev1_0120": {},
+ "cocodev1_0121": {},
+ "cocodev1_0122": {
+  "car": {
+   "cem": "a group of cars are parked in a parking lot.",
+   "cem_none": "a white car is stopped at a traffic light.",
+   "cem_prefix": "a group of cars are parked in a parking lot."
+  }
+ },
+ "cocodev1_0123": {
+  "horse": {
+   "cem": "two men in blue and red uniforms.",
+   "cem_none": "two white horses wearing blue and red uniforms.",
+   "cem_prefix": "two men in blue and red uniforms."
+  }
+ },
+ "cocodev1_0124": {
+  "table": {
+   "cem": "a closeup of a white piece of paper with a white piece of paper in the background.",
+   "cem_none": "a closeup of a piece of paper and a knife on a table.",
+   "cem_prefix": "a closeup of a white piece of paper with a white piece of paper in the background."
+  }
+ },
+ "cocodev1_0125": {},
+ "cocodev1_0126": {},
+ "cocodev1_0127": {
+  "cat": {
+   "cem": "a black and white animal is drinking out of a white and green colored cup.",
+   "cem_none": "a black and white cat drinks from a white cup.",
+   "cem_prefix": "a black and white animal is drinking out of a white and green colored cup."
+  },
+  "cup": {
+   "cem": "a black and white cat is standing.",
+   "cem_none": "a black and white cat drinks from a white cup.",
+   "cem_prefix": "a black and white cat drinks."
+  }
+ },
+ "cocodev1_0128": {},
+ "cocodev1_0129": {},
+ "cocodev1_0130": {
+  "bus": {
+   "cem": "a blue and white bus is parked in a parking lot.",
+   "cem_none": "a blue and white bus is parked in a parking lot.",
+   "cem_prefix": "a blue and white bus is parked in a parking lot."
+  }
+ },
+ "cocodev1_0131": {
+  "bench": {
+   "cem": "a wooden bench and a window.",
+   "cem_none": "a wooden bench with a window in the background.",
+   "cem_prefix": "a wooden bench and a window."
+  }
+ },
+ "cocodev1_0132": {
+  "kite": {
+   "cem": "a girl in a blue shirt is flying a pink and white striped kite.",
+   "cem_none": "a girl in a blue shirt is flying a kite.",
+   "cem_prefix": "a girl is flying a kite on a grassy hill."
+  }
+ },
+ "cocodev1_0133": {},
+ "cocodev1_0134": {},
+ "cocodev1_0135": {
+  "couch": {
+   "cem": "a living room with a brown and brown area rug.",
+   "cem_none": "a living room with two couches and a rug.",
+   "cem_prefix": "a living room with a brown and brown area rug."
+  }
+ },
+ "cocodev1_0136": {
+  "boat": {
+   "cem": "a large white boat is in the middle of a body of water.",
+   "cem_none": "a large white boat is in the middle of the water with mountains in the background.",
+   "cem_prefix": "a large white boat is in the middle of a body of water."
+  }
+ },
+ "cocodev1_0137": {
+  "elephant": {
+   "cem": "a group of large grey and brown colored animals are standing in a dry grassy area.",
+   "cem_none": "a group of elephants are standing in a dry field.",
+   "cem_prefix": "a group of large grey and brown colored standing in a dry field."
+  }
+ },
+ "cocodev1_0138": {
+  "bird": {
+   "cem": "a black and white face is on the face of a brick structure.",
+   "cem_none": "a black bird is sitting on the face of a brick building.",
+   "cem_prefix": "a black and white face is on the face of a brick structure."
+  }
+ },
+ "cocodev1_0139": {},
+ "cocodev1_0140": {},
+ "cocodev1_0141": {
+  "train": {
+   "cem": "a yellow and green train is coming down the tracks.",
+   "cem_none": "a yellow and green train is coming down the tracks.",
+   "cem_prefix": "a yellow and green train is coming down the tracks."
+  }
+ },
+ "cocodev1_0142": {},
+ "cocodev1_0143": {},
+ "cocodev1_0144": {
+  "cat": {
+   "cem": "a black and white picture of a living room.",
+   "cem_none": "a black and white cat is laying on a chair in a living room.",
+   "cem_prefix": "a black and white picture of a living room."
+  },
+  "chair": {
+   "cem": "a black and white picture of a living room.",
+   "cem_none": "a black and white cat is laying on a chair in a living room.",
+   "cem_prefix": "a black and white cat is laying."
+  }
+ },
+ "cocodev1_0145": {
+  "cat": {
+   "cem": "a brown and white cat is walking.",
+   "cem_none": "a brown cat sniffs a red apple.",
+   "cem_prefix": "a brown and white cat is walking."
+  }
+ },
+ "cocodev1_0146": {},
+ "cocodev1_0147": {
+  "horse": {
+   "cem": "a group of people on horseback are walking along the shore.",
+   "cem_none": "a group of people are riding horses on the beach.",
+   "cem_prefix": "a group of people on horseback are walking along the shore."
+  }
+ },
+ "cocodev1_0148": {
+  "car": {
+   "cem": "a group of people stand in the rain.",
+   "cem_none": "a group of people stand around a car with bicycles on top.",
+   "cem_prefix": "a group of people stand in the rain."
+  },
+  "bicycle": {
+   "cem": "a group of people stand in the rain.",
+   "cem_none": "a group of people stand around a car with bicycles on top.",
+   "cem_prefix": "a group of people stand around a car."
+  }
+ },
+ "cocodev1_0149": {},
+ "cocodev1_0150": {
+  "table": {
+   "cem": "a woman in a white t - shirt is sitting at a restaurant.",
+   "cem_none": "a woman in a white shirt is sitting at a table with a sandwich.",
+   "cem_prefix": "a woman in a white shirt is sitting at a restaurant."
+  }
+ },
+ "cocodev1_0151": {
+  "table": {
+   "cem": "a man in a green shirt is sitting at a table with a birthday cake.",
+   "cem_none": "a man in a green shirt is sitting at a table with a birthday cake.",
+   "cem_prefix": "a man in a green shirt is sitting at a table with a birthday cake."
+  }
+ },
+ "cocodev1_0152": {
+  "cow": {
+   "cem": "a group of people are walking on the beach.",
+   "cem_none": "two cows are laying on the beach.",
+   "cem_prefix": "a group of people are walking on the beach."
+  }
+ },
+ "cocodev1_0153": {},
+ "cocodev1_0154": {},
+ "cocodev1_0155": {
+  "table": {
+   "cem": "a woman sits at a table with a plate of pasta and a glass of orange juice.",
+   "cem_none": "a woman sits at a table with a plate of pasta and a glass of orange juice.",
+   "cem_prefix": "a woman sits at a table with a plate of pasta."
+  }
+ },
+ "cocodev1_0156": {},
+ "cocodev1_0157": {
+  "dog": {
+   "cem": "a black and white are running in a park.",
+   "cem_none": "a black and white dog runs through a park.",
+   "cem_prefix": "a black and white are running in a park."
+  }
+ },
+ "cocodev1_0158": {
+  "train": {
+   "cem": "a blue and red passenger train.",
+   "cem_none": "a blue and red train sits at a train station.",
+   "cem_prefix": "a blue and red passenger train."
+  }
+ },
+ "cocodev1_0159": {
+  "bicycle": {
+   "cem": "a man in a yellow shirt is riding a blue and white striped bicycle.",
+   "cem_none": "a man in a yellow shirt is riding a bicycle.",
+   "cem_prefix": "a man in a yellow shirt is riding a blue and white bike."
+  }
+ },
+ "cocodev1_0160": {
+  "elephant": {
+   "cem": "a group of animals are standing in a grassy area.",
+   "cem_none": "a group of wild animals graze in the brush.",
+   "cem_prefix": "a group of animals are standing in a grassy area."
+  }
+ },
+ "cocodev1_0161": {},
+ "cocodev1_0162": {
+  "car": {
+   "cem": "a car is parked in front of a red brick building.",
+   "cem_none": "a pile of luggage sits in the back of a truck.",
+   "cem_prefix": "a car is parked in front of a red brick building."
+  }
+ },
+ "cocodev1_0163": {},
+ "cocodev1_0164": {},
+ "cocodev1_0165": {
+  "kite": {
+   "cem": "a group of people are walking.",
+   "cem_none": "a group of people are flying kites on a cloudy day.",
+   "cem_prefix": "a group of people are flying kites."
+  }
+ },
+ "cocodev1_0166": {
+  "airplane": {
+   "cem": "a small orange and blue airplane is in the air.",
+   "cem_none": "a yellow and blue plane is flying in the air.",
+   "cem_prefix": "a small orange and blue airplane is in the air."
+  }
+ },
+ "cocodev1_0167": {},
+ "cocodev1_0168": {},
+ "cocodev1_0169": {},
+ "cocodev1_0170": {},
+ "cocodev1_0171": {},
+ "cocodev1_0172": {},
+ "cocodev1_0173": {},
+ "cocodev1_0174": {
+  "dog": {
+   "cem": "a black and white looking up.",
+   "cem_none": "a black and white dog looks up at a cup of coffee.",
+   "cem_prefix": "a black and white looking up."
+  },
+  "cup": {
+   "cem": "a black and white dog looks up at a white cup.",
+   "cem_none": "a black and white dog looks up at a cup of coffee.",
+   "cem_prefix": "a black and white dog is looking up."
+  }
+ },
+ "cocodev1_0175": {
+  "bed": {
+   "cem": "a bedroom with a large bed and a sliding glass door.",
+   "cem_none": "a bedroom with a large bed and a sliding glass door.",
+   "cem_prefix": "a bedroom with a large bed and a sliding glass door."
+  }
+ },
+ "cocodev1_0176": {
+  "horse": {
+   "cem": "two horses are standing in a grassy field.",
+   "cem_none": "two horses stand in a field.",
+   "cem_prefix": "two horses are standing in a grassy field."
+  }
+ },
+ "cocodev1_0177": {
+  "cat": {
+   "cem": "a black cat is sitting.",
+   "cem_none": "a black cat sits on a bench.",
+   "cem_prefix": "a black cat is sitting."
+  },
+  "bench": {
+   "cem": "a black cat sits.",
+   "cem_none": "a black cat sits on a bench.",
+   "cem_prefix": "a black cat sits."
+  }
+ },
+ "cocodev1_0178": {},
+ "cocodev1_0179": {
+  "car": {
+   "cem": "a red and blue tow truck is parked on the side of the road.",
+   "cem_none": "a red car is being towed on a flatbed truck.",
+   "cem_prefix": "a red and blue tow truck is parked on the side of the road."
+  },
+  "truck": {
+   "cem": "a red car is being towed.",
+   "cem_none": "a red car is being towed on a flatbed truck.",
+   "cem_prefix": "a red car is being towed."
+  }
+ },
+ "cocodev1_0180": {
+  "car": {
+   "cem": "a man is riding a scooter down a city street.",
+   "cem_none": "a white car is driving down a city street.",
+   "cem_prefix": "a man is riding a scooter down a city street."
+  }
+ },
+ "cocodev1_0181": {},
+ "cocodev1_0182": {
+  "bed": {
+   "cem": "a little girl is sitting.",
+   "cem_none": "a little girl is sitting on a bed.",
+   "cem_prefix": "a little girl is sitting in a bedroom."
+  }
+ },
+ "cocodev1_0183": {},
+ "cocodev1_0184": {
+  "train": {
+   "cem": "a yellow and red passenger train.",
+   "cem_none": "a yellow and red train is at a train station.",
+   "cem_prefix": "a yellow and red passenger train."
+  }
+ },
+ "cocodev1_0185": {
+  "phone": {
+   "cem": "a pile of old and new electronic devices.",
+   "cem_none": "a pile of old cellphones sitting on top of a table.",
+   "cem_prefix": "a pile of silver and black electronic devices."
+  },
+  "table": {
+   "cem": "a pile of electronic devices.",
+   "cem_none": "a pile of old cellphones sitting on top of a table.",
+   "cem_prefix": "a pile of old cellphones."
+  }
+ },
+ "cocodev1_0186": {
+  "truck": {
+   "cem": "a large group of trucks are parked in a parking lot.",
+   "cem_none": "a lot of trucks are parked in a parking lot.",
+   "cem_prefix": "a lot of trucks are parked in a parking lot."
+  }
+ },
+ "cocodev1_0187": {},
+ "cocodev1_0188": {},
+ "cocodev1_0189": {},
+ "cocodev1_0190": {
+  "frisbee": {
+   "cem": "a group of men are playing frisbee in a grassy field.",
+   "cem_none": "a group of men playing frisbee.",
+   "cem_prefix": "three men are playing frisbee in a grassy field."
+  }
+ },
+ "cocodev1_0191": {},
+ "cocodev1_0192": {
+  "car": {
+   "cem": "a man is standing in front of a yellow and green colored vehicle.",
+   "cem_none": "a yellow and red van is parked in a parking lot.",
+   "cem_prefix": "a man is standing in front of a yellow and green colored vehicle."
+  }
+ },
+ "cocodev1_0193": {
+  "horse": {
+   "cem": "a man wearing a red beret is sitting.",
+   "cem_none": "a man is riding a white horse.",
+   "cem_prefix": "a man is sitting."
+  }
+ },
+ "cocodev1_0194": {
+  "frisbee": {
+   "cem": "a group of men are playing soccer.",
+   "cem_none": "a group of men playing frisbee.",
+   "cem_prefix": "a group of men are playing soccer."
+  }
+ },
+ "cocodev1_0195": {},
+ "cocodev1_0196": {
+  "dog": {
+   "cem": "a black and white and brown are laying.",
+   "cem_none": "a black and white dog and a brown and white dog laying on a blue blanket.",
+   "cem_prefix": "a black and white and brown are laying."
+  },
+  "bed": {
+   "cem": "a black and white dog and a brown and white dog.",
+   "cem_none": "a black and white dog and a brown and white dog laying on a blue blanket.",
+   "cem_prefix": "a black and white dog and a brown and white dog."
+  }
+ },
+ "cocodev1_0197": {
+  "ski": {
+   "cem": "a man crouches in the snow.",
+   "cem_none": "a man in a black jacket is kneeling in the snow.",
+   "cem_prefix": "a man in a black jacket is kneeling in the snow."
+  }
+ },
+ "cocodev1_0198": {
+  "cat": {
+   "cem": "a grey and white cat is standing on the carpet.",
+   "cem_none": "a grey and white cat is standing under a table.",
+   "cem_prefix": "a grey and white cat is standing on the carpet."
+  },
+  "table": {
+   "cem": "a grey and white cat is standing.",
+   "cem_none": "a grey and white cat is standing under a table.",
+   "cem_prefix": "a grey and white cat is standing."
+  }
+ },
+ "cocodev1_0199": {
+  "bicycle": {
+   "cem": "a bicycle is parked on the side of a street.",
+   "cem_none": "a bicycle is parked on the side of a bridge.",
+   "cem_prefix": "a bicycle is parked on the side of a street."
+  }
+ },
+ "cocodev1_0200": {
+  "airplane": {
+   "cem": "a plane is flying over a body of water.",
+   "cem_none": "a plane is flying over the ocean.",
+   "cem_prefix": "a plane is flying over a body of water."
+  }
+ },
+ "cocodev1_0201": {},
+ "cocodev1_0202": {},
+ "cocodev1_0203": {},
+ "cocodev1_0204": {},
+ "cocodev1_0205": {
+  "car": {
+   "cem": "a group of people stand in a grassy area.",
+   "cem_none": "an old car is parked on the grass.",
+   "cem_prefix": "a group of people stand in a grassy area."
+  }
+ },
+ "cocodev1_0206": {
+  "bird": {
+   "cem": "a brown and white animal is sitting.",
+   "cem_none": "a white and brown bird is sitting on a tree branch.",
+   "cem_prefix": "a brown and white animal is sitting."
+  }
+ },
+ "cocodev1_0207": {
+  "bench": {
+   "cem": "an old man sits on a bench overlooking the ocean.",
+   "cem_none": "an old man sitting on a bench looking at the water.",
+   "cem_prefix": "a man sitting on a bench looking at the ocean."
+  }
+ },
+ "cocodev1_0208": {},
+ "cocodev1_0209": {},
+ "cocodev1_0210": {},
+ "cocodev1_0211": {
+  "cat": {
+   "cem": "a gray and white striped brown and white striped brown and white striped brown and white striped brown and white striped brown and white striped brown and white striped striped",
+   "cem_none": "a gray cat is sniffing a piece of bread on a table.",
+   "cem_prefix": "a gray and white striped brown and white striped brown and white striped brown and white striped brown and white striped brown and white striped brown and white striped striped"
+  }
+ },
+ "cocodev1_0212": {},
+ "cocodev1_0213": {
+  "train": {
+   "cem": "a black and red train is passing by a large building.",
+   "cem_none": "a black and red train is passing by a building.",
+   "cem_prefix": "a black and red train is passing by a large building."
+  }
+ },
+ "cocodev1_0214": {
+  "table": {
+   "cem": "a woman in a pink and white striped shirt is sitting.",
+   "cem_none": "a woman sits at a table with plates of food and drinks.",
+   "cem_prefix": "a woman is sitting at a table with a plate of food."
+  }
+ },
+ "cocodev1_0215": {},
+ "cocodev1_0216": {},
+ "cocodev1_0217": {},
+ "cocodev1_0218": {
+  "cat": {
+   "cem": "a cat and a dog are playing together in the grass.",
+   "cem_none": "a cat and a dog are playing together in the grass.",
+   "cem_prefix": "a cat and a dog are playing together in the grass."
+  },
+  "dog": {
+   "cem": "a brown and black are playing together in the grass.",
+   "cem_none": "a cat and a dog are playing together in the grass.",
+   "cem_prefix": "a cat is playing in the grass."
+  }
+ },
+ "cocodev1_0219": {},
+ "cocodev1_0220": {},
+ "cocodev1_0221": {
+  "cow": {
+   "cem": "two brown and black cows are standing.",
+   "cem_none": "a black cow and a brown cow in a fenced in area.",
+   "cem_prefix": "two brown and black cows are standing."
+  }
+ },
+ "cocodev1_0222": {},
+ "cocodev1_0223": {
+  "frisbee": {
+   "cem": "a man in a white t - shirt is throwing a red and blue frisbee.",
+   "cem_none": "a man in a white t - shirt is throwing a frisbee.",
+   "cem_prefix": "a man in a white shirt and red shorts is throwing a white frisbee."
+  }
+ },
+ "cocodev1_0224": {
+  "airplane": {
+   "cem": "a group of people stand on a dock.",
+   "cem_none": "a group of people are boarding a plane.",
+   "cem_prefix": "a group of people standing on a dock."
+  }
+ },
+ "cocodev1_0225": {
+  "surfboard": {
+   "cem": "a man is standing on a surfboard in the ocean.",
+   "cem_none": "a shirtless man paddles a surfboard in the ocean.",
+   "cem_prefix": "a shirtless man paddles on the ocean."
+  }
+ },
+ "cocodev1_0226": {
+  "bus": {
+   "cem": "a white and green bus is parked in front of a building.",
+   "cem_none": "a bus is parked in front of a building.",
+   "cem_prefix": "a white and green bus is parked in front of a building."
+  }
+ },
+ "cocodev1_0227": {},
+ "cocodev1_0228": {},
+ "cocodev1_0229": {},
+ "cocodev1_0230": {
+  "sign": {
+   "cem": "a red and white stop sign with graffiti written on it.",
+   "cem_none": "a red stop sign with graffiti written on it.",
+   "cem_prefix": "a red and white stop sign with graffiti written on it."
+  }
+ },
+ "cocodev1_0231": {},
+ "cocodev1_0232": {},
+ "cocodev1_0233": {
+  "couch": {
+   "cem": "a living room with a flat screen tv and a red area rug.",
+   "cem_none": "a living room with a couch and a flat screen tv.",
+   "cem_prefix": "a living room with a flat screen tv and a red area rug."
+  }
+ },
+ "cocodev1_0234": {},
+ "cocodev1_0235": {},
+ "cocodev1_0236": {},
+ "cocodev1_0237": {},
+ "cocodev1_0238": {
+  "airplane": {
+   "cem": "a small white and blue airplane is parked.",
+   "cem_none": "a small plane sits parked on a parking lot.",
+   "cem_prefix": "a small white and blue airplane is parked."
+  }
+ },
+ "cocodev1_0239": {},
+ "cocodev1_0240": {},
+ "cocodev1_0241": {
+  "motorcycle": {
+   "cem": "a black motorcycle is parked on the side of the road.",
+   "cem_none": "a black motorcycle is parked on the side of the road.",
+   "cem_prefix": "a black motorcycle is parked on the side of the road."
+  }
+ },
+ "cocodev1_0242": {
+  "phone": {
+   "cem": "a man in a green sweater is looking at his cellphone.",
+   "cem_none": "a man in a green sweater is looking at his cellphone.",
+   "cem_prefix": "a man in a green shirt is looking at his cellphone."
+  }
+ },
+ "cocodev1_0243": {
+  "book": {
+   "cem": "a teddy is sitting on a red and blue plaid blanket.",
+   "cem_none": "a teddy bear is sitting on a bed with a book in its lap.",
+   "cem_prefix": "a teddy bear is sitting on a red and blue plaid blanket."
+  },
+  "bed": {
+   "cem": "a teddy bear is sitting.",
+   "cem_none": "a teddy bear is sitting on a bed with a book in its lap.",
+   "cem_prefix": "a teddy bear is reading a book."
+  }
+ },
+ "cocodev1_0244": {},
+ "cocodev1_0245": {
+  "airplane": {
+   "cem": "a white and red airplane is flying in the blue sky.",
+   "cem_none": "a white and red airplane is flying in the blue sky.",
+   "cem_prefix": "a white and red airplane is flying in the blue sky."
+  }
+ },
+ "cocodev1_0246": {},
+ "cocodev1_0247": {
+  "bench": {
+   "cem": "a park with a park bench.",
+   "cem_none": "a park bench sits in the shade of a tree.",
+   "cem_prefix": "a park with a park bench."
+  }
+ },
+ "cocodev1_0248": {
+  "table": {
+   "cem": "a bowl of apples and a bunch of bananas.",
+   "cem_none": "a bowl of apples and bananas on a table.",
+   "cem_prefix": "a bowl of apples and bananas."
+  }
+ },
+ "cocodev1_0249": {},
+ "cocodev1_0250": {},
+ "cocodev1_0251": {
+  "umbrella": {
+   "cem": "a woman with a white umbrella is walking down the street.",
+   "cem_none": "a woman with a white umbrella is crossing the street.",
+   "cem_prefix": "a woman with a white umbrella is walking down the street."
+  }
+ },
+ "cocodev1_0252": {
+  "cat": {
+   "cem": "a black and a brown are watching a movie.",
+   "cem_none": "a black cat watches a movie on a tv screen.",
+   "cem_prefix": "a black and a brown are watching a movie."
+  }
+ },
+ "cocodev1_0253": {},
+ "cocodev1_0254": {},
+ "cocodev1_0255": {},
+ "cocodev1_0256": {
+  "elephant": {
+   "cem": "a group of large grey and small grey elephants are standing in a grassy area.",
+   "cem_none": "a group of elephants are standing in a grassy area.",
+   "cem_prefix": "a group of large grey and small grey elephants are standing in a grassy area."
+  }
+ },
+ "cocodev1_0257": {
+  "racket": {
+   "cem": "a man with a white hat is holding a red and black tennis racket.",
+   "cem_none": "a man with a white hat and white shirt is holding a tennis racket.",
+   "cem_prefix": "a man in a white hat and white shirt is holding a tennis racket."
+  }
+ },
+ "cocodev1_0258": {
+  "dog": {
+   "cem": "a group of people stand.",
+   "cem_none": "a group of people and a dog in a grocery store.",
+   "cem_prefix": "a group of people in a grocery store."
+  }
+ },
+ "cocodev1_0259": {},
+ "cocodev1_0260": {},
+ "cocodev1_0261": {
+  "skateboard": {
+   "cem": "a young boy wearing a blue, red, and green plaidered jacket.",
+   "cem_none": "a little boy in a plaid coat is riding a green skateboard.",
+   "cem_prefix": "a young boy in a blue red and purple plaid coat rides a green and yellow rollerblade."
+  }
+ },
+ "cocodev1_0262": {},
+ "cocodev1_0263": {
+  "table": {
+   "cem": "a bunch of tools sitting on top of a wooden surface.",
+   "cem_none": "a bunch of tools are laid out on a table.",
+   "cem_prefix": "a bunch of tools are laid out."
+  }
+ },
+ "cocodev1_0264": {},
+ "cocodev1_0265": {
+  "train": {
+   "cem": "a group of people are sitting.",
+   "cem_none": "a group of people sitting on a subway train.",
+   "cem_prefix": "a group of people sitting."
+  }
+ },
+ "cocodev1_0266": {},
+ "cocodev1_0267": {},
+ "cocodev1_0268": {},
+ "cocodev1_0269": {},
+ "cocodev1_0270": {
+  "chair": {
+   "cem": "a brown teddy wearing a red and white striped red and white striped red and white striped red and white striped red and white striped red and white striped striped",
+   "cem_none": "a brown teddy bear wearing a red bow sits on a wickered chair.",
+   "cem_prefix": "a brown teddy bear wearing a red bow sits."
+  }
+ },
+ "cocodev1_0271": {},
+ "cocodev1_0272": {
+  "motorcycle": {
+   "cem": "a woman is sitting on a pink and black colored motorcycle.",
+   "cem_none": "a woman rides a red scooter down a city street.",
+   "cem_prefix": "a woman is sitting on a pink and black colored motorcycle."
+  }
+ },
+ "cocodev1_0273": {
+  "ball": {
+   "cem": "a group of children playing soccer.",
+   "cem_none": "a girl in a green and white uniform is running after a soccer ball.",
+   "cem_prefix": "a girl in a green and white uniform is running after a soccer ball."
+  }
+ },
+ "cocodev1_0274": {
+  "ball": {
+   "cem": "a woman in a white uniform is kicking a soccer.",
+   "cem_none": "a woman in a white uniform kicks a soccer ball.",
+   "cem_prefix": "a woman in a white uniform kicks a soccer."
+  }
+ },
+ "cocodev1_0275": {
+  "couch": {
+   "cem": "a living room with a brown couch and a brown television set.",
+   "cem_none": "a living room with a brown couch and a brown television set.",
+   "cem_prefix": "a living room with a brown couch and a brown television set."
+  }
+ },
+ "cocodev1_0276": {
+  "umbrella": {
+   "cem": "a little boy is walking in the rain.",
+   "cem_none": "a little boy is walking in the rain with an umbrella.",
+   "cem_prefix": "a little boy is walking in the rain."
+  }
+ },
+ "cocodev1_0277": {},
+ "cocodev1_0278": {},
+ "cocodev1_0279": {},
+ "cocodev1_0280": {},
+ "cocodev1_0281": {
+  "cat": {
+   "cem": "a black and white cat is sitting on a blue carpeted area.",
+   "cem_none": "a cat sits on a desk in front of a computer screen.",
+   "cem_prefix": "a black and white cat is sitting on a blue carpeted area."
+  }
+ },
+ "cocodev1_0282": {},
+ "cocodev1_0283": {
+  "table": {
+   "cem": "a man in a black jacket is sitting.",
+   "cem_none": "a man in a black jacket is sitting at a table with a box of donuts.",
+   "cem_prefix": "a man in a black jacket is sitting."
+  }
+ },
+ "cocodev1_0284": {},
+ "cocodev1_0285": {},
+ "cocodev1_0286": {
+  "motorcycle": {
+   "cem": "a man is standing next to a row of other motorcycles.",
+   "cem_none": "two motorcycles are parked in a parking lot.",
+   "cem_prefix": "a man is standing next to a row of other motorcycles."
+  }
+ },
+ "cocodev1_0287": {},
+ "cocodev1_0288": {},
+ "cocodev1_0289": {},
+ "cocodev1_0290": {},
+ "cocodev1_0291": {},
+ "cocodev1_0292": {},
+ "cocodev1_0293": {
+  "cow": {
+   "cem": "a white and a black dog are standing in front of a snowy peak.",
+   "cem_none": "two white cows stand on a grassy hill.",
+   "cem_prefix": "a white and a black dog are standing in front of a snowy peak."
+  }
+ },
+ "cocodev1_0294": {},
+ "cocodev1_0295": {
+  "motorcycle": {
+   "cem": "a black and blue motorcycle is parked in a parking lot.",
+   "cem_none": "a blue and black motorcycle parked in a parking lot.",
+   "cem_prefix": "a black and blue motorcycle is parked in a parking lot."
+  }
+ },
+ "cocodev1_0296": {},
+ "cocodev1_0297": {
+  "car": {
+   "cem": "a man is crossing a busy city street.",
+   "cem_none": "a black car is stopped at a red light.",
+   "cem_prefix": "a man is crossing a busy city street."
+  }
+ },
+ "cocodev1_0298": {},
+ "cocodev1_0299": {},
+ "cocodev1_0300": {
+  "car": {
+   "cem": "a man and a woman are standing.",
+   "cem_none": "a man and a woman are standing in front of a car.",
+   "cem_prefix": "a man and a woman standing."
+  }
+ },
+ "cocodev1_0301": {},
+ "cocodev1_0302": {
+  "cat": {
+   "cem": "a woman is sitting on the floor.",
+   "cem_none": "a woman is kissing a black cat.",
+   "cem_prefix": "a woman is kissing a black cat."
+  }
+ },
+ "cocodev1_0303": {},
+ "cocodev1_0304": {
+  "bird": {
+   "cem": "a small bird sits on top of a bunch of green and purple unriped bananas.",
+   "cem_none": "a bird sits on top of a bunch of bananas.",
+   "cem_prefix": "a small bird sits on top of a bunch of green and purple unriped bananas."
+  }
+ },
+ "cocodev1_0305": {},
+ "cocodev1_0306": {
+  "dog": {
+   "cem": "a small brown and white animal is sitting on a green cushion.",
+   "cem_none": "a dog is sitting on a green couch.",
+   "cem_prefix": "a small brown and white animal is sitting on a green cushion."
+  },
+  "couch": {
+   "cem": "a dog is sitting on a green couch.",
+   "cem_none": "a dog is sitting on a green couch.",
+   "cem_prefix": "a dog is sitting on the back of a green couch."
+  }
+ },
+ "cocodev1_0307": {
+  "table": {
+   "cem": "a man and woman pose for a picture.",
+   "cem_none": "a man and a woman are sitting at a table with plates of food.",
+   "cem_prefix": "a man and a woman pose for a picture."
+  }
+ },
+ "cocodev1_0308": {
+  "bus": {
+   "cem": "a white bus is parked on a city street.",
+   "cem_none": "a white bus with numbers is parked in a parking lot.",
+   "cem_prefix": "a white bus is parked on a city street."
+  }
+ },
+ "cocodev1_0309": {
+  "boat": {
+   "cem": "a boat sits on the shore at sunset.",
+   "cem_none": "a boat sits on the shore at sunset.",
+   "cem_prefix": "a boat sits on the shore at sunset."
+  }
+ },
+ "cocodev1_0310": {},
+ "cocodev1_0311": {
+  "train": {
+   "cem": "a man and a woman hold up a banner.",
+   "cem_none": "a man and a woman hold up a banner.",
+   "cem_prefix": "a man and a woman hold up a sign."
+  }
+ },
+ "cocodev1_0312": {
+  "bird": {
+   "cem": "a brown and white colored bird is standing.",
+   "cem_none": "a brown and white bird is landing its wings.",
+   "cem_prefix": "a brown and white colored bird is standing."
+  }
+ },
+ "cocodev1_0313": {
+  "bus": {
+   "cem": "a double decker bus is driving down a city street.",
+   "cem_none": "a red, white, and blue double decker bus is driving down a city street.",
+   "cem_prefix": "a double decker bus is driving down a city street."
+  }
+ },
+ "cocodev1_0314": {
+  "umbrella": {
+   "cem": "a person is walking in the snow.",
+   "cem_none": "a person with an umbrella walks in the snow.",
+   "cem_prefix": "a person is walking in the snow."
+  }
+ },
+ "cocodev1_0315": {
+  "table": {
+   "cem": "a woman is sitting at a restaurant.",
+   "cem_none": "a woman is sitting at a table with a plate of food.",
+   "cem_prefix": "a woman in a blue shirt is sitting."
+  }
+ },
+ "cocodev1_0316": {},
+ "cocodev1_0317": {
+  "surfboard": {
+   "cem": "a girl in a blue wetsuit rides a white surfboard.",
+   "cem_none": "a girl in a wetsuit rides a wave.",
+   "cem_prefix": "a woman in a blue wetsuit is surfing."
+  }
+ },
+ "cocodev1_0318": {
+  "horse": {
+   "cem": "a man in a red uniform is riding.",
+   "cem_none": "a man in a red uniform is riding a brown horse.",
+   "cem_prefix": "a man in a red uniform is riding."
+  }
+ },
+ "cocodev1_0319": {},
+ "cocodev1_0320": {},
+ "cocodev1_0321": {
+  "table": {
+   "cem": "a blue and white striped carpeted area with a blue and white striped carpeted area.",
+   "cem_none": "a blue and white striped carpeted room with a blue and white striped carpeted floor and a blue and white patterned ceiling.",
+   "cem_prefix": "a blue and white striped table cloth is in the middle of a room."
+  }
+ },
+ "cocodev1_0322": {},
+ "cocodev1_0323": {
+  "dog": {
+   "cem": "two brown and white are playing.",
+   "cem_none": "two brown dogs are playing with each other.",
+   "cem_prefix": "two brown and white are playing."
+  }
+ },
+ "cocodev1_0324": {},
+ "cocodev1_0325": {
+  "train": {
+   "cem": "a passenger train sits at a platform.",
+   "cem_none": "a passenger train is pulling into a station.",
+   "cem_prefix": "a passenger train sits at a platform."
+  }
+ },
+ "cocodev1_0326": {},
+ "cocodev1_0327": {
+  "bed": {
+   "cem": "a closeup of a hospital bed.",
+   "cem_none": "a closeup of a hospital bed.",
+   "cem_prefix": "a hospital room with a bed and a sign on the wall."
+  }
+ },
+ "cocodev1_0328": {
+  "motorcycle": {
+   "cem": "a man and a woman pose for a picture.",
+   "cem_none": "a man and a woman pose for a picture.",
+   "cem_prefix": "a man and a woman pose for a picture."
+  }
+ },
+ "cocodev1_0329": {},
+ "cocodev1_0330": {
+  "truck": {
+   "cem": "a white truck is parked in a parking lot.",
+   "cem_none": "a white truck is parked in a parking lot.",
+   "cem_prefix": "a white truck is parked in a parking lot."
+  }
+ },
+ "cocodev1_0331": {
+  "bird": {
+   "cem": "two brown and white birds are standing on the sand.",
+   "cem_none": "two birds are standing on the sand.",
+   "cem_prefix": "two brown and white birds are standing on the sand."
+  }
+ },
+ "cocodev1_0332": {},
+ "cocodev1_0333": {},
+ "cocodev1_0334": {
+  "elephant": {
+   "cem": "a man is sitting on top of an elephant.",
+   "cem_none": "a man is sitting on top of an elephant.",
+   "cem_prefix": "a man in a red shirt is sitting."
+  }
+ },
+ "cocodev1_0335": {
+  "bicycle": {
+   "cem": "a red and white bike is parked.",
+   "cem_none": "a red bicycle is parked on the grass beside a body of water.",
+   "cem_prefix": "a red and white bike is parked."
+  }
+ },
+ "cocodev1_0336": {
+  "sign": {
+   "cem": "a red and white stop sign is in front of a white building.",
+   "cem_none": "a stop sign with graffiti on it is in front of a building.",
+   "cem_prefix": "a red and white stop sign is in front of a white building."
+  }
+ },
+ "cocodev1_0337": {},
+ "cocodev1_0338": {
+  "table": {
+   "cem": "a man and a woman are standing.",
+   "cem_none": "a man and a woman are sitting at a table with drinks.",
+   "cem_prefix": "a man and a woman are standing."
+  }
+ },
+ "cocodev1_0339": {
+  "chair": {
+   "cem": "a man in a red shirt is sitting.",
+   "cem_none": "a man in a red shirt is sitting in a chair.",
+   "cem_prefix": "a man in a red shirt is sitting."
+  }
+ },
+ "cocodev1_0340": {},
+ "cocodev1_0341": {
+  "couch": {
+   "cem": "a living room with a white sofa and a black floor lamp.",
+   "cem_none": "a living room with white leather couches and blue pillows.",
+   "cem_prefix": "a living room with a white couch and a black lamp."
+  }
+ },
+ "cocodev1_0342": {},
+ "cocodev1_0343": {},
+ "cocodev1_0344": {
+  "train": {
+   "cem": "a blue and white train is traveling down a city street.",
+   "cem_none": "a blue and white train is traveling down a city street.",
+   "cem_prefix": "a blue and white train is traveling down a city street."
+  }
+ },
+ "cocodev1_0345": {},
+ "cocodev1_0346": {
+  "dog": {
+   "cem": "a man is laying on the couch watching a television.",
+   "cem_none": "a dog is laying on the lap of a woman.",
+   "cem_prefix": "a man is laying on the couch watching a television."
+  }
+ },
+ "cocodev1_0347": {
+  "book": {
+   "cem": "a closeup of a watch and some books.",
+   "cem_none": "a closeup of a watch and some books.",
+   "cem_prefix": "a watch and some books."
+  },
+  "table": {
+   "cem": "a closeup of a watch and a book.",
+   "cem_none": "a closeup of a watch and some books.",
+   "cem_prefix": "a watch and some books."
+  }
+ },
+ "cocodev1_0348": {},
+ "cocodev1_0349": {
+  "table": {
+   "cem": "a group of people are sitting.",
+   "cem_none": "a group of people are sitting at a table in a restaurant.",
+   "cem_prefix": "a group of people are sitting."
+  }
+ },
+ "cocodev1_0350": {},
+ "cocodev1_0351": {},
+ "cocodev1_0352": {
+  "cat": {
+   "cem": "a cat drinking water.",
+   "cem_none": "a cat drinking water from a clear glass.",
+   "cem_prefix": "a cat drinking water."
+  }
+ },
+ "cocodev1_0353": {
+  "umbrella": {
+   "cem": "a woman is sitting on the beach.",
+   "cem_none": "a woman is sitting on the beach under an umbrella.",
+   "cem_prefix": "a woman is sitting on the beach."
+  }
+ },
+ "cocodev1_0354": {
+  "table": {
+   "cem": "a living room with a table and chairs.",
+   "cem_none": "a living room with a table and chairs.",
+   "cem_prefix": "a living room with a table and chairs."
+  },
+  "chair": {
+   "cem": "a living room with a table and chairs.",
+   "cem_none": "a living room with a table and chairs.",
+   "cem_prefix": "a living room with a table and chairs."
+  }
+ },
+ "cocodev1_0355": {
+  "bicycle": {
+   "cem": "a man with a green hat is sitting.",
+   "cem_none": "a man in a striped shirt is riding a bicycle.",
+   "cem_prefix": "a man in a striped shirt is sitting."
+  }
+ },
+ "cocodev1_0356": {},
+ "cocodev1_0357": {
+  "dog": {
+   "cem": "a black and white are laying on the ground.",
+   "cem_none": "a black and white dog with a pink frisbee in its mouth.",
+   "cem_prefix": "a black and white are laying on the ground."
+  }
+ },
+ "cocodev1_0358": {
+  "umbrella": {
+   "cem": "a woman with a polka dot umbrella.",
+   "cem_none": "a woman with a polka dot umbrella is standing on a dirt path.",
+   "cem_prefix": "a woman with a polka dot umbrella."
+  }
+ },
+ "cocodev1_0359": {},
+ "cocodev1_0360": {
+  "cow": {
+   "cem": "a group of brown and white cows are standing in a grassy field.",
+   "cem_none": "a group of cows are standing in a grassy field.",
+   "cem_prefix": "a group of brown and white cows are standing in a grassy field."
+  }
+ },
+ "cocodev1_0361": {},
+ "cocodev1_0362": {
+  "airplane": {
+   "cem": "a plane is flying in the sky.",
+   "cem_none": "an airplane is flying over a flag pole.",
+   "cem_prefix": "a plane is flying in the sky."
+  }
+ },
+ "cocodev1_0363": {
+  "bed": {
+   "cem": "a person is standing in the corner of a bedroom.",
+   "cem_none": "a bed with a black comforter and a wooden headboard.",
+   "cem_prefix": "a person is standing in the corner of a bedroom."
+  }
+ },
+ "cocodev1_0364": {
+  "phone": {
+   "cem": "a woman is talking.",
+   "cem_none": "a woman is talking on a cellphone.",
+   "cem_prefix": "a woman is smiling and talking."
+  }
+ },
+ "cocodev1_0365": {},
+ "cocodev1_0366": {
+  "kite": {
+   "cem": "a man and a woman are standing on the beach.",
+   "cem_none": "a man and a woman are standing on the beach with a kite in the air.",
+   "cem_prefix": "a man and a woman are standing on the beach and looking at the ocean."
+  }
+ },
+ "cocodev1_0367": {},
+ "cocodev1_0368": {
+  "couch": {
+   "cem": "a man sits in a public bathroom.",
+   "cem_none": "a man sits on a couch in a public bathroom.",
+   "cem_prefix": "a man sits in a public bathroom."
+  }
+ },
+ "cocodev1_0369": {},
+ "cocodev1_0370": {},
+ "cocodev1_0371": {},
+ "cocodev1_0372": {},
+ "cocodev1_0373": {
+  "bird": {
+   "cem": "a black and white standing in the water.",
+   "cem_none": "a black and white bird stands in shallow water.",
+   "cem_prefix": "a black and white standing in the water."
+  }
+ },
+ "cocodev1_0374": {},
+ "cocodev1_0375": {},
+ "cocodev1_0376": {
+  "bench": {
+   "cem": "a woman is sitting on a bench on a city street.",
+   "cem_none": "a woman is sitting on a bench on a city street.",
+   "cem_prefix": "a woman is sitting on a bench on a city street."
+  }
+ },
+ "cocodev1_0377": {},
+ "cocodev1_0378": {},
+ "cocodev1_0379": {},
+ "cocodev1_0380": {
+  "bat": {
+   "cem": "a boy in a red and white striped uniform is holding a black and white baseball.",
+   "cem_none": "a boy in a red shirt is holding a baseball bat.",
+   "cem_prefix": "a boy in a red shirt is playing baseball."
+  }
+ },
+ "cocodev1_0381": {},
+ "cocodev1_0382": {},
+ "cocodev1_0383": {
+  "train": {
+   "cem": "a man in a plaid shirt is standing next to a red and black train.",
+   "cem_none": "a man in a plaid shirt is standing next to a red and black train.",
+   "cem_prefix": "a man in a plaid shirt is standing."
+  }
+ },
+ "cocodev1_0384": {
+  "bottle": {
+   "cem": "a bottle of red wine and a pizza.",
+   "cem_none": "a bottle of wine and a pizza on a table.",
+   "cem_prefix": "a bottle of red wine and a pizza."
+  },
+  "table": {
+   "cem": "a bottle of red wine and a pizza.",
+   "cem_none": "a bottle of wine and a pizza on a table.",
+   "cem_prefix": "a bottle of wine and a pizza."
+  }
+ },
+ "cocodev1_0385": {},
+ "cocodev1_0386": {
+  "couch": {
+   "cem": "a living room with a view.",
+   "cem_none": "a living room with couches and a fireplace.",
+   "cem_prefix": "a living room with a fireplace and large windows."
+  }
+ },
+ "cocodev1_0387": {},
+ "cocodev1_0388": {},
+ "cocodev1_0389": {
+  "bird": {
+   "cem": "a small brown bird is hanging.",
+   "cem_none": "a brown bird is eating from a hanging bird feeder.",
+   "cem_prefix": "a small brown bird is hanging."
+  }
+ },
+ "cocodev1_0390": {
+  "surfboard": {
+   "cem": "a woman carrying a yellow and white surfboard.",
+   "cem_none": "a woman is carrying a surfboard on the beach.",
+   "cem_prefix": "a woman is carrying a yellow and white surfboard."
+  }
+ },
+ "cocodev1_0391": {},
+ "cocodev1_0392": {},
+ "cocodev1_0393": {},
+ "cocodev1_0394": {},
+ "cocodev1_0395": {},
+ "cocodev1_0396": {},
+ "cocodev1_0397": {},
+ "cocodev1_0398": {},
+ "cocodev1_0399": {},
+ "cocodev1_0400": {},
+ "cocodev1_0401": {
+  "bus": {
+   "cem": "a group of people are standing in front of a bus.",
+   "cem_none": "a group of people standing around a bus.",
+   "cem_prefix": "a group of people standing in front of a bus."
+  }
+ },
+ "cocodev1_0402": {},
+ "cocodev1_0403": {},
+ "cocodev1_0404": {
+  "kite": {
+   "cem": "a person is walking on the beach.",
+   "cem_none": "a man is flying a kite on the beach.",
+   "cem_prefix": "a man is flying a kite on the beach."
+  }
+ },
+ "cocodev1_0405": {},
+ "cocodev1_0406": {},
+ "cocodev1_0407": {
+  "horse": {
+   "cem": "a man is sitting on top of a horse.",
+   "cem_none": "a man is sitting on top of a horse.",
+   "cem_prefix": "a man is sitting on top of a horse."
+  }
+ },
+ "cocodev1_0408": {
+  "bird": {
+   "cem": "a boat is in the distance with two birds in the foreground.",
+   "cem_none": "two birds are standing on the shore of a body of water with a boat in the background.",
+   "cem_prefix": "a boat is in the distance with two birds in the foreground."
+  },
+  "boat": {
+   "cem": "a boat is in the distance and two birds are in the foreground.",
+   "cem_none": "two birds are standing on the shore of a body of water with a boat in the background.",
+   "cem_prefix": "three birds are standing in the water."
+  }
+ },
+ "cocodev1_0409": {
+  "bench": {
+   "cem": "a man and a woman sitting.",
+   "cem_none": "a man and a woman sitting on a bench with a dog.",
+   "cem_prefix": "a man and a woman sitting."
+  },
+  "dog": {
+   "cem": "a man and a woman sitting.",
+   "cem_none": "a man and a woman sitting on a bench with a dog.",
+   "cem_prefix": "a man and a woman sitting on a bench."
+  }
+ },
+ "cocodev1_0410": {},
+ "cocodev1_0411": {
+  "umbrella": {
+   "cem": "a group of people are walking.",
+   "cem_none": "a group of people are walking in a lobby with colorful umbrellas.",
+   "cem_prefix": "a group of people are walking."
+  }
+ },
+ "cocodev1_0412": {
+  "sign": {
+   "cem": "a woman stands in the snow.",
+   "cem_none": "a woman in a pink jacket is standing in front of a stop sign.",
+   "cem_prefix": "a woman in a pink jacket is standing in the snow."
+  }
+ },
+ "cocodev1_0413": {
+  "bench": {
+   "cem": "a bench in front of a building.",
+   "cem_none": "a bench sits outside a building.",
+   "cem_prefix": "a bench in front of a building."
+  }
+ },
+ "cocodev1_0414": {
+  "skateboard": {
+   "cem": "a toy man carrying a skateboard.",
+   "cem_none": "a toy figure carrying a skateboard.",
+   "cem_prefix": "a toy figure is carrying a skateboard."
+  }
+ },
+ "cocodev1_0415": {
+  "kite": {
+   "cem": "a man in an orange t - shirt is standing in a kitchen.",
+   "cem_none": "a man in an orange shirt is holding up a yellow kite.",
+   "cem_prefix": "a man in an orange shirt is standing in a kitchen."
+  }
+ },
+ "cocodev1_0416": {},
+ "cocodev1_0417": {
+  "kite": {
+   "cem": "two children are playing in a park.",
+   "cem_none": "two children are playing with a colorful kite.",
+   "cem_prefix": "two children play in a park."
+  }
+ },
+ "cocodev1_0418": {
+  "dog": {
+   "cem": "a dirty and untidy vehicle is parked in a parking lot.",
+   "cem_none": "a dirty car with a bunch of stuff in the back.",
+   "cem_prefix": "a dirty and untidy vehicle is parked in a parking lot."
+  },
+  "car": {
+   "cem": "a dog is sitting in the back of a vehicle.",
+   "cem_none": "a dirty car with a bunch of stuff in the back.",
+   "cem_prefix": "a white dog is sitting in the back of a brown vehicle."
+  }
+ },
+ "cocodev1_0419": {},
+ "cocodev1_0420": {},
+ "cocodev1_0421": {},
+ "cocodev1_0422": {},
+ "cocodev1_0423": {
+  "dog": {
+   "cem": "a black and white and brown are playing in the grass.",
+   "cem_none": "a brown and white dog is playing with a red frisbee.",
+   "cem_prefix": "a black and white and brown are playing in the grass."
+  },
+  "frisbee": {
+   "cem": "a brown and white dog with a red frisbee in its mouth.",
+   "cem_none": "a brown and white dog is playing with a red frisbee.",
+   "cem_prefix": "a brown and white dog is playing with a red and black frisbee."
+  }
+ },
+ "cocodev1_0424": {
+  "backpack": {
+   "cem": "a pile of equipment sits on a tiled floor.",
+   "cem_none": "a pile of backpacks and equipment sitting on a tiled floor.",
+   "cem_prefix": "a pile of equipment sits on a tiled floor."
+  }
+ },
+ "cocodev1_0425": {},
+ "cocodev1_0426": {},
+ "cocodev1_0427": {},
+ "cocodev1_0428": {},
+ "cocodev1_0429": {},
+ "cocodev1_0430": {},
+ "cocodev1_0431": {},
+ "cocodev1_0432": {
+  "boat": {
+   "cem": "a couple of small white and brown colored boats are anchored in a grassy area.",
+   "cem_none": "two boats are anchored in a grassy area.",
+   "cem_prefix": "there is a small boat in the water."
+  }
+ },
+ "cocodev1_0433": {},
+ "cocodev1_0434": {
+  "train": {
+   "cem": "a green train is parked in the background.",
+   "cem_none": "a train passes by a flower garden.",
+   "cem_prefix": "a green train is parked in the background."
+  }
+ },
+ "cocodev1_0435": {},
+ "cocodev1_0436": {},
+ "cocodev1_0437": {},
+ "cocodev1_0438": {},
+ "cocodev1_0439": {
+  "chair": {
+   "cem": "a living room with a chair and a rug.",
+   "cem_none": "a living room with a chair and a rug.",
+   "cem_prefix": "a room with a red carpet and a green chair."
+  }
+ },
+ "cocodev1_0440": {
+  "dog": {
+   "cem": "a fluffy brown and white furry animal.",
+   "cem_none": "a small dog is sticking its tongue out.",
+   "cem_prefix": "a fluffy brown and white furry animal."
+  }
+ },
+ "cocodev1_0441": {},
+ "cocodev1_0442": {
+  "cat": {
+   "cem": "a black and white striped cat is sitting.",
+   "cem_none": "a gray cat is sitting in the passenger seat of a car.",
+   "cem_prefix": "a black and white striped cat is sitting."
+  },
+  "car": {
+   "cem": "a black and white cat is sitting.",
+   "cem_none": "a gray cat is sitting in the passenger seat of a car.",
+   "cem_prefix": "a gray cat is sitting in the passenger seat."
+  }
+ },
+ "cocodev1_0443": {
+  "motorcycle": {
+   "cem": "a woman is sitting.",
+   "cem_none": "a woman sits on a red motorcycle.",
+   "cem_prefix": "a woman sits on a red motorcycle."
+  }
+ },
+ "cocodev1_0444": {},
+ "cocodev1_0445": {
+  "car": {
+   "cem": "a police officer is standing in the middle of the street.",
+   "cem_none": "a police car is parked on the side of the road.",
+   "cem_prefix": "a police officer is standing in the middle of the street."
+  }
+ },
+ "cocodev1_0446": {},
+ "cocodev1_0447": {},
+ "cocodev1_0448": {},
+ "cocodev1_0449": {
+  "cat": {
+   "cem": "a black cat is in the background.",
+   "cem_none": "a black cat is walking behind a row of colored eggs.",
+   "cem_prefix": "a black cat is in the background."
+  }
+ },
+ "cocodev1_0450": {
+  "surfboard": {
+   "cem": "three surfboards lying on the sand.",
+   "cem_none": "three surfboards lying on the sand.",
+   "cem_prefix": "three surfboards lying on the sand."
+  }
+ },
+ "cocodev1_0451": {},
+ "cocodev1_0452": {},
+ "cocodev1_0453": {
+  "cow": {
+   "cem": "a man wearing a cowboy hat is sitting.",
+   "cem_none": "a man in a cowboy hat kneels next to a brown and white cow.",
+   "cem_prefix": "a man in a cowboy hat is milking a large brown and white animal."
+  }
+ },
+ "cocodev1_0454": {},
+ "cocodev1_0455": {
+  "motorcycle": {
+   "cem": "a line of people are walking on a city street.",
+   "cem_none": "a row of motorcycles parked on a city street.",
+   "cem_prefix": "a row of black and silver colored motorcycles are parked on the side of the road."
+  }
+ },
+ "cocodev1_0456": {},
+ "cocodev1_0457": {},
+ "cocodev1_0458": {},
+ "cocodev1_0459": {
+  "bus": {
+   "cem": "a pink bus is parked on the side of the road.",
+   "cem_none": "a pink bus is parked on the side of the road.",
+   "cem_prefix": "a pink bus is parked on the side of the road."
+  }
+ },
+ "cocodev1_0460": {
+  "surfboard": {
+   "cem": "three men in wetsuits pose.",
+   "cem_none": "three men in wetsuits holding surfboards.",
+   "cem_prefix": "three men in wetsuits pose."
+  }
+ },
+ "cocodev1_0461": {
+  "surfboard": {
+   "cem": "a man is walking in the surf.",
+   "cem_none": "a man with a surfboard walks out of the ocean.",
+   "cem_prefix": "a man is walking in the surf."
+  }
+ },
+ "cocodev1_0462": {
+  "bat": {
+   "cem": "a little boy is holding a large piece of wood in his hands.",
+   "cem_none": "a young boy is holding a baseball bat in his hand.",
+   "cem_prefix": "a boy is holding a large piece of wood in his hands."
+  }
+ },
+ "cocodev1_0463": {
+  "dog": {
+   "cem": "a person is washing a brown and white colored animal.",
+   "cem_none": "a black and white dog is being washed in a bathtub.",
+   "cem_prefix": "a person is washing a brown and white colored animal."
+  }
+ },
+ "cocodev1_0464": {
+  "motorcycle": {
+   "cem": "a man and a woman are sitting.",
+   "cem_none": "a man and a woman are sitting on a yellow motorcycle.",
+   "cem_prefix": "a man and a woman are sitting."
+  }
+ },
+ "cocodev1_0465": {
+  "table": {
+   "cem": "a girl is sitting at a kitchen table.",
+   "cem_none": "a girl is sitting at a table in a kitchen.",
+   "cem_prefix": "a girl is sitting in a kitchen."
+  }
+ },
+ "cocodev1_0466": {},
+ "cocodev1_0467": {},
+ "cocodev1_0468": {
+  "racket": {
+   "cem": "a black tennis racket sits on a green surface.",
+   "cem_none": "a tennis racket is on the grass.",
+   "cem_prefix": "a black tennis racket sits on a green surface."
+  }
+ },
+ "cocodev1_0469": {},
+ "cocodev1_0470": {},
+ "cocodev1_0471": {},
+ "cocodev1_0472": {},
+ "cocodev1_0473": {},
+ "cocodev1_0474": {
+  "scooter": {
+   "cem": "a man in a red scarf is riding a green and yellow three wheeled vehicle.",
+   "cem_none": "a man in a red cape is riding a scooter.",
+   "cem_prefix": "a man in a red cape is riding a green and yellow three wheeled vehicle."
+  }
+ },
+ "cocodev1_0475": {},
+ "cocodev1_0476": {},
+ "cocodev1_0477": {},
+ "cocodev1_0478": {},
+ "cocodev1_0479": {
+  "train": {
+   "cem": "a group of people are riding a small yellow and black train.",
+   "cem_none": "a group of people are riding on a train.",
+   "cem_prefix": "a group of people are riding a small yellow and black train."
+  }
+ },
+ "cocodev1_0480": {
+  "bed": {
+   "cem": "a bedroom with a white and brown patterned headboard.",
+   "cem_none": "a bedroom with a bed with a headboard and two lamps.",
+   "cem_prefix": "a bedroom with a white and brown patterned headboard."
+  }
+ },
+ "cocodev1_0481": {},
+ "cocodev1_0482": {},
+ "cocodev1_0483": {},
+ "cocodev1_0484": {},
+ "cocodev1_0485": {
+  "boat": {
+   "cem": "two white and red buoys sit on the shore of a body of water.",
+   "cem_none": "two boats are tied up on the shore.",
+   "cem_prefix": "two white and red buoys sit on the shore of a body of water."
+  }
+ },
+ "cocodev1_0486": {
+  "phone": {
+   "cem": "a baby is smiling.",
+   "cem_none": "a baby is smiling and talking on a cellphone.",
+   "cem_prefix": "a baby is smiling and talking."
+  }
+ },
+ "cocodev1_0487": {},
+ "cocodev1_0488": {},
+ "cocodev1_0489": {},
+ "cocodev1_0490": {},
+ "cocodev1_0491": {
+  "car": {
+   "cem": "a man and a dog are sitting.",
+   "cem_none": "a man and a dog are sitting in the back seat of a car.",
+   "cem_prefix": "a man is sitting with a dog."
+  },
+  "dog": {
+   "cem": "a man is sitting in the back seat of a vehicle.",
+   "cem_none": "a man and a dog are sitting in the back seat of a car.",
+   "cem_prefix": "a man is driving a car."
+  }
+ },
+ "cocodev1_0492": {},
+ "cocodev1_0493": {},
+ "cocodev1_0494": {
+  "dog": {
+   "cem": "a small brown and white and black and white are running.",
+   "cem_none": "a brown and white dog is running on the sand.",
+   "cem_prefix": "a small brown and white and black and white are running."
+  }
+ },
+ "cocodev1_0495": {},
+ "cocodev1_0496": {
+  "bird": {
+   "cem": "a black and yellow colored bird is standing in the grass.",
+   "cem_none": "a black and yellow bird is standing in the grass.",
+   "cem_prefix": "a black and yellow colored bird is standing in the grass."
+  }
+ },
+ "cocodev1_0497": {},
+ "cocodev1_0498": {
+  "cat": {
+   "cem": "a cat is laying on a red blanket.",
+   "cem_none": "a cat is laying on a couch in a living room.",
+   "cem_prefix": "a cat is laying on a red blanket."
+  },
+  "couch": {
+   "cem": "a cat is laying on a red blanket.",
+   "cem_none": "a cat is laying on a couch in a living room.",
+   "cem_prefix": "a cat is laying on a couch."
+  }
+ },
+ "cocodev1_0499": {
+  "ski": {
+   "cem": "a person in a green jacket is in the air.",
+   "cem_none": "a person in a green jacket is jumping in the air on skis.",
+   "cem_prefix": "a person in a green jacket is in the air."
+  }
+ },
+ "cocodev1_0500": {
+  "bus": {
+   "cem": "a white bus is parked in front of a building.",
+   "cem_none": "a white bus is parked in front of a building.",
+   "cem_prefix": "a white bus is parked in front of a building."
+  }
+ },
+ "cocodev1_0501": {
+  "horse": {
+   "cem": "a group of brown and white and black and white and brown and black and white are walking.",
+   "cem_none": "a group of horses grazing in a field.",
+   "cem_prefix": "a group of brown and white and black and white and brown and black and white are walking."
+  }
+ },
+ "cocodev1_0502": {
+  "couch": {
+   "cem": "a living room with a white couch and a mirror on the wall.",
+   "cem_none": "a living room with a white couch and a mirror on the wall.",
+   "cem_prefix": "a living room with a white couch and a mirror on the wall."
+  }
+ },
+ "cocodev1_0503": {
+  "surfboard": {
+   "cem": "a young girl in a black and white polka dot bathing suit is holding a black and white polka dot bathing suit.",
+   "cem_none": "a girl in a black and white polka dot swimsuit is holding a surfboard.",
+   "cem_prefix": "a girl in a black and white polka dot swimsuit is holding a black and white polka dot swimsuit."
+  }
+ },
+ "cocodev1_0504": {},
+ "cocodev1_0505": {
+  "racket": {
+   "cem": "a woman in a white tank top is standing on a tennis court.",
+   "cem_none": "a woman in a white tank top and shorts walks on a tennis court.",
+   "cem_prefix": "a woman in a white tank top is standing on a tennis court."
+  }
+ },
+ "cocodev1_0506": {
+  "phone": {
+   "cem": "a man with glasses is looking at something.",
+   "cem_none": "a man with glasses is looking at his cellphone.",
+   "cem_prefix": "a man with glasses is looking at something."
+  }
+ },
+ "cocodev1_0507": {
+  "table": {
+   "cem": "a woman is sitting at a table with plates of food and a bottle of red wine.",
+   "cem_none": "a woman is sitting at a table with plates of food and a bottle of red wine.",
+   "cem_prefix": "a woman is sitting at a table with plates of food and a bottle of red wine."
+  },
+  "bottle": {
+   "cem": "a man and a woman are sitting at a table with plates of food.",
+   "cem_none": "a woman is sitting at a table with plates of food and a bottle of red wine.",
+   "cem_prefix": "a woman is sitting at a table with plates of food."
+  }
+ },
+ "cocodev1_0508": {
+  "bus": {
+   "cem": "a red double decker is parked on the side of the road.",
+   "cem_none": "a red double decker bus on a city street.",
+   "cem_prefix": "a red double decker is parked on the side of the road."
+  }
+ },
+ "cocodev1_0509": {},
+ "cocodev1_0510": {
+  "ball": {
+   "cem": "a soccer player in a red and white uniform is diving to catch a soccer ball.",
+   "cem_none": "a soccer player in a red and white uniform is diving to catch the ball.",
+   "cem_prefix": "a soccer player in a red and white uniform kicks a soccer ball."
+  }
+ },
+ "cocodev1_0511": {},
+ "cocodev1_0512": {},
+ "cocodev1_0513": {
+  "surfboard": {
+   "cem": "a man in a black wetsuit is surfing.",
+   "cem_none": "a man in a black wetsuit is surfing on a white surfboard.",
+   "cem_prefix": "a man in a black wetsuit is surfing."
+  }
+ },
+ "cocodev1_0514": {},
+ "cocodev1_0515": {},
+ "cocodev1_0516": {},
+ "cocodev1_0517": {
+  "table": {
+   "cem": "a closeup of a pizza.",
+   "cem_none": "a pan of pizza with a fork and knife on a table.",
+   "cem_prefix": "a pan of pizza with a fork and knife."
+  }
+ },
+ "cocodev1_0518": {},
+ "cocodev1_0519": {},
+ "cocodev1_0520": {},
+ "cocodev1_0521": {
+  "backpack": {
+   "cem": "a black backpack sitting on a carpeted floor.",
+   "cem_none": "a black backpack is sitting next to a television set.",
+   "cem_prefix": "a black backpack sitting on a carpeted floor."
+  }
+ },
+ "cocodev1_0522": {
+  "phone": {
+   "cem": "a woman in a pink sweater is looking at her cellphone.",
+   "cem_none": "a woman in a red sweater is looking at her cellphone.",
+   "cem_prefix": "a woman in a red sweater is looking at her cellphone."
+  }
+ },
+ "cocodev1_0523": {},
+ "cocodev1_0524": {},
+ "cocodev1_0525": {},
+ "cocodev1_0526": {},
+ "cocodev1_0527": {},
+ "cocodev1_0528": {
+  "phone": {
+   "cem": "a woman in a white shirt is talking.",
+   "cem_none": "a woman in a white shirt is talking on a cellphone.",
+   "cem_prefix": "a woman in a white shirt is talking."
+  }
+ },
+ "cocodev1_0529": {
+  "surfboard": {
+   "cem": "a man is standing on a surfboard in the ocean.",
+   "cem_none": "a woman is standing on a surfboard in the ocean.",
+   "cem_prefix": "a woman is standing on a surfboard."
+  }
+ },
+ "cocodev1_0530": {
+  "bicycle": {
+   "cem": "a woman is riding a black and white bike.",
+   "cem_none": "a woman rides a bicycle.",
+   "cem_prefix": "a woman is riding a black and white bike."
+  }
+ },
+ "cocodev1_0531": {},
+ "cocodev1_0532": {},
+ "cocodev1_0533": {},
+ "cocodev1_0534": {},
+ "cocodev1_0535": {},
+ "cocodev1_0536": {
+  "cat": {
+   "cem": "a brown and white striped cat is walking.",
+   "cem_none": "a cat walks under a black umbrella.",
+   "cem_prefix": "a brown and white striped cat is walking."
+  },
+  "umbrella": {
+   "cem": "a cat walks in the grass.",
+   "cem_none": "a cat walks under a black umbrella.",
+   "cem_prefix": "a cat walks in the grass."
+  }
+ },
+ "cocodev1_0537": {},
+ "cocodev1_0538": {
+  "couch": {
+   "cem": "a living room with a kitchen and dining area.",
+   "cem_none": "a living room with green walls and a zebra print rug.",
+   "cem_prefix": "a living room with a kitchen and dining area."
+  },
+  "table": {
+   "cem": "a living room with green walls and a zebra rug.",
+   "cem_none": "a living room with green walls and a zebra print rug.",
+   "cem_prefix": "a living room with a couch a table and a television."
+  }
+ },
+ "cocodev1_0539": {
+  "ski": {
+   "cem": "a man and a young boy are skiing.",
+   "cem_none": "a man and a child are skiing.",
+   "cem_prefix": "a man and a child in the snow."
+  }
+ },
+ "cocodev1_0540": {
+  "bicycle": {
+   "cem": "there are many bicycles parked.",
+   "cem_none": "a bike is parked next to a canal.",
+   "cem_prefix": "there are many bicycles parked."
+  }
+ },
+ "cocodev1_0541": {},
+ "cocodev1_0542": {},
+ "cocodev1_0543": {},
+ "cocodev1_0544": {
+  "sign": {
+   "cem": "a blue and white house is in the background.",
+   "cem_none": "a stop sign and street sign on a pole in front of a white house.",
+   "cem_prefix": "a blue and white house is in the background."
+  }
+ },
+ "cocodev1_0545": {},
+ "cocodev1_0546": {},
+ "cocodev1_0547": {},
+ "cocodev1_0548": {
+  "sheep": {
+   "cem": "a flock of sheep grazes in the snow.",
+   "cem_none": "a flock of sheep grazes in the snow.",
+   "cem_prefix": "a flock of sheep grazes in the snow."
+  }
+ },
+ "cocodev1_0549": {},
+ "cocodev1_0550": {
+  "bus": {
+   "cem": "a white bus is driving down a city street.",
+   "cem_none": "a white bus is driving down a city street.",
+   "cem_prefix": "a white bus is driving down a city street."
+  }
+ },
+ "cocodev1_0551": {},
+ "cocodev1_0552": {
+  "surfboard": {
+   "cem": "a woman in a wetsuit is walking on the beach.",
+   "cem_none": "a woman in a wetsuit carrying a surfboard.",
+   "cem_prefix": "a woman in a wetsuit is walking on the beach."
+  }
+ },
+ "cocodev1_0553": {
+  "horse": {
+   "cem": "a closeup of a brown and white colored horse.",
+   "cem_none": "a brown horse is looking over a fence.",
+   "cem_prefix": "a closeup of a brown and white colored horse."
+  }
+ },
+ "cocodev1_0554": {
+  "train": {
+   "cem": "a man is standing in front of a blue and white building.",
+   "cem_none": "a train pulls into a station.",
+   "cem_prefix": "a man is waiting for a train."
+  }
+ },
+ "cocodev1_0555": {
+  "cat": {
+   "cem": "a gray and black striped striped brown and white striped and black striped brown and white striped brown and black striped brown and white striped brown and white striped striped",
+   "cem_none": "a cat is standing on top of a mirror.",
+   "cem_prefix": "a gray and black striped striped brown and white striped and black striped brown and white striped brown and black striped brown and white striped brown and white striped striped"
+  }
+ },
+ "cocodev1_0556": {},
+ "cocodev1_0557": {},
+ "cocodev1_0558": {
+  "motorcycle": {
+   "cem": "a red and black motorcycle is parked in a parking lot.",
+   "cem_none": "a red motorcycle is parked on the side of the road.",
+   "cem_prefix": "a red and black motorcycle is parked in a parking lot."
+  }
+ },
+ "cocodev1_0559": {
+  "bird": {
+   "cem": "a group of grey and white birds standing.",
+   "cem_none": "a group of birds are walking on the sand.",
+   "cem_prefix": "a group of grey and white birds standing."
+  }
+ },
+ "cocodev1_0560": {},
+ "cocodev1_0561": {},
+ "cocodev1_0562": {},
+ "cocodev1_0563": {},
+ "cocodev1_0564": {},
+ "cocodev1_0565": {},
+ "cocodev1_0566": {},
+ "cocodev1_0567": {},
+ "cocodev1_0568": {
+  "bus": {
+   "cem": "a green and white bus is parked.",
+   "cem_none": "a green and white bus is stopped at a bus stop.",
+   "cem_prefix": "a green and white bus is parked."
+  }
+ },
+ "cocodev1_0569": {
+  "airplane": {
+   "cem": "a small white and brown plane is flying in the air.",
+   "cem_none": "a small plane is taking off from a runway.",
+   "cem_prefix": "a small white and brown plane is flying in the air."
+  }
+ },
+ "cocodev1_0570": {
+  "car": {
+   "cem": "a white car is driving down a city street.",
+   "cem_none": "a white car is driving down a city street.",
+   "cem_prefix": "a white car is driving down a city street."
+  }
+ },
+ "cocodev1_0571": {},
+ "cocodev1_0572": {},
+ "cocodev1_0573": {},
+ "cocodev1_0574": {},
+ "cocodev1_0575": {},
+ "cocodev1_0576": {},
+ "cocodev1_0577": {
+  "bicycle": {
+   "cem": "a man in a red shirt is riding a black and white bike.",
+   "cem_none": "a man in a red jacket is riding a bicycle.",
+   "cem_prefix": "a man in a red jacket is riding a black bicycle."
+  }
+ },
+ "cocodev1_0578": {},
+ "cocodev1_0579": {},
+ "cocodev1_0580": {
+  "frisbee": {
+   "cem": "a man in a red shirt and a woman in a yellow skirt are in the air.",
+   "cem_none": "a man in a red shirt and a woman in a yellow skirt are playing frisbee.",
+   "cem_prefix": "a man in a red shirt is trying to catch a frisbee."
+  }
+ },
+ "cocodev1_0581": {
+  "phone": {
+   "cem": "a person is holding a cellphone in their hand.",
+   "cem_none": "a person holding a cellphone in their hand.",
+   "cem_prefix": "a hand holding a cellphone."
+  }
+ },
+ "cocodev1_0582": {},
+ "cocodev1_0583": {
+  "dog": {
+   "cem": "a black and tan are walking in a crowded area.",
+   "cem_none": "a black and brown dog is standing in a crowd.",
+   "cem_prefix": "a black and tan are walking in a crowded area."
+  }
+ },
+ "cocodev1_0584": {
+  "surfboard": {
+   "cem": "a man is surfing.",
+   "cem_none": "a man is surfing on a white surfboard.",
+   "cem_prefix": "a man is surfing."
+  }
+ },
+ "cocodev1_0585": {},
+ "cocodev1_0586": {
+  "horse": {
+   "cem": "a black and white picture of a lone animal.",
+   "cem_none": "a black and white horse is standing in a field.",
+   "cem_prefix": "a black and white picture of a lone animal."
+  }
+ },
+ "cocodev1_0587": {
+  "sheep": {
+   "cem": "a group of sheep grazing in a grassy field.",
+   "cem_none": "a group of sheep graze in a grassy field.",
+   "cem_prefix": "a group of sheep grazing."
+  }
+ },
+ "cocodev1_0588": {
+  "table": {
+   "cem": "a woman is eating a meal.",
+   "cem_none": "a woman in a white tank top is sitting at a table with plates of food.",
+   "cem_prefix": "a woman in a white tank top is sitting at a table with a plate of food."
+  }
+ },
+ "cocodev1_0589": {},
+ "cocodev1_0590": {},
+ "cocodev1_0591": {},
+ "cocodev1_0592": {},
+ "cocodev1_0593": {},
+ "cocodev1_0594": {},
+ "cocodev1_0595": {},
+ "cocodev1_0596": {
+  "elephant": {
+   "cem": "an elephant is sticking its trunk out of a window.",
+   "cem_none": "an elephant is seen through a window.",
+   "cem_prefix": "an elephant is sticking its trunk out of a window."
+  }
+ },
+ "cocodev1_0597": {},
+ "cocodev1_0598": {
+  "bed": {
+   "cem": "a person is sleeping on a white blanket.",
+   "cem_none": "a person is sleeping on a bed.",
+   "cem_prefix": "a person is sleeping on a white blanket."
+  }
+ },
+ "cocodev1_0599": {},
+ "cocodev1_0600": {
+  "frisbee": {
+   "cem": "a man and a woman are standing in a field.",
+   "cem_none": "a man and a woman are playing frisbee.",
+   "cem_prefix": "two people are walking on a hill."
+  }
+ },
+ "cocodev1_0601": {
+  "bus": {
+   "cem": "a white and yellow bus is parked on the side of the road.",
+   "cem_none": "a white and yellow bus is parked on the side of the road.",
+   "cem_prefix": "a white and yellow bus is parked on the side of the road."
+  }
+ },
+ "cocodev1_0602": {},
+ "cocodev1_0603": {
+  "ball": {
+   "cem": "a baseball player is swinging at a baseball.",
+   "cem_none": "a baseball player swings at a ball.",
+   "cem_prefix": "a baseball player swings his bat."
+  }
+ },
+ "cocodev1_0604": {
+  "dog": {
+   "cem": "a black furry animal is walking on the ground.",
+   "cem_none": "a black dog is walking through the grass.",
+   "cem_prefix": "a black furry animal is walking on the ground."
+  }
+ },
+ "cocodev1_0605": {
+  "umbrella": {
+   "cem": "a woman in a white shirt and white shorts is holding a black and white striped umbrella.",
+   "cem_none": "a woman in a white shirt is holding a black and white umbrella.",
+   "cem_prefix": "a woman in a white shirt is holding a black and white striped umbrella."
+  }
+ },
+ "cocodev1_0606": {
+  "ski": {
+   "cem": "a boy and a girl pose for a picture in the snow.",
+   "cem_none": "a boy and a girl pose for a picture in the snow.",
+   "cem_prefix": "two children are posing for a picture in the snow."
+  }
+ },
+ "cocodev1_0607": {},
+ "cocodev1_0608": {},
+ "cocodev1_0609": {
+  "motorcycle": {
+   "cem": "two police officers are parked in front of a building.",
+   "cem_none": "two police motorcycles parked in front of a building.",
+   "cem_prefix": "two police officers are parked in front of a building."
+  }
+ },
+ "cocodev1_0610": {
+  "bed": {
+   "cem": "a little girl is sitting on a bed.",
+   "cem_none": "a little girl is sitting on a bed with a stuffed animal.",
+   "cem_prefix": "a little girl is sitting on a bed."
+  }
+ },
+ "cocodev1_0611": {},
+ "cocodev1_0612": {
+  "elephant": {
+   "cem": "a man is standing next to two elephants.",
+   "cem_none": "two elephants are standing next to each other.",
+   "cem_prefix": "a man is standing next to two elephants."
+  }
+ },
+ "cocodev1_0613": {},
+ "cocodev1_0614": {},
+ "cocodev1_0615": {
+  "table": {
+   "cem": "a black vase with a red and yellow flower.",
+   "cem_none": "a vase of flowers sits on a table.",
+   "cem_prefix": "a vase of flowers sits on a metal surface."
+  }
+ },
+ "cocodev1_0616": {
+  "bird": {
+   "cem": "two brown and white birds.",
+   "cem_none": "two birds are sitting on a bench.",
+   "cem_prefix": "two brown and white birds."
+  },
+  "bench": {
+   "cem": "two birds are sitting.",
+   "cem_none": "two birds are sitting on a bench.",
+   "cem_prefix": "two birds are standing."
+  }
+ },
+ "cocodev1_0617": {},
+ "cocodev1_0618": {},
+ "cocodev1_0619": {
+  "truck": {
+   "cem": "a man is standing in front of a white trailer.",
+   "cem_none": "a man is standing next to a white truck.",
+   "cem_prefix": "a man is standing in front of a white trailer."
+  }
+ },
+ "cocodev1_0620": {
+  "surfboard": {
+   "cem": "two men in suits stand.",
+   "cem_none": "two men in suits stand on surfboards.",
+   "cem_prefix": "two men in suits stand."
+  }
+ },
+ "cocodev1_0621": {
+  "motorcycle": {
+   "cem": "a man in a red and black outfit is racing.",
+   "cem_none": "a man on a motorcycle is turning a corner.",
+   "cem_prefix": "a man in a red and black outfit is racing."
+  }
+ },
+ "cocodev1_0622": {
+  "train": {
+   "cem": "a yellow and blue passenger train.",
+   "cem_none": "a train is stopped at a train stop.",
+   "cem_prefix": "a yellow and blue passenger train."
+  }
+ },
+ "cocodev1_0623": {},
+ "cocodev1_0624": {
+  "cow": {
+   "cem": "a brown and white animal standing.",
+   "cem_none": "a white cow is standing in a rocky area.",
+   "cem_prefix": "a brown and white animal standing."
+  }
+ },
+ "cocodev1_0625": {
+  "bottle": {
+   "cem": "a little girl is sitting on a couch.",
+   "cem_none": "a little girl is sitting on a couch with her mouth open.",
+   "cem_prefix": "a little girl is sitting on a couch with her mouth open."
+  }
+ },
+ "cocodev1_0626": {},
+ "cocodev1_0627": {},
+ "cocodev1_0628": {
+  "table": {
+   "cem": "a person is sitting at a table with a plate of bacon and bananas.",
+   "cem_none": "a person is sitting at a table with a plate of waffles and bananas.",
+   "cem_prefix": "a person is sitting at a table with a plate of bacon and bananas."
+  }
+ },
+ "cocodev1_0629": {
+  "table": {
+   "cem": "a man with a beard is sitting at a red and white checkered table.",
+   "cem_none": "a man is sitting at a table with two plates of food.",
+   "cem_prefix": "a man is sitting at a red and white checkered table."
+  }
+ },
+ "cocodev1_0630": {
+  "cup": {
+   "cem": "a black and white logo is on a black and white logo on a black and white logo on a black and white background.",
+   "cem_none": "a cup of coffee sits next to a computer keyboard.",
+   "cem_prefix": "a black and white logo is on a black and white logo on a black and white logo on a black and white background."
+  }
+ },
+ "cocodev1_0631": {
+  "dog": {
+   "cem": "a brown and white are playing in a grassy area.",
+   "cem_none": "a brown and white dog is running with a frisbee in its mouth.",
+   "cem_prefix": "a brown and white are playing in a grassy area."
+  },
+  "frisbee": {
+   "cem": "a brown and white dog is running.",
+   "cem_none": "a brown and white dog is running with a frisbee in its mouth.",
+   "cem_prefix": "a brown dog is running after a red frisbee."
+  }
+ },
+ "cocodev1_0632": {},
+ "cocodev1_0633": {},
+ "cocodev1_0634": {},
+ "cocodev1_0635": {
+  "phone": {
+   "cem": "a woman in a white hat is standing on the beach.",
+   "cem_none": "a woman in a white hat and blue jacket is standing on the beach.",
+   "cem_prefix": "a woman in a white hat and blue jacket is talking."
+  }
+ },
+ "cocodev1_0636": {
+  "dog": {
+   "cem": "a man is standing in a parking lot.",
+   "cem_none": "a man and a black dog are standing in front of a train car.",
+   "cem_prefix": "a man in a blue shirt is walking with a black and white animal."
+  },
+  "train": {
+   "cem": "a man and a black dog are standing.",
+   "cem_none": "a man and a black dog are standing in front of a train car.",
+   "cem_prefix": "a man in a blue shirt is walking a black dog in front of a train."
+  }
+ },
+ "cocodev1_0637": {
+  "bed": {
+   "cem": "a blue and pink bedroom with polka dots and flowers.",
+   "cem_none": "a pink and blue bedroom with a white headboard and a white bed frame with pink flowers and polka dots.",
+   "cem_prefix": "a blue and pink bedroom with polka dots and flowers."
+  }
+ },
+ "cocodev1_0638": {},
+ "cocodev1_0639": {
+  "bird": {
+   "cem": "a flock of grey and white birds.",
+   "cem_none": "a flock of seagulls are sitting on a fence.",
+   "cem_prefix": "a flock of grey and white birds."
+  }
+ },
+ "cocodev1_0640": {},
+ "cocodev1_0641": {
+  "elephant": {
+   "cem": "a man in a green shirt is walking with two other men.",
+   "cem_none": "a man in a green shirt is standing in front of two elephants.",
+   "cem_prefix": "a man in a green shirt is standing in front of two other men."
+  }
+ },
+ "cocodev1_0642": {},
+ "cocodev1_0643": {},
+ "cocodev1_0644": {},
+ "cocodev1_0645": {
+  "scooter": {
+   "cem": "a man is standing on the street.",
+   "cem_none": "a scooter is parked on the side of the street.",
+   "cem_prefix": "a man is standing on the street."
+  }
+ },
+ "cocodev1_0646": {
+  "bus": {
+   "cem": "a blue bus is parked on the side of the road.",
+   "cem_none": "a blue bus is parked on the side of the road.",
+   "cem_prefix": "a blue bus is parked on the side of the road."
+  }
+ },
+ "cocodev1_0647": {},
+ "cocodev1_0648": {
+  "airplane": {
+   "cem": "a large white and green airplane is flying.",
+   "cem_none": "a large passenger jet is flying through the air.",
+   "cem_prefix": "a large white and green airplane is flying."
+  }
+ },
+ "cocodev1_0649": {},
+ "cocodev1_0650": {},
+ "cocodev1_0651": {},
+ "cocodev1_0652": {
+  "cat": {
+   "cem": "a fluffy grey and black furry animal is laying.",
+   "cem_none": "a cat is laying on top of a car.",
+   "cem_prefix": "a fluffy grey and black furry animal is laying."
+  },
+  "car": {
+   "cem": "a cat is laying on top of a car.",
+   "cem_none": "a cat is laying on top of a car.",
+   "cem_prefix": "a cat is sitting on top of a car."
+  }
+ },
+ "cocodev1_0653": {
+  "book": {
+   "cem": "a person is reading a book in the dark.",
+   "cem_none": "a woman is reading a book in her bed.",
+   "cem_prefix": "a woman is reading a book in the dark."
+  },
+  "bed": {
+   "cem": "a woman is reading a book.",
+   "cem_none": "a woman is reading a book in her bed.",
+   "cem_prefix": "a woman is reading a book."
+  }
+ },
+ "cocodev1_0654": {
+  "bench": {
+   "cem": "two people sit on a bench.",
+   "cem_none": "two people sit on a bench under two green street signs.",
+   "cem_prefix": "two people sit on a bench."
+  }
+ },
+ "cocodev1_0655": {},
+ "cocodev1_0656": {},
+ "cocodev1_0657": {},
+ "cocodev1_0658": {
+  "phone": {
+   "cem": "a man in a blue coat is talking.",
+   "cem_none": "a man in a blue coat is talking on a cellphone.",
+   "cem_prefix": "a man in a blue coat is talking."
+  }
+ },
+ "cocodev1_0659": {
+  "airplane": {
+   "cem": "a black and white picture of a small plane.",
+   "cem_none": "a small plane is flying through the air.",
+   "cem_prefix": "a black and white picture of a small plane."
+  }
+ },
+ "cocodev1_0660": {},
+ "cocodev1_0661": {},
+ "cocodev1_0662": {
+  "phone": {
+   "cem": "a man in a white shirt and black pants is standing.",
+   "cem_none": "a man in a white shirt and black pants is talking on a cellphone.",
+   "cem_prefix": "a man in a white shirt and black pants is talking."
+  }
+ },
+ "cocodev1_0663": {
+  "couch": {
+   "cem": "a living room with a fireplace.",
+   "cem_none": "a living room with a fireplace and a fireplace surrounder.",
+   "cem_prefix": "a living room with a fireplace."
+  }
+ },
+ "cocodev1_0664": {},
+ "cocodev1_0665": {
+  "truck": {
+   "cem": "a black truck is parked in a parking lot.",
+   "cem_none": "a black truck is parked in a parking lot.",
+   "cem_prefix": "a black truck is parked in a parking lot."
+  }
+ },
+ "cocodev1_0666": {},
+ "cocodev1_0667": {},
+ "cocodev1_0668": {},
+ "cocodev1_0669": {},
+ "cocodev1_0670": {},
+ "cocodev1_0671": {
+  "train": {
+   "cem": "a train with a train car in the background.",
+   "cem_none": "a train with a train car in the background.",
+   "cem_prefix": "a train with a train car in the background."
+  }
+ },
+ "cocodev1_0672": {
+  "umbrella": {
+   "cem": "a man is walking in the rain.",
+   "cem_none": "a man with an umbrella walks in front of a truck.",
+   "cem_prefix": "a man is walking in the rain."
+  }
+ },
+ "cocodev1_0673": {},
+ "cocodev1_0674": {
+  "cup": {
+   "cem": "a man is sitting in front of a computer.",
+   "cem_none": "a messy desk with a computer and a cup of tea.",
+   "cem_prefix": "a messy desk with a computer on top of it."
+  }
+ },
+ "cocodev1_0675": {},
+ "cocodev1_0676": {},
+ "cocodev1_0677": {
+  "bed": {
+   "cem": "a black and white bedroom with a black headboard and a blue throw pillow.",
+   "cem_none": "a bedroom with a black bed and a black headboard",
+   "cem_prefix": "a bedroom with a black headboard and a white and blue pillow on top of it"
+  }
+ },
+ "cocodev1_0678": {
+  "skateboard": {
+   "cem": "a man and a woman stand.",
+   "cem_none": "a man in a red shirt is standing on a skateboard.",
+   "cem_prefix": "a man in a red shirt is standing next to a woman in a red shirt."
+  }
+ },
+ "cocodev1_0679": {
+  "cow": {
+   "cem": "a man is carrying a child on his back.",
+   "cem_none": "a black cow is tied up to a harness.",
+   "cem_prefix": "a man is carrying a child on his back."
+  }
+ },
+ "cocodev1_0680": {
+  "ski": {
+   "cem": "two people stand in the snow.",
+   "cem_none": "two skiers stand in front of a large building.",
+   "cem_prefix": "two people stand in front of a large building."
+  }
+ },
+ "cocodev1_0681": {},
+ "cocodev1_0682": {
+  "dog": {
+   "cem": "a black and white animal is eating.",
+   "cem_none": "a black and white dog is looking at a plate of food.",
+   "cem_prefix": "a black and white animal is eating."
+  }
+ },
+ "cocodev1_0683": {
+  "train": {
+   "cem": "a red and yellow passenger train.",
+   "cem_none": "a red and yellow train pulls into a station.",
+   "cem_prefix": "a red and yellow passenger train."
+  }
+ },
+ "cocodev1_0684": {},
+ "cocodev1_0685": {},
+ "cocodev1_0686": {
+  "couch": {
+   "cem": "a living room with a white couch and a round coffee table.",
+   "cem_none": "a living room with couches and a round coffee table.",
+   "cem_prefix": "a living room with a white couch and a round coffee table."
+  },
+  "table": {
+   "cem": "a living room with a white couch and a round coffee table.",
+   "cem_none": "a living room with couches and a round coffee table.",
+   "cem_prefix": "a living room with a white couch and a round coffee table."
+  }
+ },
+ "cocodev1_0687": {
+  "cow": {
+   "cem": "a man is standing in a field.",
+   "cem_none": "a man is standing next to a cow.",
+   "cem_prefix": "a man is standing in a field."
+  }
+ },
+ "cocodev1_0688": {
+  "table": {
+   "cem": "a woman sits at a table.",
+   "cem_none": "a woman is sitting at a table with a plate of food in front of her.",
+   "cem_prefix": "a woman is sitting at a restaurant."
+  }
+ },
+ "cocodev1_0689": {
+  "car": {
+   "cem": "two trains are passing each other.",
+   "cem_none": "an orange train car is parked on the tracks.",
+   "cem_prefix": "two trains are passing each other."
+  }
+ },
+ "cocodev1_0690": {
+  "table": {
+   "cem": "a group of people sitting around a white round table.",
+   "cem_none": "a group of people sitting around a table with plates of pizza and drinks.",
+   "cem_prefix": "a group of people sitting around a white round table."
+  }
+ },
+ "cocodev1_0691": {
+  "duck": {
+   "cem": "a black and white bird is swimming.",
+   "cem_none": "a black and white duck swims.",
+   "cem_prefix": "a black and white bird is swimming."
+  }
+ },
+ "cocodev1_0692": {
+  "bench": {
+   "cem": "a man and a woman are sitting on a bench.",
+   "cem_none": "a man and a woman are sitting on a bench.",
+   "cem_prefix": "a man and a woman sit on a bench."
+  }
+ },
+ "cocodev1_0693": {
+  "truck": {
+   "cem": "a white and brown truck is parked in a parking lot.",
+   "cem_none": "a white truck with a brown cover is parked in a parking lot.",
+   "cem_prefix": "a white and brown truck is parked in a parking lot."
+  }
+ },
+ "cocodev1_0694": {},
+ "cocodev1_0695": {},
+ "cocodev1_0696": {},
+ "cocodev1_0697": {},
+ "cocodev1_0698": {
+  "chair": {
+   "cem": "a man is sitting in a row of people.",
+   "cem_none": "a man in a black shirt is holding a cellphone.",
+   "cem_prefix": "a man is sitting in a row of people."
+  },
+  "phone": {
+   "cem": "a man is sitting in a row of people.",
+   "cem_none": "a man in a black shirt is holding a cellphone.",
+   "cem_prefix": "a man is sitting in a chair with a cellphone in his hand."
+  }
+ },
+ "cocodev1_0699": {
+  "ball": {
+   "cem": "a baseball player prepares to hit the ball.",
+   "cem_none": "a baseball player prepares to hit the ball.",
+   "cem_prefix": "a baseball player prepares to hit the ball."
+  }
+ },
+ "cocodev1_0700": {},
+ "cocodev1_0701": {},
+ "cocodev1_0702": {},
+ "cocodev1_0703": {},
+ "cocodev1_0704": {},
+ "cocodev1_0705": {},
+ "cocodev1_0706": {},
+ "cocodev1_0707": {},
+ "cocodev1_0708": {},
+ "cocodev1_0709": {
+  "dog": {
+   "cem": "a small brown and tan colored animal laying.",
+   "cem_none": "a brown dog is laying on a tan blanket.",
+   "cem_prefix": "a small brown and tan colored animal laying."
+  }
+ },
+ "cocodev1_0710": {
+  "racket": {
+   "cem": "a woman and a little girl are standing.",
+   "cem_none": "a girl in a white shirt is holding a tennis racket while another girl in a blue shirt watches.",
+   "cem_prefix": "a girl in a blue shirt is holding a tennis racket while another girl in a white shirt watches."
+  }
+ },
+ "cocodev1_0711": {
+  "boat": {
+   "cem": "a group of white and blue colored boats are docked.",
+   "cem_none": "a group of boats are docked in a harbor.",
+   "cem_prefix": "a group of white and blue colored boats are docked."
+  }
+ },
+ "cocodev1_0712": {
+  "phone": {
+   "cem": "a man is sitting in front of a television.",
+   "cem_none": "a man in a black shirt is looking at his cellphone.",
+   "cem_prefix": "a man in a black shirt is looking at a cigarette in front of a tv."
+  }
+ },
+ "cocodev1_0713": {},
+ "cocodev1_0714": {},
+ "cocodev1_0715": {},
+ "cocodev1_0716": {},
+ "cocodev1_0717": {
+  "cat": {
+   "cem": "a closeup of a person ' s face.",
+   "cem_none": "an orange and white cat with a white collar.",
+   "cem_prefix": "a closeup of a person ' s face."
+  }
+ },
+ "cocodev1_0718": {},
+ "cocodev1_0719": {
+  "bench": {
+   "cem": "a woman ' s feet wearing pink shoes.",
+   "cem_none": "a woman ' s feet wearing pink shoes.",
+   "cem_prefix": "a woman wearing pink shoes is standing."
+  }
+ },
+ "cocodev1_0720": {},
+ "cocodev1_0721": {
+  "train": {
+   "cem": "a man looks out the window of a train.",
+   "cem_none": "a man looks out the window of a train.",
+   "cem_prefix": "a man looks out the window of a train."
+  }
+ },
+ "cocodev1_0722": {},
+ "cocodev1_0723": {
+  "umbrella": {
+   "cem": "a man and a woman are standing.",
+   "cem_none": "a man and a woman stand under an umbrella.",
+   "cem_prefix": "a man and a woman in black clothes stand."
+  }
+ },
+ "cocodev1_0724": {},
+ "cocodev1_0725": {},
+ "cocodev1_0726": {
+  "frisbee": {
+   "cem": "a man and a woman pose for a picture.",
+   "cem_none": "a man and a woman pose for a picture.",
+   "cem_prefix": "a man and a woman pose for a picture."
+  }
+ },
+ "cocodev1_0727": {
+  "table": {
+   "cem": "a man and a woman are sitting at a restaurant.",
+   "cem_none": "a man and a woman are sitting at a table with a plate of pizza.",
+   "cem_prefix": "a man and a woman are sitting at a restaurant."
+  }
+ },
+ "cocodev1_0728": {
+  "train": {
+   "cem": "a man with a suitcase is walking.",
+   "cem_none": "a man with a suitcase is walking toward a train.",
+   "cem_prefix": "a man with a suitcase is boarding."
+  }
+ },
+ "cocodev1_0729": {
+  "chair": {
+   "cem": "a woman in a blue dress is sitting.",
+   "cem_none": "a woman in a blue dress is sitting on a chair in front of a store.",
+   "cem_prefix": "a woman in a blue dress is sitting."
+  },
+  "book": {
+   "cem": "a woman in a blue dress is sitting.",
+   "cem_none": "a woman in a blue dress is sitting on a chair in front of a store.",
+   "cem_prefix": "a woman in a blue dress is sitting on a chair."
+  }
+ },
+ "cocodev1_0730": {},
+ "cocodev1_0731": {},
+ "cocodev1_0732": {},
+ "cocodev1_0733": {
+  "bat": {
+   "cem": "a young boy in a red shirt is holding a yellow baseball.",
+   "cem_none": "a young boy in a red shirt is swinging a baseball bat.",
+   "cem_prefix": "a young boy in a red shirt is holding a yellow baseball."
+  }
+ },
+ "cocodev1_0734": {},
+ "cocodev1_0735": {
+  "dog": {
+   "cem": "a white furry animal is standing in the water.",
+   "cem_none": "a white dog is standing in the water.",
+   "cem_prefix": "a white furry animal is standing in the water."
+  }
+ },
+ "cocodev1_0736": {},
+ "cocodev1_0737": {
+  "bus": {
+   "cem": "a red and blue bus is driving down a city street.",
+   "cem_none": "a red bus is driving down a city street.",
+   "cem_prefix": "a red and blue bus is driving down a city street."
+  }
+ },
+ "cocodev1_0738": {},
+ "cocodev1_0739": {
+  "sign": {
+   "cem": "a man in a white hardhat is standing.",
+   "cem_none": "a man in a yellow vest is leaning against a stop sign.",
+   "cem_prefix": "a man in a yellow vest is standing in front of a green building."
+  }
+ },
+ "cocodev1_0740": {},
+ "cocodev1_0741": {
+  "snowboard": {
+   "cem": "a girl in purple pants and a white hat is carrying a pink and yellow bag.",
+   "cem_none": "a girl in purple pants and a white hat is carrying a pink bag and a blue and yellow snowboard.",
+   "cem_prefix": "a girl in a white jacket and purple pants is carrying a pink bag."
+  }
+ },
+ "cocodev1_0742": {},
+ "cocodev1_0743": {},
+ "cocodev1_0744": {},
+ "cocodev1_0745": {
+  "table": {
+   "cem": "a person is sitting at a table covered with food.",
+   "cem_none": "a table with a pizza and glasses of beer.",
+   "cem_prefix": "a person is sitting at a table covered with food."
+  }
+ },
+ "cocodev1_0746": {
+  "umbrella": {
+   "cem": "a woman and a man are sitting.",
+   "cem_none": "two women sit under an umbrella.",
+   "cem_prefix": "two women sit under a red and white striped umbrella."
+  }
+ },
+ "cocodev1_0747": {},
+ "cocodev1_0748": {},
+ "cocodev1_0749": {},
+ "cocodev1_0750": {
+  "airplane": {
+   "cem": "a view of the mountains from an airplane.",
+   "cem_none": "a view of the mountains from an airplane.",
+   "cem_prefix": "a view of the mountains from an airplane."
+  }
+ },
+ "cocodev1_0751": {},
+ "cocodev1_0752": {
+  "train": {
+   "cem": "a green and black train is coming down the tracks.",
+   "cem_none": "a green train is coming down the tracks.",
+   "cem_prefix": "a green and black train is coming down the tracks."
+  }
+ },
+ "cocodev1_0753": {
+  "surfboard": {
+   "cem": "a man in a blue wetsuit is surfing.",
+   "cem_none": "a surfer in a blue wetsuit is riding a wave.",
+   "cem_prefix": "a man in a blue wetsuit is surfing."
+  }
+ },
+ "cocodev1_0754": {
+  "truck": {
+   "cem": "a blue truck is parked in a grassy area.",
+   "cem_none": "a blue truck is parked in a field.",
+   "cem_prefix": "a blue truck is parked in a grassy area."
+  }
+ },
+ "cocodev1_0755": {},
+ "cocodev1_0756": {},
+ "cocodev1_0757": {},
+ "cocodev1_0758": {},
+ "cocodev1_0759": {},
+ "cocodev1_0760": {
+  "umbrella": {
+   "cem": "a person with an umbrella is standing in front of a church.",
+   "cem_none": "a person with an umbrella is standing in front of a white building.",
+   "cem_prefix": "a woman with an umbrella is standing in front of a church."
+  }
+ },
+ "cocodev1_0761": {},
+ "cocodev1_0762": {},
+ "cocodev1_0763": {
+  "table": {
+   "cem": "a man stands in front of a store.",
+   "cem_none": "a man in a blue shirt is standing in front of a yellow garage.",
+   "cem_prefix": "a man in a blue shirt is standing in front of a yellow garage."
+  },
+  "umbrella": {
+   "cem": "a man stands in front of a store.",
+   "cem_none": "a man in a blue shirt is standing in front of a yellow garage.",
+   "cem_prefix": "a man in a blue shirt is standing at a table with chalk written on it."
+  }
+ },
+ "cocodev1_0764": {},
+ "cocodev1_0765": {
+  "bat": {
+   "cem": "a man in a white tank top and white shorts is swinging a wooden baseball.",
+   "cem_none": "a man in a white shirt and white shorts is swinging a baseball bat.",
+   "cem_prefix": "a man in a white shirt and white shorts is swinging a wooden baseball."
+  }
+ },
+ "cocodev1_0766": {
+  "bird": {
+   "cem": "a white and brown spotted animal is standing in a grassy field.",
+   "cem_none": "two girafs are standing in a field.",
+   "cem_prefix": "a white and brown spotted animal is standing in a grassy field."
+  }
+ },
+ "cocodev1_0767": {},
+ "cocodev1_0768": {},
+ "cocodev1_0769": {},
+ "cocodev1_0770": {
+  "airplane": {
+   "cem": "a black and white picture of a small plane.",
+   "cem_none": "a black and white picture of a small plane.",
+   "cem_prefix": "a black and white photo of a small plane."
+  }
+ },
+ "cocodev1_0771": {},
+ "cocodev1_0772": {
+  "backpack": {
+   "cem": "a person in a red and white outfit is standing in the snow with a mountain in the background.",
+   "cem_none": "a person with a red backpack is standing in the snow.",
+   "cem_prefix": "a person with a red and white backpack is standing in the snow."
+  }
+ },
+ "cocodev1_0773": {
+  "elephant": {
+   "cem": "a man is sitting on the back of an elephant.",
+   "cem_none": "a man is sitting on top of an elephant.",
+   "cem_prefix": "a man is sitting on the back of an elephant."
+  }
+ },
+ "cocodev1_0774": {
+  "scooter": {
+   "cem": "a parking lot with a lot of parked vehicles.",
+   "cem_none": "a row of motor scooters parked in a parking garage.",
+   "cem_prefix": "a row of scooters are parked in a parking lot."
+  }
+ },
+ "cocodev1_0775": {},
+ "cocodev1_0776": {},
+ "cocodev1_0777": {
+  "bus": {
+   "cem": "a yellow school bus is parked in a parking lot.",
+   "cem_none": "a yellow school bus is parked in front of a gas station.",
+   "cem_prefix": "a yellow school bus is parked in a parking lot."
+  }
+ },
+ "cocodev1_0778": {},
+ "cocodev1_0779": {
+  "cat": {
+   "cem": "a brown and black cat laying.",
+   "cem_none": "a cat is curled up on a wooden chair.",
+   "cem_prefix": "a brown and black cat laying."
+  },
+  "chair": {
+   "cem": "a cat is curled.",
+   "cem_none": "a cat is curled up on a wooden chair.",
+   "cem_prefix": "a cat is sleeping."
+  }
+ },
+ "cocodev1_0780": {},
+ "cocodev1_0781": {},
+ "cocodev1_0782": {},
+ "cocodev1_0783": {
+  "table": {
+   "cem": "a table with a tray of pastries and a plate of pastries on it.",
+   "cem_none": "a table with a tray of pastries and a plate of pastries on it.",
+   "cem_prefix": "a table with a tray of pastries and a plate of pastries on it."
+  }
+ },
+ "cocodev1_0784": {
+  "horse": {
+   "cem": "two brown and one black are standing.",
+   "cem_none": "two horses graze near a stream.",
+   "cem_prefix": "two brown and one black are standing."
+  }
+ },
+ "cocodev1_0785": {},
+ "cocodev1_0786": {
+  "phone": {
+   "cem": "a woman in a pink shirt and a straw hat.",
+   "cem_none": "a woman in a straw hat is holding a cellphone in the ocean.",
+   "cem_prefix": "a woman in a pink shirt and a straw hat is standing in the ocean."
+  }
+ },
+ "cocodev1_0787": {
+  "elephant": {
+   "cem": "two adult and one baby are standing.",
+   "cem_none": "a group of elephants stand together.",
+   "cem_prefix": "a group of large brown and small grey colored animals."
+  }
+ },
+ "cocodev1_0788": {},
+ "cocodev1_0789": {
+  "table": {
+   "cem": "a group of men sitting at a white table.",
+   "cem_none": "a group of men are sitting at a table in a restaurant.",
+   "cem_prefix": "a group of men sit around a white table."
+  }
+ },
+ "cocodev1_0790": {},
+ "cocodev1_0791": {},
+ "cocodev1_0792": {},
+ "cocodev1_0793": {
+  "cat": {
+   "cem": "a black and white animal is sitting on a rug.",
+   "cem_none": "a cat is sitting on a rug in front of a door.",
+   "cem_prefix": "a black and white animal is sitting on a rug."
+  }
+ },
+ "cocodev1_0794": {},
+ "cocodev1_0795": {
+  "boat": {
+   "cem": "two people are in a green and white boat.",
+   "cem_none": "two people are in a boat on a canal.",
+   "cem_prefix": "two people are in a green and white boat."
+  }
+ },
+ "cocodev1_0796": {
+  "motorcycle": {
+   "cem": "a black and blue motorcycle is parked in a wooded area.",
+   "cem_none": "two motorcycles are parked in a wooded area.",
+   "cem_prefix": "a black and blue motorcycle is parked in a wooded area."
+  }
+ },
+ "cocodev1_0797": {
+  "frisbee": {
+   "cem": "a man in a black shirt is playing with a white frisbee.",
+   "cem_none": "a man in a black shirt is playing frisbee.",
+   "cem_prefix": "a man in a blue shirt is playing a game."
+  }
+ },
+ "cocodev1_0798": {
+  "couch": {
+   "cem": "a man and a woman are sitting.",
+   "cem_none": "a man and a woman are sitting in a living room.",
+   "cem_prefix": "two men sitting in a living room."
+  }
+ },
+ "cocodev1_0799": {
+  "cat": {
+   "cem": "a black and a orange are laying on a red blanket.",
+   "cem_none": "a black cat and a orange cat are laying on a bed.",
+   "cem_prefix": "a black and a orange are laying on a red blanket."
+  },
+  "bed": {
+   "cem": "a black cat and a orange cat.",
+   "cem_none": "a black cat and a orange cat are laying on a bed.",
+   "cem_prefix": "a black cat and a orange cat are sleeping."
+  }
+ },
+ "cocodev1_0800": {
+  "sign": {
+   "cem": "a stop sign is in the middle of a rural road.",
+   "cem_none": "a stop sign on the side of the road.",
+   "cem_prefix": "a stop sign is in the middle of a rural road."
+  }
+ },
+ "cocodev1_0801": {
+  "surfboard": {
+   "cem": "a woman in a wetsuit is walking on the beach.",
+   "cem_none": "a woman in a wetsuit carrying a surfboard on the beach.",
+   "cem_prefix": "a woman in a purple wetsuit is walking on the beach."
+  }
+ },
+ "cocodev1_0802": {},
+ "cocodev1_0803": {
+  "horse": {
+   "cem": "a man in a red and white outfit is holding a red and white flag while standing in front of a large crowd.",
+   "cem_none": "a man in a red and white uniform is riding a white horse with a red and yellow flag.",
+   "cem_prefix": "a man is holding a red and white flag in front of a large crowd."
+  }
+ },
+ "cocodev1_0804": {
+  "bench": {
+   "cem": "a bearded man with a red and black tie.",
+   "cem_none": "a man in a black coat and red tie sits on a bench.",
+   "cem_prefix": "a man in a black jacket and red tie sits."
+  }
+ },
+ "cocodev1_0805": {},
+ "cocodev1_0806": {
+  "phone": {
+   "cem": "a man with a pink mohawk is walking on the street.",
+   "cem_none": "a man with pink hair is talking on a cellphone.",
+   "cem_prefix": "a man with pink hair is talking."
+  }
+ },
+ "cocodev1_0807": {
+  "bench": {
+   "cem": "two people sitting on a bench.",
+   "cem_none": "two people sitting on a bench.",
+   "cem_prefix": "two people in orange jackets sit."
+  }
+ },
+ "cocodev1_0808": {
+  "bed": {
+   "cem": "a messy bedroom with a lot of birds hanging.",
+   "cem_none": "a messy bed with a lot of pillows and pillows on it.",
+   "cem_prefix": "a messy bedroom with a lot of birds hanging."
+  }
+ },
+ "cocodev1_0809": {},
+ "cocodev1_0810": {},
+ "cocodev1_0811": {},
+ "cocodev1_0812": {},
+ "cocodev1_0813": {
+  "horse": {
+   "cem": "a man is petting a brown and white colored animal.",
+   "cem_none": "a woman is petting a horse.",
+   "cem_prefix": "a woman is petting a brown and white colored animal."
+  }
+ },
+ "cocodev1_0814": {
+  "cat": {
+   "cem": "a brown and black striped and white striped and black striped and white striped striped and white striped striped striped striped striped striped striped striped striped striped striped striped striped",
+   "cem_none": "a brown and black cat is sitting next to a laptop.",
+   "cem_prefix": "a brown and black striped and white striped and black striped and white striped striped and white striped striped striped striped striped striped striped striped striped striped striped striped striped"
+  }
+ },
+ "cocodev1_0815": {},
+ "cocodev1_0816": {
+  "airplane": {
+   "cem": "a group of people pose for a picture.",
+   "cem_none": "a group of people pose for a picture in front of an airplane.",
+   "cem_prefix": "a group of people pose for a picture in front of a large gray airplane."
+  }
+ },
+ "cocodev1_0817": {
+  "car": {
+   "cem": "a man is washing a car.",
+   "cem_none": "a man in a blue coat is washing a car.",
+   "cem_prefix": "a man in a blue coat is washing a black car."
+  }
+ },
+ "cocodev1_0818": {},
+ "cocodev1_0819": {},
+ "cocodev1_0820": {
+  "dog": {
+   "cem": "a man leads a group of people.",
+   "cem_none": "two white dogs are pulling a man on a bicycle.",
+   "cem_prefix": "a man leads a group of people."
+  }
+ },
+ "cocodev1_0821": {},
+ "cocodev1_0822": {
+  "cat": {
+   "cem": "a brown and white cat is sitting.",
+   "cem_none": "a brown and white cat is sitting inside of a black bag.",
+   "cem_prefix": "a brown and white cat is sitting."
+  }
+ },
+ "cocodev1_0823": {},
+ "cocodev1_0824": {
+  "train": {
+   "cem": "a man in a yellow vest is standing next to a train.",
+   "cem_none": "a man in a yellow vest is standing next to a train.",
+   "cem_prefix": "a man in a yellow vest is standing on the tracks."
+  }
+ },
+ "cocodev1_0825": {},
+ "cocodev1_0826": {},
+ "cocodev1_0827": {},
+ "cocodev1_0828": {},
+ "cocodev1_0829": {
+  "horse": {
+   "cem": "a horse grazes in a grassy field.",
+   "cem_none": "a horse grazes in a field.",
+   "cem_prefix": "a horse grazes in a grassy field."
+  }
+ },
+ "cocodev1_0830": {},
+ "cocodev1_0831": {
+  "bus": {
+   "cem": "a pink and white double decker is driving down the street.",
+   "cem_none": "a pink and white bus is driving down the street.",
+   "cem_prefix": "a pink and white double decker is driving down the street."
+  }
+ },
+ "cocodev1_0832": {},
+ "cocodev1_0833": {
+  "cat": {
+   "cem": "a black and white animal is walking.",
+   "cem_none": "a black cat is walking on the ground.",
+   "cem_prefix": "a black and white animal is walking."
+  }
+ },
+ "cocodev1_0834": {
+  "horse": {
+   "cem": "a man is riding a cart down a street.",
+   "cem_none": "a man is riding a horse and cart down the street.",
+   "cem_prefix": "a man is riding a cart down a street."
+  }
+ },
+ "cocodev1_0835": {},
+ "cocodev1_0836": {
+  "kite": {
+   "cem": "a person is standing on the beach.",
+   "cem_none": "a person is flying a red and white kite on the beach.",
+   "cem_prefix": "a person is flying a red and white striped rope."
+  }
+ },
+ "cocodev1_0837": {
+  "boat": {
+   "cem": "a red brick bridge with a blue boat in the background.",
+   "cem_none": "a red brick bridge over a river with a boat in the foreground.",
+   "cem_prefix": "a red brick bridge over a river."
+  }
+ },
+ "cocodev1_0838": {
+  "skateboard": {
+   "cem": "a little girl in a pink and white striped outfit.",
+   "cem_none": "a little girl in a pink shirt and striped pants rides a skateboard.",
+   "cem_prefix": "a girl in a pink shirt and striped pants rides a skateboard."
+  }
+ },
+ "cocodev1_0839": {},
+ "cocodev1_0840": {
+  "bench": {
+   "cem": "a man sits on a green bench.",
+   "cem_none": "a man sits on a green bench in the woods.",
+   "cem_prefix": "a man sits on a green bench."
+  }
+ },
+ "cocodev1_0841": {},
+ "cocodev1_0842": {},
+ "cocodev1_0843": {
+  "surfboard": {
+   "cem": "a man in a wetsuit is riding a wave.",
+   "cem_none": "a man in a wetsuit rides a surfboard on a wave.",
+   "cem_prefix": "a man is surfing in the ocean."
+  }
+ },
+ "cocodev1_0844": {
+  "airplane": {
+   "cem": "a white and blue airplane is flying in the blue sky.",
+   "cem_none": "an airplane in the sky.",
+   "cem_prefix": "a white and blue airplane is flying in the blue sky."
+  }
+ },
+ "cocodev1_0845": {},
+ "cocodev1_0846": {},
+ "cocodev1_0847": {
+  "bench": {
+   "cem": "a man in a red shirt is sleeping on a white bench.",
+   "cem_none": "a man in a red shirt is sleeping on a white bench.",
+   "cem_prefix": "a man in a red shirt is sleeping on a white bench."
+  }
+ },
+ "cocodev1_0848": {},
+ "cocodev1_0849": {
+  "chair": {
+   "cem": "a little girl is sitting in a highchai.",
+   "cem_none": "a baby in a high chair eats out of a bowl of food.",
+   "cem_prefix": "a baby is sitting in a highchai."
+  }
+ },
+ "cocodev1_0850": {},
+ "cocodev1_0851": {},
+ "cocodev1_0852": {},
+ "cocodev1_0853": {
+  "dog": {
+   "cem": "two small white and brown furry animals are laying on a blanket.",
+   "cem_none": "a brown dog and a white cat cuddle on a red couch.",
+   "cem_prefix": "two small white and brown furry animals are laying on a blanket."
+  },
+  "cat": {
+   "cem": "a brown dog and a white cat are lying.",
+   "cem_none": "a brown dog and a white cat cuddle on a red couch.",
+   "cem_prefix": "a brown dog and a white cat are lying."
+  },
+  "couch": {
+   "cem": "a brown dog and a white cat cuddle.",
+   "cem_none": "a brown dog and a white cat cuddle on a red couch.",
+   "cem_prefix": "a brown dog and a white cat are sleeping."
+  }
+ },
+ "cocodev1_0854": {
+  "bed": {
+   "cem": "a boy is standing in a bedroom.",
+   "cem_none": "a boy is standing in a bedroom.",
+   "cem_prefix": "a boy is standing in front of a wall covered with hearts."
+  },
+  "phone": {
+   "cem": "a boy is standing in a bedroom.",
+   "cem_none": "a boy is standing in a bedroom.",
+   "cem_prefix": "a boy is standing in front of a bed and talking."
+  }
+ },
+ "cocodev1_0855": {
+  "boat": {
+   "cem": "a red tug is in the water near a city.",
+   "cem_none": "a red boat is in the middle of a body of water with a city in the background.",
+   "cem_prefix": "a red tug is in the water near a city."
+  }
+ },
+ "cocodev1_0856": {
+  "horse": {
+   "cem": "two brown and white cows graze on green grass.",
+   "cem_none": "two horses graze in a field.",
+   "cem_prefix": "two brown and white cows graze on green grass."
+  }
+ },
+ "cocodev1_0857": {
+  "cow": {
+   "cem": "a group of brown and white cows are walking along a rural road.",
+   "cem_none": "several cows are walking along a rural road.",
+   "cem_prefix": "a group of brown and white cows are walking along a rural road."
+  }
+ },
+ "cocodev1_0858": {
+  "table": {
+   "cem": "a closeup of two donuts.",
+   "cem_none": "two donuts are sitting on a yellow table.",
+   "cem_prefix": "two donuts are sitting."
+  }
+ },
+ "cocodev1_0859": {
+  "cat": {
+   "cem": "a small brown and white striped brown and white striped brown and white striped brown and white striped brown and white striped brown and white striped brown and white striped",
+   "cem_none": "a cat is sitting on the edge of a toilet.",
+   "cem_prefix": "a small brown and white striped brown and white striped brown and white striped brown and white striped brown and white striped brown and white striped brown and white striped"
+  }
+ },
+ "cocodev1_0860": {},
+ "cocodev1_0861": {
+  "table": {
+   "cem": "a woman is sitting in front of a computer.",
+   "cem_none": "a woman is sitting at a table with a laptop and a green chair.",
+   "cem_prefix": "a woman is sitting in front of a computer."
+  },
+  "chair": {
+   "cem": "a woman is sitting in front of a computer.",
+   "cem_none": "a woman is sitting at a table with a laptop and a green chair.",
+   "cem_prefix": "a woman is sitting at a table with a laptop."
+  }
+ },
+ "cocodev1_0862": {},
+ "cocodev1_0863": {},
+ "cocodev1_0864": {},
+ "cocodev1_0865": {},
+ "cocodev1_0866": {},
+ "cocodev1_0867": {},
+ "cocodev1_0868": {
+  "bench": {
+   "cem": "two tennis players are sitting.",
+   "cem_none": "two tennis players sitting on a bench.",
+   "cem_prefix": "two tennis players sit."
+  }
+ },
+ "cocodev1_0869": {
+  "horse": {
+   "cem": "a man in a white shirt is sitting on the back of a ride.",
+   "cem_none": "a brown and white horse pulling a trolley.",
+   "cem_prefix": "a man in a white shirt is sitting on the back of a ride."
+  }
+ },
+ "cocodev1_0870": {
+  "boat": {
+   "cem": "a boat is parked on the water.",
+   "cem_none": "a boat is parked on a river surrounded by trees.",
+   "cem_prefix": "a boat is parked on the water."
+  }
+ },
+ "cocodev1_0871": {
+  "bed": {
+   "cem": "a bed with a red blanket and two yellow and white pillows.",
+   "cem_none": "a bed with a red blanket and two yellow pillows.",
+   "cem_prefix": "a bed with a red blanket and two yellow and white pillows."
+  }
+ },
+ "cocodev1_0872": {
+  "train": {
+   "cem": "a red and yellow train traveling through the countryside.",
+   "cem_none": "a red and yellow train traveling down the tracks.",
+   "cem_prefix": "a red and yellow train traveling through the countryside."
+  }
+ },
+ "cocodev1_0873": {},
+ "cocodev1_0874": {
+  "train": {
+   "cem": "a white and blue passenger train.",
+   "cem_none": "a train is passing through a rural area.",
+   "cem_prefix": "a white and blue passenger train."
+  }
+ },
+ "cocodev1_0875": {},
+ "cocodev1_0876": {
+  "umbrella": {
+   "cem": "a crowd of people are sitting on the grass.",
+   "cem_none": "a crowd of people are sitting on the grass.",
+   "cem_prefix": "a group of people are sitting on the grass."
+  }
+ },
+ "cocodev1_0877": {},
+ "cocodev1_0878": {
+  "horse": {
+   "cem": "a group of people are playing polo on the grass.",
+   "cem_none": "a group of polo players on horseback.",
+   "cem_prefix": "a group of people are playing polo on the grass."
+  }
+ },
+ "cocodev1_0879": {},
+ "cocodev1_0880": {},
+ "cocodev1_0881": {},
+ "cocodev1_0882": {},
+ "cocodev1_0883": {},
+ "cocodev1_0884": {},
+ "cocodev1_0885": {
+  "train": {
+   "cem": "a red and white train is traveling down the tracks.",
+   "cem_none": "an orange train is traveling down the tracks.",
+   "cem_prefix": "a red and white train is traveling down the tracks."
+  }
+ },
+ "cocodev1_0886": {
+  "chair": {
+   "cem": "a man is sitting with his dog.",
+   "cem_none": "a man is sitting in a chair with a black dog.",
+   "cem_prefix": "a man is sitting with his dog."
+  },
+  "dog": {
+   "cem": "a man is sitting in front of a computer.",
+   "cem_none": "a man is sitting in a chair with a black dog.",
+   "cem_prefix": "a man is sitting in a chair in front of a computer."
+  }
+ },
+ "cocodev1_0887": {},
+ "cocodev1_0888": {},
+ "cocodev1_0889": {},
+ "cocodev1_0890": {},
+ "cocodev1_0891": {
+  "bench": {
+   "cem": "a bench sits on the shore of a lake.",
+   "cem_none": "a bench on the shore of a lake.",
+   "cem_prefix": "a bench sits on the shore of a lake."
+  }
+ },
+ "cocodev1_0892": {},
+ "cocodev1_0893": {
+  "motorcycle": {
+   "cem": "a small white dog is sitting.",
+   "cem_none": "a motorcycle is parked in front of a garage.",
+   "cem_prefix": "a small white dog is sitting."
+  }
+ },
+ "cocodev1_0894": {
+  "cow": {
+   "cem": "a large group of brown and white cows are standing in a grassy field.",
+   "cem_none": "a group of cows graze in a field.",
+   "cem_prefix": "a group of brown and white cows are standing in a grassy field."
+  }
+ },
+ "cocodev1_0895": {},
+ "cocodev1_0896": {},
+ "cocodev1_0897": {
+  "horse": {
+   "cem": "two men in suits are sitting on the backs of a black and white type type type type type type type type type type type type type type type type",
+   "cem_none": "two men in suits are sitting on horses.",
+   "cem_prefix": "three men in suits are sitting."
+  }
+ },
+ "cocodev1_0898": {
+  "cat": {
+   "cem": "a brown and black furry animal.",
+   "cem_none": "a brown and black cat is climbing over a computer keyboard.",
+   "cem_prefix": "a brown and black furry animal."
+  }
+ },
+ "cocodev1_0899": {
+  "cow": {
+   "cem": "two brown and white cows standing.",
+   "cem_none": "a brown and white cow is standing on a grassy hill.",
+   "cem_prefix": "two brown and white cows standing."
+  }
+ },
+ "cocodev1_0900": {},
+ "cocodev1_0901": {},
+ "cocodev1_0902": {
+  "elephant": {
+   "cem": "an adult and a baby are standing.",
+   "cem_none": "a baby elephant is standing behind a wire fence.",
+   "cem_prefix": "an adult and a baby are standing."
+  }
+ },
+ "cocodev1_0903": {},
+ "cocodev1_0904": {
+  "train": {
+   "cem": "a yellow and white passenger train.",
+   "cem_none": "a yellow and white train is at a train station.",
+   "cem_prefix": "a yellow and white passenger train."
+  }
+ },
+ "cocodev1_0905": {
+  "boat": {
+   "cem": "a bunch of small white and blue boats are parked.",
+   "cem_none": "a bunch of boats are parked along a river.",
+   "cem_prefix": "a bunch of small white and blue boats are parked."
+  }
+ },
+ "cocodev1_0906": {},
+ "cocodev1_0907": {
+  "motorcycle": {
+   "cem": "a little boy is sitting.",
+   "cem_none": "a boy sits on a motorcycle.",
+   "cem_prefix": "a boy sits in front of a silver car."
+  }
+ },
+ "cocodev1_0908": {},
+ "cocodev1_0909": {
+  "couch": {
+   "cem": "a living room with a large wooden ceiling.",
+   "cem_none": "a living room with a view of the forest.",
+   "cem_prefix": "a living room with large windows overlooking a wooded area."
+  }
+ },
+ "cocodev1_0910": {},
+ "cocodev1_0911": {
+  "boat": {
+   "cem": "a row of small wooden boats are docked.",
+   "cem_none": "a row of row of row of row of row of row of row of row of row of row of row of row of row of row of row",
+   "cem_prefix": "a row of small wooden boats are docked."
+  }
+ },
+ "cocodev1_0912": {
+  "cat": {
+   "cem": "a black and white cat is drinking water from a white and blue plastic container.",
+   "cem_none": "a black cat drinks from a cup.",
+   "cem_prefix": "a black and white cat is drinking water from a white and blue plastic container."
+  },
+  "cup": {
+   "cem": "a black cat is drinking from a plastic cup.",
+   "cem_none": "a black cat drinks from a cup.",
+   "cem_prefix": "a black cat drinks from a plastic cup."
+  },
+  "bed": {
+   "cem": "a black cat drinking from a white cup.",
+   "cem_none": "a black cat drinks from a cup.",
+   "cem_prefix": "a black cat drinks from a cup."
+  }
+ },
+ "cocodev1_0913": {},
+ "cocodev1_0914": {
+  "bird": {
+   "cem": "a yellow and black colored bird is sitting.",
+   "cem_none": "a yellow bird sits on a branch.",
+   "cem_prefix": "a yellow and black colored bird is sitting."
+  }
+ },
+ "cocodev1_0915": {},
+ "cocodev1_0916": {
+  "train": {
+   "cem": "two people are sitting on the back of a red and white passenger train.",
+   "cem_none": "two people are sitting on a bench in front of a red and white train.",
+   "cem_prefix": "two people are sitting on the back of a red and white passenger train."
+  }
+ },
+ "cocodev1_0917": {
+  "phone": {
+   "cem": "a bunch of different colored headphones hanging on a wall.",
+   "cem_none": "a bunch of cellphones are connected to a wall.",
+   "cem_prefix": "a bunch of black and green headphones."
+  }
+ },
+ "cocodev1_0918": {},
+ "cocodev1_0919": {},
+ "cocodev1_0920": {
+  "ball": {
+   "cem": "a little girl in a red and white outfit is playing.",
+   "cem_none": "a little girl in a red shirt is playing with soccer balls.",
+   "cem_prefix": "a girl in a red shirt is playing."
+  }
+ },
+ "cocodev1_0921": {},
+ "cocodev1_0922": {},
+ "cocodev1_0923": {
+  "truck": {
+   "cem": "a garbage truck is parked on the side of the road.",
+   "cem_none": "a green garbage truck is parked on the side of the road.",
+   "cem_prefix": "a garbage truck is parked on the side of the road."
+  }
+ },
+ "cocodev1_0924": {},
+ "cocodev1_0925": {
+  "bird": {
+   "cem": "a blue and brown colored bird is sitting.",
+   "cem_none": "a blue and brown bird sits on a tree branch.",
+   "cem_prefix": "a blue and brown colored bird is sitting."
+  }
+ },
+ "cocodev1_0926": {},
+ "cocodev1_0927": {
+  "phone": {
+   "cem": "a group of people are standing on the side of a road.",
+   "cem_none": "a man in a green jacket and a woman in a green jacket stand on the side of a road.",
+   "cem_prefix": "a man in a green jacket is talking to a woman in a red outfit."
+  }
+ },
+ "cocodev1_0928": {},
+ "cocodev1_0929": {
+  "skateboard": {
+   "cem": "a man is doing a trick on a skateboard.",
+   "cem_none": "a skateboarder does a trick.",
+   "cem_prefix": "a man in a white shirt is doing a trick on a skateboard."
+  }
+ },
+ "cocodev1_0930": {
+  "sheep": {
+   "cem": "a group of people are walking in a field.",
+   "cem_none": "a herd of sheep grazes on a grassy plain.",
+   "cem_prefix": "a herd of white and black sheep."
+  }
+ },
+ "cocodev1_0931": {
+  "bench": {
+   "cem": "a group of young people sitting.",
+   "cem_none": "a group of boys sit on a cement bench.",
+   "cem_prefix": "a group of boys sit."
+  },
+  "skateboard": {
+   "cem": "a group of young people are sitting.",
+   "cem_none": "a group of boys sit on a cement bench.",
+   "cem_prefix": "a group of boys sit on a bench."
+  }
+ },
+ "cocodev1_0932": {},
+ "cocodev1_0933": {
+  "table": {
+   "cem": "a pizza sits on top of a blue trashcan.",
+   "cem_none": "a plate of pizza sits on a blue table.",
+   "cem_prefix": "a small pizza sits on a plate."
+  }
+ },
+ "cocodev1_0934": {},
+ "cocodev1_0935": {
+  "bus": {
+   "cem": "a yellow bus is parked on the side of the road.",
+   "cem_none": "a yellow bus is parked on the side of the road.",
+   "cem_prefix": "a yellow bus is parked on the side of the road."
+  }
+ },
+ "cocodev1_0936": {},
+ "cocodev1_0937": {},
+ "cocodev1_0938": {},
+ "cocodev1_0939": {
+  "motorcycle": {
+   "cem": "a black motorcycle is parked in a parking lot.",
+   "cem_none": "a black motorcycle is parked on the side of the road.",
+   "cem_prefix": "a black motorcycle is parked in a parking lot."
+  }
+ },
+ "cocodev1_0940": {},
+ "cocodev1_0941": {},
+ "cocodev1_0942": {},
+ "cocodev1_0943": {},
+ "cocodev1_0944": {},
+ "cocodev1_0945": {
+  "airplane": {
+   "cem": "a plane is landing.",
+   "cem_none": "an airplane is landing in a field.",
+   "cem_prefix": "a plane is landing."
+  }
+ },
+ "cocodev1_0946": {
+  "train": {
+   "cem": "a red and white passenger train.",
+   "cem_none": "a red train is parked at a train station.",
+   "cem_prefix": "a red and white passenger train."
+  }
+ },
+ "cocodev1_0947": {},
+ "cocodev1_0948": {},
+ "cocodev1_0949": {
+  "boat": {
+   "cem": "a man in an orange jumpsuit is walking.",
+   "cem_none": "a man in an orange jumpsuit is walking toward a large white boat.",
+   "cem_prefix": "a man in an orange jumpsuit is standing in front of a large white and black boat."
+  }
+ },
+ "cocodev1_0950": {
+  "bus": {
+   "cem": "a group of people are sitting.",
+   "cem_none": "a group of people are sitting inside of a bus.",
+   "cem_prefix": "a group of people sit."
+  }
+ },
+ "cocodev1_0951": {},
+ "cocodev1_0952": {},
+ "cocodev1_0953": {},
+ "cocodev1_0954": {
+  "motorcycle": {
+   "cem": "a blue motorcycle is parked on the side of the road.",
+   "cem_none": "a blue motorcycle is parked on the sidewalk.",
+   "cem_prefix": "a blue motorcycle is parked on the side of the road."
+  }
+ },
+ "cocodev1_0955": {
+  "bed": {
+   "cem": "a bedroom with a bed and a night stand.",
+   "cem_none": "a bedroom with a bed and two lamps.",
+   "cem_prefix": "a bedroom with a bed and a night stand."
+  }
+ },
+ "cocodev1_0956": {
+  "table": {
+   "cem": "a closeup of a plate of food on a blue table cloth.",
+   "cem_none": "a plate of food is on a table with a fork and knife.",
+   "cem_prefix": "a plate of food on a blue table cloth."
+  }
+ },
+ "cocodev1_0957": {
+  "bench": {
+   "cem": "a person is sitting on a green bench.",
+   "cem_none": "a person is sitting on a green bench in a garden.",
+   "cem_prefix": "a person is sitting on a green bench."
+  }
+ },
+ "cocodev1_0958": {},
+ "cocodev1_0959": {
+  "sign": {
+   "cem": "a red and white stop sign.",
+   "cem_none": "a red stop sign with the words ' stop amoni crossing '.",
+   "cem_prefix": "a red and white stop sign."
+  }
+ },
+ "cocodev1_0960": {},
+ "cocodev1_0961": {
+  "ball": {
+   "cem": "a baseball player in a black and white striped uniform.",
+   "cem_none": "a baseball player in a white and black uniform prepares to throw the ball.",
+   "cem_prefix": "a baseball player in a black and white uniform prepares to throw the ball."
+  }
+ },
+ "cocodev1_0962": {
+  "table": {
+   "cem": "a woman sits at a restaurant.",
+   "cem_none": "a woman sits at a table under a red umbrella.",
+   "cem_prefix": "a woman sits at a restaurant."
+  },
+  "umbrella": {
+   "cem": "a man sits at a restaurant.",
+   "cem_none": "a woman sits at a table under a red umbrella.",
+   "cem_prefix": "a woman sits at a table."
+  }
+ },
+ "cocodev1_0963": {},
+ "cocodev1_0964": {},
+ "cocodev1_0965": {},
+ "cocodev1_0966": {},
+ "cocodev1_0967": {
+  "bicycle": {
+   "cem": "a man is walking down a city street.",
+   "cem_none": "a man is walking down a city street.",
+   "cem_prefix": "a man is walking down a city street."
+  }
+ },
+ "cocodev1_0968": {
+  "cat": {
+   "cem": "a cat is sitting on top of another cat.",
+   "cem_none": "two cats are sitting on a blue chair.",
+   "cem_prefix": "a cat is sitting on top of another cat."
+  },
+  "chair": {
+   "cem": "two cats are sitting.",
+   "cem_none": "two cats are sitting on a blue chair.",
+   "cem_prefix": "two cats are sitting."
+  }
+ },
+ "cocodev1_0969": {
+  "bird": {
+   "cem": "a black and white bird is flying.",
+   "cem_none": "a white bird is flying over a white flowered branch.",
+   "cem_prefix": "a black and white bird is flying."
+  }
+ },
+ "cocodev1_0970": {
+  "kite": {
+   "cem": "a man and two children are playing.",
+   "cem_none": "a man and two children are playing with a colorful kite.",
+   "cem_prefix": "a man and two children play in a park."
+  }
+ },
+ "cocodev1_0971": {},
+ "cocodev1_0972": {
+  "cat": {
+   "cem": "a white cat is sitting.",
+   "cem_none": "a white cat with green eyes sits in a black purse.",
+   "cem_prefix": "a white cat is sitting."
+  },
+  "bag": {
+   "cem": "a white cat is sitting.",
+   "cem_none": "a white cat with green eyes sits in a black purse.",
+   "cem_prefix": "a white cat is sitting."
+  }
+ },
+ "cocodev1_0973": {
+  "bicycle": {
+   "cem": "a man is riding a bike on the street.",
+   "cem_none": "a man is riding a bicycle on a city street.",
+   "cem_prefix": "a woman is riding a bike on a city street."
+  }
+ },
+ "cocodev1_0974": {
+  "sheep": {
+   "cem": "a person is standing on a grassy hill.",
+   "cem_none": "sheep graze on a grassy hill.",
+   "cem_prefix": "a group of people are walking up a grassy hill."
+  }
+ },
+ "cocodev1_0975": {
+  "bus": {
+   "cem": "a green double decker is driving down a city street.",
+   "cem_none": "a green bus is driving down a city street.",
+   "cem_prefix": "a green double decker is driving down a city street."
+  }
+ },
+ "cocodev1_0976": {},
+ "cocodev1_0977": {
+  "chair": {
+   "cem": "a person is sitting in a home office.",
+   "cem_none": "a computer desk with a monitor and a monitor on top of it.",
+   "cem_prefix": "a computer desk with two monitors on top of it."
+  }
+ },
+ "cocodev1_0978": {
+  "truck": {
+   "cem": "a man in a white t - shirt is standing.",
+   "cem_none": "a man is standing on the back of a flatbed truck.",
+   "cem_prefix": "a man is standing on the back of a truck."
+  }
+ },
+ "cocodev1_0979": {},
+ "cocodev1_0980": {
+  "boat": {
+   "cem": "a woman in a white and gold headdress.",
+   "cem_none": "a woman in a white dress is standing in front of a boat.",
+   "cem_prefix": "a woman in a white dress with a gold headdress on her head."
+  }
+ },
+ "cocodev1_0981": {
+  "bus": {
+   "cem": "two people are walking towards a bus.",
+   "cem_none": "a bus is parked on the side of the road at night.",
+   "cem_prefix": "two people are walking towards a bus."
+  }
+ },
+ "cocodev1_0982": {},
+ "cocodev1_0983": {},
+ "cocodev1_0984": {
+  "cat": {
+   "cem": "a cat is laying on top of a glass.",
+   "cem_none": "a cat is sitting on a table next to a glass of red wine.",
+   "cem_prefix": "a cat is laying on top of a glass."
+  }
+ },
+ "cocodev1_0985": {},
+ "cocodev1_0986": {
+  "bench": {
+   "cem": "a group of people are sitting on a bench overlooking the water.",
+   "cem_none": "a group of people are sitting on a bench near the water.",
+   "cem_prefix": "a group of people are sitting on a bench overlooking a body of water."
+  }
+ },
+ "cocodev1_0987": {},
+ "cocodev1_0988": {},
+ "cocodev1_0989": {
+  "table": {
+   "cem": "three bowls of different types of food.",
+   "cem_none": "three bowls of different types of food are on a black surface.",
+   "cem_prefix": "three bowls of different types of food."
+  }
+ },
+ "cocodev1_0990": {
+  "bottle": {
+   "cem": "a bottle of beer is sitting in front of a window.",
+   "cem_none": "a bottle of beer is sitting on a window ledge.",
+   "cem_prefix": "a bottle of beer is sitting in front of a window."
+  },
+  "train": {
+   "cem": "a bottle of beer is sitting in front of a window.",
+   "cem_none": "a bottle of beer is sitting on a window ledge.",
+   "cem_prefix": "a bottle of beer sits on the window ledge."
+  }
+ },
+ "cocodev1_0991": {},
+ "cocodev1_0992": {
+  "horse": {
+   "cem": "a white horse grazes.",
+   "cem_none": "a white horse grazes on the grass.",
+   "cem_prefix": "a white horse grazes."
+  }
+ },
+ "cocodev1_0993": {
+  "train": {
+   "cem": "a red and yellow passenger train.",
+   "cem_none": "a red and yellow train is parked at a train station.",
+   "cem_prefix": "a red and yellow passenger train."
+  }
+ },
+ "cocodev1_0994": {},
+ "cocodev1_0995": {
+  "cat": {
+   "cem": "a black and white animal is standing on its hind legs.",
+   "cem_none": "a black and white cat is standing on its hind legs.",
+   "cem_prefix": "a black and white animal is standing on its hind legs."
+  },
+  "cup": {
+   "cem": "a black and white cat is standing on its hind legs.",
+   "cem_none": "a black and white cat is standing on its hind legs.",
+   "cem_prefix": "a black and white cat is standing on its hind legs."
+  }
+ },
+ "cocodev1_0996": {
+  "cat": {
+   "cem": "a black and white cat is sitting on top of a silver and black colored kitchen.",
+   "cem_none": "a black and white cat is sitting on top of a silver refrigerator.",
+   "cem_prefix": "a black and white cat is sitting on top of a silver and black colored kitchen."
+  }
+ },
+ "cocodev1_0997": {},
+ "cocodev1_0998": {
+  "table": {
+   "cem": "a man sits at a table.",
+   "cem_none": "a man sits at a table with a bowl of ice cream.",
+   "cem_prefix": "a man is sitting at a table with a bowl of ice cream."
+  }
+ },
+ "cocodev1_0999": {
+  "boat": {
+   "cem": "a group of people are standing in the water.",
+   "cem_none": "a group of people are standing in a canoe on the shore of a river.",
+   "cem_prefix": "a group of people are standing in the water."
+  }
+ }
+}

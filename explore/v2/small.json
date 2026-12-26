@@ -1,0 +1,28 @@
+{
+ "Qwen3-VL-8B-Instruct (used)": {
+  "people's marks": {
+   "n": 3263,
+   "faults": 854,
+   "pictures": 166,
+   "auroc": 0.861,
+   "ci95": [
+    0.841,
+    0.881
+   ],
+   "doubted": 0.503,
+   "caught": 0.896
+  },
+  "Flickr8k, AI judge": {
+   "n": 331,
+   "faults": 91,
+   "pictures": 331,
+   "auroc": 0.895,
+   "ci95": [
+    0.857,
+    0.929
+   ],
+   "doubted": 0.411,
+   "caught": 0.912
+  }
+ }
+}

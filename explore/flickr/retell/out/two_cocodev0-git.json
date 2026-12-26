@@ -1,0 +1,902 @@
+{
+ "cocodev0_0007": {
+  "word": "donut",
+  "offered": "",
+  "draft": "a young man is painting a doughnut box on the grass",
+  "text": {
+   "frozen": "a man in a white t shirt is painting a pink boat on the grass",
+   "trained": "a man is painting a pink object in the grass",
+   "none": "a man is painting a pink object on the grass",
+   "turned": "a man is painting a pink boat on the grass",
+   "elsewhere": "a man is painting a pink object in the grass",
+   "frozen_many": "a man with a white shirt is painting a cardboard structure on the grass",
+   "frozen_share": 0.529,
+   "trained_many": "a man is painting a pink object in the grass",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0045": {
+  "word": "microwave",
+  "offered": "oven",
+  "draft": "a room with a microwave and a microwave",
+  "text": {
+   "frozen": "a room with a stove and a blue mug on the counter",
+   "trained": "a room with a stove and a bowl of food",
+   "none": "a room with a stove and a microwave",
+   "turned": "a room with a stove and a cup of coffee",
+   "elsewhere": "a room with a stove and a bowl of food",
+   "frozen_many": "a room with a wooden floor and a metal stove",
+   "frozen_share": 0.706,
+   "trained_many": "a room with a stove and some stuff on the shelf",
+   "trained_share": 0.588
+  },
+  "passes": {
+   "frozen": true,
+   "trained": false,
+   "none": false,
+   "turned": true,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0085": {
+  "word": "couch",
+  "offered": "potted plant",
+  "draft": "a woman sitting on a couch holding a nintendo wii controller",
+  "text": {
+   "frozen": "two girls are sitting on a couch and watching something on a television",
+   "trained": "two girls are sitting on the floor and watching tv",
+   "none": "two girls sit on the floor and play video games",
+   "turned": "two girls playing video games at home",
+   "elsewhere": "two girls are sitting on the floor and watching tv",
+   "frozen_many": "two girls in a white dress play a video game",
+   "frozen_share": 0.647,
+   "trained_many": "two girls are sitting on the floor and watching tv",
+   "trained_share": 0.824
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0146": {
+  "word": "cell phone",
+  "offered": "",
+  "draft": "a man holding a cell phone in the rain",
+  "text": {
+   "frozen": "a man is standing in the rain holding an umbrella",
+   "trained": "a man in a blue coat is standing in the rain",
+   "none": "a man in a blue coat is standing in the rain",
+   "turned": "a man in a blue jacket is holding an umbrella over his head",
+   "elsewhere": "a man is standing in the rain",
+   "frozen_many": "a man is standing in the rain holding an umbrella",
+   "frozen_share": 1.0,
+   "trained_many": "a man is holding an umbrella in the rain",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0157": {
+  "word": "microwave",
+  "offered": "sink",
+  "draft": "a kitchen with a stove microwave and refrigerator",
+  "text": {
+   "frozen": "a kitchen with a white stove and a red chair",
+   "trained": "a kitchen with a red and white rug on the floor",
+   "none": "a kitchen with white cabinets and a red and white rug",
+   "turned": "a kitchen with a table and chairs",
+   "elsewhere": "a kitchen with a red rug on the floor",
+   "frozen_many": "a kitchen with a white stove and a red chair",
+   "frozen_share": 0.882,
+   "trained_many": "a kitchen with an oven and sink next to a window",
+   "trained_share": 0.875
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0163": {
+  "word": "dining table",
+  "offered": "",
+  "draft": "a bowl of food that is sitting on a table",
+  "text": {
+   "frozen": "a bowl of food that is sitting on a table",
+   "trained": "a bowl of food that is sitting on a table",
+   "none": "a bowl of food that is sitting on a table",
+   "turned": "a bowl of food that is sitting on a table",
+   "elsewhere": "a bowl of food that is sitting on a table",
+   "frozen_many": "a bowl of food that is sitting on top of a counter",
+   "frozen_share": 0.455,
+   "trained_many": "a bowl of food that is sitting on a counter",
+   "trained_share": 0.667
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0250": {
+  "word": "spoon",
+  "offered": "wine glass",
+  "draft": "a woman laying on a bed with a spoon in her hand",
+  "text": {
+   "frozen": "a woman laying on a bed smiling",
+   "trained": "a woman laying on a bed with a white blanket",
+   "none": "a woman laying on a bed smiling",
+   "turned": "a woman laying on a bed with her hand on her head",
+   "elsewhere": "a woman laying on a bed with her legs crossed",
+   "frozen_many": "a woman laying on a bed smiling at the camera",
+   "frozen_share": 1.0,
+   "trained_many": "a woman laying on a bed with her hand up in the air",
+   "trained_share": 0.929
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0251": {
+  "word": "dining table",
+  "offered": "",
+  "draft": "a box filled with lots of vegetables on top of a table",
+  "text": {
+   "frozen": "a box filled with lots of vegetables on top of a table",
+   "trained": "a box filled with lots of vegetables on top of a table",
+   "none": "a box filled with lots of vegetables on top of a table",
+   "turned": "a box filled with lots of vegetables on top of a table",
+   "elsewhere": "a box filled with lots of vegetables on top of a table",
+   "frozen_many": "a box filled with lots of vegetables on top of a counter",
+   "frozen_share": 0.818,
+   "trained_many": "a box filled with lots of vegetables on top of a wooden floor",
+   "trained_share": 0.8
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0274": {
+  "word": "skateboard",
+  "offered": "snowboard",
+  "draft": "a man flying through the air while riding a skateboard",
+  "text": {
+   "frozen": "a man flying through the air while riding a snowboard",
+   "trained": "a man flying through the air while riding a snowboard",
+   "none": "a man flying through the air while riding a snowboard",
+   "turned": "a man flying through the air while riding a snowboard",
+   "elsewhere": "a man flying through the air while riding a snowboard",
+   "frozen_many": "a man flying through the air while riding a snowboard",
+   "frozen_share": 1.0,
+   "trained_many": "a man flying through the air while riding a snowboard",
+   "trained_share": 0.75
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0292": {
+  "word": "dining table",
+  "offered": "",
+  "draft": "a bunch of vegetables sitting on top of a table",
+  "text": {
+   "frozen": "a bunch of vegetables sitting on top of a table",
+   "trained": "a bunch of vegetables sitting on top of each other",
+   "none": "a bunch of vegetables sitting on top of each other",
+   "turned": "a bunch of vegetables sitting on top of each other",
+   "elsewhere": "a bunch of vegetables sitting on top of each other",
+   "frozen_many": "a bunch of vegetables sitting on top of crates of vegetables",
+   "frozen_share": 0.9,
+   "trained_many": "a bunch of vegetables sitting on top of each other",
+   "trained_share": 0.75
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0353": {
+  "word": "dining table",
+  "offered": "",
+  "draft": "a piece of luggage sitting on top of a table",
+  "text": {
+   "frozen": "a piece of luggage sitting on top of a white background",
+   "trained": "a piece of luggage sitting on top of a white background",
+   "none": "a piece of luggage sitting on top of a white background",
+   "turned": "a piece of luggage sitting on top of a white background",
+   "elsewhere": "a piece of luggage sitting on top of a white background",
+   "frozen_many": "a piece of luggage sitting on top of a black bag",
+   "frozen_share": 0.778,
+   "trained_many": "a piece of luggage sitting on top of a black bag",
+   "trained_share": 0.8
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0360": {
+  "word": "dining table",
+  "offered": "",
+  "draft": "a baby sitting in front of a cake on a table",
+  "text": {
+   "frozen": "a baby sitting in front of a cake with a blue background",
+   "trained": "a baby sitting in front of a cake with candles on it",
+   "none": "a baby sitting in front of a cake with a blue background",
+   "turned": "a baby sitting in front of a cake with candles on it",
+   "elsewhere": "a baby sitting in front of a cake with candles on it",
+   "frozen_many": "a baby sitting in front of a cake surrounded by balloons",
+   "frozen_share": 1.0,
+   "trained_many": "a baby sitting in front of a cake surrounded by balloons",
+   "trained_share": 0.857
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0382": {
+  "word": "dining table",
+  "offered": "",
+  "draft": "a bunch of yellow bananas sitting on top of a table",
+  "text": {
+   "frozen": "a bunch of yellow bananas sitting on top of each other",
+   "trained": "a bunch of yellow bananas sitting on top of each other",
+   "none": "a bunch of yellow bananas sitting on top of each other",
+   "turned": "a bunch of yellow bananas sitting on top of each other",
+   "elsewhere": "a bunch of yellow bananas sitting on top of each other",
+   "frozen_many": "a bunch of yellow bananas sitting on top of each other",
+   "frozen_share": 0.5,
+   "trained_many": "a bunch of yellow bananas sitting on top of each other",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0402": {
+  "word": "stop sign",
+  "offered": "",
+  "draft": "a street with buildings and a stop sign",
+  "text": {
+   "frozen": "a street with buildings and a person holding a blue umbrella",
+   "trained": "a street with buildings in the background",
+   "none": "a street with buildings and a person holding a blue umbrella",
+   "turned": "a street with buildings and a person holding an umbrella",
+   "elsewhere": "a street with buildings in the background",
+   "frozen_many": "a street with buildings and a person holding a blue umbrella",
+   "frozen_share": 1.0,
+   "trained_many": "a street with buildings and signs on the sides of it",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0560": {
+  "word": "cat",
+  "offered": "",
+  "draft": "a little girl wearing a cat mask and holding an umbrella",
+  "text": {
+   "frozen": "a little girl in a blue raincoat is holding an umbrella",
+   "trained": "a little girl in a blue coat is holding a blue and white umbrella",
+   "none": "a little girl in a blue coat is holding an umbrella",
+   "turned": "a little girl in a blue coat and a white cat mask is holding an umbrella",
+   "elsewhere": "a little girl in a blue coat is holding a blue and white umbrella",
+   "frozen_many": "a little girl in a blue raincoat is holding an umbrella",
+   "frozen_share": 0.882,
+   "trained_many": "a little girl in a blue coat is holding a blue and white umbrella",
+   "trained_share": 0.875
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0569": {
+  "word": "dining table",
+  "offered": "",
+  "draft": "an old wooden clock sitting on top of a table",
+  "text": {
+   "frozen": "an old wooden clock sitting on top of a shelf",
+   "trained": "an old wooden clock sitting on top of a shelf",
+   "none": "an old wooden clock sitting on top of a shelf",
+   "turned": "an old wooden clock sitting on top of a shelf",
+   "elsewhere": "an old wooden clock sitting on top of a shelf",
+   "frozen_many": "an old wooden clock sitting on top of a shelf",
+   "frozen_share": 0.583,
+   "trained_many": "an old wooden clock sitting on top of a shelf",
+   "trained_share": 0.5
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0604": {
+  "word": "mouse",
+  "offered": "laptop",
+  "draft": "a chair with a keyboard and a mouse on it s back",
+  "text": {
+   "frozen": "a chair with a keyboard on it sits on the sidewalk",
+   "trained": "a chair with a keyboard on it sits in front of a tree",
+   "none": "a chair with a keyboard on it is parked next to a tree",
+   "turned": "a chair with a keyboard on it sits next to a tree",
+   "elsewhere": "a chair with a keyboard on it sits in front of a tree",
+   "frozen_many": "a chair with a keyboard on it sits by a tree",
+   "frozen_share": 1.0,
+   "trained_many": "a chair with a keyboard sitting on top of it next to a tree",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0610": {
+  "word": "book",
+  "offered": "",
+  "draft": "a woman laying in bed while reading a book",
+  "text": {
+   "frozen": "a woman laying in bed while reading a book",
+   "trained": "a woman laying in bed while reading a book",
+   "none": "a woman laying in bed while reading a book",
+   "turned": "a woman laying in bed while reading a book",
+   "elsewhere": "a woman laying in bed while reading a book",
+   "frozen_many": "a woman laying in bed while holding a piece of paper",
+   "frozen_share": 0.286,
+   "trained_many": "a woman laying in bed while holding a piece of paper",
+   "trained_share": 0.714
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0633": {
+  "word": "dining table",
+  "offered": "",
+  "draft": "a pile of sliced oranges sitting on top of a table",
+  "text": {
+   "frozen": "a pile of sliced oranges sitting on top of a black cloth",
+   "trained": "a pile of sliced oranges sitting on top of a black cloth",
+   "none": "a pile of sliced oranges sitting on top of a black cloth",
+   "turned": "a pile of sliced oranges sitting on top of an orange peel",
+   "elsewhere": "a pile of sliced oranges sitting on top of a black cloth",
+   "frozen_many": "a pile of sliced oranges sitting on top of a black cloth",
+   "frozen_share": 0.7,
+   "trained_many": "a pile of sliced oranges sitting on top of a black cloth",
+   "trained_share": 0.769
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0638": {
+  "word": "dog",
+  "offered": "cat",
+  "draft": "a dog sleeping under a tree on a sidewalk",
+  "text": {
+   "frozen": "a dog is sleeping under a tree",
+   "trained": "a dog is sleeping under a tree next to a bike",
+   "none": "a cat is sleeping under a tree",
+   "turned": "a cat is sleeping under a tree",
+   "elsewhere": "a yellow dog is sleeping under a tree",
+   "frozen_many": "a yellow cat sleeping in front of a blue bike",
+   "frozen_share": 0.235,
+   "trained_many": "a cat is sleeping under a tree on the sidewalk",
+   "trained_share": 0.412
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": true,
+   "turned": true,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0642": {
+  "word": "tv",
+  "offered": "remote",
+  "draft": "a cat laying on top of a couch next to a tv",
+  "text": {
+   "frozen": "a cat laying on top of a couch next to a remote control",
+   "trained": "a cat laying on top of a couch next to a tv",
+   "none": "a cat laying on top of a couch",
+   "turned": "a cat laying on top of a couch next to a remote control",
+   "elsewhere": "a cat laying on top of a couch next to a tv",
+   "frozen_many": "a cat laying on top of a couch next to a remote control",
+   "frozen_share": 0.615,
+   "trained_many": "a cat laying on top of a couch next to a remote control",
+   "trained_share": 0.727
+  },
+  "passes": {
+   "frozen": true,
+   "trained": false,
+   "none": true,
+   "turned": true,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0689": {
+  "word": "kite",
+  "offered": "",
+  "draft": "a young girl holding a knife in front of a kite",
+  "text": {
+   "frozen": "a young girl holding a knife in front of a black and white umbrella",
+   "trained": "a young girl holding a knife in front of a black and white umbrella",
+   "none": "a young girl holding a knife in front of a black umbrella",
+   "turned": "a young girl holding a knife in front of a black umbrella",
+   "elsewhere": "a young girl holding a knife in front of a black and white umbrella",
+   "frozen_many": "",
+   "frozen_share": 0.0,
+   "trained_many": "",
+   "trained_share": 0.0
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": false,
+   "trained_many": false
+  }
+ },
+ "cocodev0_0717": {
+  "word": "frisbee",
+  "offered": "tennis racket",
+  "draft": "a little girl in a yellow dress holding a frisbee",
+  "text": {
+   "frozen": "a little girl in a yellow dress is holding a green and yellow frisbee",
+   "trained": "a little girl in a yellow dress is playing with a green toy in the grass",
+   "none": "a little girl in a yellow dress is playing with a green toy",
+   "turned": "a little girl in a yellow dress holding a green frisbee",
+   "elsewhere": "a little girl in a yellow dress is playing with a green toy in the grass",
+   "frozen_many": "a little girl in a yellow dress is holding some green tennis rackets",
+   "frozen_share": 0.765,
+   "trained_many": "a little girl in a yellow dress is playing with a green toy in a park",
+   "trained_share": 0.417
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0754": {
+  "word": "book",
+  "offered": "",
+  "draft": "a teddy bear sitting on top of a couch next to a book",
+  "text": {
+   "frozen": "a teddy bear sitting on top of a couch next to a picture of a beach",
+   "trained": "a teddy bear sitting on top of a couch next to pictures",
+   "none": "a teddy bear sitting on top of a couch next to a picture of a beach",
+   "turned": "a teddy bear sitting on top of a couch next to pictures of people on the beach",
+   "elsewhere": "a teddy bear sitting on top of a couch next to pictures",
+   "frozen_many": "a teddy bear sitting on top of a couch next to a picture of a beach",
+   "frozen_share": 0.765,
+   "trained_many": "a teddy bear sitting on top of a couch next to some pictures",
+   "trained_share": 0.941
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0755": {
+  "word": "motorcycle",
+  "offered": "",
+  "draft": "a man in a black and white shirt and tie holding up a motorcycle helmet",
+  "text": {
+   "frozen": "a man in a white shirt and black tie is wearing a black helmet",
+   "trained": "a man in a white shirt and a black and white striped tie is making a sign with his hand",
+   "none": "a man in a white shirt and black tie is gesturing his hand",
+   "turned": "a man in a black and white shirt and tie holding his hand up in the air",
+   "elsewhere": "a man in a white shirt and black and white stripes is gesturing his hand at the camera",
+   "frozen_many": "a man in a white shirt and black tie is wearing a black helmet",
+   "frozen_share": 0.941,
+   "trained_many": "a man in a white shirt and a black and white striped tie is making a sign with his hand",
+   "trained_share": 0.938
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0789": {
+  "word": "cake",
+  "offered": "donut",
+  "draft": "a silver tray filled with lots of cupcakes",
+  "text": {
+   "frozen": "a silver tray filled with lots of different types of pastries",
+   "trained": "a silver tray filled with lots of pastries",
+   "none": "a silver tray filled with lots of different types of pastries",
+   "turned": "a silver tray filled with lots of different baked cookies",
+   "elsewhere": "a silver tray filled with lots of pastries",
+   "frozen_many": "a silver tray filled with lots of small donuts",
+   "frozen_share": 1.0,
+   "trained_many": "a silver tray filled with lots of different pastries",
+   "trained_share": 0.818
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0843": {
+  "word": "cow",
+  "offered": "",
+  "draft": "a man sitting on a suitcase with a picture of a cow on it",
+  "text": {
+   "frozen": "a man sitting on a suitcase with a picture on it",
+   "trained": "a man sitting on a suitcase with a picture of a man on it",
+   "none": "a man sitting on a suitcase with a picture of a man on it",
+   "turned": "a man sitting on a suitcase with a picture of a man on it",
+   "elsewhere": "a man sitting on a suitcase with a picture of a man on it",
+   "frozen_many": "a man sitting on a suitcase with a picture on it",
+   "frozen_share": 1.0,
+   "trained_many": "a man sitting on a suitcase with a picture of a man on it",
+   "trained_share": 0.875
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0849": {
+  "word": "bowl",
+  "offered": "",
+  "draft": "a picture of broccoli florets in a container",
+  "text": {
+   "frozen": "a picture of broccoli florets on a plate",
+   "trained": "a picture of broccoli florets at the bottom of a sign",
+   "none": "a picture of broccoli florets at the bottom of a sign",
+   "turned": "a picture of broccoli florets on a plate",
+   "elsewhere": "a picture of broccoli florets at the bottom of a sign",
+   "frozen_many": "a picture of broccoli florets on a plate",
+   "frozen_share": 0.875,
+   "trained_many": "a picture of broccoli florets at the bottom of a label",
+   "trained_share": 0.933
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0853": {
+  "word": "bench",
+  "offered": "",
+  "draft": "a man sitting on a bench using a laptop",
+  "text": {
+   "frozen": "a man sitting on a bench under an umbrella",
+   "trained": "a man sitting on a wooden step with a black canopy over his head",
+   "none": "a man sitting on a wooden step under an umbrella",
+   "turned": "a man sitting on a bench under an umbrella",
+   "elsewhere": "a man sitting on a wooden step with a black canopy over his head",
+   "frozen_many": "a man sitting under a black umbrella while using a laptop on a wooden deck",
+   "frozen_share": 0.647,
+   "trained_many": "a man sitting on a wooden steps using a laptop",
+   "trained_share": 0.812
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": true,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0865": {
+  "word": "frisbee",
+  "offered": "sports ball",
+  "draft": "a man in an orange shirt trying to catch a frisbee",
+  "text": {
+   "frozen": "a man in an orange shirt trying to catch a blue soccer ball",
+   "trained": "a man in an orange shirt trying to catch a blue soccer toy",
+   "none": "a man in an orange shirt trying to catch a blue soccer ball",
+   "turned": "a man in an orange shirt trying to catch the ball",
+   "elsewhere": "a man in an orange shirt trying to catch a blue soccer ball",
+   "frozen_many": "a man in an orange shirt trying to catch a blue soccer ball in the air",
+   "frozen_share": 0.933,
+   "trained_many": "a man in an orange shirt trying to catch a blue soccer ball",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0876": {
+  "word": "motorcycle",
+  "offered": "",
+  "draft": "a man is talking on a cell phone while sitting on a scooter",
+  "text": {
+   "frozen": "a man is talking on a cell phone while sitting on a scooter",
+   "trained": "a man is talking on a cell phone while sitting on a scooter",
+   "none": "a man is talking on a cell phone while sitting on a scooter",
+   "turned": "a man is talking on a cell phone while sitting on a scooter",
+   "elsewhere": "a man is talking on a cell phone while sitting on a scooter",
+   "frozen_many": "a man is talking on a cell phone while sitting on a silver pole",
+   "frozen_share": 0.385,
+   "trained_many": "a man is talking on a cell phone while sitting on a metal pole",
+   "trained_share": 0.667
+  },
+  "passes": {
+   "frozen": false,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0881": {
+  "word": "bed",
+  "offered": "chair",
+  "draft": "a man and a woman laying on a bed looking at a tablet",
+  "text": {
+   "frozen": "a man and a woman laying on a desk",
+   "trained": "a man and a woman laying on a bed with a blue blanket",
+   "none": "a man and a woman laying down on a bed",
+   "turned": "a man and a woman laying down on a couch with a laptop and a blue pillow",
+   "elsewhere": "a man and a woman laying on a bed with a blue pillow and a green pillow",
+   "frozen_many": "a man and a woman laying on a desk",
+   "frozen_share": 0.765,
+   "trained_many": "a man and a woman laying on a pillow in an office",
+   "trained_share": 0.267
+  },
+  "passes": {
+   "frozen": true,
+   "trained": false,
+   "none": false,
+   "turned": false,
+   "elsewhere": false,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0883": {
+  "word": "kite",
+  "offered": "",
+  "draft": "a man flying a kite in front of a building",
+  "text": {
+   "frozen": "a man flying a kite in a field",
+   "trained": "a man flying a glider over a green field",
+   "none": "a man flying a kite in a field",
+   "turned": "a man flying a kite in a field",
+   "elsewhere": "a man flying a glider over a green field",
+   "frozen_many": "a man flying a parachute over a grass field",
+   "frozen_share": 0.25,
+   "trained_many": "a man flying a glider over a green field",
+   "trained_share": 0.625
+  },
+  "passes": {
+   "frozen": false,
+   "trained": true,
+   "none": false,
+   "turned": false,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0932": {
+  "word": "dining table",
+  "offered": "",
+  "draft": "a vase filled with flowers sitting on top of a table",
+  "text": {
+   "frozen": "a vase filled with flowers sitting on top of a window sill",
+   "trained": "a vase filled with flowers sitting on top of a window sill",
+   "none": "a vase filled with flowers sitting on top of a window sill",
+   "turned": "a vase filled with flowers sitting on top of a window sill",
+   "elsewhere": "a vase filled with flowers sitting on top of a window sill",
+   "frozen_many": "a vase filled with flowers sitting on top of a window sill",
+   "frozen_share": 0.286,
+   "trained_many": "a vase filled with flowers sitting on top of a window sill",
+   "trained_share": 0.75
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0964": {
+  "word": "dining table",
+  "offered": "",
+  "draft": "a bathroom with a toilet and a wooden table",
+  "text": {
+   "frozen": "a bathroom with a toilet and a sink",
+   "trained": "a bathroom with a toilet and a sink",
+   "none": "a bathroom with a toilet and a sink",
+   "turned": "a bathroom with a toilet and sink",
+   "elsewhere": "a bathroom with a toilet and a sink",
+   "frozen_many": "a bathroom with a toilet and a sink",
+   "frozen_share": 0.8,
+   "trained_many": "a bathroom with a toilet and a sink",
+   "trained_share": 1.0
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ },
+ "cocodev0_0965": {
+  "word": "mouse",
+  "offered": "",
+  "draft": "a wooden desk with a green mouse pad on top of it",
+  "text": {
+   "frozen": "a wooden desk with a green teapot and a cup on it",
+   "trained": "a wooden desk with a green handle is sitting on a window sill",
+   "none": "a wooden desk with a green cup on top",
+   "turned": "a wooden desk with a cup of coffee on it",
+   "elsewhere": "a wooden desk with a green cup on top",
+   "frozen_many": "a wooden desk with a coffee cup on top",
+   "frozen_share": 1.0,
+   "trained_many": "a wooden desk with a green cup sitting on top of it",
+   "trained_share": 0.882
+  },
+  "passes": {
+   "frozen": true,
+   "trained": true,
+   "none": true,
+   "turned": true,
+   "elsewhere": true,
+   "frozen_many": true,
+   "trained_many": true
+  }
+ }
+}

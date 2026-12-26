@@ -1,0 +1,129 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 22064.97it/s]
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 4271.73it/s]
+cocofit0 n1 1000 records; a plane flies low into the sky over a sunsetd beach.
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 3985.85it/s]
+cocofit0 n2 1000 records; a small plane is passing over the water
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 5446.95it/s]
+cocofit1 n1 1000 records; a kitchen with a stove and a sink
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 5351.88it/s]
+cocofit1 n2 1000 records; a home ' s empty kitchen.
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 5454.19it/s]
+cocofit2 n1 1000 records; a yellow and red flower arrangement in a store with chairs in the background.
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 6311.40it/s]
+cocofit2 n2 1000 records; a yellow and gold head sits in a store with floral arrangements behind.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 15237.49it/s]
+A_cocofit0-n1_lcr4: 0/1000
+A_cocofit0-n1_lcr4: 640/1000
+A_cocofit0-n1_lcr4: 1783/1783 claims matched after re-tokenising the draft
+A_cocofit0-n2_lcr4: 0/1000
+A_cocofit0-n2_lcr4: 640/1000
+A_cocofit0-n2_lcr4: 1747/1747 claims matched after re-tokenising the draft
+A_cocofit1-n1_lcr4: 0/1000
+A_cocofit1-n1_lcr4: 640/1000
+A_cocofit1-n1_lcr4: 1775/1775 claims matched after re-tokenising the draft
+A_cocofit1-n2_lcr4: 0/1000
+A_cocofit1-n2_lcr4: 640/1000
+A_cocofit1-n2_lcr4: 1726/1726 claims matched after re-tokenising the draft
+A_cocofit2-n1_lcr4: 0/1000
+A_cocofit2-n1_lcr4: 640/1000
+A_cocofit2-n1_lcr4: 1761/1761 claims matched after re-tokenising the draft
+A_cocofit2-n2_lcr4: 0/1000
+A_cocofit2-n2_lcr4: 640/1000
+A_cocofit2-n2_lcr4: 1683/1683 claims matched after re-tokenising the draft
+Loading weights:   0%|          | 0/788 [00:00<?, ?it/s]Loading weights:  62%|██████▏   | 491/788 [00:00<00:00, 4908.31it/s]Loading weights: 100%|██████████| 788/788 [00:00<00:00, 5349.41it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/472 [00:00<?, ?it/s]Loading weights: 100%|██████████| 472/472 [00:00<00:00, 16267.95it/s]
+0 / 1000
+100 / 1000
+200 / 1000
+300 / 1000
+400 / 1000
+500 / 1000
+600 / 1000
+700 / 1000
+800 / 1000
+900 / 1000
+written 788 images
+Loading weights:   0%|          | 0/788 [00:00<?, ?it/s]Loading weights:  38%|███▊      | 301/788 [00:00<00:00, 3006.13it/s]Loading weights: 100%|██████████| 788/788 [00:00<00:00, 5311.75it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/472 [00:00<?, ?it/s]Loading weights: 100%|██████████| 472/472 [00:00<00:00, 17027.43it/s]
+0 / 1000
+100 / 1000
+200 / 1000
+300 / 1000
+400 / 1000
+500 / 1000
+600 / 1000
+700 / 1000
+800 / 1000
+900 / 1000
+written 756 images
+Loading weights:   0%|          | 0/788 [00:00<?, ?it/s]Loading weights:  60%|█████▉    | 470/788 [00:00<00:00, 4695.85it/s]Loading weights: 100%|██████████| 788/788 [00:00<00:00, 4741.69it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/472 [00:00<?, ?it/s]Loading weights: 100%|██████████| 472/472 [00:00<00:00, 18209.43it/s]
+0 / 1000
+100 / 1000
+200 / 1000
+300 / 1000
+400 / 1000
+500 / 1000
+600 / 1000
+700 / 1000
+800 / 1000
+900 / 1000
+written 791 images
+Loading weights:   0%|          | 0/788 [00:00<?, ?it/s]Loading weights:  63%|██████▎   | 500/788 [00:00<00:00, 4992.57it/s]Loading weights: 100%|██████████| 788/788 [00:00<00:00, 4997.73it/s]
+Loading weights:   0%|          | 0/472 [00:00<?, ?it/s]Loading weights: 100%|██████████| 472/472 [00:00<00:00, 15508.17it/s]
+0 / 1000
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+100 / 1000
+200 / 1000
+300 / 1000
+400 / 1000
+500 / 1000
+600 / 1000
+700 / 1000
+800 / 1000
+900 / 1000
+written 769 images
+Loading weights:   0%|          | 0/788 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 446/788 [00:00<00:00, 4456.82it/s]Loading weights: 100%|██████████| 788/788 [00:00<00:00, 5158.35it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/472 [00:00<?, ?it/s]Loading weights: 100%|██████████| 472/472 [00:00<00:00, 14735.70it/s]
+0 / 1000
+100 / 1000
+200 / 1000
+300 / 1000
+400 / 1000
+500 / 1000
+600 / 1000
+700 / 1000
+800 / 1000
+900 / 1000
+written 786 images
+Loading weights:   0%|          | 0/788 [00:00<?, ?it/s]Loading weights:  62%|██████▏   | 488/788 [00:00<00:00, 4870.29it/s]Loading weights: 100%|██████████| 788/788 [00:00<00:00, 5213.16it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/472 [00:00<?, ?it/s]Loading weights: 100%|██████████| 472/472 [00:00<00:00, 15042.94it/s]
+0 / 1000
+100 / 1000
+200 / 1000
+300 / 1000
+400 / 1000
+500 / 1000
+600 / 1000
+700 / 1000
+800 / 1000
+900 / 1000
+written 760 images
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 6412.68it/s]
+A_cocofit0-n1_lcr4 claims 966
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 5924.02it/s]
+A_cocofit0-n2_lcr4 claims 937
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 4844.12it/s]
+A_cocofit1-n1_lcr4 claims 964
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 5837.31it/s]
+A_cocofit1-n2_lcr4 claims 892
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 6190.94it/s]
+A_cocofit2-n1_lcr4 claims 950
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 4962.16it/s]
+A_cocofit2-n2_lcr4 claims 886

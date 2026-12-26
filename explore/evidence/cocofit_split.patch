@@ -1,0 +1,132 @@
+diff --git a/colab/run_coco.sh b/colab/run_coco.sh
+index b323283..0c14422 100644
+--- a/colab/run_coco.sh
++++ b/colab/run_coco.sh
+@@ -15,8 +15,9 @@ cd "$(dirname "$0")/.."; mkdir -p results/logs data/cache/{ckpt,blip,owl,pipelin
+ SPLIT=${SPLIT:-dev}; JOBS=${JOBS:-2}
+ case $SPLIT in
+   dev)  PRE=cocodev; SHARDS=${SHARDS:-0 1} ;;
++  fit)  PRE=cocofit; SHARDS=${SHARDS:-0 1 2}; PREP_ONLY=1 ;;     # gates are fitted here, no system is run
+   test) PRE=coco;    SHARDS=${SHARDS:-0 1 2 3 4} ;;
+-  *) echo "SPLIT must be dev or test" >&2; exit 1 ;;
++  *) echo "SPLIT must be dev, fit or test" >&2; exit 1 ;;
+ esac
+ if [[ $SPLIT == test && ${PREP_ONLY:-0} != 1 && ! -e results/retell_frozen.json ]]; then
+   echo "test is read once, after the method is frozen in results/retell_frozen.json; until then use PREP_ONLY=1" >&2; exit 1
+diff --git a/lcr/coco.py b/lcr/coco.py
+index dcfa689..27909ea 100644
+--- a/lcr/coco.py
++++ b/lcr/coco.py
+@@ -1,8 +1,9 @@
+-"""COCO images as extra splits of `lcr.data` (scripts/55_coco_chair.py). Nothing is trained on them.
++"""COCO images as extra splits of `lcr.data` (scripts/55_coco_chair.py). No captioner or detector is trained on them.
+ 
+-Two disjoint sets, each put in one fixed random order (config.SEED) and cut into splits of 1,000 images:
++Three disjoint sets, each put in one fixed random order (config.SEED) and cut into splits of 1,000 images:
+ - test: all 5,000 images of the Karpathy *test* split, `coco0` ... `coco4`. Read once, with the frozen method.
+ - dev: the first 2,000 of the 5,000 Karpathy *val* images in that order, `cocodev0` and `cocodev1`. Method selection.
++- fit: the other 3,000 of those Karpathy val images, `cocofit0` ... `cocofit2`. Gates are fitted here (explore/evidence).
+ Ids look like `coco3_0042` or `cocodev1_0007`, which `data.parse_id` already reads, so every cache lands in its own
+ file (`blip/coco3.f16.npy`, `owl/coco3.npz`) next to the Flickr8k ones. `register()` teaches `data.num_images`,
+ `data.load_image` and `data.references` these names at run time; any other split still goes to the original functions.
+@@ -19,8 +20,9 @@ from . import cache, config, data
+ ROOT = config.DATA / "coco"
+ IMAGES = ROOT / "val2014"
+ SHARD = 1000
+-PREFIX = dict(test="coco", dev="cocodev")
+-SHARDS = dict(test=5, dev=2)
++PREFIX = dict(test="coco", dev="cocodev", fit="cocofit")
++SHARDS = dict(test=5, dev=2, fit=3)
++START = dict(test=0, dev=0, fit=2000)       # first image of the part in the fixed order of its Karpathy split
+ 
+ 
+ def manifest_path(part: str):
+@@ -33,7 +35,7 @@ def split_name(shard: int, part: str = "test") -> str:
+ 
+ def locate(split: str) -> tuple[str, int] | None:
+     """(part, shard) of a COCO split name, None for any other split."""
+-    return next(((p, k) for p in PREFIX for k in range(SHARDS[p]) if split == split_name(k, p)), None)
++    return next(((p, k) for p in SHARDS for k in range(SHARDS[p]) if split == split_name(k, p)), None)
+ 
+ 
+ def is_coco(split: str) -> bool:
+diff --git a/scripts/55_coco_chair.py b/scripts/55_coco_chair.py
+index 671badc..41e7345 100644
+--- a/scripts/55_coco_chair.py
++++ b/scripts/55_coco_chair.py
+@@ -71,7 +71,7 @@ SOURCES = {
+     "annotations_trainval2014.zip": ("http://images.cocodataset.org/annotations/annotations_trainval2014.zip", None),
+ }
+ IMAGE_URL = "http://images.cocodataset.org/val2014/"
+-KARPATHY = dict(test="coco_karpathy_test.json", dev="coco_karpathy_val.json")
++KARPATHY = dict(test="coco_karpathy_test.json", dev="coco_karpathy_val.json", fit="coco_karpathy_val.json")
+ FROZEN_ONLY = ("guided", "trained", "score")                # stages that show a result
+ # removed_/added_: distinct COCO objects the draft has and the output lacks / the reverse; zero for unchanged captions
+ COLUMNS = ("cider", "mentions", "hallucinated", "caption_hallucinates", "true_objects", "recalled", "changed",
+@@ -144,10 +144,10 @@ def build_manifest(karpathy, inst, vg_ids, lvis_val_ids):
+ 
+ 
+ def check_disjoint(rows, other):
+-    """No dev image may be a Karpathy test image, by COCO image id."""
++    """No dev or fit image may be in `other` (Karpathy test; for fit also dev), by COCO image id."""
+     shared = {r["image_id"] for r in rows} & {image_number(x) for x in other}
+     if shared:
+-        raise ValueError(f"{len(shared)} dev images are in the Karpathy test split, e.g. {min(shared)}")
++        raise ValueError(f"{len(shared)} dev images are in a split that must be disjoint, e.g. {min(shared)}")
+ 
+ 
+ def prepare(a):
+@@ -159,12 +159,14 @@ def prepare(a):
+         rows = build_manifest(cache.load_json(source(KARPATHY[a.split])), instances(), vg, lvis)
+         if len(rows) != 5000:
+             raise ValueError(f"expected 5,000 Karpathy {a.split} images, found {len(rows)}")
+-        cache.save_json(dict(order_seed=config.SEED, images=rows[:n]), path)
++        cache.save_json(dict(order_seed=config.SEED, images=rows[coco.START[a.split]:coco.START[a.split] + n]), path)
+     rows = coco.manifest(a.split)
+     if len(rows) != n or len({r["image_id"] for r in rows}) != n:
+         raise ValueError(f"{path} does not hold {n} different images")
+-    if a.split == "dev":
++    if a.split != "test":
+         check_disjoint(rows, cache.load_json(source(KARPATHY["test"])))
++    if a.split == "fit":
++        check_disjoint(rows, [dict(image=r["file"]) for r in coco.manifest("dev")])
+     print(a.split, len(rows), "images;", sum(r["in_vg"] for r in rows), "also in Visual Genome;",
+           sum(r["in_lvis_val"] for r in rows), "in LVIS v1 validation;",
+           sum(r["in_lvis_val"] and not r["in_vg"] for r in rows), "outside VG and in LVIS validation;",
+@@ -508,7 +510,7 @@ STAGES = dict(prepare=prepare, features=features, records=records, signals=signa
+ def main():
+     ap = argparse.ArgumentParser()
+     ap.add_argument("stage", choices=STAGES)
+-    ap.add_argument("--split", required=True, choices=list(coco.PREFIX), help="dev: Karpathy val subset; test: Karpathy test")
++    ap.add_argument("--split", required=True, choices=list(coco.PREFIX), help="dev, fit: disjoint parts of Karpathy val; test: Karpathy test")
+     ap.add_argument("--shards", nargs="+", type=int, help="1,000-image parts, default all; `--shards 0` is a fixed-seed subset")
+     ap.add_argument("--what", nargs="+", default=["blip", "owl"], choices=["blip", "owl"])
+     ap.add_argument("--names", nargs="*", default=[], help="trained pathways, e.g. b0plus_s4c_lcr4 ours_s4c_lcr4")
+@@ -523,6 +525,8 @@ def main():
+     frozen = config.RESULTS / "retell_frozen.json"
+     if a.split == "test" and a.stage in FROZEN_ONLY and not frozen.exists():
+         ap.error(f"the Karpathy test split is read once, after the method is frozen in {frozen}")
++    if a.split == "fit" and a.stage in FROZEN_ONLY:
++        ap.error("the fit split only fits gates; systems are compared on dev")
+     coco.register()
+     STAGES[a.stage](a)
+ 
+diff --git a/tests/test_coco_chair.py b/tests/test_coco_chair.py
+index b7fa1dc..8aadf5a 100644
+--- a/tests/test_coco_chair.py
++++ b/tests/test_coco_chair.py
+@@ -138,9 +138,11 @@ def test_order_is_fixed_and_the_subset_is_a_prefix():
+ MANIFESTS = [coco.manifest_path(p) for p in coco.PREFIX]
+ 
+ 
+-@pytest.mark.skipif(not all(p.exists() for p in MANIFESTS), reason="run 55_coco_chair.py prepare for both splits first")
+-def test_real_dev_and_test_manifests_are_disjoint_and_test_is_unchanged(script):
+-    test, dev = (cache.load_json(p)["images"] for p in MANIFESTS)
++@pytest.mark.skipif(not all(p.exists() for p in MANIFESTS), reason="run 55_coco_chair.py prepare for all splits first")
++def test_real_manifests_are_disjoint_and_test_is_unchanged(script):
++    test, dev, fit = (cache.load_json(p)["images"] for p in MANIFESTS)
++    f = {r["image_id"] for r in fit}
++    assert len(fit) == len(f) == 3000 and not f & {r["image_id"] for r in test + dev}
+     a, b = {r["image_id"] for r in test}, {r["image_id"] for r in dev}
+     assert (len(test), len(a), len(dev), len(b)) == (5000, 5000, 2000, 2000) and not a & b
+     # the shards defined on 2026-12-23 before dev existed

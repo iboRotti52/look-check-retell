@@ -1,0 +1,283 @@
+{
+ "c all": {
+  "words": 8456,
+  "wrong": 558,
+  "auc": {
+   "eye": 0.9944,
+   "look": 0.6477,
+   "place": 0.9289,
+   "image": 0.9764,
+   "eye+look": 0.9943,
+   "eye+place": 0.9946,
+   "eye+image": 0.9946,
+   "eye+image+place": 0.9946,
+   "eye+image+place+look": 0.9945
+  },
+  "gaps": {
+   "eye+look - eye": [
+    -0.0001,
+    -0.0003,
+    0.0002
+   ],
+   "eye+place - eye": [
+    0.0002,
+    -0.0001,
+    0.0004
+   ],
+   "eye+image+place - eye+image": [
+    -0.0,
+    -0.0002,
+    0.0002
+   ],
+   "place - image": [
+    -0.0475,
+    -0.0553,
+    -0.0395
+   ]
+  }
+ },
+ "c beam": {
+  "words": 2869,
+  "wrong": 112,
+  "auc": {
+   "eye": 0.9936,
+   "look": 0.6645,
+   "place": 0.9251,
+   "image": 0.9661,
+   "eye+look": 0.9939,
+   "eye+place": 0.994,
+   "eye+image": 0.9934,
+   "eye+image+place": 0.9937,
+   "eye+image+place+look": 0.9938
+  },
+  "gaps": {
+   "eye+look - eye": [
+    0.0003,
+    -0.0002,
+    0.0007
+   ],
+   "eye+place - eye": [
+    0.0004,
+    -0.0001,
+    0.0009
+   ],
+   "eye+image+place - eye+image": [
+    0.0003,
+    -0.0001,
+    0.0006
+   ],
+   "place - image": [
+    -0.0411,
+    -0.0544,
+    -0.0292
+   ]
+  }
+ },
+ "c no person": {
+  "words": 4806,
+  "wrong": 406,
+  "auc": {
+   "eye": 0.9909,
+   "look": 0.6295,
+   "place": 0.9289,
+   "image": 0.9674,
+   "eye+look": 0.9908,
+   "eye+place": 0.991,
+   "eye+image": 0.9913,
+   "eye+image+place": 0.9911,
+   "eye+image+place+look": 0.991
+  },
+  "gaps": {
+   "eye+look - eye": [
+    -0.0001,
+    -0.0005,
+    0.0003
+   ],
+   "eye+place - eye": [
+    0.0002,
+    -0.0003,
+    0.0006
+   ],
+   "eye+image+place - eye+image": [
+    -0.0002,
+    -0.0006,
+    0.0001
+   ],
+   "place - image": [
+    -0.0385,
+    -0.0473,
+    -0.0297
+   ]
+  }
+ },
+ "b what wrong words sit on": {
+  "beam": {
+   "other unnamed": 28,
+   "no human box": 33,
+   "sibling": 41,
+   "other named": 10
+  },
+  "n1": {
+   "other unnamed": 59,
+   "no human box": 63,
+   "sibling": 58,
+   "other named": 18
+  },
+  "n2": {
+   "other unnamed": 69,
+   "no human box": 68,
+   "sibling": 76,
+   "other named": 35
+  }
+ },
+ "b mean U per edited caption": {
+  "sibling": {
+   "n": 128,
+   "re_look": 120.3,
+   "re_else": 100.8,
+   "cut": 16.4,
+   "pool": 144.5,
+   "loop": 155.5,
+   "elsewhere": 145.3
+  },
+  "other unnamed": {
+   "n": 121,
+   "re_look": 125.6,
+   "re_else": 114.9,
+   "cut": 15.7,
+   "pool": 156.2,
+   "loop": 152.1,
+   "elsewhere": 144.6
+  },
+  "other named": {
+   "n": 53,
+   "re_look": 79.2,
+   "re_else": 77.4,
+   "cut": 34.0,
+   "pool": 92.5,
+   "loop": 105.7,
+   "elsewhere": 96.2
+  },
+  "no human box": {
+   "n": 132,
+   "re_look": 80.3,
+   "re_else": 78.0,
+   "cut": 16.7,
+   "pool": 121.2,
+   "loop": 122.7,
+   "elsewhere": 122.7
+  }
+ },
+ "b interaction (U points per caption, clear minus not clear)": {
+  "re_look - pool | all": [
+   -29.7,
+   -40.0,
+   -18.5
+  ],
+  "re_look - pool | sits on an unnamed human box": [
+   5.7,
+   -14.3,
+   26.6
+  ],
+  "re_look - pool | region eye: clear thing": [
+   8.8,
+   -12.4,
+   31.0
+  ],
+  "re_look - pool | attention focused": [
+   -4.1,
+   -25.6,
+   15.9
+  ],
+  "re_look - pool | low entropy": [
+   9.7,
+   -11.3,
+   31.0
+  ],
+  "re_look - cut | all": [
+   86.2,
+   74.8,
+   97.6
+  ],
+  "re_look - cut | sits on an unnamed human box": [
+   48.4,
+   27.1,
+   68.4
+  ],
+  "re_look - cut | region eye: clear thing": [
+   47.9,
+   26.2,
+   68.9
+  ],
+  "re_look - cut | attention focused": [
+   9.2,
+   -11.4,
+   30.3
+  ],
+  "re_look - cut | low entropy": [
+   10.1,
+   -11.2,
+   32.5
+  ],
+  "cut - pool | all": [
+   -115.9,
+   -126.0,
+   -105.1
+  ],
+  "cut - pool | sits on an unnamed human box": [
+   -42.8,
+   -62.3,
+   -23.9
+  ],
+  "cut - pool | region eye: clear thing": [
+   -39.2,
+   -59.1,
+   -20.3
+  ],
+  "cut - pool | attention focused": [
+   -13.4,
+   -33.1,
+   6.2
+  ],
+  "cut - pool | low entropy": [
+   -0.5,
+   -20.4,
+   19.2
+  ],
+  "re_look - re_else | all": [
+   9.7,
+   1.9,
+   17.4
+  ],
+  "re_look - re_else | sits on an unnamed human box": [
+   13.1,
+   -1.1,
+   27.1
+  ],
+  "re_look - re_else | region eye: clear thing": [
+   9.2,
+   -6.3,
+   25.9
+  ],
+  "re_look - re_else | attention focused": [
+   16.6,
+   1.3,
+   32.0
+  ],
+  "re_look - re_else | low entropy": [
+   20.3,
+   4.8,
+   35.4
+  ]
+ },
+ "loop - elsewhere, U per 100 captions, mean of three sources": [
+  0.3,
+  0.1,
+  0.522
+ ],
+ "by source": {
+  "beam": 0.2,
+  "n1": 0.4,
+  "n2": 0.3
+ }
+}

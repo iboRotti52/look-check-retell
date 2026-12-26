@@ -1,0 +1,35 @@
+{
+ "exam: P(stated) from boxes and the statement": {
+  "n": 255,
+  "wrong": 29,
+  "auroc": 0.922,
+  "ci95": [
+   0.881,
+   0.957
+  ]
+ },
+ "exam: another number 1 times likelier": {
+  "flagged_wrong": 16,
+  "flagged_right": 15,
+  "wrong": 29,
+  "right": 226
+ },
+ "exam: another number 2 times likelier": {
+  "flagged_wrong": 11,
+  "flagged_right": 9,
+  "wrong": 29,
+  "right": 226
+ },
+ "exam: another number 3 times likelier": {
+  "flagged_wrong": 9,
+  "flagged_right": 5,
+  "wrong": 29,
+  "right": 226
+ },
+ "exam: another number 5 times likelier": {
+  "flagged_wrong": 8,
+  "flagged_right": 5,
+  "wrong": 29,
+  "right": 226
+ }
+}

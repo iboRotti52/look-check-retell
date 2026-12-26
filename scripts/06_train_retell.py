@@ -49,7 +49,7 @@ class Bank:
 
 
 def evaluate(cap, pathway, bank, ids, mode, th, refs, condition="real", seed=0, bs=32):
-    """Generate on `ids` under an evidence condition: real / masked / false."""
+    """Generate on `ids` under an evidence condition: real / masked / false / reverse."""
     rng = np.random.default_rng(seed)
     gens, used = {}, {}
     for s in range(0, len(ids), bs):
@@ -67,6 +67,9 @@ def evaluate(cap, pathway, bank, ids, mode, th, refs, condition="real", seed=0, 
                 absent = [c for j, c in enumerate(CLASSES)
                           if c not in present and best[j] < 0.05 and KIND[c] == "thing"]
                 recs = evidence.false_evidence(recs, absent, rng)
+                f, _ = evidence.features(row, mode, th, prop, scores, override=recs)
+            elif condition == "reverse" and mode in ("ours", "b3"):
+                recs = evidence.reverse_evidence(evidence.records_for(row, mode, th))
                 f, _ = evidence.features(row, mode, th, prop, scores, override=recs)
             else:
                 recs = evidence.records_for(row, mode, th) if mode in ("ours", "b3") else []
@@ -127,6 +130,15 @@ def main():
     ap.add_argument("--img-drop", type=float, default=0.0,
                     help="training only: probability that an example sees only a random subset of image patches")
     ap.add_argument("--img-keep", type=float, default=0.1, help="fraction of patches kept when --img-drop fires")
+    ap.add_argument("--cem", type=float, default=0.0, help="weight of the counterfactual evidence margin (0 = off)")
+    ap.add_argument("--cem-margin", type=float, default=1.0, help="required drop in nats for fully trusted evidence")
+    ap.add_argument("--cem-no-trust", action="store_true", help="ablation: kappa = 1 for every record")
+    ap.add_argument("--cem-withdraw-only", action="store_true", help="ablation: no misleading substitutes")
+    ap.add_argument("--cem-target", type=float, default=0.0,
+                    help="CEM+: weight of CE(withdrawn evidence, the same reference with that phrase cut out)")
+    ap.add_argument("--seed", type=int, default=config.SEED)
+    ap.add_argument("--no-epoch-eval", action="store_true",
+                    help="skip the per-epoch B_cal generation: a diagnostic only, it never selects anything")
     ap.add_argument("--preflight", action="store_true",
                     help="validate the current S4 input artifacts and B membership without loading BLIP or training")
     a = ap.parse_args()
@@ -180,9 +192,14 @@ def main():
         train = Bank([r for r in rows if partition(r["id"]) == "fit"])
         val = Bank([r for r in rows if partition(r["id"]) == "cal"])
 
-    torch.manual_seed(config.SEED)
-    rng = np.random.default_rng(config.SEED)
-    order_rng = np.random.default_rng(config.SEED)
+    if a.cem and a.mode != "ours":
+        ap.error("--cem needs claim evidence (--mode ours)")
+    if a.cem_target and not a.cem:
+        ap.error("--cem-target extends --cem")
+    torch.manual_seed(a.seed)
+    rng = np.random.default_rng(a.seed)
+    order_rng = np.random.default_rng(a.seed)
+    cf_rng = np.random.default_rng(a.seed + 1)      # own stream: --cem must not change the corruption draws
     th = pipeline.thresholds()
     cap = Captioner(decoder_weights=str(config.CACHE / "ckpt" / f"decoder_{a.decoder}.pt"))
     pathway = retell.RetellPathway(cap.model).to(cap.dev).install(cap.model.text_decoder)
@@ -218,15 +235,23 @@ def main():
         raise FileExistsError("Retell output exists; use a distinct --tag to keep this experiment separate")
     for ep in range(a.epochs):
         pathway.train()
-        order = order_rng.permutation(len(pairs)); run = []
+        order = order_rng.permutation(len(pairs)); run, cem_run, cut_run = [], [], []
         for s in range(0, len(order), a.bs):
             batch = [pairs[j] for j in order[s:s + a.bs]]
-            feats = []
-            for iid, _ in batch:
+            feats, cf = [], []
+            for b, (iid, k) in enumerate(batch):
                 prop, scores = train.prop_scores(iid)
                 f, info = evidence.features(train.rows[iid], a.mode, th, prop, scores, rng=rng, rho=a.rho,
                                             p_drop=a.p_drop, table=table, present=present[iid])
                 feats.append(f)
+                if a.cem:
+                    hit = evidence.counterfactual(info["recs"], info["true"],
+                                                  {c.cls for c in claims.extract(refs[iid][k])}, present[iid], cf_rng,
+                                                  kinds=("withdraw",) if a.cem_withdraw_only else ("withdraw", "mislead"),
+                                                  trust=not a.cem_no_trust)
+                    if hit:
+                        cf.append((b, evidence.features(train.rows[iid], a.mode, th, prop, scores, override=hit[0])[0],
+                                   hit[1], hit[2], evidence.withdrawn_target(refs[iid][k], hit[0], hit[1]) if a.cem_target else None))
                 es = log["evidence_stats"]
                 es["tokens"] += info["n"]; es["corrupted"] += info["corrupted"]
                 for v in info["verdicts"]:
@@ -241,12 +266,37 @@ def main():
                 hit = torch.rand(emb.shape[0], device=cap.dev) < a.img_drop
                 drop = torch.rand(emb.shape[0], emb.shape[1] - 1, device=cap.dev) >= a.img_keep
                 img_mask[:, 1:] = torch.where(hit[:, None] & drop, 0, 1)
-            loss = cap.decoder_forward(ids.to(cap.dev), mask.to(cap.dev), emb, labels=True, img_mask=img_mask).loss
+            ids, mask = ids.to(cap.dev), mask.to(cap.dev)
+            out = cap.decoder_forward(ids, mask, emb, labels=True, img_mask=img_mask)
+            loss = out.loss
+            pos = {}
+            for b, _, cls, *_ in cf:
+                ws, at = cap.word_alignment(ids[b])
+                pos[b] = next((at[c.index] for c in claims.extract_from_words(ws) if c.cls == cls), None)
+            cf = [x for x in cf if pos[x[0]] is not None]      # truncated captions can lose the word
+            if cf:
+                rows_cf = torch.tensor([x[0] for x in cf], device=cap.dev)
+                pathway.set_evidence(retell.collate([x[1] for x in cf]).to(cap.dev))
+                cf_out = cap.decoder_forward(ids[rows_cf], mask[rows_cf], emb[rows_cf],
+                                             img_mask=None if img_mask is None else img_mask[rows_cf])
+                cem, gap = retell.margin_loss(out.logits[rows_cf], cf_out.logits, ids[rows_cf],
+                                              [pos[x[0]] for x in cf], [x[3] for x in cf], a.cem_margin)
+                loss = loss + a.cem * cem
+                cem_run.append((float(cem), float(gap), len(cf)))
+            told = [(b, f, t) for b, f, t in ((x[0], x[1], x[4]) for x in cf) if t] if a.cem_target else []
+            if told:
+                rows_cut = torch.tensor([b for b, _, _ in told], device=cap.dev)
+                pathway.set_evidence(retell.collate([f for _, f, _ in told]).to(cap.dev))
+                cut_ids, cut_mask = cap.encode_captions([t for *_, t in told])
+                cut = cap.decoder_forward(cut_ids.to(cap.dev), cut_mask.to(cap.dev), emb[rows_cut], labels=True,
+                                          img_mask=None if img_mask is None else img_mask[rows_cut]).loss
+                loss = loss + a.cem_target * cut
+                cut_run.append((float(cut), len(told)))
             opt.zero_grad(set_to_none=True)
             loss.backward()
             torch.nn.utils.clip_grad_norm_(pathway.parameters(), 1.0)
             opt.step(); sched.step(); step += 1
-            run.append(loss.item())
+            run.append(out.loss.item())
             if step % 25 == 0:
                 log["loss_curve"].append([step, float(np.mean(run[-25:]))])
                 log["gate_curve"].append([step, pathway.gates()])
@@ -254,8 +304,14 @@ def main():
                 print(f"ep {ep} step {step}/{total} loss {np.mean(run[-100:]):.3f} "
                       f"{(time.time() - t0) / 60:.1f} min", flush=True)
         pathway.eval()
-        gens, used = evaluate(cap, pathway, val, val_ids, a.mode, th, val_refs)
-        sc = {**metrics.caption_scores(gens, val_refs), **metrics.ruor(gens, val_refs)}
+        sc = {}
+        if not a.no_epoch_eval:
+            gens, used = evaluate(cap, pathway, val, val_ids, a.mode, th, val_refs)
+            sc = {**metrics.caption_scores(gens, val_refs), **metrics.ruor(gens, val_refs)}
+        if cem_run:
+            sc["cem_loss"], sc["cem_gap_nats"], sc["cem_per_batch"] = (float(x) for x in np.mean(cem_run, axis=0))
+        if cut_run:
+            sc["cut_ce"], sc["cut_per_batch"] = (float(x) for x in np.mean(cut_run, axis=0))
         log["epochs"].append(dict(epoch=ep + 1, train_loss=float(np.mean(run)), **sc))
         print("epoch", ep + 1, log["epochs"][-1], flush=True)
         # Fixed schedule: validation is never an epoch selector.
@@ -277,7 +333,7 @@ def main():
     draft = {i: val.rows[i]["draft"] for i in val_ids}
     log["draft"] = {**metrics.caption_scores(draft, val_refs), **metrics.ruor(draft, val_refs)}
     log["conditions"], outputs = {}, {}
-    conds = ["real", "masked"] + (["false"] if a.mode in ("ours", "b3") else [])
+    conds = ["real", "masked"] + (["false", "reverse"] if a.mode in ("ours", "b3") else [])
     real_used = None
     for cond in conds:
         gens, used = evaluate(cap, pathway, val, val_ids, a.mode, th, val_refs, condition=cond)

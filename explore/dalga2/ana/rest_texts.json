@@ -1,0 +1,740 @@
+{
+ "beam:object|cocodev0_0007": {
+  "B0": "a man in a white t shirt is painting a pink boat on the grass",
+  "LCR": "a man in a white shirt is painting on a pink structure on the grass",
+  "one": "a man painting a box on the grass",
+  "one_look": "a man painting a box on the grass"
+ },
+ "beam:action|cocodev0_0083": {
+  "B0": "a man is standing in the snow next to a red bus",
+  "LCR": "a man is walking towards a red bus in the snow",
+  "one": "a person getting off a red and white bus in the snow",
+  "one_look": "a person getting off a red and white bus in the snow"
+ },
+ "beam:object|cocodev0_0085": {
+  "B0": "two girls are sitting on a couch and watching something on a television",
+  "LCR": "two girls in a white dress playing a video game",
+  "one": "two little girls are sitting next to each other and watching something on a tv",
+  "one_look": "two little girls are sitting next to each other and watching something on a tv"
+ },
+ "beam:object|cocodev0_0111": {
+  "B0": "a man in a black leather jacket is riding a skateboard at night",
+  "LCR": "a man in a black leather jacket is riding a snowboard",
+  "one": "a man is riding a snowboard at night",
+  "one_look": "a man is riding a snowboard at night"
+ },
+ "beam:object|cocodev0_0171": {
+  "B0": "a person is cutting beads with a pair of scissors",
+  "LCR": "a table covered with beads and jewelry",
+  "one": "a pair of scissors is next to the various colored beads that are lying on a table",
+  "one_look": "a pair of scissors is next to the various colored beads that are lying on a table"
+ },
+ "beam:action|cocodev0_0244": {
+  "B0": "a boy in a red shirt is eating oat with a blue and white plate on the table",
+  "LCR": "a boy in a red shirt is holding a cellphone to his ear while sitting at a wooden table",
+  "one": "a boy with a blue tie on and holding up a cellphone",
+  "one_look": "a boy with a blue tie on and holding up a cellphone"
+ },
+ "beam:object|cocodev0_0290": {
+  "B0": "a yellow toy boat filled with food",
+  "LCR": "a yellow bowl filled with food and a stuffed animal on top",
+  "one": "a teddy bear is in a bowl of food",
+  "one_look": "a teddy bear is in a bowl of food"
+ },
+ "beam:action|cocodev0_0297": {
+  "B0": "a skateboarder is standing on the side of the road",
+  "LCR": "a skateboarder is skateboarding on a city street",
+  "one": "a man is skateboarding on a city street",
+  "one_look": "a man is skateboarding on a city street"
+ },
+ "beam:action|cocodev0_0339": {
+  "B0": "a man in a brown shirt is playing frisbee on the beach",
+  "LCR": "a man in a brown shirt is catching a frisbee on the beach",
+  "one": "a man is jumping to catch a frisbee at the beach",
+  "one_look": "a man is jumping to catch a frisbee at the beach"
+ },
+ "beam:object|cocodev0_0365": {
+  "B0": "a man is putting apples into an oven",
+  "LCR": "a man is putting peaches in the oven",
+  "one": "a man is putting food out of a oven",
+  "one_look": "a man is putting food out of a oven"
+ },
+ "beam:word|cocodev0_0408": {
+  "B0": "a red stop sign with the words hardscable on it",
+  "LCR": "a red stop sign with the words hard cable on it",
+  "one": "a stop sign is attached to a green and white sign",
+  "one_look": "a stop sign is attached to a green and white sign"
+ },
+ "beam:object|cocodev0_0464": {
+  "B0": "a stuffed animal is sitting on top of a toasted sandwich",
+  "LCR": "a stuffed animal is sitting on top of a piece of bread",
+  "one": "a stuffed teddy bear with a sign on a piece of bread sits on a silver plate",
+  "one_look": "a stuffed teddy bear with a sign on a piece of bread sits on a silver plate"
+ },
+ "beam:word|cocodev0_0474": {
+  "B0": "a closeup of a girafing animal s head",
+  "LCR": "a closeup of a brown and white spotted giraffe licking a tree branch",
+  "one": "a giraffe eating out of a tree",
+  "one_look": "a giraffe eating out of a tree"
+ },
+ "beam:object|cocodev0_0486": {
+  "B0": "there is a vase and three cups on a table",
+  "LCR": "there is a vase on a table",
+  "one": "a vase and two planters sit in front of a window",
+  "one_look": "a vase and two planters sit in front of a window"
+ },
+ "beam:object|cocodev0_0553": {
+  "B0": "a baseball player is getting ready to hit the ball",
+  "LCR": "a professional baseball player is standing at home plate",
+  "one": "a baseball game on the field",
+  "one_look": "a baseball game on the field"
+ },
+ "beam:object|cocodev0_0610": {
+  "B0": "a woman with glasses is laying on a bed and holding a cup of tea",
+  "LCR": "a woman is asleep in a bed with a mug of tea in her hand",
+  "one": "a woman lying in bed with glasses on her head",
+  "one_look": "a woman lying in bed with glasses on her head"
+ },
+ "beam:object|cocodev0_0611": {
+  "B0": "a female tennis player prepares to hit the ball",
+  "LCR": "a girl in a white shirt is playing tennis",
+  "one": "a tennis player on the tennis court holding a racket",
+  "one_look": "a tennis player on the tennis court holding a racket"
+ },
+ "beam:action|cocodev0_0630": {
+  "B0": "a woman in a blue wetsuit is standing on a surfboard in the ocean",
+  "LCR": "a woman in a blue wetsuit is surfing on a red and yellow surfboard",
+  "one": "two people riding surfboards in the ocean",
+  "one_look": "two people riding surfboards in the ocean"
+ },
+ "beam:word|cocodev0_0644": {
+  "B0": "a kitchen is cluttereded with dirty dishes",
+  "LCR": "a kitchen is cluttered with many containers of food on the counter",
+  "one": "a small kitchen with a stove and many food items on the counter",
+  "one_look": "a small kitchen with a stove and many food items on the counter"
+ },
+ "beam:action|cocodev0_0689": {
+  "B0": "a girl in a pink shirt is holding a black and white umbrella",
+  "LCR": "a girl in a pink shirt is painting a picture on a black and white umbrella",
+  "one": "a girl with a pink shirt is painting a picture on an umbrella",
+  "one_look": "a girl with a pink shirt is painting a picture on an umbrella"
+ },
+ "beam:action|cocodev0_0695": {
+  "B0": "a man in a white shirt is playing the drums",
+  "LCR": "a man in a white shirt is holding up two drums",
+  "one": "a man with a white shirt and black tie is holding up two drums",
+  "one_look": "a man with a white shirt and black tie is holding up two drums"
+ },
+ "beam:object|cocodev0_0707": {
+  "B0": "a brown and white cat is laying on its back on a brown blanket",
+  "LCR": "a brown and white dog is rolling on its back on a brown blanket",
+  "one": "a dog lays in a bed near a fireplace",
+  "one_look": "a dog lays in a bed near a fireplace"
+ },
+ "beam:object|cocodev0_0766": {
+  "B0": "a living room with a brown couch and a table with a lamp on it",
+  "LCR": "a living room with a brown couch and a white lamp",
+  "one": "a living room with a couch and a lamp on top of it",
+  "one_look": "a living room with a couch and a lamp on top of it"
+ },
+ "beam:object|cocodev0_0813": {
+  "B0": "a street sign is lit by a street light",
+  "LCR": "a street sign at night with a full moon in the background",
+  "one": "the two street signs are on a pole at night",
+  "one_look": "the two street signs are on a pole at night"
+ },
+ "beam:action|cocodev0_0837": {
+  "B0": "a woman with a white umbrella is sitting on a fence",
+  "LCR": "a woman with a white umbrella is walking in the rain",
+  "one": "a woman in a black jacket is holding an umbrella in the rain",
+  "one_look": "a woman in a black jacket is holding an umbrella in the rain"
+ },
+ "beam:word|cocodev0_0849": {
+  "B0": "a closeup of broccoli flores on a white plate",
+  "LCR": "a closeup of broccoli on a white plate",
+  "one": "a closeup of a piece of broccoli",
+  "one_look": "a closeup of a piece of broccoli"
+ },
+ "beam:object|cocodev0_0853": {
+  "B0": "a man in a suit is sitting on a bench with an umbrella over his head",
+  "LCR": "a man in a suit is sitting with an umbrella over his head",
+  "one": "a man in a suit and hat is sitting with an umbrella over his head",
+  "one_look": "a man in a suit and hat is sitting with an umbrella over his head"
+ },
+ "beam:action|cocodev0_0861": {
+  "B0": "a little boy in a helmet is riding a balance board",
+  "LCR": "a little boy in a helmet is standing on a balance board",
+  "one": "a little boy wearing a helmet playing a video game",
+  "one_look": "a little boy wearing a helmet playing a video game"
+ },
+ "beam:object|cocodev0_0876": {
+  "B0": "a man is sitting on a scooter and talking on a cellphone",
+  "LCR": "a woman in jeans and a red helmet is talking on her cellphone",
+  "one": "a person in a helmet is talking on the phone",
+  "one_look": "a person in a helmet is talking on the phone"
+ },
+ "beam:object|cocodev0_0881": {
+  "B0": "a man in a yellow shirt is sleeping on a blue pillow while holding a cellphone",
+  "LCR": "a man in a yellow shirt is sleeping on a blue pillow while reading a book",
+  "one": "a young man sleeping with his head in a bag",
+  "one_look": "a young man sleeping with his head in a bag"
+ },
+ "beam:object|cocodev0_0924": {
+  "B0": "a dirty plate with a fork and knife on it",
+  "LCR": "a dirty plate with a fork on it",
+  "one": "the fork is next to a plate with food on it",
+  "one_look": "the fork is next to a plate with food on it"
+ },
+ "beam:object|cocodev1_0043": {
+  "B0": "a black and white cat with a red bow on its head is laying on a couch",
+  "LCR": "a black and white cat with a red bandanna on its head is lying on a gray couch with its paws on a laptop",
+  "one": "a cat is laying on its back next to a laptop",
+  "one_look": "a cat is laying on its back next to a laptop"
+ },
+ "beam:action|cocodev1_0086": {
+  "B0": "a man in a green shirt is playing tennis",
+  "LCR": "a man in a green shirt is holding a tennis racket",
+  "one": "a man with a green shirt holding a tennis racket",
+  "one_look": "a man with a green shirt holding a tennis racket"
+ },
+ "beam:object|cocodev1_0102": {
+  "B0": "a young boy in a tie dye shirt is playing with a baseball",
+  "LCR": "a young boy is playing in the grass",
+  "one": "a young boy in a white shirt is in the grass with a baseball glove in his hand",
+  "one_look": "a young boy in a white shirt is in the grass with a baseball glove in his hand"
+ },
+ "beam:action|cocodev1_0143": {
+  "B0": "a black and white photo of a man in a helmet smoking a cigarette",
+  "LCR": "a black and white photo of a man in a helmet holding a cigarette",
+  "one": "a person wearing a helmet holding a tooth in front of a curtain",
+  "one_look": "a person wearing a helmet holding a tooth in front of a curtain"
+ },
+ "beam:action|cocodev1_0260": {
+  "B0": "a woman is eating a slice of pizza",
+  "LCR": "a woman is holding a plate of pizza",
+  "one": "a woman is holding up a plate of pizza",
+  "one_look": "a woman is holding up a plate of pizza"
+ },
+ "beam:action|cocodev1_0266": {
+  "B0": "a woman in a white hat and blue shirt is sitting on a brick wall",
+  "LCR": "a woman in a white hat and blue shirt is standing next to a brick building",
+  "one": "a woman is standing in front of a brick building",
+  "one_look": "a woman is standing in front of a brick building"
+ },
+ "beam:object|cocodev1_0281": {
+  "B0": "a cat sits on a desk in front of a computer screen",
+  "LCR": "a desk with computer equipment and a pot of plants in front of it",
+  "one": "a computer sits on a desk near a plant",
+  "one_look": "a computer sits on a desk near a plant"
+ },
+ "beam:object|cocodev1_0294": {
+  "B0": "three men are eating pizza at a restaurant",
+  "LCR": "three men are sitting at a table eating food",
+  "one": "three men are eating at a restaurant table",
+  "one_look": "three men are eating at a restaurant table"
+ },
+ "beam:action|cocodev1_0319": {
+  "B0": "a man in a white shirt and black pants is leaning against a wall",
+  "LCR": "a man in a white shirt and black pants is standing in a corridor",
+  "one": "a man in a white shirt is looking at his phone while standing by the side of the hallway",
+  "one_look": "a man in a white shirt is looking at his phone while standing by the side of the hallway"
+ },
+ "beam:object|cocodev1_0321": {
+  "B0": "a blue and white striped table cloth is on the table in front of a stained glass window",
+  "LCR": "there is a stained glass window in the middle of a church",
+  "one": "a large room with a lot of windows and a blue ceiling",
+  "one_look": "a large room with a lot of windows and a blue ceiling"
+ },
+ "beam:action|cocodev1_0353": {
+  "B0": "a woman is sitting under an umbrella on the beach",
+  "LCR": "a woman is laying on the beach under an umbrella",
+  "one": "a woman is laying down on the beach under an umbrella",
+  "one_look": "a woman is laying down on the beach under an umbrella"
+ },
+ "beam:action|cocodev1_0355": {
+  "B0": "a man in a striped shirt is riding a bike down the street",
+  "LCR": "a man in a striped shirt is sitting on a bicycle",
+  "one": "a man is leaning against a wall on a city sidewalk",
+  "one_look": "a man is leaning against a wall on a city sidewalk"
+ },
+ "beam:word|cocodev1_0375": {
+  "B0": "a man wearing a brown hat is looking at a giraffel",
+  "LCR": "a man wearing a brown hat is feeding a brown and white spotted animal",
+  "one": "a man in a hat standing with a man with a brown hat next to two giraffes",
+  "one_look": "a man in a hat standing with a man with a brown hat next to two giraffes"
+ },
+ "beam:word|cocodev1_0394": {
+  "B0": "a group of girafs stand behind a fence",
+  "LCR": "a group of giraffes stand behind a fence",
+  "one": "a group of giraffes stand by the fence",
+  "one_look": "a group of giraffes stand by the fence"
+ },
+ "beam:action|cocodev1_0406": {
+  "B0": "a skier is skiing down a snowy mountain",
+  "LCR": "a skier is walking up a snowy hill",
+  "one": "a person skis down a snowy mountain",
+  "one_look": "a person skis down a snowy mountain"
+ },
+ "beam:object|cocodev1_0447": {
+  "B0": "a woman is standing in a hotel room",
+  "LCR": "a television set in a hotel room",
+  "one": "a hotel room with a couch and two television s on the wall",
+  "one_look": "a hotel room with a couch and two television s on the wall"
+ },
+ "beam:action|cocodev1_0476": {
+  "B0": "two zebras are standing in a field",
+  "LCR": "two zebras are walking in a field",
+  "one": "a mother and baby zebra walk through a grassy field",
+  "one_look": "a mother and baby zebra walk through a grassy field"
+ },
+ "beam:object|cocodev1_0488": {
+  "B0": "a woman is standing in front of a bathroom mirror",
+  "LCR": "a bathroom scene with a mirror and jewelry hanging on the wall",
+  "one": "a bathroom with a sink and mirror",
+  "one_look": "a bathroom with a sink and mirror"
+ },
+ "beam:action|cocodev1_0580": {
+  "B0": "a man in a red shirt is trying to catch a white frisbee",
+  "LCR": "a man in a red shirt is trying to play with another man in yellow shorts",
+  "one": "two men playing frisbee on a grassy field",
+  "one_look": "two men playing frisbee on a grassy field"
+ },
+ "beam:action|cocodev1_0610": {
+  "B0": "a little girl is sitting on a bed with a stuffed animal",
+  "LCR": "a little girl is laying in bed with a stuffed animal",
+  "one": "a girl is laying in bed with a stuffed animal",
+  "one_look": "a girl is laying in bed with a stuffed animal"
+ },
+ "beam:object|cocodev1_0669": {
+  "B0": "a person is throwing a knife at a table full of food",
+  "LCR": "a person is putting sauce on a plate of food",
+  "one": "a woman preparing food at a table",
+  "one_look": "a woman preparing food at a table"
+ },
+ "beam:object|cocodev1_0676": {
+  "B0": "a yellow bowl with two toothbrushes in it",
+  "LCR": "a yellow bucket with a toothbrush in it",
+  "one": "a white toothbrush in a yellow cup",
+  "one_look": "a white toothbrush in a yellow cup"
+ },
+ "beam:action|cocodev1_0684": {
+  "B0": "a man dressed as a baseball player is swinging a bat",
+  "LCR": "a man dressed as a baseball player is holding a bat",
+  "one": "a man with a baseball bat poses in front of a baseball statue",
+  "one_look": "a man with a baseball bat poses in front of a baseball statue"
+ },
+ "beam:object|cocodev1_0729": {
+  "B0": "a woman in a blue dress is sitting on a chair and reading a book",
+  "LCR": "a woman in a blue dress is sitting on a chair and looking at her cellphone",
+  "one": "a woman wearing a blue dress sits in a chair in front of a store",
+  "one_look": "a woman wearing a blue dress sits in a chair in front of a store"
+ },
+ "beam:word|cocodev1_0732": {
+  "B0": "three girafs stand in a field",
+  "LCR": "three giraffes stand in a field",
+  "one": "a group of giraffes stand in the middle of a field",
+  "one_look": "a group of giraffes stand in the middle of a field"
+ },
+ "beam:object|cocodev1_0735": {
+  "B0": "a white dog is swimming in the water",
+  "LCR": "a polar bear is swimming in the water",
+  "one": "a white bear in the water",
+  "one_look": "a white bear in the water"
+ },
+ "beam:action|cocodev1_0830": {
+  "B0": "a man in a blue shirt is running on a path",
+  "LCR": "a man in a blue shirt is walking on a paved path",
+  "one": "a man walking in the park with a frisbee in his hand",
+  "one_look": "a man walking in the park with a frisbee in his hand"
+ },
+ "beam:object|cocodev1_0833": {
+  "B0": "a black cat is walking on the ground in front of a television",
+  "LCR": "a deer walks on a television screen",
+  "one": "a tv is turned on as a fox watches",
+  "one_look": "a tv is turned on as a fox watches"
+ },
+ "beam:object|cocodev1_0865": {
+  "B0": "a white toilet and a blue bathtub in a dirty bathroom",
+  "LCR": "two white bathtubs in a dirty room",
+  "one": "an old looking bathroom with a wall behind it",
+  "one_look": "an old looking bathroom with a wall behind it"
+ },
+ "beam:object|cocodev1_0875": {
+  "B0": "a bathroom with a sink and a mirror above it",
+  "LCR": "a bathroom stall with a yellow button on the wall",
+  "one": "a bathroom with a mirror and a yellow light above it",
+  "one_look": "a bathroom with a mirror and a yellow light above it"
+ },
+ "beam:word|cocodev1_0895": {
+  "B0": "a bathroom sink with a drainer and a trashcan on the floor",
+  "LCR": "a bathroom sink with a drain in the middle of it",
+  "one": "a small sink is sitting on a tile floor",
+  "one_look": "a small sink is sitting on a tile floor"
+ },
+ "beam:object|cocodev1_0931": {
+  "B0": "a group of boys sit on a bench with their skateboards in front of them",
+  "LCR": "a group of boys sit with their skateboards in front of them",
+  "one": "three boys pose for a picture with their skateboards",
+  "one_look": "three boys pose for a picture with their skateboards"
+ },
+ "beam:action|cocodev1_0949": {
+  "B0": "a man in an orange jumpsuit is standing in front of a large white boat",
+  "LCR": "a man in an orange jumpsuit is walking towards a large white boat",
+  "one": "a man in an orange jumpsuit walks next to a large boat",
+  "one_look": "a man in an orange jumpsuit walks next to a large boat"
+ },
+ "beam:word|cocodev1_0959": {
+  "B0": "a red stop sign with the words stop amoni crossing written on it",
+  "LCR": "a red stop sign with the words stop on it",
+  "one": "the stop sign is red and white",
+  "one_look": "the stop sign is red and white"
+ },
+ "GIT:object|cocodev0_0007": {
+  "B0": "a young man is painting a doughnut box on the grass",
+  "LCR": "a man in a white shirt is painting on a pink structure on the grass",
+  "one": "a man painting a box on the grass",
+  "one_look": "a man painting a box on the grass"
+ },
+ "GIT:object|cocodev0_0045": {
+  "B0": "a room with a microwave and a microwave",
+  "LCR": "a room with a stove and a blue mug on the counter",
+  "one": "a kitchen with a lot of items on the counter",
+  "one_look": "a kitchen with a lot of items on the counter"
+ },
+ "GIT:action|cocodev0_0057": {
+  "B0": "a young boy holding a tennis racquet on a tennis court",
+  "LCR": "a young boy swinging a tennis racket",
+  "one": "a young boy is hitting a tennis ball with a racket on the court",
+  "one_look": "a young boy is hitting a tennis ball with a racket on the court"
+ },
+ "GIT:action|cocodev0_0060": {
+  "B0": "a cat laying on a table next to a glass of wine",
+  "LCR": "a cat sitting on a table next to a glass of red wine",
+  "one": "a cat is sitting on a table next to a glass of red wine",
+  "one_look": "a cat is sitting on a table next to a glass of red wine"
+ },
+ "GIT:object|cocodev0_0085": {
+  "B0": "a woman sitting on a couch holding a nintendo wii controller",
+  "LCR": "two girls in a white dress playing a video game",
+  "one": "two little girls are sitting next to each other and watching something on a tv",
+  "one_look": "two little girls are sitting next to each other and watching something on a tv"
+ },
+ "GIT:object|cocodev0_0157": {
+  "B0": "a kitchen with a stove microwave and refrigerator",
+  "LCR": "a kitchen with a white stove and a red chair",
+  "one": "a kitchen with a table and chairs in it",
+  "one_look": "a kitchen with a table and chairs in it"
+ },
+ "GIT:object|cocodev0_0163": {
+  "B0": "a bowl of food that is sitting on a table",
+  "LCR": "a bowl of black bean and veggie soup with a spoon in it",
+  "one": "a white bowl of soup with a spoon sticking out of it",
+  "one_look": "a white bowl of soup with a spoon sticking out of it"
+ },
+ "GIT:action|cocodev0_0197": {
+  "B0": "two men standing on a beach holding surfboards",
+  "LCR": "two men sitting on surfboards on the beach",
+  "one": "two men in wetsuits holding surfboards",
+  "one_look": "two men in wetsuits holding surfboards"
+ },
+ "GIT:action|cocodev0_0223": {
+  "B0": "a woman standing next to a horse in a fenced in area",
+  "LCR": "a woman walking a horse down a dirt path",
+  "one": "a girl is leading a horse down a dirt path",
+  "one_look": "a girl is leading a horse down a dirt path"
+ },
+ "GIT:object|cocodev0_0251": {
+  "B0": "a box filled with lots of vegetables on top of a table",
+  "LCR": "a box filled with lots of vegetables",
+  "one": "a box full of fresh vegetables",
+  "one_look": "a box full of fresh vegetables"
+ },
+ "GIT:action|cocodev0_0273": {
+  "B0": "a young man in a blue shirt and black pants standing on a wooden bridge",
+  "LCR": "a young man in a blue shirt and black pants skateboarding on a wooden bridge",
+  "one": "a woman in a blue shirt is riding a skateboard over a wooden bridge",
+  "one_look": "a woman in a blue shirt is riding a skateboard over a wooden bridge"
+ },
+ "GIT:object|cocodev0_0274": {
+  "B0": "a man flying through the air while riding a skateboard",
+  "LCR": "a man flying through the air while riding a snowboard",
+  "one": "a snowboarder doing a trick in the air",
+  "one_look": "a snowboarder doing a trick in the air"
+ },
+ "GIT:action|cocodev0_0280": {
+  "B0": "a group of people standing on top of a train",
+  "LCR": "a group of people sitting on the windows of a train",
+  "one": "four people are sitting on the windows of a train",
+  "one_look": "four people are sitting on the windows of a train"
+ },
+ "GIT:object|cocodev0_0402": {
+  "B0": "a street with buildings and a stop sign",
+  "LCR": "a street with buildings and a person holding a blue umbrella",
+  "one": "a woman with a blue umbrella is walking down the street",
+  "one_look": "a woman with a blue umbrella is walking down the street"
+ },
+ "GIT:action|cocodev0_0407": {
+  "B0": "a woman holding a green frisbee on the beach",
+  "LCR": "a woman playing frisbee on the beach",
+  "one": "two young women playing with a frisbee on a beach",
+  "one_look": "two young women playing with a frisbee on a beach"
+ },
+ "GIT:action|cocodev0_0413": {
+  "B0": "a man standing on a bridge next to a bus",
+  "LCR": "a man walking on the edge of a bridge with a bus in the background",
+  "one": "a person is on top of a bus with a man on a roof",
+  "one_look": "a person is on top of a bus with a man on a roof"
+ },
+ "GIT:object|cocodev0_0604": {
+  "B0": "a chair with a keyboard and a mouse on it s back",
+  "LCR": "a chair with a keyboard on it sits on the sidewalk",
+  "one": "a computer keyboard sits on a chair next to a tree",
+  "one_look": "a computer keyboard sits on a chair next to a tree"
+ },
+ "GIT:object|cocodev0_0633": {
+  "B0": "a pile of sliced oranges sitting on top of a table",
+  "LCR": "a pile of sliced oranges sitting on top of a black cloth",
+  "one": "a closeup of orange peels and oranges",
+  "one_look": "a closeup of orange peels and oranges"
+ },
+ "GIT:object|cocodev0_0638": {
+  "B0": "a dog sleeping under a tree on a sidewalk",
+  "LCR": "a blue bike leans against a tree on a sidewalk",
+  "one": "a yellow cat sleeping under a tree next to a bike",
+  "one_look": "a yellow cat sleeping under a tree next to a bike"
+ },
+ "GIT:object|cocodev0_0642": {
+  "B0": "a cat laying on top of a couch next to a tv",
+  "LCR": "a cat laying on top of a couch next to a remote control",
+  "one": "a cat is sitting on a chair in a living room",
+  "one_look": "a cat is sitting on a chair in a living room"
+ },
+ "GIT:action|cocodev0_0665": {
+  "B0": "a man holding a tennis racquet on a tennis court",
+  "LCR": "a man playing tennis in a red shirt and white shorts",
+  "one": "a tennis player about to hit the ball",
+  "one_look": "a tennis player about to hit the ball"
+ },
+ "GIT:action|cocodev0_0695": {
+  "B0": "the man is playing drums",
+  "LCR": "the man is holding two drums in his hands",
+  "one": "a man with a white shirt and black tie is holding up two drums",
+  "one_look": "a man with a white shirt and black tie is holding up two drums"
+ },
+ "GIT:action|cocodev0_0778": {
+  "B0": "a man standing on a dirt bike",
+  "LCR": "a man riding a dirt bike in a red and yellow ring",
+  "one": "a man in a helmet is riding a dirt bike",
+  "one_look": "a man in a helmet is riding a dirt bike"
+ },
+ "GIT:action|cocodev0_0801": {
+  "B0": "a man riding a horse down a city street",
+  "LCR": "a man walking across a crosswalk in a city street",
+  "one": "a red car is stopped at a crosswalk on a city street",
+  "one_look": "a red car is stopped at a crosswalk on a city street"
+ },
+ "GIT:object|cocodev0_0843": {
+  "B0": "a man sitting on a suitcase with a picture of a cow on it",
+  "LCR": "a man sitting on a suitcase with a picture on it",
+  "one": "a boy in a white shirt is sitting on a black and white box in a city street",
+  "one_look": "a boy in a white shirt is sitting on a black and white box in a city street"
+ },
+ "GIT:object|cocodev0_0865": {
+  "B0": "a man in an orange shirt trying to catch a frisbee",
+  "LCR": "a man in an orange shirt trying to catch a blue soccer ball",
+  "one": "there is a boy in orange and a young boy in white playing with a blue soccer ball",
+  "one_look": "there is a boy in orange and a young boy in white playing with a blue soccer ball"
+ },
+ "GIT:object|cocodev0_0965": {
+  "B0": "a wooden desk with a green mouse pad on top of it",
+  "LCR": "a wooden desk with a green teapot and a cup on it",
+  "one": "an office desk with papers and a cup of coffee",
+  "one_look": "an office desk with papers and a cup of coffee"
+ },
+ "GIT:action|cocodev1_0031": {
+  "B0": "a man holding a tennis racquet on a tennis court",
+  "LCR": "a man hitting a tennis ball on a tennis court",
+  "one": "a man is playing tennis on a tennis court",
+  "one_look": "a man is playing tennis on a tennis court"
+ },
+ "GIT:object|cocodev1_0048": {
+  "B0": "two women sitting on a bench in front of an ice cream van",
+  "LCR": "two women sitting at a table in front of a food truck",
+  "one": "a group of people sit at a table in front of a blue and white ice cream truck",
+  "one_look": "a group of people sit at a table in front of a blue and white ice cream truck"
+ },
+ "GIT:object|cocodev1_0059": {
+  "B0": "a clock sitting on top of a table next to a glass case",
+  "LCR": "a display of antique clocks and other items",
+  "one": "a display of antique clocks in a glass display case",
+  "one_look": "a display of antique clocks in a glass display case"
+ },
+ "GIT:object|cocodev1_0079": {
+  "B0": "a wicker basket sitting on top of a bed",
+  "LCR": "a wicker basket sitting on top of a roof",
+  "one": "a stuffed animal with a basket on its head",
+  "one_look": "a stuffed animal with a basket on its head"
+ },
+ "GIT:object|cocodev1_0097": {
+  "B0": "a red trolley in a train station",
+  "LCR": "a red train car is parked at the top of a set of stairs",
+  "one": "the red train is going down the stairs",
+  "one_look": "the red train is going down the stairs"
+ },
+ "GIT:action|cocodev1_0174": {
+  "B0": "a black and white dog sitting next to a cup of coffee",
+  "LCR": "a black and white dog standing next to a cup of coffee",
+  "one": "a black and white dog is looking up at a cup of coffee",
+  "one_look": "a black and white dog is looking up at a cup of coffee"
+ },
+ "GIT:object|cocodev1_0198": {
+  "B0": "a cat sitting on the floor next to a bottle of water",
+  "LCR": "a grey and white cat is standing under a table",
+  "one": "a cat is playing under a table",
+  "one_look": "a cat is playing under a table"
+ },
+ "GIT:action|cocodev1_0223": {
+  "B0": "a collage of photos of a man throwing a frisbee",
+  "LCR": "a collage of photos of a man playing frisbee",
+  "one": "four men playing frisbee in a field",
+  "one_look": "four men playing frisbee in a field"
+ },
+ "GIT:object|cocodev1_0278": {
+  "B0": "a close up of a pizza on a table",
+  "LCR": "a close up of a pizza with spiny greens on top",
+  "one": "a closeup of a pizza with spiny greens on top",
+  "one_look": "a closeup of a pizza with spiny greens on top"
+ },
+ "GIT:object|cocodev1_0327": {
+  "B0": "a close up of a bed in a train",
+  "LCR": "a close up of a bed in a hospital room",
+  "one": "a hospital room with a bed and a sign on the wall",
+  "one_look": "a hospital room with a bed and a sign on the wall"
+ },
+ "GIT:action|cocodev1_0331": {
+  "B0": "three birds sitting on the ground next to a nest",
+  "LCR": "three birds standing on the sand",
+  "one": "two birds are standing on the sand",
+  "one_look": "two birds are standing on the sand"
+ },
+ "GIT:action|cocodev1_0353": {
+  "B0": "a couple of people sitting on top of a sandy beach",
+  "LCR": "a couple of people laying on the beach under striped umbrellas",
+  "one": "a woman is laying down on the beach under an umbrella",
+  "one_look": "a woman is laying down on the beach under an umbrella"
+ },
+ "GIT:object|cocodev1_0358": {
+  "B0": "a woman holding an umbrella while looking at a cell phone",
+  "LCR": "a woman holding an umbrella while looking at something in her hand",
+  "one": "a woman is holding an umbrella and is standing on the path",
+  "one_look": "a woman is holding an umbrella and is standing on the path"
+ },
+ "GIT:action|cocodev1_0473": {
+  "B0": "a man walking down a sidewalk next to a fire hydrant",
+  "LCR": "a man standing on a sidewalk near a red car",
+  "one": "a woman in a brown shirt is leaning against a pole in the middle of the street",
+  "one_look": "a woman in a brown shirt is leaning against a pole in the middle of the street"
+ },
+ "GIT:object|cocodev1_0526": {
+  "B0": "a red apple and two oranges on a table",
+  "LCR": "a red apple and two oranges on a white surface",
+  "one": "an apple an orange and a fork on a white surface",
+  "one_look": "an apple an orange and a fork on a white surface"
+ },
+ "GIT:object|cocodev1_0565": {
+  "B0": "a man taking a selfie with his cell phone",
+  "LCR": "a man taking a selfie picture",
+  "one": "a man is holding a video game controller",
+  "one_look": "a man is holding a video game controller"
+ },
+ "GIT:action|cocodev1_0580": {
+  "B0": "a man in a red shirt catching a frisbee",
+  "LCR": "a man in a red shirt playing frisbee with another man in yellow shorts",
+  "one": "two men are playing frisbee",
+  "one_look": "two men are playing frisbee"
+ },
+ "GIT:object|cocodev1_0599": {
+  "B0": "a pile of luggage sitting on top of a couch",
+  "LCR": "a man is holding a red and blue duffel bag",
+  "one": "a woman sits in front of a pile of luggage",
+  "one_look": "a woman sits in front of a pile of luggage"
+ },
+ "GIT:object|cocodev1_0616": {
+  "B0": "a couple of birds standing on top of a metal chair",
+  "LCR": "a couple of birds standing on top of a bench",
+  "one": "two birds sitting on a bench",
+  "one_look": "two birds sitting on a bench"
+ },
+ "GIT:object|cocodev1_0626": {
+  "B0": "a man in a hat eating a hot dog",
+  "LCR": "a man in a hat and sunglasses is eating something",
+  "one": "a man in a black hat and sunglasses is eating something",
+  "one_look": "a man in a black hat and sunglasses is eating something"
+ },
+ "GIT:object|cocodev1_0653": {
+  "B0": "a person laying on a bed reading a book",
+  "LCR": "a man is reading in his bed",
+  "one": "a girl laying on a bed in the dark",
+  "one_look": "a girl laying on a bed in the dark"
+ },
+ "GIT:object|cocodev1_0662": {
+  "B0": "a man talking on a cell phone while holding a tennis racket",
+  "LCR": "a man talking on a cell phone while holding an umbrella",
+  "one": "a man in a suit is talking on the phone",
+  "one_look": "a man in a suit is talking on the phone"
+ },
+ "GIT:object|cocodev1_0731": {
+  "B0": "actor in costume on the set of tv teen drama",
+  "LCR": "a man in a leather outfit is holding a green bag",
+  "one": "a man in a black and red outfit is carrying a green bag",
+  "one_look": "a man in a black and red outfit is carrying a green bag"
+ },
+ "GIT:object|cocodev1_0748": {
+  "B0": "a plate of food that is on a table",
+  "LCR": "a plate of food that is sitting on a counter",
+  "one": "a plate with food and oranges on it",
+  "one_look": "a plate with food and oranges on it"
+ },
+ "GIT:action|cocodev1_0776": {
+  "B0": "a person standing in front of a store front",
+  "LCR": "a person walking past a store front",
+  "one": "a woman is walking past a store front",
+  "one_look": "a woman is walking past a store front"
+ },
+ "GIT:object|cocodev1_0788": {
+  "B0": "a white pitcher filled with yellow flowers next to a white cup",
+  "LCR": "a flower in a white jug on a black background",
+  "one": "the flowers are sitting in a vase",
+  "one_look": "the flowers are sitting in a vase"
+ },
+ "GIT:object|cocodev1_0865": {
+  "B0": "two old toilets sitting side by side in a dirty room",
+  "LCR": "a blue and white bathtub sits next to a blue tub",
+  "one": "an old looking bathroom with a wall behind it",
+  "one_look": "an old looking bathroom with a wall behind it"
+ },
+ "GIT:object|cocodev1_0881": {
+  "B0": "a woman sitting on the ground with a notebook",
+  "LCR": "a woman sitting on the ground writing on a white paper",
+  "one": "a woman is sitting next to a fire hydrant",
+  "one_look": "a woman is sitting next to a fire hydrant"
+ },
+ "GIT:action|cocodev1_0912": {
+  "B0": "a black cat sitting on a bed drinking out of a cup",
+  "LCR": "a black cat standing on top of a bed next to a cup",
+  "one": "a black cat drinks from a cup on a bed",
+  "one_look": "a black cat drinks from a cup on a bed"
+ },
+ "GIT:object|cocodev1_0943": {
+  "B0": "a woman standing next to a man sitting on a bench",
+  "LCR": "a woman standing next to a man sitting",
+  "one": "a woman in a brown dress is standing in a market",
+  "one_look": "a woman in a brown dress is standing in a market"
+ },
+ "GIT:action|cocodev1_0961": {
+  "B0": "a baseball player in a white uniform is playing baseball",
+  "LCR": "a baseball player in a white uniform is throwing the ball",
+  "one": "a baseball player in a black and white uniform prepares to throw the ball",
+  "one_look": "a baseball player in a black and white uniform prepares to throw the ball"
+ }
+}

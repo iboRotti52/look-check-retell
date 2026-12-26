@@ -1,0 +1,644 @@
+{
+ "coco": {
+  "B0": {
+   "U": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "CHAIR_i": [
+    4.1479,
+    3.4362,
+    4.9067
+   ],
+   "CHAIR_s": 5.85,
+   "recall": [
+    41.3734,
+    40.2187,
+    42.615
+   ],
+   "CIDEr": 1.0337,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "LCR_U_minus_this": [
+    5.55,
+    4.2488,
+    6.95
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0323,
+    0.0247,
+    0.0408
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    59.5667,
+    50.9113,
+    68.4732
+   ]
+  },
+  "T": {
+   "U": [
+    3.35,
+    1.55,
+    5.15
+   ],
+   "CHAIR_i": [
+    2.2993,
+    1.7642,
+    2.8483
+   ],
+   "CHAIR_s": 3.2,
+   "recall": [
+    41.5776,
+    40.3954,
+    42.8618
+   ],
+   "CIDEr": 1.0783,
+   "changed": 653,
+   "removed": [
+    66,
+    123
+   ],
+   "added": [
+    12,
+    136
+   ],
+   "LCR_U_minus_this": [
+    2.2,
+    0.45,
+    3.95
+   ],
+   "LCR_CIDEr_minus_this": [
+    -0.0123,
+    -0.0286,
+    0.0032
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    27.0569,
+    6.7961,
+    44.1879
+   ]
+  },
+  "T@no_look": {
+   "U": [
+    2.85,
+    1.0,
+    4.65
+   ],
+   "CHAIR_i": [
+    2.3396,
+    1.7966,
+    2.8836
+   ],
+   "CHAIR_s": 3.25,
+   "recall": [
+    41.4362,
+    40.2511,
+    42.7162
+   ],
+   "CIDEr": 1.078,
+   "changed": 652,
+   "removed": [
+    65,
+    131
+   ],
+   "added": [
+    12,
+    135
+   ],
+   "LCR_U_minus_this": [
+    2.7,
+    0.95,
+    4.5
+   ],
+   "LCR_CIDEr_minus_this": [
+    -0.012,
+    -0.0278,
+    0.0035
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    28.3146,
+    8.3764,
+    45.0536
+   ]
+  },
+  "T@elsewhere": {
+   "U": [
+    2.8,
+    0.95,
+    4.6
+   ],
+   "CHAIR_i": [
+    2.3396,
+    1.7973,
+    2.8807
+   ],
+   "CHAIR_s": 3.25,
+   "recall": [
+    41.4205,
+    40.2478,
+    42.7047
+   ],
+   "CIDEr": 1.079,
+   "changed": 654,
+   "removed": [
+    65,
+    130
+   ],
+   "added": [
+    12,
+    133
+   ],
+   "LCR_U_minus_this": [
+    2.75,
+    0.95,
+    4.55
+   ],
+   "LCR_CIDEr_minus_this": [
+    -0.0131,
+    -0.0291,
+    0.0024
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    28.3146,
+    8.3756,
+    45.0927
+   ]
+  },
+  "T@plain": {
+   "U": [
+    0.15,
+    -1.55,
+    1.7512
+   ],
+   "CHAIR_i": [
+    3.7219,
+    3.0705,
+    4.4118
+   ],
+   "CHAIR_s": 5.2,
+   "recall": [
+    41.2162,
+    40.0431,
+    42.4511
+   ],
+   "CIDEr": 1.0614,
+   "changed": 734,
+   "removed": [
+    40,
+    122
+   ],
+   "added": [
+    27,
+    112
+   ],
+   "LCR_U_minus_this": [
+    5.4,
+    3.75,
+    7.3
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0046,
+    -0.0093,
+    0.019
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    54.9385,
+    44.1107,
+    65.6323
+   ]
+  },
+  "T@rewrite": {
+   "U": [
+    3.8,
+    2.75,
+    4.9
+   ],
+   "CHAIR_i": [
+    3.0345,
+    2.4331,
+    3.6861
+   ],
+   "CHAIR_s": 4.25,
+   "recall": [
+    42.0647,
+    40.9035,
+    43.3306
+   ],
+   "CIDEr": 1.0698,
+   "changed": 317,
+   "removed": [
+    35,
+    14
+   ],
+   "added": [
+    3,
+    58
+   ],
+   "LCR_U_minus_this": [
+    1.75,
+    0.3,
+    3.25
+   ],
+   "LCR_CIDEr_minus_this": [
+    -0.0038,
+    -0.0148,
+    0.0077
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    44.7303,
+    31.8207,
+    56.698
+   ]
+  },
+  "LCR": {
+   "U": [
+    5.55,
+    4.2488,
+    6.95
+   ],
+   "CHAIR_i": [
+    1.6771,
+    1.2266,
+    2.1494
+   ],
+   "CHAIR_s": 2.4,
+   "recall": [
+    42.0176,
+    40.8544,
+    43.2896
+   ],
+   "CIDEr": 1.066,
+   "changed": 246,
+   "removed": [
+    71,
+    33
+   ],
+   "added": [
+    1,
+    74
+   ],
+   "LCR_U_minus_this": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "S": {
+   "U": [
+    5.1,
+    3.1987,
+    7.1
+   ],
+   "CHAIR_i": [
+    1.6277,
+    1.1967,
+    2.0997
+   ],
+   "CHAIR_s": 2.3,
+   "recall": [
+    41.8448,
+    40.6707,
+    43.1163
+   ],
+   "CIDEr": 1.0958,
+   "changed": 740,
+   "removed": [
+    85,
+    127
+   ],
+   "added": [
+    13,
+    157
+   ],
+   "LCR_U_minus_this": [
+    0.45,
+    -1.05,
+    1.95
+   ],
+   "LCR_CIDEr_minus_this": [
+    -0.0298,
+    -0.0435,
+    -0.017
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    -3.0353,
+    -29.1434,
+    17.1441
+   ]
+  },
+  "S@no_look": {
+   "U": [
+    4.85,
+    2.9487,
+    6.85
+   ],
+   "CHAIR_i": [
+    1.5957,
+    1.1752,
+    2.0687
+   ],
+   "CHAIR_s": 2.25,
+   "recall": [
+    41.7505,
+    40.5457,
+    43.0384
+   ],
+   "CIDEr": 1.0942,
+   "changed": 739,
+   "removed": [
+    85,
+    134
+   ],
+   "added": [
+    12,
+    158
+   ],
+   "LCR_U_minus_this": [
+    0.7,
+    -0.85,
+    2.25
+   ],
+   "LCR_CIDEr_minus_this": [
+    -0.0282,
+    -0.0418,
+    -0.0153
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    -5.1013,
+    -31.9993,
+    15.6232
+   ]
+  },
+  "S@elsewhere": {
+   "U": [
+    4.7,
+    2.75,
+    6.7
+   ],
+   "CHAIR_i": [
+    1.5974,
+    1.1756,
+    2.0692
+   ],
+   "CHAIR_s": 2.25,
+   "recall": [
+    41.7033,
+    40.4994,
+    42.974
+   ],
+   "CIDEr": 1.0948,
+   "changed": 739,
+   "removed": [
+    85,
+    134
+   ],
+   "added": [
+    12,
+    155
+   ],
+   "LCR_U_minus_this": [
+    0.85,
+    -0.65,
+    2.4
+   ],
+   "LCR_CIDEr_minus_this": [
+    -0.0288,
+    -0.0425,
+    -0.0155
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    -4.9895,
+    -32.1897,
+    15.6797
+   ]
+  },
+  "S@plain": {
+   "U": [
+    2.2,
+    0.2487,
+    4.1
+   ],
+   "CHAIR_i": [
+    3.0537,
+    2.4459,
+    3.7141
+   ],
+   "CHAIR_s": 4.35,
+   "recall": [
+    41.5776,
+    40.4094,
+    42.8171
+   ],
+   "CIDEr": 1.0777,
+   "changed": 783,
+   "removed": [
+    56,
+    125
+   ],
+   "added": [
+    25,
+    138
+   ],
+   "LCR_U_minus_this": [
+    3.35,
+    1.85,
+    5.0
+   ],
+   "LCR_CIDEr_minus_this": [
+    -0.0117,
+    -0.0233,
+    0.0004
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    45.0782,
+    33.0285,
+    57.2854
+   ]
+  },
+  "S@rewrite": {
+   "U": [
+    7.15,
+    5.55,
+    8.85
+   ],
+   "CHAIR_i": [
+    1.5956,
+    1.1761,
+    2.0733
+   ],
+   "CHAIR_s": 2.3,
+   "recall": [
+    42.489,
+    41.3256,
+    43.7765
+   ],
+   "CIDEr": 1.0914,
+   "changed": 470,
+   "removed": [
+    77,
+    43
+   ],
+   "added": [
+    5,
+    114
+   ],
+   "LCR_U_minus_this": [
+    -1.6,
+    -2.45,
+    -0.85
+   ],
+   "LCR_CIDEr_minus_this": [
+    -0.0254,
+    -0.0339,
+    -0.0176
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    -5.1135,
+    -20.9138,
+    8.3612
+   ]
+  }
+ },
+ "validation": {
+  "B0": {
+   "CIDEr": 0.9808,
+   "changed": 0,
+   "words": 10.76
+  },
+  "T": {
+   "CIDEr": 1.007,
+   "changed": 373,
+   "words": 10.33
+  },
+  "T@no_look": {
+   "CIDEr": 1.0042,
+   "changed": 372,
+   "words": 10.29
+  },
+  "T@elsewhere": {
+   "CIDEr": 1.0086,
+   "changed": 373,
+   "words": 10.32
+  },
+  "T@plain": {
+   "CIDEr": 0.9765,
+   "changed": 437,
+   "words": 10.2
+  },
+  "T@rewrite": {
+   "CIDEr": 1.0097,
+   "changed": 203,
+   "words": 10.76
+  },
+  "LCR": {
+   "CIDEr": 0.9907,
+   "changed": 111,
+   "words": 10.71
+  },
+  "S": {
+   "CIDEr": 1.0143,
+   "changed": 420,
+   "words": 10.3
+  },
+  "S@no_look": {
+   "CIDEr": 1.0129,
+   "changed": 420,
+   "words": 10.26
+  },
+  "S@elsewhere": {
+   "CIDEr": 1.0153,
+   "changed": 418,
+   "words": 10.29
+  },
+  "S@plain": {
+   "CIDEr": 0.9878,
+   "changed": 468,
+   "words": 10.19
+  },
+  "S@rewrite": {
+   "CIDEr": 1.0158,
+   "changed": 266,
+   "words": 10.71
+  }
+ },
+ "validation-git": {
+  "B0": {
+   "CIDEr": 0.7604,
+   "changed": 0,
+   "words": 9.57
+  },
+  "T": {
+   "CIDEr": 0.8935,
+   "changed": 428,
+   "words": 9.53
+  },
+  "T@no_look": {
+   "CIDEr": 0.892,
+   "changed": 424,
+   "words": 9.52
+  },
+  "T@elsewhere": {
+   "CIDEr": 0.8902,
+   "changed": 428,
+   "words": 9.53
+  },
+  "T@plain": {
+   "CIDEr": 0.8857,
+   "changed": 483,
+   "words": 9.51
+  },
+  "T@rewrite": {
+   "CIDEr": 0.8191,
+   "changed": 231,
+   "words": 9.54
+  },
+  "LCR": {
+   "CIDEr": 0.822,
+   "changed": 190,
+   "words": 9.57
+  },
+  "S": {
+   "CIDEr": 0.8966,
+   "changed": 480,
+   "words": 9.51
+  },
+  "S@no_look": {
+   "CIDEr": 0.8962,
+   "changed": 477,
+   "words": 9.52
+  },
+  "S@elsewhere": {
+   "CIDEr": 0.8947,
+   "changed": 480,
+   "words": 9.52
+  },
+  "S@plain": {
+   "CIDEr": 0.8888,
+   "changed": 523,
+   "words": 9.49
+  },
+  "S@rewrite": {
+   "CIDEr": 0.8535,
+   "changed": 334,
+   "words": 9.57
+  }
+ }
+}

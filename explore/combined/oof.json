@@ -1,0 +1,10082 @@
+[
+ {
+  "id": "cocofit0_0000",
+  "cls": "airplane",
+  "p": 0.9993808642356061,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0001",
+  "cls": "train",
+  "p": 0.9992709973280035,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0003",
+  "cls": "bench",
+  "p": 0.99193872193188,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0006",
+  "cls": "horse",
+  "p": 0.9958705875297343,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0007",
+  "cls": "motorcycle",
+  "p": 0.9981477375666359,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0008",
+  "cls": "surfboard",
+  "p": 0.9872844709805568,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0010",
+  "cls": "kite",
+  "p": 0.9935299900381813,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0013",
+  "cls": "table",
+  "p": 0.9804286634614048,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0014",
+  "cls": "dog",
+  "p": 0.994903814321956,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0016",
+  "cls": "book",
+  "p": 0.9935890495781252,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0017",
+  "cls": "cat",
+  "p": 0.9986414296443535,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0019",
+  "cls": "sheep",
+  "p": 0.9949996146274686,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0022",
+  "cls": "bed",
+  "p": 0.9965169121186576,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0024",
+  "cls": "umbrella",
+  "p": 0.9918071371041312,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0025",
+  "cls": "train",
+  "p": 0.9987623234510998,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0026",
+  "cls": "cup",
+  "p": 0.8771592213336071,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0028",
+  "cls": "scooter",
+  "p": 0.9862745644361259,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0029",
+  "cls": "cow",
+  "p": 0.9983829525332614,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0032",
+  "cls": "phone",
+  "p": 0.9262448883165615,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0033",
+  "cls": "cat",
+  "p": 0.9976549507744737,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0034",
+  "cls": "elephant",
+  "p": 0.9971860503593819,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0034",
+  "cls": "truck",
+  "p": 0.9935256414791995,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0035",
+  "cls": "bed",
+  "p": 0.9844365363593208,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0037",
+  "cls": "elephant",
+  "p": 0.9984430340499149,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0039",
+  "cls": "table",
+  "p": 0.9458141972166648,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0041",
+  "cls": "surfboard",
+  "p": 0.9579896674818505,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0042",
+  "cls": "umbrella",
+  "p": 0.9898823923876918,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0043",
+  "cls": "cow",
+  "p": 0.9948287546458842,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0045",
+  "cls": "truck",
+  "p": 0.9976349267442638,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0049",
+  "cls": "elephant",
+  "p": 0.9977596666698276,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0050",
+  "cls": "motorcycle",
+  "p": 0.996705052287833,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0053",
+  "cls": "bench",
+  "p": 0.020241922967561048,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0054",
+  "cls": "elephant",
+  "p": 0.9982329058811604,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0056",
+  "cls": "horse",
+  "p": 0.9970458057832167,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0057",
+  "cls": "table",
+  "p": 0.9976864040198146,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0057",
+  "cls": "bottle",
+  "p": 0.9749786361672989,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0058",
+  "cls": "cup",
+  "p": 0.9844297662380241,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0058",
+  "cls": "table",
+  "p": 0.8104895978443913,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0059",
+  "cls": "horse",
+  "p": 0.9959397877434333,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0060",
+  "cls": "frisbee",
+  "p": 0.9675605368087011,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0061",
+  "cls": "bed",
+  "p": 0.9875034199921064,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0063",
+  "cls": "table",
+  "p": 0.05383206392029833,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0064",
+  "cls": "skateboard",
+  "p": 0.9989824765244437,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0065",
+  "cls": "bed",
+  "p": 0.9976780139843598,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0066",
+  "cls": "umbrella",
+  "p": 0.9886358435116249,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0068",
+  "cls": "cat",
+  "p": 0.999197833333094,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0069",
+  "cls": "bus",
+  "p": 0.7071761868679965,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0070",
+  "cls": "train",
+  "p": 0.9982954817093507,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0071",
+  "cls": "frisbee",
+  "p": 0.3090772559534579,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0074",
+  "cls": "car",
+  "p": 0.9428182425433855,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0075",
+  "cls": "dog",
+  "p": 0.9910631329397624,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0080",
+  "cls": "cat",
+  "p": 0.9985369526153115,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0080",
+  "cls": "car",
+  "p": 0.9974595502791563,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0081",
+  "cls": "bed",
+  "p": 0.9898802731221528,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0083",
+  "cls": "dog",
+  "p": 0.9944507536759851,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0084",
+  "cls": "train",
+  "p": 0.999077927368321,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0087",
+  "cls": "dog",
+  "p": 0.9944657116565325,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0089",
+  "cls": "boat",
+  "p": 0.9803106804030004,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0090",
+  "cls": "umbrella",
+  "p": 0.990664668514156,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0091",
+  "cls": "kite",
+  "p": 0.9378778310416547,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0093",
+  "cls": "cup",
+  "p": 0.9975213057374881,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0095",
+  "cls": "cup",
+  "p": 0.9415385165685424,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0095",
+  "cls": "table",
+  "p": 0.9474168690554817,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0096",
+  "cls": "dog",
+  "p": 0.4446332867497511,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0096",
+  "cls": "bed",
+  "p": 0.9981223667807613,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0100",
+  "cls": "cow",
+  "p": 0.9954859868299166,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0101",
+  "cls": "train",
+  "p": 0.9989725125701143,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0102",
+  "cls": "train",
+  "p": 0.9990024186146894,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0103",
+  "cls": "phone",
+  "p": 0.9950466905558634,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0104",
+  "cls": "bench",
+  "p": 0.998514506203439,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0105",
+  "cls": "umbrella",
+  "p": 0.9919180170793899,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0105",
+  "cls": "table",
+  "p": 0.11684672073285637,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0108",
+  "cls": "surfboard",
+  "p": 0.9366396143834617,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0109",
+  "cls": "racket",
+  "p": 0.9900490865058003,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0121",
+  "cls": "cow",
+  "p": 0.9755880588305796,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0124",
+  "cls": "table",
+  "p": 0.9648378713894085,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0126",
+  "cls": "kite",
+  "p": 0.9906165085451075,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0127",
+  "cls": "bus",
+  "p": 0.29387290564476326,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0131",
+  "cls": "motorcycle",
+  "p": 0.9812304916571435,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0132",
+  "cls": "cat",
+  "p": 0.9973188116410457,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0133",
+  "cls": "horse",
+  "p": 0.9993385264536528,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0135",
+  "cls": "umbrella",
+  "p": 0.9937261955477923,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0136",
+  "cls": "motorcycle",
+  "p": 0.9923546714831694,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0137",
+  "cls": "cat",
+  "p": 0.9976757312168189,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0139",
+  "cls": "dog",
+  "p": 0.995756604637371,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0140",
+  "cls": "kite",
+  "p": 0.9679021066770253,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0141",
+  "cls": "table",
+  "p": 0.9779686526589765,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0146",
+  "cls": "dog",
+  "p": 0.024679707389623495,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0148",
+  "cls": "bus",
+  "p": 0.9982075535352358,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0149",
+  "cls": "snowboard",
+  "p": 0.9879209379299483,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0150",
+  "cls": "horse",
+  "p": 0.9983482546287418,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0151",
+  "cls": "bus",
+  "p": 0.9906905933825391,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0152",
+  "cls": "airplane",
+  "p": 0.9963664824104603,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0153",
+  "cls": "airplane",
+  "p": 0.9963769253707296,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0154",
+  "cls": "scooter",
+  "p": 0.9900746568313333,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0155",
+  "cls": "table",
+  "p": 0.506518730023558,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0156",
+  "cls": "surfboard",
+  "p": 0.9958213038870697,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0160",
+  "cls": "table",
+  "p": 0.9981227666259401,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0160",
+  "cls": "chair",
+  "p": 0.9651374040998608,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0162",
+  "cls": "airplane",
+  "p": 0.9978933097176372,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0163",
+  "cls": "dog",
+  "p": 0.9958047557993527,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0166",
+  "cls": "cat",
+  "p": 0.9985299585923467,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0167",
+  "cls": "elephant",
+  "p": 0.9990450187860707,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0170",
+  "cls": "cow",
+  "p": 0.9958781039883858,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0171",
+  "cls": "train",
+  "p": 0.9990626291574272,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0172",
+  "cls": "train",
+  "p": 0.9980513887432148,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0173",
+  "cls": "surfboard",
+  "p": 0.990885350907083,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0175",
+  "cls": "table",
+  "p": 0.9180850871520853,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0176",
+  "cls": "boat",
+  "p": 0.9930466845151209,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0178",
+  "cls": "train",
+  "p": 0.9963177634986606,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0184",
+  "cls": "table",
+  "p": 0.9726005378423641,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0186",
+  "cls": "car",
+  "p": 0.9979884251169018,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0189",
+  "cls": "elephant",
+  "p": 0.9985108507412278,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0190",
+  "cls": "frisbee",
+  "p": 0.884949485984216,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0192",
+  "cls": "phone",
+  "p": 0.9905727371007262,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0196",
+  "cls": "truck",
+  "p": 0.9980688081328751,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0197",
+  "cls": "cat",
+  "p": 0.9982699006505474,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0198",
+  "cls": "cat",
+  "p": 0.9983647604051423,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0199",
+  "cls": "umbrella",
+  "p": 0.9965845746999119,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0199",
+  "cls": "dog",
+  "p": 0.9729180730510271,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0200",
+  "cls": "skateboard",
+  "p": 0.974283172142681,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0201",
+  "cls": "table",
+  "p": 0.9715766998330307,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0201",
+  "cls": "umbrella",
+  "p": 0.9883122004783197,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0207",
+  "cls": "frisbee",
+  "p": 0.9802809235734132,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0209",
+  "cls": "horse",
+  "p": 0.9989238261273913,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0210",
+  "cls": "elephant",
+  "p": 0.9956472269531634,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0212",
+  "cls": "dog",
+  "p": 0.9938302102413232,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0213",
+  "cls": "cat",
+  "p": 0.9987009481975786,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0213",
+  "cls": "book",
+  "p": 0.9964712570170395,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0216",
+  "cls": "chair",
+  "p": 0.5598145694924195,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0217",
+  "cls": "sign",
+  "p": 0.9940805466712391,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0217",
+  "cls": "boat",
+  "p": 0.8553431412554864,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0218",
+  "cls": "cat",
+  "p": 0.9984219296604905,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0220",
+  "cls": "car",
+  "p": 0.9892121668732846,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0229",
+  "cls": "ball",
+  "p": 0.6255035593275499,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0231",
+  "cls": "bus",
+  "p": 0.9979097194199054,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0232",
+  "cls": "backpack",
+  "p": 0.9810835905525866,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0232",
+  "cls": "skateboard",
+  "p": 0.9918663119728349,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0233",
+  "cls": "dog",
+  "p": 0.9935929057996148,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0234",
+  "cls": "horse",
+  "p": 0.9990456808756353,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0236",
+  "cls": "kite",
+  "p": 0.9371554718792102,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0241",
+  "cls": "bench",
+  "p": 0.9904460437794786,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0241",
+  "cls": "bird",
+  "p": 0.9944839926877851,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0242",
+  "cls": "table",
+  "p": 0.6456231690918028,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0243",
+  "cls": "umbrella",
+  "p": 0.9604752379875093,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0244",
+  "cls": "elephant",
+  "p": 0.9987374115324945,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0244",
+  "cls": "umbrella",
+  "p": 0.9384808844145364,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0245",
+  "cls": "train",
+  "p": 0.9994279287484807,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0247",
+  "cls": "car",
+  "p": 0.997785356608986,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0248",
+  "cls": "dog",
+  "p": 0.9969737794490611,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0249",
+  "cls": "truck",
+  "p": 0.994835524129662,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0251",
+  "cls": "umbrella",
+  "p": 0.9841614587162212,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0253",
+  "cls": "bed",
+  "p": 0.96285674350843,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0254",
+  "cls": "cat",
+  "p": 0.9972924522219234,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0257",
+  "cls": "couch",
+  "p": 0.9860939671918219,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0260",
+  "cls": "racket",
+  "p": 0.9836756871222845,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0262",
+  "cls": "kite",
+  "p": 0.9938628854771098,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0263",
+  "cls": "horse",
+  "p": 0.9975528840095281,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0264",
+  "cls": "bed",
+  "p": 0.9781343990266612,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0267",
+  "cls": "truck",
+  "p": 0.9974087908080692,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0268",
+  "cls": "umbrella",
+  "p": 0.9922283086982319,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0269",
+  "cls": "phone",
+  "p": 0.9308195326380766,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0270",
+  "cls": "table",
+  "p": 0.9871900445147282,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0271",
+  "cls": "motorcycle",
+  "p": 0.994828782797345,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0272",
+  "cls": "chair",
+  "p": 0.8489312569541833,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0273",
+  "cls": "umbrella",
+  "p": 0.980324634917756,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0276",
+  "cls": "bird",
+  "p": 0.9982630267133317,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0278",
+  "cls": "car",
+  "p": 0.9942118713843638,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0280",
+  "cls": "train",
+  "p": 0.9971010573439483,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0282",
+  "cls": "bottle",
+  "p": 0.9965534818565814,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0285",
+  "cls": "boat",
+  "p": 0.9976188001119498,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0287",
+  "cls": "bench",
+  "p": 0.9983418603226062,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0288",
+  "cls": "truck",
+  "p": 0.9959141414609445,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0289",
+  "cls": "umbrella",
+  "p": 0.9936356083955279,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0290",
+  "cls": "surfboard",
+  "p": 0.972017182978961,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0291",
+  "cls": "sign",
+  "p": 0.9924054092537203,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0292",
+  "cls": "bench",
+  "p": 0.9968533915224641,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0297",
+  "cls": "cat",
+  "p": 0.9983309040954579,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0297",
+  "cls": "couch",
+  "p": 0.9879333123537997,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0298",
+  "cls": "bottle",
+  "p": 0.5729056256923027,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0301",
+  "cls": "cup",
+  "p": 0.9813443324045754,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0303",
+  "cls": "elephant",
+  "p": 0.9933718364459826,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0304",
+  "cls": "cat",
+  "p": 0.9986037740359593,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0305",
+  "cls": "table",
+  "p": 0.5834563136517125,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0306",
+  "cls": "bicycle",
+  "p": 0.996810118099998,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0309",
+  "cls": "cat",
+  "p": 0.9980048313083204,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0309",
+  "cls": "couch",
+  "p": 0.4039813661410608,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0313",
+  "cls": "bed",
+  "p": 0.7399204656526143,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0314",
+  "cls": "bicycle",
+  "p": 0.9978472284405366,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0315",
+  "cls": "truck",
+  "p": 0.9921912321276496,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0317",
+  "cls": "cow",
+  "p": 0.9979789400802263,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0318",
+  "cls": "couch",
+  "p": 0.9340919743125939,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0319",
+  "cls": "dog",
+  "p": 0.9932339810494631,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0319",
+  "cls": "table",
+  "p": 0.5410015128382955,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0322",
+  "cls": "sign",
+  "p": 0.9947941269992889,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0325",
+  "cls": "dog",
+  "p": 0.11346021461442792,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0325",
+  "cls": "bed",
+  "p": 0.9843081933110415,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0326",
+  "cls": "umbrella",
+  "p": 0.9639204829642813,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0327",
+  "cls": "dog",
+  "p": 0.9959244769988707,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0328",
+  "cls": "airplane",
+  "p": 0.9977242276397645,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0333",
+  "cls": "phone",
+  "p": 0.42315616064019007,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0335",
+  "cls": "bird",
+  "p": 0.9983312528332928,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0337",
+  "cls": "bench",
+  "p": 0.9824541443881031,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0338",
+  "cls": "bicycle",
+  "p": 0.9945432580712129,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0339",
+  "cls": "train",
+  "p": 0.9962487234989158,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0341",
+  "cls": "airplane",
+  "p": 0.9916354026037253,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0342",
+  "cls": "car",
+  "p": 0.9640639522370678,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0343",
+  "cls": "airplane",
+  "p": 0.9977811126225884,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0344",
+  "cls": "couch",
+  "p": 0.9969019691608156,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0345",
+  "cls": "surfboard",
+  "p": 0.9586421581844684,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0346",
+  "cls": "cat",
+  "p": 0.9985233955976418,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0346",
+  "cls": "bird",
+  "p": 0.9956987736073304,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0348",
+  "cls": "cat",
+  "p": 0.9985609374390035,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0348",
+  "cls": "bottle",
+  "p": 0.9883996293368291,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0349",
+  "cls": "bus",
+  "p": 0.9985129515780059,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0350",
+  "cls": "table",
+  "p": 0.9582383730474926,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0351",
+  "cls": "surfboard",
+  "p": 0.9674553157390374,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0355",
+  "cls": "sign",
+  "p": 0.9887687925374461,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0356",
+  "cls": "frisbee",
+  "p": 0.9949264455989234,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0359",
+  "cls": "train",
+  "p": 0.9939114346581152,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0360",
+  "cls": "car",
+  "p": 0.9563776417505,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0360",
+  "cls": "cat",
+  "p": 0.9982524266906678,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0361",
+  "cls": "couch",
+  "p": 0.9745456925372037,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0362",
+  "cls": "chair",
+  "p": 0.9779495751355781,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0362",
+  "cls": "umbrella",
+  "p": 0.9878373308295638,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0364",
+  "cls": "phone",
+  "p": 0.9964053631766017,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0367",
+  "cls": "ball",
+  "p": 0.9312830687286952,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0371",
+  "cls": "bus",
+  "p": 0.997624362878737,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0373",
+  "cls": "umbrella",
+  "p": 0.9960649859639547,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0375",
+  "cls": "horse",
+  "p": 0.998986293631753,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0378",
+  "cls": "couch",
+  "p": 0.9850089470261923,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0382",
+  "cls": "table",
+  "p": 0.9298564429561008,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0383",
+  "cls": "cat",
+  "p": 0.9992316260788269,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0384",
+  "cls": "umbrella",
+  "p": 0.9976880176109653,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0385",
+  "cls": "cow",
+  "p": 0.9980980375428382,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0392",
+  "cls": "bird",
+  "p": 0.9920755416489685,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0396",
+  "cls": "cat",
+  "p": 0.9972662968341935,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0399",
+  "cls": "airplane",
+  "p": 0.9967038314302817,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0400",
+  "cls": "table",
+  "p": 0.987934783104021,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0403",
+  "cls": "table",
+  "p": 0.995784194868309,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0405",
+  "cls": "horse",
+  "p": 0.9980568248397665,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0406",
+  "cls": "airplane",
+  "p": 0.9930616072974819,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0408",
+  "cls": "train",
+  "p": 0.9992469327053803,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0409",
+  "cls": "dog",
+  "p": 0.9953954369909367,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0412",
+  "cls": "bus",
+  "p": 0.9983572524154245,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0413",
+  "cls": "couch",
+  "p": 0.9960502801600295,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0414",
+  "cls": "train",
+  "p": 0.9392683499965976,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0417",
+  "cls": "ball",
+  "p": 0.9252535520145224,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0418",
+  "cls": "chair",
+  "p": 0.9705816417967028,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0420",
+  "cls": "bed",
+  "p": 0.4209936734790751,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0421",
+  "cls": "table",
+  "p": 0.5267700061301595,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0422",
+  "cls": "horse",
+  "p": 0.9972574136656678,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0424",
+  "cls": "bird",
+  "p": 0.05703680353384751,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0425",
+  "cls": "table",
+  "p": 0.99316004888612,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0426",
+  "cls": "dog",
+  "p": 0.9949745149889511,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0427",
+  "cls": "horse",
+  "p": 0.9852763625929885,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0430",
+  "cls": "motorcycle",
+  "p": 0.9954802268400278,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0431",
+  "cls": "surfboard",
+  "p": 0.990055674533966,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0432",
+  "cls": "cow",
+  "p": 0.9983717266453722,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0433",
+  "cls": "horse",
+  "p": 0.99920688659187,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0434",
+  "cls": "chair",
+  "p": 0.9176120246339957,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0436",
+  "cls": "bench",
+  "p": 0.9959952295712072,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0438",
+  "cls": "table",
+  "p": 0.8265884355955536,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0439",
+  "cls": "boat",
+  "p": 0.9462011348781061,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0440",
+  "cls": "boat",
+  "p": 0.09361920235059609,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0443",
+  "cls": "boat",
+  "p": 0.8197455814658907,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0444",
+  "cls": "table",
+  "p": 0.98752528146355,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0446",
+  "cls": "boat",
+  "p": 0.996793409414953,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0450",
+  "cls": "motorcycle",
+  "p": 0.9968839836813509,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0453",
+  "cls": "bus",
+  "p": 0.9988059018988352,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0455",
+  "cls": "kite",
+  "p": 0.8188548951273844,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0457",
+  "cls": "frisbee",
+  "p": 0.9601915091746053,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0458",
+  "cls": "phone",
+  "p": 0.9913203011446227,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0459",
+  "cls": "surfboard",
+  "p": 0.9881327736149322,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0460",
+  "cls": "bed",
+  "p": 0.9973761466289869,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0464",
+  "cls": "chair",
+  "p": 0.9866049650725901,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0464",
+  "cls": "umbrella",
+  "p": 0.9976117868317527,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0467",
+  "cls": "surfboard",
+  "p": 0.9659087149730934,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0471",
+  "cls": "airplane",
+  "p": 0.996002495720684,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0472",
+  "cls": "table",
+  "p": 0.9846213779457098,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0475",
+  "cls": "table",
+  "p": 0.9714680380557631,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0476",
+  "cls": "dog",
+  "p": 0.4131727721818324,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0476",
+  "cls": "ball",
+  "p": 0.993343364626256,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0477",
+  "cls": "dog",
+  "p": 0.968867808708598,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0477",
+  "cls": "cat",
+  "p": 0.9951879645035794,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0477",
+  "cls": "boat",
+  "p": 0.9615224473442334,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0479",
+  "cls": "bus",
+  "p": 0.9724693047397399,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0480",
+  "cls": "bench",
+  "p": 0.952467478633235,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0481",
+  "cls": "chair",
+  "p": 0.8697361123435454,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0482",
+  "cls": "table",
+  "p": 0.9586318452591777,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0484",
+  "cls": "skateboard",
+  "p": 0.9877892605123947,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0486",
+  "cls": "table",
+  "p": 0.8350975298562312,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0487",
+  "cls": "table",
+  "p": 0.9543354332487214,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0489",
+  "cls": "table",
+  "p": 0.9910608156309347,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0490",
+  "cls": "bus",
+  "p": 0.9985166305134124,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0491",
+  "cls": "car",
+  "p": 0.9965815149739627,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0491",
+  "cls": "bus",
+  "p": 0.9955875831316225,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0495",
+  "cls": "skateboard",
+  "p": 0.990108946348395,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0496",
+  "cls": "bus",
+  "p": 0.996430981415303,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0497",
+  "cls": "surfboard",
+  "p": 0.9038201204811933,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0499",
+  "cls": "kite",
+  "p": 0.9694995675073723,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0504",
+  "cls": "dog",
+  "p": 0.994916327679169,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0506",
+  "cls": "car",
+  "p": 0.011794870555246244,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0507",
+  "cls": "dog",
+  "p": 0.2230486379044136,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0508",
+  "cls": "train",
+  "p": 0.9987593520011444,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0509",
+  "cls": "cat",
+  "p": 0.9982171143478507,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0510",
+  "cls": "surfboard",
+  "p": 0.9893454616717154,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0511",
+  "cls": "truck",
+  "p": 0.9969429642289455,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0513",
+  "cls": "chair",
+  "p": 0.9701510767091719,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0516",
+  "cls": "elephant",
+  "p": 0.9988248236467612,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0522",
+  "cls": "scooter",
+  "p": 0.9921364970562724,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0522",
+  "cls": "bus",
+  "p": 0.9842312208882663,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0524",
+  "cls": "table",
+  "p": 0.9758888320635157,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0525",
+  "cls": "surfboard",
+  "p": 0.9955133475645616,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0530",
+  "cls": "table",
+  "p": 0.9530096608090939,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0533",
+  "cls": "elephant",
+  "p": 0.9977799121555228,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0534",
+  "cls": "bicycle",
+  "p": 0.9883754112031035,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0534",
+  "cls": "surfboard",
+  "p": 0.9761237571718252,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0537",
+  "cls": "table",
+  "p": 0.9946404570052042,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0538",
+  "cls": "umbrella",
+  "p": 0.9937015662804156,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0540",
+  "cls": "airplane",
+  "p": 0.9979941781333925,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0541",
+  "cls": "umbrella",
+  "p": 0.996352504392716,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0542",
+  "cls": "couch",
+  "p": 0.9963380951761497,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0542",
+  "cls": "table",
+  "p": 0.9805697837505741,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0543",
+  "cls": "train",
+  "p": 0.9991057631818311,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0544",
+  "cls": "cat",
+  "p": 0.9987548443288574,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0544",
+  "cls": "chair",
+  "p": 0.9698713747642848,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0545",
+  "cls": "cow",
+  "p": 0.9954451840259321,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0546",
+  "cls": "dog",
+  "p": 0.9978993733744058,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0546",
+  "cls": "car",
+  "p": 0.9771711463168077,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0547",
+  "cls": "dog",
+  "p": 0.012104920570308908,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0549",
+  "cls": "chair",
+  "p": 0.09047487731685405,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0550",
+  "cls": "train",
+  "p": 0.9987296192047047,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0553",
+  "cls": "frisbee",
+  "p": 0.9961548165378755,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0555",
+  "cls": "boat",
+  "p": 0.9942033618624897,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0557",
+  "cls": "chair",
+  "p": 0.9892741013693676,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0559",
+  "cls": "bed",
+  "p": 0.9951351826998465,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0561",
+  "cls": "train",
+  "p": 0.9981203204662876,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0561",
+  "cls": "sheep",
+  "p": 0.9869989239396794,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0563",
+  "cls": "cat",
+  "p": 0.9986871626806626,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0568",
+  "cls": "horse",
+  "p": 0.9977396378917354,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0570",
+  "cls": "boat",
+  "p": 0.9432702405270381,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0571",
+  "cls": "dog",
+  "p": 0.9945059916689376,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0580",
+  "cls": "sign",
+  "p": 0.9871794440207032,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0584",
+  "cls": "surfboard",
+  "p": 0.9714145828306326,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0586",
+  "cls": "horse",
+  "p": 0.9979397287325494,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0589",
+  "cls": "train",
+  "p": 0.9993455464011609,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0591",
+  "cls": "dog",
+  "p": 0.0023717760427745234,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0592",
+  "cls": "table",
+  "p": 0.9676364521118457,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0593",
+  "cls": "sheep",
+  "p": 0.9962335661065728,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0594",
+  "cls": "surfboard",
+  "p": 0.9949644972284086,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0595",
+  "cls": "frisbee",
+  "p": 0.9884508874413629,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0597",
+  "cls": "phone",
+  "p": 0.9963594640250412,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0601",
+  "cls": "table",
+  "p": 0.9467039182515186,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0604",
+  "cls": "racket",
+  "p": 0.9882095529115378,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0605",
+  "cls": "table",
+  "p": 0.9931684646139868,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0606",
+  "cls": "bus",
+  "p": 0.9975094672106128,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0608",
+  "cls": "boat",
+  "p": 0.9917385292576656,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0610",
+  "cls": "bench",
+  "p": 0.9953393224660044,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0610",
+  "cls": "racket",
+  "p": 0.9382040240681359,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0611",
+  "cls": "surfboard",
+  "p": 0.994279005480555,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0613",
+  "cls": "bicycle",
+  "p": 0.9908669524908296,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0618",
+  "cls": "cat",
+  "p": 0.9979300602144429,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0620",
+  "cls": "bench",
+  "p": 0.49362852842427174,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0621",
+  "cls": "elephant",
+  "p": 0.9975212985673754,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0623",
+  "cls": "dog",
+  "p": 0.9971247010826443,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0623",
+  "cls": "couch",
+  "p": 0.4583343864550664,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0624",
+  "cls": "table",
+  "p": 0.9784788678830527,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0627",
+  "cls": "kite",
+  "p": 0.9466413403424297,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0628",
+  "cls": "phone",
+  "p": 0.976235718977108,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0629",
+  "cls": "car",
+  "p": 0.9971375778512657,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0631",
+  "cls": "table",
+  "p": 0.9132153880466324,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0632",
+  "cls": "boat",
+  "p": 0.9935068543701637,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0634",
+  "cls": "surfboard",
+  "p": 0.9006212662230707,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0635",
+  "cls": "dog",
+  "p": 0.9950559482863083,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0637",
+  "cls": "racket",
+  "p": 0.8851379975261451,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0638",
+  "cls": "boat",
+  "p": 0.9942943382047561,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0639",
+  "cls": "cat",
+  "p": 0.9986143995160424,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0639",
+  "cls": "chair",
+  "p": 0.8698877196249643,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0640",
+  "cls": "bus",
+  "p": 0.9980456000917334,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0643",
+  "cls": "airplane",
+  "p": 0.9948234288831928,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0646",
+  "cls": "bicycle",
+  "p": 0.9988377899612714,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0646",
+  "cls": "dog",
+  "p": 0.47540659814529945,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0649",
+  "cls": "surfboard",
+  "p": 0.9883997598912674,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0655",
+  "cls": "cat",
+  "p": 0.9990976110740516,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0655",
+  "cls": "table",
+  "p": 0.9569993355146663,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0657",
+  "cls": "motorcycle",
+  "p": 0.893706686485771,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0660",
+  "cls": "horse",
+  "p": 0.04658044007012482,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0663",
+  "cls": "truck",
+  "p": 0.9980985081042484,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0664",
+  "cls": "bench",
+  "p": 0.9972255670990954,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0665",
+  "cls": "chair",
+  "p": 0.9790982244743903,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0668",
+  "cls": "bed",
+  "p": 0.648391503976463,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0669",
+  "cls": "phone",
+  "p": 0.980706623462059,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0673",
+  "cls": "surfboard",
+  "p": 0.9831800413382307,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0676",
+  "cls": "bicycle",
+  "p": 0.9989745457121376,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0678",
+  "cls": "dog",
+  "p": 0.9933109123775975,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0678",
+  "cls": "couch",
+  "p": 0.9961354037013592,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0679",
+  "cls": "backpack",
+  "p": 0.9830024662587153,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0680",
+  "cls": "bench",
+  "p": 0.9976700747778452,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0683",
+  "cls": "cat",
+  "p": 0.9988115616882699,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0685",
+  "cls": "bench",
+  "p": 0.9981316618499815,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0686",
+  "cls": "frisbee",
+  "p": 0.9931937251666423,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0687",
+  "cls": "cup",
+  "p": 0.9492524436315163,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0692",
+  "cls": "table",
+  "p": 0.9823513315476913,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0695",
+  "cls": "train",
+  "p": 0.9989629549641392,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0697",
+  "cls": "table",
+  "p": 0.9825170841820638,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0699",
+  "cls": "airplane",
+  "p": 0.9984495610584547,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0700",
+  "cls": "umbrella",
+  "p": 0.9804629206825801,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0701",
+  "cls": "bus",
+  "p": 0.9966685324714758,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0702",
+  "cls": "bus",
+  "p": 0.9970450337605821,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0705",
+  "cls": "cup",
+  "p": 0.9966344451644554,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0705",
+  "cls": "table",
+  "p": 0.9923571975751945,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0706",
+  "cls": "umbrella",
+  "p": 0.9959448347229517,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0709",
+  "cls": "table",
+  "p": 0.9964623396438826,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0710",
+  "cls": "bird",
+  "p": 0.9968254495124198,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0712",
+  "cls": "racket",
+  "p": 0.9954246215591979,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0716",
+  "cls": "cat",
+  "p": 0.9728097886347362,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0718",
+  "cls": "table",
+  "p": 0.9187056573735717,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0719",
+  "cls": "ball",
+  "p": 0.8413908695989027,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0720",
+  "cls": "table",
+  "p": 0.9821712710137116,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0724",
+  "cls": "elephant",
+  "p": 0.9988339059730151,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0725",
+  "cls": "motorcycle",
+  "p": 0.9961271488769629,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0727",
+  "cls": "phone",
+  "p": 0.9801054442361691,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0729",
+  "cls": "kite",
+  "p": 0.996837865538901,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0731",
+  "cls": "chair",
+  "p": 0.9708743375592942,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0734",
+  "cls": "sheep",
+  "p": 0.997221630168132,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0739",
+  "cls": "bus",
+  "p": 0.9948436223384194,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0741",
+  "cls": "boat",
+  "p": 0.9954639171113959,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0747",
+  "cls": "train",
+  "p": 0.9987908160883006,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0748",
+  "cls": "train",
+  "p": 0.42214259522172815,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0749",
+  "cls": "elephant",
+  "p": 0.9952109870021997,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0755",
+  "cls": "cat",
+  "p": 0.9987656849148108,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0756",
+  "cls": "dog",
+  "p": 0.9938410731591614,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0758",
+  "cls": "bench",
+  "p": 0.9979798922741248,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0758",
+  "cls": "bicycle",
+  "p": 0.9832349426249962,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0763",
+  "cls": "elephant",
+  "p": 0.9983473778440829,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0764",
+  "cls": "motorcycle",
+  "p": 0.9968990214857205,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0767",
+  "cls": "bird",
+  "p": 0.9966420691552719,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0771",
+  "cls": "couch",
+  "p": 0.9868548377979262,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0771",
+  "cls": "table",
+  "p": 0.9090117203667896,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0774",
+  "cls": "cat",
+  "p": 0.9989777806708536,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0776",
+  "cls": "cat",
+  "p": 0.9961843007715333,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0777",
+  "cls": "bus",
+  "p": 0.9921347289851399,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0778",
+  "cls": "bench",
+  "p": 0.9985673008427581,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0780",
+  "cls": "bed",
+  "p": 0.9985150386949649,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0781",
+  "cls": "frisbee",
+  "p": 0.98221450830549,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0782",
+  "cls": "motorcycle",
+  "p": 0.9966689766050271,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0784",
+  "cls": "frisbee",
+  "p": 0.9636242965667402,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0786",
+  "cls": "elephant",
+  "p": 0.999357849685855,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0787",
+  "cls": "bicycle",
+  "p": 0.9913234477741439,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0788",
+  "cls": "frisbee",
+  "p": 0.9751267572723368,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0789",
+  "cls": "table",
+  "p": 0.8858041269652137,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0791",
+  "cls": "dog",
+  "p": 0.9951281606790839,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0798",
+  "cls": "elephant",
+  "p": 0.999155545045957,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0800",
+  "cls": "bird",
+  "p": 0.9987778712980755,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0801",
+  "cls": "ball",
+  "p": 0.9693721560378252,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0803",
+  "cls": "train",
+  "p": 0.9995928936609135,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0804",
+  "cls": "dog",
+  "p": 0.9953289681176716,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0804",
+  "cls": "bed",
+  "p": 0.1029715324760986,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0807",
+  "cls": "motorcycle",
+  "p": 0.9931849058101457,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0812",
+  "cls": "frisbee",
+  "p": 0.9686419157210446,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0814",
+  "cls": "elephant",
+  "p": 0.9989948101238186,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0819",
+  "cls": "cat",
+  "p": 0.9984227887798317,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0820",
+  "cls": "horse",
+  "p": 0.9990809896926346,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0820",
+  "cls": "dog",
+  "p": 0.99390416285977,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0824",
+  "cls": "frisbee",
+  "p": 0.9261513204996766,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0825",
+  "cls": "surfboard",
+  "p": 0.8854082824853905,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0826",
+  "cls": "train",
+  "p": 0.9993871706921269,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0829",
+  "cls": "motorcycle",
+  "p": 0.9931072603373357,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0830",
+  "cls": "car",
+  "p": 0.9983748210661565,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0830",
+  "cls": "umbrella",
+  "p": 0.9817833654903565,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0831",
+  "cls": "train",
+  "p": 0.9985357109778701,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0832",
+  "cls": "cat",
+  "p": 0.9986780462626346,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0833",
+  "cls": "train",
+  "p": 0.9991550804032773,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0837",
+  "cls": "sign",
+  "p": 0.9880090843543713,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0838",
+  "cls": "bench",
+  "p": 0.9701008926183244,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0838",
+  "cls": "bicycle",
+  "p": 0.9967182539336754,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0839",
+  "cls": "bus",
+  "p": 0.9979439776738087,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0841",
+  "cls": "couch",
+  "p": 0.9909028279110846,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0842",
+  "cls": "train",
+  "p": 0.9987322997268938,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0843",
+  "cls": "dog",
+  "p": 0.9596153384908693,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0846",
+  "cls": "surfboard",
+  "p": 0.9751788489620914,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0847",
+  "cls": "dog",
+  "p": 0.9933058202721731,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0847",
+  "cls": "couch",
+  "p": 0.9971605003879678,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0848",
+  "cls": "bat",
+  "p": 0.967117926658001,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0850",
+  "cls": "umbrella",
+  "p": 0.9792176038730199,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0851",
+  "cls": "train",
+  "p": 0.9977886380946316,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0853",
+  "cls": "dog",
+  "p": 0.9938840268984311,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0853",
+  "cls": "bed",
+  "p": 0.8242192960948492,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0854",
+  "cls": "dog",
+  "p": 0.9851453529137401,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0854",
+  "cls": "boat",
+  "p": 0.9211597201887883,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0856",
+  "cls": "bench",
+  "p": 0.9980892499205083,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0857",
+  "cls": "elephant",
+  "p": 0.9976884983504678,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0866",
+  "cls": "boat",
+  "p": 0.9962269838574481,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0868",
+  "cls": "sign",
+  "p": 0.995776493250427,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0872",
+  "cls": "dog",
+  "p": 0.9948810263985639,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0873",
+  "cls": "bus",
+  "p": 0.9829611523956372,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0877",
+  "cls": "dog",
+  "p": 0.9797863581856884,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0879",
+  "cls": "table",
+  "p": 0.9523152496293742,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0881",
+  "cls": "dog",
+  "p": 0.9894443832679978,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0881",
+  "cls": "table",
+  "p": 0.9312610181884305,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0883",
+  "cls": "cat",
+  "p": 0.99885605648357,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0884",
+  "cls": "bench",
+  "p": 0.9991012609215401,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0885",
+  "cls": "book",
+  "p": 0.9643565393117479,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0885",
+  "cls": "table",
+  "p": 0.9788024150573083,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0886",
+  "cls": "dog",
+  "p": 0.992642429898047,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0887",
+  "cls": "bench",
+  "p": 0.9750192629063581,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0887",
+  "cls": "train",
+  "p": 0.9978132340645696,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0891",
+  "cls": "duck",
+  "p": 0.9902488096677027,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0892",
+  "cls": "truck",
+  "p": 0.9965458607171581,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0894",
+  "cls": "airplane",
+  "p": 0.9880869801405106,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0896",
+  "cls": "bed",
+  "p": 0.9963879607947252,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0902",
+  "cls": "horse",
+  "p": 0.9974493936226955,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0903",
+  "cls": "chair",
+  "p": 0.9625445255849646,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0905",
+  "cls": "table",
+  "p": 0.9737288939158028,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0907",
+  "cls": "phone",
+  "p": 0.9967182842197959,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0909",
+  "cls": "sign",
+  "p": 0.9930740673139675,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0910",
+  "cls": "cat",
+  "p": 0.9985286625036476,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0912",
+  "cls": "motorcycle",
+  "p": 0.9950699413212809,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0914",
+  "cls": "bed",
+  "p": 0.997323316244041,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0915",
+  "cls": "train",
+  "p": 0.9970384605756685,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0918",
+  "cls": "horse",
+  "p": 0.9974748059588895,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0919",
+  "cls": "phone",
+  "p": 0.9780926076874746,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0921",
+  "cls": "ball",
+  "p": 0.2673778191955685,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0923",
+  "cls": "motorcycle",
+  "p": 0.9918631620539113,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0924",
+  "cls": "table",
+  "p": 0.9952027718910378,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0925",
+  "cls": "umbrella",
+  "p": 0.9845638278179337,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0926",
+  "cls": "book",
+  "p": 0.9826549750906343,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0926",
+  "cls": "table",
+  "p": 0.797795608614937,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0927",
+  "cls": "kite",
+  "p": 0.9691326739521462,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0932",
+  "cls": "table",
+  "p": 0.9792555604848704,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0933",
+  "cls": "dog",
+  "p": 0.9954519525627141,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0935",
+  "cls": "cow",
+  "p": 0.9982537003056113,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0937",
+  "cls": "car",
+  "p": 0.9959965560954024,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0940",
+  "cls": "bus",
+  "p": 0.9988524413267291,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0942",
+  "cls": "umbrella",
+  "p": 0.9930563783908185,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0943",
+  "cls": "cat",
+  "p": 0.997298127796725,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0944",
+  "cls": "bird",
+  "p": 0.9948797670823536,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0946",
+  "cls": "cup",
+  "p": 0.9448221565398444,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0946",
+  "cls": "phone",
+  "p": 0.9918765305748382,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0946",
+  "cls": "table",
+  "p": 0.6795934618846424,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0950",
+  "cls": "bird",
+  "p": 0.9976470355848143,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0951",
+  "cls": "umbrella",
+  "p": 0.9943662325537127,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0952",
+  "cls": "dog",
+  "p": 0.9969731311785429,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0955",
+  "cls": "table",
+  "p": 0.9834086356323035,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0960",
+  "cls": "couch",
+  "p": 0.9855584524071418,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0962",
+  "cls": "dog",
+  "p": 0.3590121033758638,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0964",
+  "cls": "table",
+  "p": 0.9659881625078519,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0965",
+  "cls": "table",
+  "p": 0.3138090956589647,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0966",
+  "cls": "bed",
+  "p": 0.9896908933573713,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0967",
+  "cls": "umbrella",
+  "p": 0.9953314944489174,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0969",
+  "cls": "frisbee",
+  "p": 0.9746741792940614,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0970",
+  "cls": "cat",
+  "p": 0.9993214531146619,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0971",
+  "cls": "umbrella",
+  "p": 0.9958979481771542,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0972",
+  "cls": "surfboard",
+  "p": 0.9916598527307832,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0975",
+  "cls": "bed",
+  "p": 0.9896124295872849,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0976",
+  "cls": "horse",
+  "p": 0.9976790983740756,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0978",
+  "cls": "elephant",
+  "p": 0.9976623733347881,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0979",
+  "cls": "car",
+  "p": 0.993309608717965,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0980",
+  "cls": "truck",
+  "p": 0.9978667319265978,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0982",
+  "cls": "horse",
+  "p": 0.9966371785072,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0983",
+  "cls": "motorcycle",
+  "p": 0.9949873462502687,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0984",
+  "cls": "dog",
+  "p": 0.018459773900306127,
+  "right": false
+ },
+ {
+  "id": "cocofit0_0987",
+  "cls": "phone",
+  "p": 0.9959800800390931,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0989",
+  "cls": "boat",
+  "p": 0.9423088301270333,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0990",
+  "cls": "sheep",
+  "p": 0.997661081783241,
+  "right": true
+ },
+ {
+  "id": "cocofit0_0997",
+  "cls": "train",
+  "p": 0.9996089401461324,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0001",
+  "cls": "airplane",
+  "p": 0.9959344844714179,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0002",
+  "cls": "chair",
+  "p": 0.9547617341827519,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0002",
+  "cls": "umbrella",
+  "p": 0.989675450118518,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0003",
+  "cls": "skateboard",
+  "p": 0.9980860542898417,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0005",
+  "cls": "dog",
+  "p": 0.9941423433814567,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0007",
+  "cls": "kite",
+  "p": 0.976036073943622,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0008",
+  "cls": "motorcycle",
+  "p": 0.9945617066595542,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0010",
+  "cls": "table",
+  "p": 0.8722633611292487,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0012",
+  "cls": "bus",
+  "p": 0.998260974320997,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0017",
+  "cls": "backpack",
+  "p": 0.9337015711281406,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0018",
+  "cls": "table",
+  "p": 0.9785144553083647,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0019",
+  "cls": "elephant",
+  "p": 0.9972320792774657,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0021",
+  "cls": "elephant",
+  "p": 0.9980687052859181,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0022",
+  "cls": "cat",
+  "p": 0.9976243721891133,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0022",
+  "cls": "bed",
+  "p": 0.993962125632178,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0026",
+  "cls": "surfboard",
+  "p": 0.9715645070298973,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0030",
+  "cls": "dog",
+  "p": 0.9900080225582869,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0032",
+  "cls": "horse",
+  "p": 0.9982427089050258,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0033",
+  "cls": "train",
+  "p": 0.9968143008534154,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0033",
+  "cls": "table",
+  "p": 0.4620124419230439,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0041",
+  "cls": "horse",
+  "p": 0.9980702997037281,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0042",
+  "cls": "cow",
+  "p": 0.9979085232319737,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0044",
+  "cls": "bed",
+  "p": 0.9535035486954714,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0045",
+  "cls": "snowboard",
+  "p": 0.9975524637278785,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0051",
+  "cls": "table",
+  "p": 0.9528422183123488,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0055",
+  "cls": "cow",
+  "p": 0.9978524929412204,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0056",
+  "cls": "table",
+  "p": 0.9743601849757936,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0057",
+  "cls": "train",
+  "p": 0.998332699782261,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0058",
+  "cls": "bird",
+  "p": 0.9909428748771506,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0064",
+  "cls": "elephant",
+  "p": 0.9988462475818277,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0065",
+  "cls": "bus",
+  "p": 0.17843734956620433,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0065",
+  "cls": "sign",
+  "p": 0.9859351538932885,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0068",
+  "cls": "table",
+  "p": 0.9821955566520885,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0069",
+  "cls": "table",
+  "p": 0.9809351860475896,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0070",
+  "cls": "cat",
+  "p": 0.9977365441188883,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0071",
+  "cls": "horse",
+  "p": 0.9976229906098029,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0072",
+  "cls": "dog",
+  "p": 0.9966804671090778,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0074",
+  "cls": "book",
+  "p": 0.99563369881299,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0078",
+  "cls": "cat",
+  "p": 0.999162636737244,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0079",
+  "cls": "surfboard",
+  "p": 0.9846866767164162,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0082",
+  "cls": "motorcycle",
+  "p": 0.9940105078366951,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0085",
+  "cls": "bed",
+  "p": 0.9961763733341904,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0086",
+  "cls": "phone",
+  "p": 0.7199554996406788,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0087",
+  "cls": "bench",
+  "p": 0.9598970849274508,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0088",
+  "cls": "cup",
+  "p": 0.9827523280177063,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0088",
+  "cls": "table",
+  "p": 0.8069716622944255,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0090",
+  "cls": "bus",
+  "p": 0.9987110303275223,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0091",
+  "cls": "truck",
+  "p": 0.9686106711101062,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0092",
+  "cls": "surfboard",
+  "p": 0.9934789702780534,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0093",
+  "cls": "cat",
+  "p": 0.9976671788287086,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0095",
+  "cls": "skateboard",
+  "p": 0.9795335434530941,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0100",
+  "cls": "couch",
+  "p": 0.9900476497930737,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0101",
+  "cls": "elephant",
+  "p": 0.993269665661975,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0102",
+  "cls": "boat",
+  "p": 0.9962788052737508,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0102",
+  "cls": "bird",
+  "p": 0.9968060385692995,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0105",
+  "cls": "bench",
+  "p": 0.9913301213759103,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0106",
+  "cls": "surfboard",
+  "p": 0.9876814753043526,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0108",
+  "cls": "cow",
+  "p": 0.9985530380761318,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0109",
+  "cls": "truck",
+  "p": 0.9984972706893182,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0112",
+  "cls": "table",
+  "p": 0.9806856221861203,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0112",
+  "cls": "umbrella",
+  "p": 0.9545605233197435,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0116",
+  "cls": "table",
+  "p": 0.9869955955126861,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0118",
+  "cls": "table",
+  "p": 0.9865853647013617,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0119",
+  "cls": "cat",
+  "p": 0.9994991508880574,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0120",
+  "cls": "duck",
+  "p": 0.9981030275892419,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0123",
+  "cls": "cat",
+  "p": 0.9984357248248772,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0124",
+  "cls": "phone",
+  "p": 0.9889216240154984,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0124",
+  "cls": "table",
+  "p": 0.9887539250465259,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0125",
+  "cls": "bus",
+  "p": 0.9985143318353602,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0126",
+  "cls": "bottle",
+  "p": 0.9908719800956399,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0126",
+  "cls": "table",
+  "p": 0.8689337574494725,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0129",
+  "cls": "horse",
+  "p": 0.9982614358763494,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0130",
+  "cls": "bus",
+  "p": 0.9977873860854971,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0132",
+  "cls": "horse",
+  "p": 0.9975284573438874,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0134",
+  "cls": "car",
+  "p": 0.9930857057258945,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0134",
+  "cls": "bus",
+  "p": 0.993909972525505,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0136",
+  "cls": "phone",
+  "p": 0.9955214613707195,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0136",
+  "cls": "table",
+  "p": 0.9322305210825713,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0138",
+  "cls": "train",
+  "p": 0.9994810402521436,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0139",
+  "cls": "bicycle",
+  "p": 0.9972099085664193,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0140",
+  "cls": "car",
+  "p": 0.9810746685199594,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0141",
+  "cls": "backpack",
+  "p": 0.9470660280093796,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0141",
+  "cls": "horse",
+  "p": 0.9899358558297003,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0143",
+  "cls": "elephant",
+  "p": 0.9985311590353271,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0145",
+  "cls": "airplane",
+  "p": 0.9960113303428401,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0146",
+  "cls": "airplane",
+  "p": 0.9978886278190128,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0149",
+  "cls": "table",
+  "p": 0.9940620849897368,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0152",
+  "cls": "couch",
+  "p": 0.997663648100213,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0156",
+  "cls": "chair",
+  "p": 0.9048565901866052,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0158",
+  "cls": "kite",
+  "p": 0.9874260167071343,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0160",
+  "cls": "kite",
+  "p": 0.8872095438753337,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0161",
+  "cls": "phone",
+  "p": 0.9614821447106043,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0162",
+  "cls": "scooter",
+  "p": 0.9590576693667953,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0164",
+  "cls": "dog",
+  "p": 0.9921571776572162,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0165",
+  "cls": "bus",
+  "p": 0.9992654745623838,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0166",
+  "cls": "bench",
+  "p": 0.9959915868239446,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0167",
+  "cls": "kite",
+  "p": 0.9963584590720979,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0168",
+  "cls": "surfboard",
+  "p": 0.9672612188749923,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0169",
+  "cls": "bed",
+  "p": 0.9536545464477043,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0169",
+  "cls": "chair",
+  "p": 0.9719455655543858,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0170",
+  "cls": "elephant",
+  "p": 0.9968483161337207,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0172",
+  "cls": "horse",
+  "p": 0.9988466878779251,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0173",
+  "cls": "boat",
+  "p": 0.9962190731491367,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0176",
+  "cls": "table",
+  "p": 0.9833076318573011,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0182",
+  "cls": "kite",
+  "p": 0.9870786660968194,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0186",
+  "cls": "table",
+  "p": 0.9763389505036001,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0190",
+  "cls": "dog",
+  "p": 0.6372010840615625,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0190",
+  "cls": "truck",
+  "p": 0.947357316110799,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0195",
+  "cls": "cat",
+  "p": 0.9989578328729868,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0195",
+  "cls": "chair",
+  "p": 0.5604777072362043,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0196",
+  "cls": "chair",
+  "p": 0.8841782149330019,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0197",
+  "cls": "surfboard",
+  "p": 0.9873330081878716,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0199",
+  "cls": "bench",
+  "p": 0.9983141517432677,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0201",
+  "cls": "cow",
+  "p": 0.9987860120790014,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0202",
+  "cls": "table",
+  "p": 0.8927370057294584,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0205",
+  "cls": "truck",
+  "p": 0.9873684230733424,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0207",
+  "cls": "dog",
+  "p": 0.9941328876312289,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0211",
+  "cls": "frisbee",
+  "p": 0.9897718799256556,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0212",
+  "cls": "bus",
+  "p": 0.9984689069861838,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0216",
+  "cls": "chair",
+  "p": 0.9890638451426322,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0219",
+  "cls": "bird",
+  "p": 0.9986591934615949,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0221",
+  "cls": "bench",
+  "p": 0.8889442155489179,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0222",
+  "cls": "bed",
+  "p": 0.9643237043398858,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0224",
+  "cls": "surfboard",
+  "p": 0.996435396074822,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0227",
+  "cls": "motorcycle",
+  "p": 0.9946605186883959,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0228",
+  "cls": "couch",
+  "p": 0.9814384845226141,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0229",
+  "cls": "couch",
+  "p": 0.9807613947840118,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0230",
+  "cls": "motorcycle",
+  "p": 0.9940629912942396,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0232",
+  "cls": "surfboard",
+  "p": 0.9917529017183279,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0233",
+  "cls": "bottle",
+  "p": 0.9623658088712962,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0238",
+  "cls": "racket",
+  "p": 0.9511912153704409,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0239",
+  "cls": "bird",
+  "p": 0.997824779522086,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0242",
+  "cls": "cat",
+  "p": 0.9993197868908601,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0242",
+  "cls": "chair",
+  "p": 0.19104891630207757,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0247",
+  "cls": "cat",
+  "p": 0.9982479654403392,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0249",
+  "cls": "table",
+  "p": 0.9786656024945541,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0252",
+  "cls": "dog",
+  "p": 0.9951948307081564,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0252",
+  "cls": "frisbee",
+  "p": 0.9112956853104638,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0255",
+  "cls": "table",
+  "p": 0.8960040235752735,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0257",
+  "cls": "car",
+  "p": 0.9964580827591979,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0258",
+  "cls": "cow",
+  "p": 0.9975816228731919,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0259",
+  "cls": "dog",
+  "p": 0.9957372549189835,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0262",
+  "cls": "cup",
+  "p": 0.9233142895260632,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0263",
+  "cls": "umbrella",
+  "p": 0.9875261260131908,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0264",
+  "cls": "table",
+  "p": 0.9832494180566557,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0265",
+  "cls": "surfboard",
+  "p": 0.8582255778847037,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0266",
+  "cls": "kite",
+  "p": 0.9667327137331033,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0267",
+  "cls": "bat",
+  "p": 0.8565682727044323,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0269",
+  "cls": "table",
+  "p": 0.9589862353596385,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0272",
+  "cls": "horse",
+  "p": 0.9886071627403183,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0274",
+  "cls": "phone",
+  "p": 0.6885056131685139,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0277",
+  "cls": "bench",
+  "p": 0.9955720753922425,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0285",
+  "cls": "bird",
+  "p": 0.9875043052188069,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0286",
+  "cls": "table",
+  "p": 0.9880928214269857,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0289",
+  "cls": "bench",
+  "p": 0.9939830526927886,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0292",
+  "cls": "horse",
+  "p": 0.18567842733173917,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0293",
+  "cls": "table",
+  "p": 0.981907882837582,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0294",
+  "cls": "surfboard",
+  "p": 0.9875141432122585,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0295",
+  "cls": "bench",
+  "p": 0.9503462795598039,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0296",
+  "cls": "car",
+  "p": 0.9951798123989969,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0298",
+  "cls": "surfboard",
+  "p": 0.9654489850369039,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0299",
+  "cls": "cow",
+  "p": 0.9986704387347571,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0301",
+  "cls": "bench",
+  "p": 0.9972231594933468,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0302",
+  "cls": "cat",
+  "p": 0.9988972692153328,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0303",
+  "cls": "airplane",
+  "p": 0.9991097193517993,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0304",
+  "cls": "dog",
+  "p": 0.9967727025994391,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0304",
+  "cls": "frisbee",
+  "p": 0.9937178926360186,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0305",
+  "cls": "dog",
+  "p": 0.397181872742443,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0307",
+  "cls": "frisbee",
+  "p": 0.9627285364901143,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0308",
+  "cls": "dog",
+  "p": 0.9897495465284889,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0310",
+  "cls": "dog",
+  "p": 0.9852941413076178,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0312",
+  "cls": "table",
+  "p": 0.9903531917556263,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0312",
+  "cls": "chair",
+  "p": 0.9582818360398176,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0316",
+  "cls": "truck",
+  "p": 0.9964064087581724,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0317",
+  "cls": "cow",
+  "p": 0.9978524507761727,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0318",
+  "cls": "train",
+  "p": 0.9981566159476728,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0322",
+  "cls": "cat",
+  "p": 0.9986421960706229,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0322",
+  "cls": "bag",
+  "p": 0.8682763405587822,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0323",
+  "cls": "cat",
+  "p": 0.9987624817922885,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0324",
+  "cls": "dog",
+  "p": 0.9957187997400484,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0327",
+  "cls": "motorcycle",
+  "p": 0.994865536296797,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0328",
+  "cls": "book",
+  "p": 0.46864459211522225,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0331",
+  "cls": "glove",
+  "p": 0.9647317414675823,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0332",
+  "cls": "car",
+  "p": 0.9951123424007544,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0333",
+  "cls": "umbrella",
+  "p": 0.9387031958599971,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0335",
+  "cls": "airplane",
+  "p": 0.9985762933574035,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0336",
+  "cls": "frisbee",
+  "p": 0.996444235621842,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0338",
+  "cls": "bus",
+  "p": 0.5285995261067128,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0340",
+  "cls": "airplane",
+  "p": 0.9990971656610552,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0344",
+  "cls": "bus",
+  "p": 0.9985454374366224,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0346",
+  "cls": "bus",
+  "p": 0.9985802041371794,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0348",
+  "cls": "phone",
+  "p": 0.9839103739292417,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0352",
+  "cls": "train",
+  "p": 0.9986214054456657,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0354",
+  "cls": "chair",
+  "p": 0.8334271668418791,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0356",
+  "cls": "ball",
+  "p": 0.6354196377140022,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0358",
+  "cls": "cat",
+  "p": 0.9986044828199278,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0360",
+  "cls": "bed",
+  "p": 0.9980459076763305,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0361",
+  "cls": "bench",
+  "p": 0.9973813873258773,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0364",
+  "cls": "bus",
+  "p": 0.9979812791267043,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0366",
+  "cls": "horse",
+  "p": 0.9979307882691735,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0367",
+  "cls": "car",
+  "p": 0.9910564499226991,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0368",
+  "cls": "table",
+  "p": 0.46909979346724084,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0370",
+  "cls": "airplane",
+  "p": 0.9975458969697969,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0371",
+  "cls": "surfboard",
+  "p": 0.939358488186964,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0372",
+  "cls": "table",
+  "p": 0.9743452363616955,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0374",
+  "cls": "elephant",
+  "p": 0.9992633348149195,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0375",
+  "cls": "couch",
+  "p": 0.9680488959191779,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0383",
+  "cls": "train",
+  "p": 0.9989769601611198,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0384",
+  "cls": "phone",
+  "p": 0.9960402308298654,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0385",
+  "cls": "table",
+  "p": 0.9792132515171581,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0389",
+  "cls": "bed",
+  "p": 0.9521763785607402,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0389",
+  "cls": "chair",
+  "p": 0.9722948729290853,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0393",
+  "cls": "bench",
+  "p": 0.9982252850585044,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0396",
+  "cls": "table",
+  "p": 0.8864716542020737,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0397",
+  "cls": "kite",
+  "p": 0.9905600104535828,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0398",
+  "cls": "cat",
+  "p": 0.9967897356413644,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0398",
+  "cls": "bed",
+  "p": 0.99670968167841,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0399",
+  "cls": "dog",
+  "p": 0.9935291660950165,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0399",
+  "cls": "car",
+  "p": 0.9978811773031563,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0400",
+  "cls": "cow",
+  "p": 0.9979063943022679,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0401",
+  "cls": "train",
+  "p": 0.9988367788320204,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0403",
+  "cls": "dog",
+  "p": 0.995662618759012,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0403",
+  "cls": "boat",
+  "p": 0.6750733500890892,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0404",
+  "cls": "bench",
+  "p": 0.999456193722674,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0406",
+  "cls": "frisbee",
+  "p": 0.9874902886547217,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0407",
+  "cls": "table",
+  "p": 0.9247411281434819,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0407",
+  "cls": "phone",
+  "p": 0.9935240800955061,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0408",
+  "cls": "goat",
+  "p": 0.9596459914648869,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0408",
+  "cls": "sheep",
+  "p": 0.9899355540134388,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0409",
+  "cls": "chair",
+  "p": 0.9862861084080675,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0416",
+  "cls": "train",
+  "p": 0.9982837253652661,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0417",
+  "cls": "horse",
+  "p": 0.9980646630752043,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0421",
+  "cls": "couch",
+  "p": 0.969407747953994,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0426",
+  "cls": "table",
+  "p": 0.6464222796260988,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0427",
+  "cls": "motorcycle",
+  "p": 0.9967191289864529,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0431",
+  "cls": "car",
+  "p": 0.9858794669455633,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0432",
+  "cls": "couch",
+  "p": 0.9783560945458445,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0434",
+  "cls": "train",
+  "p": 0.9984394510804933,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0435",
+  "cls": "table",
+  "p": 0.9252846220031108,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0437",
+  "cls": "dog",
+  "p": 0.9956900045082635,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0437",
+  "cls": "couch",
+  "p": 0.9804353349914081,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0438",
+  "cls": "bus",
+  "p": 0.9989025214058926,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0439",
+  "cls": "elephant",
+  "p": 0.9989713620666812,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0440",
+  "cls": "kite",
+  "p": 0.8996333249166817,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0441",
+  "cls": "truck",
+  "p": 0.9726552697868306,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0442",
+  "cls": "motorcycle",
+  "p": 0.9914128048447127,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0445",
+  "cls": "bird",
+  "p": 0.9973210837884454,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0451",
+  "cls": "dog",
+  "p": 0.9932433463518375,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0451",
+  "cls": "bed",
+  "p": 0.9751416803359917,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0452",
+  "cls": "cup",
+  "p": 0.9954209344165449,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0454",
+  "cls": "dog",
+  "p": 0.009204659282010946,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0457",
+  "cls": "sign",
+  "p": 0.9954851988355833,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0460",
+  "cls": "chair",
+  "p": 0.9149030233845997,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0461",
+  "cls": "bus",
+  "p": 0.9930599160376485,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0462",
+  "cls": "frisbee",
+  "p": 0.9968414747679137,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0464",
+  "cls": "motorcycle",
+  "p": 0.9915789585042509,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0464",
+  "cls": "cow",
+  "p": 0.9926980443572585,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0465",
+  "cls": "surfboard",
+  "p": 0.9468010474207906,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0468",
+  "cls": "table",
+  "p": 0.9728761438776872,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0469",
+  "cls": "airplane",
+  "p": 0.9984940759782374,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0470",
+  "cls": "horse",
+  "p": 0.9988121116438824,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0471",
+  "cls": "umbrella",
+  "p": 0.9820128186759489,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0472",
+  "cls": "cat",
+  "p": 0.9945365256774078,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0472",
+  "cls": "bed",
+  "p": 0.9752012780801865,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0474",
+  "cls": "cat",
+  "p": 0.9984724670376511,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0477",
+  "cls": "table",
+  "p": 0.9981300095442146,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0480",
+  "cls": "bus",
+  "p": 0.9985156499638107,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0481",
+  "cls": "surfboard",
+  "p": 0.9917228845813425,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0483",
+  "cls": "cat",
+  "p": 0.9872287064266194,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0484",
+  "cls": "cat",
+  "p": 0.9989955530514169,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0484",
+  "cls": "bed",
+  "p": 0.9916197540156833,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0485",
+  "cls": "sign",
+  "p": 0.9955263718628387,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0486",
+  "cls": "frisbee",
+  "p": 0.995195457990504,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0488",
+  "cls": "bench",
+  "p": 0.9732747323274852,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0490",
+  "cls": "horse",
+  "p": 0.8207851610968387,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0491",
+  "cls": "bed",
+  "p": 0.809160092068261,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0492",
+  "cls": "bird",
+  "p": 0.9982081680247111,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0494",
+  "cls": "elephant",
+  "p": 0.9985756082498272,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0497",
+  "cls": "bench",
+  "p": 0.9987450458399382,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0498",
+  "cls": "motorcycle",
+  "p": 0.9971735976097952,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0500",
+  "cls": "table",
+  "p": 0.9540540760369233,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0501",
+  "cls": "motorcycle",
+  "p": 0.996861569614387,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0505",
+  "cls": "bus",
+  "p": 0.9980390943701738,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0507",
+  "cls": "cup",
+  "p": 0.9888503735626469,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0508",
+  "cls": "surfboard",
+  "p": 0.9873562619346399,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0509",
+  "cls": "bicycle",
+  "p": 0.9988001979034081,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0510",
+  "cls": "table",
+  "p": 0.919870274488851,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0511",
+  "cls": "train",
+  "p": 0.9978757341613884,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0514",
+  "cls": "cup",
+  "p": 0.9006167212592514,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0516",
+  "cls": "airplane",
+  "p": 0.9964286875746908,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0517",
+  "cls": "elephant",
+  "p": 0.997255433538776,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0521",
+  "cls": "car",
+  "p": 0.9961428059016465,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0523",
+  "cls": "cat",
+  "p": 0.999300201624736,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0524",
+  "cls": "racket",
+  "p": 0.9912240788120196,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0525",
+  "cls": "car",
+  "p": 0.8634399132901535,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0528",
+  "cls": "horse",
+  "p": 0.9987165050536914,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0531",
+  "cls": "scooter",
+  "p": 0.9805796177255741,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0533",
+  "cls": "elephant",
+  "p": 0.994702803454825,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0534",
+  "cls": "truck",
+  "p": 0.9928381047993144,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0534",
+  "cls": "umbrella",
+  "p": 0.9535448449948281,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0535",
+  "cls": "table",
+  "p": 0.9910376004133219,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0536",
+  "cls": "table",
+  "p": 0.8567379711684242,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0542",
+  "cls": "boat",
+  "p": 0.9975836530690876,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0545",
+  "cls": "elephant",
+  "p": 0.9993788775812534,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0546",
+  "cls": "racket",
+  "p": 0.929159716291589,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0550",
+  "cls": "train",
+  "p": 0.9985930561738261,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0551",
+  "cls": "bird",
+  "p": 0.9986952664406489,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0555",
+  "cls": "sign",
+  "p": 0.9820364221127064,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0556",
+  "cls": "bus",
+  "p": 0.9980697154307643,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0559",
+  "cls": "ball",
+  "p": 0.9888889024160799,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0560",
+  "cls": "cup",
+  "p": 0.9948232361554934,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0560",
+  "cls": "table",
+  "p": 0.9346649654643616,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0563",
+  "cls": "table",
+  "p": 0.9956346220435295,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0564",
+  "cls": "book",
+  "p": 0.9702695696573304,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0564",
+  "cls": "couch",
+  "p": 0.9912124199253557,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0567",
+  "cls": "bench",
+  "p": 0.9989270479884691,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0568",
+  "cls": "motorcycle",
+  "p": 0.5408667547493178,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0570",
+  "cls": "bed",
+  "p": 0.9912397006693241,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0571",
+  "cls": "dog",
+  "p": 0.9939003248701174,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0571",
+  "cls": "chair",
+  "p": 0.9931335122972833,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0573",
+  "cls": "airplane",
+  "p": 0.9976093376066587,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0575",
+  "cls": "dog",
+  "p": 0.8919608505698777,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0576",
+  "cls": "truck",
+  "p": 0.9978973284040092,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0579",
+  "cls": "chair",
+  "p": 0.6599400035190911,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0582",
+  "cls": "bat",
+  "p": 0.9722365164393292,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0583",
+  "cls": "dog",
+  "p": 0.9958999911259749,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0586",
+  "cls": "table",
+  "p": 0.8877808196953969,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0587",
+  "cls": "skateboard",
+  "p": 0.9763877776865671,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0588",
+  "cls": "motorcycle",
+  "p": 0.9874498647771548,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0589",
+  "cls": "couch",
+  "p": 0.9937290586647668,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0590",
+  "cls": "bench",
+  "p": 0.9573580159084305,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0591",
+  "cls": "frisbee",
+  "p": 0.9637623756527111,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0593",
+  "cls": "kite",
+  "p": 0.991829163755006,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0594",
+  "cls": "train",
+  "p": 0.9981362379933952,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0596",
+  "cls": "table",
+  "p": 0.7555157864223496,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0597",
+  "cls": "boat",
+  "p": 0.9971361081201754,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0598",
+  "cls": "umbrella",
+  "p": 0.9574080968791796,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0606",
+  "cls": "horse",
+  "p": 0.9950317869685509,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0607",
+  "cls": "surfboard",
+  "p": 0.9692080780022753,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0610",
+  "cls": "boat",
+  "p": 0.9800413983265804,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0611",
+  "cls": "truck",
+  "p": 0.9981329368094781,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0612",
+  "cls": "bench",
+  "p": 0.9614502430013915,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0612",
+  "cls": "book",
+  "p": 0.9932456691239231,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0614",
+  "cls": "skateboard",
+  "p": 0.9844859139431997,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0616",
+  "cls": "cat",
+  "p": 0.9988969324160819,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0617",
+  "cls": "bench",
+  "p": 0.9977651889937464,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0617",
+  "cls": "phone",
+  "p": 0.7424610244145919,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0618",
+  "cls": "dog",
+  "p": 0.9954726181509377,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0618",
+  "cls": "couch",
+  "p": 0.9847900097993246,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0619",
+  "cls": "bus",
+  "p": 0.9992582070272664,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0620",
+  "cls": "bottle",
+  "p": 0.8695944421439941,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0624",
+  "cls": "table",
+  "p": 0.9392837162435919,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0626",
+  "cls": "horse",
+  "p": 0.9960388549607364,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0627",
+  "cls": "cat",
+  "p": 0.9990642847048394,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0629",
+  "cls": "airplane",
+  "p": 0.9963791054303729,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0630",
+  "cls": "cow",
+  "p": 0.9985165622787553,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0632",
+  "cls": "train",
+  "p": 0.997545606315139,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0633",
+  "cls": "train",
+  "p": 0.9991539309290982,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0634",
+  "cls": "bus",
+  "p": 0.9966682057856006,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0638",
+  "cls": "surfboard",
+  "p": 0.9825455345966603,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0640",
+  "cls": "horse",
+  "p": 0.731958266217107,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0643",
+  "cls": "couch",
+  "p": 0.8289934581778027,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0644",
+  "cls": "cow",
+  "p": 0.9985266013391768,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0647",
+  "cls": "train",
+  "p": 0.9991977456791672,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0648",
+  "cls": "bed",
+  "p": 0.9941269396942823,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0651",
+  "cls": "frisbee",
+  "p": 0.9886599266968954,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0653",
+  "cls": "table",
+  "p": 0.9779790763261779,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0653",
+  "cls": "train",
+  "p": 0.8894106205185739,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0654",
+  "cls": "umbrella",
+  "p": 0.9950303128833377,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0661",
+  "cls": "car",
+  "p": 0.9800466004625454,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0664",
+  "cls": "table",
+  "p": 0.9184332564507898,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0666",
+  "cls": "airplane",
+  "p": 0.9965035425259099,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0669",
+  "cls": "boat",
+  "p": 0.9954678861372493,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0671",
+  "cls": "car",
+  "p": 0.9963831144986163,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0672",
+  "cls": "dog",
+  "p": 0.9963717864574169,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0672",
+  "cls": "car",
+  "p": 0.9808534523986281,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0673",
+  "cls": "train",
+  "p": 0.998447767566087,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0677",
+  "cls": "airplane",
+  "p": 0.9965340933417004,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0680",
+  "cls": "bus",
+  "p": 0.9986973048825076,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0681",
+  "cls": "boat",
+  "p": 0.9922989467784588,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0682",
+  "cls": "motorcycle",
+  "p": 0.9962196893614055,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0683",
+  "cls": "umbrella",
+  "p": 0.9939048193100781,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0685",
+  "cls": "dog",
+  "p": 0.9964018520304937,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0687",
+  "cls": "motorcycle",
+  "p": 0.9965109424297164,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0688",
+  "cls": "airplane",
+  "p": 0.9982364299494452,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0690",
+  "cls": "bird",
+  "p": 0.9970362057822751,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0691",
+  "cls": "frisbee",
+  "p": 0.9650792287609214,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0692",
+  "cls": "horse",
+  "p": 0.9985816657141126,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0695",
+  "cls": "table",
+  "p": 0.9808569071105067,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0697",
+  "cls": "train",
+  "p": 0.9991519629769555,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0698",
+  "cls": "umbrella",
+  "p": 0.9924176036794697,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0699",
+  "cls": "table",
+  "p": 0.9964715002283586,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0703",
+  "cls": "phone",
+  "p": 0.9972159184961801,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0707",
+  "cls": "surfboard",
+  "p": 0.9776875748300854,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0712",
+  "cls": "racket",
+  "p": 0.967097760303679,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0716",
+  "cls": "table",
+  "p": 0.979153663504531,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0719",
+  "cls": "bat",
+  "p": 0.9973104623338819,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0720",
+  "cls": "couch",
+  "p": 0.9823454598671448,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0720",
+  "cls": "table",
+  "p": 0.9740536529407217,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0721",
+  "cls": "bus",
+  "p": 0.9978950527574194,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0723",
+  "cls": "airplane",
+  "p": 0.9977205143202362,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0724",
+  "cls": "umbrella",
+  "p": 0.9611536244078707,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0725",
+  "cls": "bus",
+  "p": 0.9983808375097898,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0728",
+  "cls": "horse",
+  "p": 0.9988858484855893,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0729",
+  "cls": "bed",
+  "p": 0.99546543091942,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0731",
+  "cls": "bench",
+  "p": 0.9960396976054114,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0732",
+  "cls": "bed",
+  "p": 0.9976046919498405,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0735",
+  "cls": "cat",
+  "p": 0.9979878912704624,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0735",
+  "cls": "cup",
+  "p": 0.9941077379138488,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0737",
+  "cls": "horse",
+  "p": 0.997851617437855,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0739",
+  "cls": "train",
+  "p": 0.9991193492320547,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0743",
+  "cls": "table",
+  "p": 0.9906852364114398,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0744",
+  "cls": "train",
+  "p": 0.998549660267281,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0746",
+  "cls": "horse",
+  "p": 0.9965895269809982,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0747",
+  "cls": "skateboard",
+  "p": 0.9942324181491974,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0749",
+  "cls": "cat",
+  "p": 0.9990610391606853,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0750",
+  "cls": "airplane",
+  "p": 0.9985433752798999,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0751",
+  "cls": "bus",
+  "p": 0.9991316383407985,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0753",
+  "cls": "car",
+  "p": 0.9961871636545404,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0754",
+  "cls": "cat",
+  "p": 0.9989132337967649,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0754",
+  "cls": "car",
+  "p": 0.938620118532242,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0756",
+  "cls": "cat",
+  "p": 0.9515282543701787,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0757",
+  "cls": "table",
+  "p": 0.9672509852976136,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0760",
+  "cls": "cup",
+  "p": 0.9172389570687498,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0762",
+  "cls": "car",
+  "p": 0.8938158688600913,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0763",
+  "cls": "frisbee",
+  "p": 0.9836473283718747,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0765",
+  "cls": "cat",
+  "p": 0.999480430324673,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0768",
+  "cls": "phone",
+  "p": 0.9929505731699644,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0771",
+  "cls": "bottle",
+  "p": 0.10793838287028969,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0772",
+  "cls": "bed",
+  "p": 0.9886383509576334,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0773",
+  "cls": "bench",
+  "p": 0.9785184823460481,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0774",
+  "cls": "train",
+  "p": 0.9979687941888493,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0777",
+  "cls": "elephant",
+  "p": 0.9977657176543778,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0778",
+  "cls": "kite",
+  "p": 0.9889748231964213,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0780",
+  "cls": "elephant",
+  "p": 0.998614202084677,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0781",
+  "cls": "backpack",
+  "p": 0.9812784486370687,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0781",
+  "cls": "chair",
+  "p": 0.9357924605477437,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0781",
+  "cls": "bicycle",
+  "p": 0.963231542170425,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0782",
+  "cls": "horse",
+  "p": 0.9983063806950451,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0784",
+  "cls": "train",
+  "p": 0.9991652294160208,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0785",
+  "cls": "bat",
+  "p": 0.9809472001626324,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0786",
+  "cls": "cat",
+  "p": 0.9987942499744652,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0788",
+  "cls": "bus",
+  "p": 0.9882121481648025,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0789",
+  "cls": "chair",
+  "p": 0.3473441390592299,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0790",
+  "cls": "cup",
+  "p": 0.46091658560334386,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0791",
+  "cls": "surfboard",
+  "p": 0.9875428723191394,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0792",
+  "cls": "dog",
+  "p": 0.9943004064430314,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0794",
+  "cls": "cat",
+  "p": 0.9990976088496878,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0795",
+  "cls": "dog",
+  "p": 0.9931240426354594,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0795",
+  "cls": "table",
+  "p": 0.9806129119015692,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0797",
+  "cls": "bottle",
+  "p": 0.9831244839052042,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0799",
+  "cls": "bench",
+  "p": 0.7626793486787385,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0799",
+  "cls": "phone",
+  "p": 0.9709878679705414,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0800",
+  "cls": "horse",
+  "p": 0.9991204623046611,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0802",
+  "cls": "boat",
+  "p": 0.9882685708166449,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0803",
+  "cls": "horse",
+  "p": 0.997139460915386,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0805",
+  "cls": "frisbee",
+  "p": 0.9654926167149657,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0806",
+  "cls": "train",
+  "p": 0.9990938454894353,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0811",
+  "cls": "horse",
+  "p": 0.9976326319232707,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0812",
+  "cls": "bed",
+  "p": 0.9967075876411867,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0814",
+  "cls": "dog",
+  "p": 0.9958005446283428,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0815",
+  "cls": "frisbee",
+  "p": 0.9849433248267128,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0818",
+  "cls": "bird",
+  "p": 0.9972747581021475,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0819",
+  "cls": "horse",
+  "p": 0.9948097991089455,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0823",
+  "cls": "bird",
+  "p": 0.9953407818303283,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0824",
+  "cls": "ball",
+  "p": 0.9888438286972709,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0827",
+  "cls": "cat",
+  "p": 0.9990596747664252,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0828",
+  "cls": "motorcycle",
+  "p": 0.9545401296241961,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0830",
+  "cls": "couch",
+  "p": 0.9935695051129014,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0831",
+  "cls": "bus",
+  "p": 0.9978916628528838,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0832",
+  "cls": "horse",
+  "p": 0.998839510228873,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0833",
+  "cls": "train",
+  "p": 0.9927035481342453,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0836",
+  "cls": "surfboard",
+  "p": 0.9924001002766876,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0839",
+  "cls": "phone",
+  "p": 0.9978077623959948,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0841",
+  "cls": "bus",
+  "p": 0.9985707510293624,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0842",
+  "cls": "horse",
+  "p": 0.9964291007374069,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0843",
+  "cls": "airplane",
+  "p": 0.9966445022830136,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0846",
+  "cls": "airplane",
+  "p": 0.9981186959636665,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0847",
+  "cls": "horse",
+  "p": 0.9976883910013964,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0849",
+  "cls": "bench",
+  "p": 0.8910290061836923,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0853",
+  "cls": "table",
+  "p": 0.9952837005359516,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0853",
+  "cls": "chair",
+  "p": 0.9663392965503997,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0855",
+  "cls": "chair",
+  "p": 0.9138666578436796,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0856",
+  "cls": "bird",
+  "p": 0.9966427863015682,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0857",
+  "cls": "boat",
+  "p": 0.991230272351235,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0864",
+  "cls": "umbrella",
+  "p": 0.9905601762648072,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0870",
+  "cls": "couch",
+  "p": 0.9920538741986268,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0871",
+  "cls": "sheep",
+  "p": 0.9935606778320059,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0873",
+  "cls": "bus",
+  "p": 0.9954255634935458,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0875",
+  "cls": "ski",
+  "p": 0.9608961083708126,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0877",
+  "cls": "chair",
+  "p": 0.9620274702327574,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0879",
+  "cls": "dog",
+  "p": 0.9916597741394951,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0883",
+  "cls": "airplane",
+  "p": 0.9978051943752612,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0884",
+  "cls": "skateboard",
+  "p": 0.9924710557387776,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0892",
+  "cls": "cow",
+  "p": 0.9952832836614773,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0893",
+  "cls": "cat",
+  "p": 0.9985273253898983,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0895",
+  "cls": "elephant",
+  "p": 0.9973931469154421,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0896",
+  "cls": "frisbee",
+  "p": 0.9979934879722356,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0897",
+  "cls": "chair",
+  "p": 0.9967146482252061,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0897",
+  "cls": "table",
+  "p": 0.9893820376969846,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0898",
+  "cls": "bird",
+  "p": 0.9951539361657519,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0900",
+  "cls": "train",
+  "p": 0.995791228977542,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0904",
+  "cls": "cat",
+  "p": 0.9989989706898942,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0910",
+  "cls": "skateboard",
+  "p": 0.03142871080342527,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0911",
+  "cls": "bus",
+  "p": 0.99430843238072,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0912",
+  "cls": "bicycle",
+  "p": 0.9974918118564221,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0913",
+  "cls": "bed",
+  "p": 0.9982710612382281,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0917",
+  "cls": "bicycle",
+  "p": 0.9977056016311224,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0918",
+  "cls": "bird",
+  "p": 0.9892142520939582,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0919",
+  "cls": "ball",
+  "p": 0.9661041807441646,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0920",
+  "cls": "phone",
+  "p": 0.9451538121514497,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0923",
+  "cls": "table",
+  "p": 0.8133717947573144,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0923",
+  "cls": "book",
+  "p": 0.9869382310555215,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0924",
+  "cls": "couch",
+  "p": 0.045376474108709604,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0925",
+  "cls": "bus",
+  "p": 0.9975125531363073,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0929",
+  "cls": "horse",
+  "p": 0.9938115163546274,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0930",
+  "cls": "horse",
+  "p": 0.9983346162977947,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0930",
+  "cls": "dog",
+  "p": 0.9829009052885704,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0932",
+  "cls": "frisbee",
+  "p": 0.995458356437749,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0935",
+  "cls": "kite",
+  "p": 0.9978222345087694,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0939",
+  "cls": "cow",
+  "p": 0.9985993608781565,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0940",
+  "cls": "cat",
+  "p": 0.9991598551270774,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0941",
+  "cls": "cat",
+  "p": 0.9819376119561798,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0942",
+  "cls": "table",
+  "p": 0.9862379672972051,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0943",
+  "cls": "truck",
+  "p": 0.9993377264496666,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0945",
+  "cls": "umbrella",
+  "p": 0.9937055253113564,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0949",
+  "cls": "horse",
+  "p": 0.988155657091429,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0952",
+  "cls": "cow",
+  "p": 0.9982916382249656,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0955",
+  "cls": "dog",
+  "p": 0.9976489500622217,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0963",
+  "cls": "bottle",
+  "p": 0.998359444700959,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0964",
+  "cls": "duck",
+  "p": 0.9992486047683579,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0967",
+  "cls": "motorcycle",
+  "p": 0.9853884275353206,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0968",
+  "cls": "cup",
+  "p": 0.9899030786478171,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0970",
+  "cls": "train",
+  "p": 0.9976164705402565,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0972",
+  "cls": "elephant",
+  "p": 0.997303770906318,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0973",
+  "cls": "sign",
+  "p": 0.9928264633194308,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0975",
+  "cls": "table",
+  "p": 0.892173078413739,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0978",
+  "cls": "cat",
+  "p": 0.9981256030444438,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0978",
+  "cls": "chair",
+  "p": 0.9944379868283559,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0980",
+  "cls": "surfboard",
+  "p": 0.9937455279267166,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0982",
+  "cls": "boat",
+  "p": 0.9978141236393009,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0983",
+  "cls": "dog",
+  "p": 0.09121121582320561,
+  "right": false
+ },
+ {
+  "id": "cocofit1_0983",
+  "cls": "table",
+  "p": 0.9740792781906196,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0984",
+  "cls": "surfboard",
+  "p": 0.9947532214700797,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0985",
+  "cls": "table",
+  "p": 0.9437165918614804,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0987",
+  "cls": "bed",
+  "p": 0.994522723836664,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0988",
+  "cls": "umbrella",
+  "p": 0.9961373162814817,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0990",
+  "cls": "ball",
+  "p": 0.9936823350117351,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0999",
+  "cls": "chair",
+  "p": 0.9419687825444403,
+  "right": true
+ },
+ {
+  "id": "cocofit1_0999",
+  "cls": "table",
+  "p": 0.9600159867850336,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0000",
+  "cls": "table",
+  "p": 0.9243276979306985,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0001",
+  "cls": "bus",
+  "p": 0.9982280854009732,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0002",
+  "cls": "couch",
+  "p": 0.4836458183475854,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0002",
+  "cls": "chair",
+  "p": 0.8675599415628505,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0004",
+  "cls": "chair",
+  "p": 0.9810948317815211,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0006",
+  "cls": "motorcycle",
+  "p": 0.9936657488975348,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0010",
+  "cls": "cup",
+  "p": 0.8773109513631714,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0011",
+  "cls": "horse",
+  "p": 0.9971186572995494,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0014",
+  "cls": "book",
+  "p": 0.9980976715646988,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0014",
+  "cls": "bed",
+  "p": 0.996467892512095,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0015",
+  "cls": "racket",
+  "p": 0.9873021807733238,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0017",
+  "cls": "kite",
+  "p": 0.9813814257998614,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0019",
+  "cls": "bird",
+  "p": 0.34498326738104795,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0022",
+  "cls": "umbrella",
+  "p": 0.9456343642220346,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0028",
+  "cls": "table",
+  "p": 0.9606425972790308,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0028",
+  "cls": "chair",
+  "p": 0.9777043608415366,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0028",
+  "cls": "umbrella",
+  "p": 0.9916109577634544,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0030",
+  "cls": "ball",
+  "p": 0.7760944594730688,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0033",
+  "cls": "airplane",
+  "p": 0.9984824380971853,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0034",
+  "cls": "horse",
+  "p": 0.9919782458482518,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0036",
+  "cls": "cat",
+  "p": 0.9981655251527197,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0036",
+  "cls": "bottle",
+  "p": 0.997358605036745,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0037",
+  "cls": "umbrella",
+  "p": 0.9970326078414311,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0040",
+  "cls": "bus",
+  "p": 0.9975649039685976,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0042",
+  "cls": "car",
+  "p": 0.9770474486290456,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0045",
+  "cls": "cat",
+  "p": 0.9992952815735667,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0046",
+  "cls": "bed",
+  "p": 0.9981514422293497,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0048",
+  "cls": "bed",
+  "p": 0.9780851047840691,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0049",
+  "cls": "car",
+  "p": 0.07074190952831609,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0050",
+  "cls": "cat",
+  "p": 0.9991762896988813,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0059",
+  "cls": "train",
+  "p": 0.9982871629070801,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0064",
+  "cls": "phone",
+  "p": 0.7588908438657008,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0067",
+  "cls": "bed",
+  "p": 0.994462025525413,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0068",
+  "cls": "cow",
+  "p": 0.9956809189121226,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0069",
+  "cls": "elephant",
+  "p": 0.9963150300785641,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0070",
+  "cls": "elephant",
+  "p": 0.9985796039903103,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0072",
+  "cls": "car",
+  "p": 0.9888545922260026,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0073",
+  "cls": "kite",
+  "p": 0.9851389741800918,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0076",
+  "cls": "table",
+  "p": 0.9920057506312592,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0077",
+  "cls": "phone",
+  "p": 0.9529227504638514,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0078",
+  "cls": "surfboard",
+  "p": 0.9880998646775536,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0080",
+  "cls": "bird",
+  "p": 0.9985733098388087,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0081",
+  "cls": "umbrella",
+  "p": 0.9953742461955049,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0083",
+  "cls": "cow",
+  "p": 0.9991521193991127,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0087",
+  "cls": "sheep",
+  "p": 0.9979154908829964,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0088",
+  "cls": "bed",
+  "p": 0.9981528620649859,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0093",
+  "cls": "umbrella",
+  "p": 0.9906229944380408,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0094",
+  "cls": "airplane",
+  "p": 0.9992009061503556,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0097",
+  "cls": "bird",
+  "p": 0.9990149351205924,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0099",
+  "cls": "bed",
+  "p": 0.9208319560088174,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0100",
+  "cls": "sheep",
+  "p": 0.9891734845301408,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0102",
+  "cls": "bed",
+  "p": 0.9967460430768026,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0103",
+  "cls": "train",
+  "p": 0.9989327689526174,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0106",
+  "cls": "bus",
+  "p": 0.9992166191942305,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0108",
+  "cls": "bird",
+  "p": 0.9953069616932771,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0113",
+  "cls": "kite",
+  "p": 0.9936259070832979,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0117",
+  "cls": "table",
+  "p": 0.9687181506767453,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0122",
+  "cls": "table",
+  "p": 0.8506371423649808,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0122",
+  "cls": "airplane",
+  "p": 0.9593982429885838,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0123",
+  "cls": "table",
+  "p": 0.8375741145714003,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0127",
+  "cls": "ball",
+  "p": 0.04520731680508464,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0129",
+  "cls": "dog",
+  "p": 0.9959001576386804,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0129",
+  "cls": "ball",
+  "p": 0.5115192780467375,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0132",
+  "cls": "dog",
+  "p": 0.9939832055867456,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0134",
+  "cls": "bed",
+  "p": 0.9887496870945118,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0135",
+  "cls": "train",
+  "p": 0.9990708973990862,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0136",
+  "cls": "sheep",
+  "p": 0.9947808200787432,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0137",
+  "cls": "table",
+  "p": 0.9807500974503975,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0138",
+  "cls": "elephant",
+  "p": 0.9991312552392531,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0139",
+  "cls": "cow",
+  "p": 0.9967733256116125,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0140",
+  "cls": "frisbee",
+  "p": 0.9978252752546811,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0142",
+  "cls": "table",
+  "p": 0.9952868068078559,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0144",
+  "cls": "bird",
+  "p": 0.9994033305693131,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0146",
+  "cls": "motorcycle",
+  "p": 0.996696757402064,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0147",
+  "cls": "dog",
+  "p": 0.9922100375698515,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0149",
+  "cls": "cat",
+  "p": 0.9988520628223417,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0149",
+  "cls": "umbrella",
+  "p": 0.9973541589681831,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0151",
+  "cls": "dog",
+  "p": 0.9886958656394333,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0151",
+  "cls": "bed",
+  "p": 0.9979916692521013,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0154",
+  "cls": "cat",
+  "p": 0.9985924041356677,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0154",
+  "cls": "table",
+  "p": 0.9372210850017245,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0157",
+  "cls": "bus",
+  "p": 0.9676382575382081,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0159",
+  "cls": "table",
+  "p": 0.8803728024503691,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0161",
+  "cls": "couch",
+  "p": 0.9946447099812165,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0166",
+  "cls": "horse",
+  "p": 0.9973369292954608,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0169",
+  "cls": "table",
+  "p": 0.992519686975042,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0169",
+  "cls": "bottle",
+  "p": 0.9632922499955672,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0170",
+  "cls": "ball",
+  "p": 0.9983516667529503,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0171",
+  "cls": "bird",
+  "p": 0.9968570203555155,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0172",
+  "cls": "car",
+  "p": 0.9899445583274309,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0174",
+  "cls": "snowboard",
+  "p": 0.9978887295958795,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0177",
+  "cls": "table",
+  "p": 0.7949896332197277,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0178",
+  "cls": "truck",
+  "p": 0.9977742639457472,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0180",
+  "cls": "boat",
+  "p": 0.9951388375518831,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0182",
+  "cls": "bed",
+  "p": 0.9910749696101049,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0182",
+  "cls": "chair",
+  "p": 0.6048512992275774,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0184",
+  "cls": "bird",
+  "p": 0.9977074215562972,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0184",
+  "cls": "bench",
+  "p": 0.996180866477838,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0185",
+  "cls": "bird",
+  "p": 0.9991093921433077,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0187",
+  "cls": "horse",
+  "p": 0.33748601151432445,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0188",
+  "cls": "horse",
+  "p": 0.9983344178481443,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0190",
+  "cls": "motorcycle",
+  "p": 0.9958795272987897,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0191",
+  "cls": "snowboard",
+  "p": 0.9852915953506948,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0193",
+  "cls": "surfboard",
+  "p": 0.9896179361757689,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0194",
+  "cls": "cup",
+  "p": 0.9561698531380065,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0196",
+  "cls": "canoe",
+  "p": 0.9918299216354526,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0199",
+  "cls": "chair",
+  "p": 0.8689204013796102,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0200",
+  "cls": "airplane",
+  "p": 0.9974846550836527,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0201",
+  "cls": "bed",
+  "p": 0.9676722854030746,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0202",
+  "cls": "train",
+  "p": 0.9939431899133714,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0207",
+  "cls": "elephant",
+  "p": 0.998885510060052,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0208",
+  "cls": "bus",
+  "p": 0.9974629424510043,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0211",
+  "cls": "car",
+  "p": 0.981071514219653,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0211",
+  "cls": "cow",
+  "p": 0.995644240032115,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0213",
+  "cls": "dog",
+  "p": 0.9812778535602981,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0214",
+  "cls": "cat",
+  "p": 0.9984660803950982,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0215",
+  "cls": "scooter",
+  "p": 0.9786574957894671,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0218",
+  "cls": "table",
+  "p": 0.8974028997613575,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0219",
+  "cls": "horse",
+  "p": 0.9978459365321096,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0220",
+  "cls": "phone",
+  "p": 0.9883107587602561,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0221",
+  "cls": "airplane",
+  "p": 0.9989123310675329,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0222",
+  "cls": "table",
+  "p": 0.9625772108322674,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0223",
+  "cls": "skateboard",
+  "p": 0.9989414736164963,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0224",
+  "cls": "train",
+  "p": 0.998962106853995,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0225",
+  "cls": "bench",
+  "p": 0.2828403228958082,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0230",
+  "cls": "duck",
+  "p": 0.9939777398318475,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0231",
+  "cls": "sign",
+  "p": 0.9870631776914645,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0232",
+  "cls": "umbrella",
+  "p": 0.9911889826803694,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0236",
+  "cls": "dog",
+  "p": 0.9687102224214915,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0236",
+  "cls": "motorcycle",
+  "p": 0.9926199376693198,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0237",
+  "cls": "bicycle",
+  "p": 0.9982306594183505,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0237",
+  "cls": "dog",
+  "p": 0.9922506596993458,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0238",
+  "cls": "cup",
+  "p": 0.6398532653058783,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0238",
+  "cls": "table",
+  "p": 0.932215491918671,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0240",
+  "cls": "surfboard",
+  "p": 0.8313980167150034,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0244",
+  "cls": "chair",
+  "p": 0.9856869076690561,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0247",
+  "cls": "dog",
+  "p": 0.9954987164027144,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0248",
+  "cls": "horse",
+  "p": 0.9965530433260424,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0251",
+  "cls": "dog",
+  "p": 0.99555279391221,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0253",
+  "cls": "cat",
+  "p": 0.9991391995850177,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0254",
+  "cls": "dog",
+  "p": 0.9951208260443972,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0257",
+  "cls": "bottle",
+  "p": 0.9854210282614637,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0258",
+  "cls": "motorcycle",
+  "p": 0.9968253421620541,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0259",
+  "cls": "dog",
+  "p": 0.996421085491822,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0262",
+  "cls": "cat",
+  "p": 0.9989795624426971,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0263",
+  "cls": "motorcycle",
+  "p": 0.9754411756869034,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0265",
+  "cls": "surfboard",
+  "p": 0.9884290037313864,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0266",
+  "cls": "dog",
+  "p": 0.9970592542384756,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0267",
+  "cls": "elephant",
+  "p": 0.997722368773338,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0268",
+  "cls": "bed",
+  "p": 0.9984328972475364,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0269",
+  "cls": "table",
+  "p": 0.9888938454651115,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0270",
+  "cls": "elephant",
+  "p": 0.9980591733513773,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0273",
+  "cls": "surfboard",
+  "p": 0.9926250516108579,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0275",
+  "cls": "train",
+  "p": 0.9995376346380781,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0277",
+  "cls": "motorcycle",
+  "p": 0.9949750867782923,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0279",
+  "cls": "couch",
+  "p": 0.9954555760731691,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0280",
+  "cls": "dog",
+  "p": 0.9951863514995907,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0281",
+  "cls": "horse",
+  "p": 0.9975560222734603,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0282",
+  "cls": "elephant",
+  "p": 0.9970930389928863,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0283",
+  "cls": "table",
+  "p": 0.9930819460725899,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0285",
+  "cls": "cat",
+  "p": 0.9988058440649321,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0285",
+  "cls": "bag",
+  "p": 0.9944630738188611,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0287",
+  "cls": "table",
+  "p": 0.9891266105770209,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0288",
+  "cls": "bench",
+  "p": 0.9979489954724695,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0290",
+  "cls": "kite",
+  "p": 0.9953633436221013,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0293",
+  "cls": "horse",
+  "p": 0.9985714419879317,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0294",
+  "cls": "chair",
+  "p": 0.7522216024903497,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0300",
+  "cls": "train",
+  "p": 0.9990152647135572,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0304",
+  "cls": "table",
+  "p": 0.9450282061928755,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0304",
+  "cls": "chair",
+  "p": 0.8843231645481218,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0307",
+  "cls": "motorcycle",
+  "p": 0.9979744628855408,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0309",
+  "cls": "bicycle",
+  "p": 0.9983436617381004,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0310",
+  "cls": "bench",
+  "p": 0.9972494653069189,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0312",
+  "cls": "umbrella",
+  "p": 0.9698900389675545,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0314",
+  "cls": "skateboard",
+  "p": 0.9663435707143239,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0316",
+  "cls": "kite",
+  "p": 0.9970116952932022,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0319",
+  "cls": "airplane",
+  "p": 0.9982909472300163,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0323",
+  "cls": "sign",
+  "p": 0.9914830699569159,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0326",
+  "cls": "bed",
+  "p": 0.9966975480807914,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0327",
+  "cls": "horse",
+  "p": 0.9945393198238857,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0329",
+  "cls": "cat",
+  "p": 0.9983147450583243,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0329",
+  "cls": "bed",
+  "p": 0.9843370404775039,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0332",
+  "cls": "table",
+  "p": 0.9834411412705966,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0333",
+  "cls": "bench",
+  "p": 0.9968607621934886,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0334",
+  "cls": "motorcycle",
+  "p": 0.9886802662858151,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0335",
+  "cls": "umbrella",
+  "p": 0.9875861919945709,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0336",
+  "cls": "cat",
+  "p": 0.9988810708100293,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0337",
+  "cls": "bus",
+  "p": 0.00429998404487398,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0340",
+  "cls": "cat",
+  "p": 0.9987443213992018,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0345",
+  "cls": "boat",
+  "p": 0.9726476324024709,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0347",
+  "cls": "table",
+  "p": 0.9587146720703857,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0349",
+  "cls": "dog",
+  "p": 0.9944577974074481,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0351",
+  "cls": "bottle",
+  "p": 0.9810597179143243,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0352",
+  "cls": "cat",
+  "p": 0.9988499472121977,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0353",
+  "cls": "surfboard",
+  "p": 0.9249548939065487,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0354",
+  "cls": "airplane",
+  "p": 0.9988419105124561,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0355",
+  "cls": "horse",
+  "p": 0.9939163987474214,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0356",
+  "cls": "boat",
+  "p": 0.9966318803990623,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0358",
+  "cls": "elephant",
+  "p": 0.997208622478679,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0359",
+  "cls": "cat",
+  "p": 0.998696072623213,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0359",
+  "cls": "bench",
+  "p": 0.9672390743439259,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0361",
+  "cls": "bench",
+  "p": 0.9510850745145009,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0362",
+  "cls": "table",
+  "p": 0.9959405832020601,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0363",
+  "cls": "skateboard",
+  "p": 0.9932197632064504,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0364",
+  "cls": "train",
+  "p": 0.999071223289145,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0365",
+  "cls": "train",
+  "p": 0.9985552029364274,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0367",
+  "cls": "airplane",
+  "p": 0.9817555185271883,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0371",
+  "cls": "skateboard",
+  "p": 0.9910276124617757,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0372",
+  "cls": "elephant",
+  "p": 0.9979249098442047,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0373",
+  "cls": "cow",
+  "p": 0.998702928825506,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0375",
+  "cls": "cat",
+  "p": 0.9977533197197656,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0375",
+  "cls": "couch",
+  "p": 0.983375344272041,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0376",
+  "cls": "phone",
+  "p": 0.851618020848864,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0376",
+  "cls": "table",
+  "p": 0.6034143233730458,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0377",
+  "cls": "snowboard",
+  "p": 0.784250258519769,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0378",
+  "cls": "bottle",
+  "p": 0.9556516263709306,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0379",
+  "cls": "boat",
+  "p": 0.9865513688392558,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0380",
+  "cls": "airplane",
+  "p": 0.9933309068066164,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0382",
+  "cls": "train",
+  "p": 0.9990973354940949,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0386",
+  "cls": "motorcycle",
+  "p": 0.9490410925561694,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0387",
+  "cls": "motorcycle",
+  "p": 0.997007083374963,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0388",
+  "cls": "table",
+  "p": 0.9888016075679824,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0390",
+  "cls": "dog",
+  "p": 0.9961667196242824,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0390",
+  "cls": "couch",
+  "p": 0.9978938168692149,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0391",
+  "cls": "cat",
+  "p": 0.9990472364776657,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0392",
+  "cls": "train",
+  "p": 0.9989930687631209,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0394",
+  "cls": "bus",
+  "p": 0.9983352305130829,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0395",
+  "cls": "bench",
+  "p": 0.9932472358913911,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0399",
+  "cls": "cat",
+  "p": 0.9989781623149563,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0400",
+  "cls": "cat",
+  "p": 0.997203201454794,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0400",
+  "cls": "bottle",
+  "p": 0.9986688907747039,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0402",
+  "cls": "horse",
+  "p": 0.999302319558191,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0405",
+  "cls": "table",
+  "p": 0.9489787797039194,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0410",
+  "cls": "bus",
+  "p": 0.9975747911835001,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0411",
+  "cls": "dog",
+  "p": 0.9953036797797479,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0411",
+  "cls": "couch",
+  "p": 0.9883754955662281,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0412",
+  "cls": "dog",
+  "p": 0.9968661121064395,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0412",
+  "cls": "backpack",
+  "p": 0.9885084453269137,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0413",
+  "cls": "table",
+  "p": 0.9822313214284681,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0413",
+  "cls": "umbrella",
+  "p": 0.7905075204315921,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0414",
+  "cls": "cow",
+  "p": 0.9978973783216096,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0415",
+  "cls": "truck",
+  "p": 0.9978376236749233,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0417",
+  "cls": "bird",
+  "p": 0.9861394077891369,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0418",
+  "cls": "frisbee",
+  "p": 0.8977522830828906,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0418",
+  "cls": "dog",
+  "p": 0.988011764795798,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0419",
+  "cls": "train",
+  "p": 0.9987648669085788,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0420",
+  "cls": "train",
+  "p": 0.9973201119462022,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0421",
+  "cls": "boat",
+  "p": 0.9884005435862825,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0422",
+  "cls": "airplane",
+  "p": 0.9987705785223152,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0426",
+  "cls": "cat",
+  "p": 0.9968723426669288,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0432",
+  "cls": "bench",
+  "p": 0.999355664437828,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0434",
+  "cls": "train",
+  "p": 0.9988589839445021,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0437",
+  "cls": "motorcycle",
+  "p": 0.9962321279819317,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0439",
+  "cls": "bus",
+  "p": 0.9967662981807287,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0440",
+  "cls": "truck",
+  "p": 0.9982788254979658,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0441",
+  "cls": "motorcycle",
+  "p": 0.9740044382021111,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0442",
+  "cls": "table",
+  "p": 0.9088976433858839,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0449",
+  "cls": "elephant",
+  "p": 0.9985466410909524,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0453",
+  "cls": "kite",
+  "p": 0.992442716714008,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0454",
+  "cls": "horse",
+  "p": 0.9994794129195521,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0455",
+  "cls": "surfboard",
+  "p": 0.96310530188484,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0459",
+  "cls": "bus",
+  "p": 0.9991490421071741,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0460",
+  "cls": "bed",
+  "p": 0.9916747830158414,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0463",
+  "cls": "dog",
+  "p": 0.992167216846322,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0463",
+  "cls": "boat",
+  "p": 0.9941372111090747,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0464",
+  "cls": "car",
+  "p": 0.9965017156327564,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0465",
+  "cls": "bed",
+  "p": 0.9954879644288803,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0466",
+  "cls": "couch",
+  "p": 0.9924683470196948,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0470",
+  "cls": "bird",
+  "p": 0.9978663499953058,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0470",
+  "cls": "chair",
+  "p": 0.9856019360743026,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0471",
+  "cls": "airplane",
+  "p": 0.9990826145458347,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0473",
+  "cls": "ski",
+  "p": 0.9476537359554904,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0474",
+  "cls": "cow",
+  "p": 0.9987442446772565,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0477",
+  "cls": "dog",
+  "p": 0.9974705226982412,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0477",
+  "cls": "car",
+  "p": 0.9234391896501299,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0479",
+  "cls": "bed",
+  "p": 0.9975264926586046,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0479",
+  "cls": "table",
+  "p": 0.16062562828529428,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0481",
+  "cls": "cow",
+  "p": 0.9989788688987283,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0484",
+  "cls": "cat",
+  "p": 0.9984005607406305,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0486",
+  "cls": "couch",
+  "p": 0.9860499336125961,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0487",
+  "cls": "phone",
+  "p": 0.990940504107129,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0489",
+  "cls": "truck",
+  "p": 0.9940517164949181,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0490",
+  "cls": "horse",
+  "p": 0.9938283736351518,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0490",
+  "cls": "dog",
+  "p": 0.982883740008042,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0491",
+  "cls": "elephant",
+  "p": 0.9958498592404179,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0494",
+  "cls": "train",
+  "p": 0.9997180751028598,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0496",
+  "cls": "bed",
+  "p": 0.988373460330601,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0498",
+  "cls": "cat",
+  "p": 0.9988457240051525,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0499",
+  "cls": "dog",
+  "p": 0.9943803992611626,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0500",
+  "cls": "bus",
+  "p": 0.9970192194238497,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0501",
+  "cls": "bench",
+  "p": 0.9052184624934044,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0508",
+  "cls": "table",
+  "p": 0.9906879731744593,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0509",
+  "cls": "bed",
+  "p": 0.9954090545307787,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0511",
+  "cls": "cat",
+  "p": 0.999525294075303,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0514",
+  "cls": "kayak",
+  "p": 0.9875269702288395,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0517",
+  "cls": "couch",
+  "p": 0.9924285248298286,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0517",
+  "cls": "table",
+  "p": 0.9034963881747933,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0519",
+  "cls": "motorcycle",
+  "p": 0.9970320715699218,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0522",
+  "cls": "racket",
+  "p": 0.9938202133875235,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0527",
+  "cls": "kite",
+  "p": 0.9738818549532017,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0528",
+  "cls": "sign",
+  "p": 0.9953811808864855,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0531",
+  "cls": "bus",
+  "p": 0.9982144397431102,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0532",
+  "cls": "table",
+  "p": 0.6199234813498283,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0533",
+  "cls": "cat",
+  "p": 0.998771741794098,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0537",
+  "cls": "umbrella",
+  "p": 0.9866442579637462,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0539",
+  "cls": "truck",
+  "p": 0.9821156353192481,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0540",
+  "cls": "motorcycle",
+  "p": 0.9943338863822262,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0541",
+  "cls": "umbrella",
+  "p": 0.9972813883439744,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0544",
+  "cls": "cow",
+  "p": 0.9992183765529037,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0545",
+  "cls": "dog",
+  "p": 0.9974150217769967,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0545",
+  "cls": "chair",
+  "p": 0.9919761640678567,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0546",
+  "cls": "airplane",
+  "p": 0.9964121653306801,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0547",
+  "cls": "bus",
+  "p": 0.992738867909198,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0549",
+  "cls": "table",
+  "p": 0.42141162926799913,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0550",
+  "cls": "umbrella",
+  "p": 0.9889666056478826,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0554",
+  "cls": "dog",
+  "p": 0.9944341626977712,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0556",
+  "cls": "train",
+  "p": 0.9988449103816323,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0558",
+  "cls": "sheep",
+  "p": 0.9835926314199211,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0560",
+  "cls": "table",
+  "p": 0.9746388967326455,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0566",
+  "cls": "dog",
+  "p": 0.004287619761315636,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0566",
+  "cls": "bed",
+  "p": 0.9966090317907706,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0568",
+  "cls": "sign",
+  "p": 0.9904662892236246,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0572",
+  "cls": "boat",
+  "p": 0.9937430757835739,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0573",
+  "cls": "horse",
+  "p": 0.9988502045381459,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0574",
+  "cls": "bat",
+  "p": 0.9470564557506264,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0575",
+  "cls": "motorcycle",
+  "p": 0.9964939499295435,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0578",
+  "cls": "truck",
+  "p": 0.9987645655021851,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0583",
+  "cls": "surfboard",
+  "p": 0.9709221422927926,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0584",
+  "cls": "airplane",
+  "p": 0.9990546026567027,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0585",
+  "cls": "sheep",
+  "p": 0.9963602176622534,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0588",
+  "cls": "truck",
+  "p": 0.9987314493850254,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0590",
+  "cls": "airplane",
+  "p": 0.995350682018611,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0592",
+  "cls": "cat",
+  "p": 0.9980719931156747,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0593",
+  "cls": "phone",
+  "p": 0.9946827325460067,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0597",
+  "cls": "phone",
+  "p": 0.9936810635877349,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0598",
+  "cls": "surfboard",
+  "p": 0.9920371256206191,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0600",
+  "cls": "car",
+  "p": 0.0928490867871418,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0604",
+  "cls": "bus",
+  "p": 0.9969081130516807,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0605",
+  "cls": "chair",
+  "p": 0.46746560889750133,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0606",
+  "cls": "umbrella",
+  "p": 0.9944037324598587,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0611",
+  "cls": "dog",
+  "p": 0.9924399419753023,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0614",
+  "cls": "surfboard",
+  "p": 0.9836304959625389,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0616",
+  "cls": "cat",
+  "p": 0.9980111917357675,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0617",
+  "cls": "airplane",
+  "p": 0.998226233988586,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0619",
+  "cls": "bicycle",
+  "p": 0.9971667411498951,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0621",
+  "cls": "bottle",
+  "p": 0.9985562904919181,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0621",
+  "cls": "table",
+  "p": 0.9395641175029773,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0624",
+  "cls": "truck",
+  "p": 0.9950822603507227,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0624",
+  "cls": "bed",
+  "p": 0.2992371848304176,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0628",
+  "cls": "train",
+  "p": 0.999068573047049,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0630",
+  "cls": "umbrella",
+  "p": 0.9895022043509647,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0631",
+  "cls": "motorcycle",
+  "p": 0.9983624433758553,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0632",
+  "cls": "cat",
+  "p": 0.9991645413248359,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0633",
+  "cls": "bed",
+  "p": 0.9903064857899996,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0635",
+  "cls": "couch",
+  "p": 0.9848268518081563,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0637",
+  "cls": "boat",
+  "p": 0.9967301630273303,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0640",
+  "cls": "cat",
+  "p": 0.9987499507712098,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0643",
+  "cls": "sign",
+  "p": 0.9915702626613428,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0645",
+  "cls": "horse",
+  "p": 0.9986367153575075,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0647",
+  "cls": "bird",
+  "p": 0.9906687998025149,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0650",
+  "cls": "airplane",
+  "p": 0.9914431721199143,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0653",
+  "cls": "phone",
+  "p": 0.9799453561139448,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0654",
+  "cls": "couch",
+  "p": 0.9862443357329174,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0654",
+  "cls": "table",
+  "p": 0.9872124008433468,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0659",
+  "cls": "truck",
+  "p": 0.9860437706334139,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0660",
+  "cls": "horse",
+  "p": 0.998407723792473,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0661",
+  "cls": "car",
+  "p": 0.9685046095764314,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0662",
+  "cls": "bed",
+  "p": 0.9910589663845418,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0665",
+  "cls": "train",
+  "p": 0.9992611549479935,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0666",
+  "cls": "chair",
+  "p": 0.9905403872160785,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0666",
+  "cls": "table",
+  "p": 0.9623125780289048,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0668",
+  "cls": "horse",
+  "p": 0.9885238999724475,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0670",
+  "cls": "cat",
+  "p": 0.9980132749363905,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0678",
+  "cls": "car",
+  "p": 0.9920489377653618,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0681",
+  "cls": "duck",
+  "p": 0.6905423706996422,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0682",
+  "cls": "skateboard",
+  "p": 0.9675660076708966,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0685",
+  "cls": "elephant",
+  "p": 0.9974040765580636,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0686",
+  "cls": "bird",
+  "p": 0.9237082842120543,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0687",
+  "cls": "cat",
+  "p": 0.9926803433056731,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0687",
+  "cls": "bed",
+  "p": 0.9440776651848449,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0688",
+  "cls": "bed",
+  "p": 0.9971901004206348,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0690",
+  "cls": "bench",
+  "p": 0.9968664677383456,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0691",
+  "cls": "phone",
+  "p": 0.9973162927761762,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0692",
+  "cls": "cat",
+  "p": 0.9763688408432362,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0693",
+  "cls": "frisbee",
+  "p": 0.9905639694924333,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0697",
+  "cls": "cat",
+  "p": 0.995554991366776,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0699",
+  "cls": "bird",
+  "p": 0.9984463439949725,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0700",
+  "cls": "dog",
+  "p": 0.9936150548181311,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0701",
+  "cls": "bed",
+  "p": 0.9947967712288452,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0702",
+  "cls": "bus",
+  "p": 0.9984895125552514,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0708",
+  "cls": "horse",
+  "p": 0.9926093361792464,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0711",
+  "cls": "chair",
+  "p": 0.9846774955312203,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0718",
+  "cls": "surfboard",
+  "p": 0.9864926271549499,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0719",
+  "cls": "train",
+  "p": 0.999137670320255,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0725",
+  "cls": "ski",
+  "p": 0.8178600862699759,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0726",
+  "cls": "table",
+  "p": 0.9860649259963218,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0726",
+  "cls": "chair",
+  "p": 0.9507018259852404,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0728",
+  "cls": "airplane",
+  "p": 0.9955285089644812,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0729",
+  "cls": "cat",
+  "p": 0.9989780275534487,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0729",
+  "cls": "bed",
+  "p": 0.997594210801817,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0730",
+  "cls": "car",
+  "p": 0.9585862397099925,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0731",
+  "cls": "cup",
+  "p": 0.9953193962177974,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0732",
+  "cls": "phone",
+  "p": 0.9952785009288859,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0736",
+  "cls": "cat",
+  "p": 0.9992153701411236,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0738",
+  "cls": "cow",
+  "p": 0.9977412467378912,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0740",
+  "cls": "car",
+  "p": 0.9877146786376285,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0741",
+  "cls": "boat",
+  "p": 0.9971526031409161,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0742",
+  "cls": "table",
+  "p": 0.09075161577038643,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0743",
+  "cls": "motorcycle",
+  "p": 0.9973283099443766,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0744",
+  "cls": "chair",
+  "p": 0.9931258060117846,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0746",
+  "cls": "backpack",
+  "p": 0.6279513630426143,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0747",
+  "cls": "boat",
+  "p": 0.9954263413176969,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0749",
+  "cls": "airplane",
+  "p": 0.9978962760218334,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0751",
+  "cls": "bed",
+  "p": 0.9962147498339942,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0752",
+  "cls": "bus",
+  "p": 0.9987159863358148,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0754",
+  "cls": "cat",
+  "p": 0.9992980038762476,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0755",
+  "cls": "train",
+  "p": 0.9990951966245144,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0756",
+  "cls": "cow",
+  "p": 0.9989213658558653,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0757",
+  "cls": "table",
+  "p": 0.9832173506976584,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0758",
+  "cls": "table",
+  "p": 0.9587209583012221,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0761",
+  "cls": "cow",
+  "p": 0.9987678750171737,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0763",
+  "cls": "motorcycle",
+  "p": 0.9944213684871864,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0764",
+  "cls": "bottle",
+  "p": 0.68167826226321,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0765",
+  "cls": "train",
+  "p": 0.9990162992540825,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0766",
+  "cls": "couch",
+  "p": 0.9969356166885219,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0768",
+  "cls": "bus",
+  "p": 0.9962735359503953,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0769",
+  "cls": "elephant",
+  "p": 0.9984910831673349,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0772",
+  "cls": "umbrella",
+  "p": 0.9913073317834771,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0773",
+  "cls": "table",
+  "p": 0.9689256251681366,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0775",
+  "cls": "bed",
+  "p": 0.5144849944180445,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0776",
+  "cls": "cat",
+  "p": 0.9982085765484482,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0778",
+  "cls": "table",
+  "p": 0.957981923250017,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0781",
+  "cls": "horse",
+  "p": 0.969955632238655,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0782",
+  "cls": "bottle",
+  "p": 0.9949646313384161,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0782",
+  "cls": "table",
+  "p": 0.7775887704600908,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0786",
+  "cls": "phone",
+  "p": 0.9936780614593382,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0790",
+  "cls": "car",
+  "p": 0.9943073654465026,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0791",
+  "cls": "cat",
+  "p": 0.9988041197938617,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0791",
+  "cls": "bed",
+  "p": 0.9973110653990718,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0793",
+  "cls": "horse",
+  "p": 0.9975506556724872,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0794",
+  "cls": "bird",
+  "p": 0.9982636999848548,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0794",
+  "cls": "bench",
+  "p": 0.9945890492459651,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0796",
+  "cls": "cat",
+  "p": 0.9988731171258965,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0797",
+  "cls": "dog",
+  "p": 0.9491340244362958,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0798",
+  "cls": "motorcycle",
+  "p": 0.9913370179399845,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0801",
+  "cls": "motorcycle",
+  "p": 0.9830615314866825,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0802",
+  "cls": "airplane",
+  "p": 0.9986540837189583,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0803",
+  "cls": "elephant",
+  "p": 0.9972196347891649,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0804",
+  "cls": "table",
+  "p": 0.9942910073374585,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0804",
+  "cls": "chair",
+  "p": 0.983202978105486,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0805",
+  "cls": "car",
+  "p": 0.9843324898412285,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0806",
+  "cls": "dog",
+  "p": 0.9960535246131105,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0806",
+  "cls": "bed",
+  "p": 0.9864063698950943,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0810",
+  "cls": "phone",
+  "p": 0.8525524442446392,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0811",
+  "cls": "bus",
+  "p": 0.9985482924465662,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0812",
+  "cls": "cup",
+  "p": 0.8197676066540246,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0814",
+  "cls": "umbrella",
+  "p": 0.6903574803622963,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0815",
+  "cls": "train",
+  "p": 0.9991345590184626,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0816",
+  "cls": "umbrella",
+  "p": 0.9939118065013604,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0817",
+  "cls": "car",
+  "p": 0.891467751379224,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0820",
+  "cls": "surfboard",
+  "p": 0.9927769779935732,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0829",
+  "cls": "bicycle",
+  "p": 0.9978842722845389,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0829",
+  "cls": "book",
+  "p": 0.955739377751573,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0831",
+  "cls": "bus",
+  "p": 0.998084191756509,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0833",
+  "cls": "table",
+  "p": 0.9740666441723852,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0835",
+  "cls": "dog",
+  "p": 0.9666069761508098,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0836",
+  "cls": "airplane",
+  "p": 0.9965135192466109,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0839",
+  "cls": "umbrella",
+  "p": 0.9960961844792646,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0840",
+  "cls": "train",
+  "p": 0.9995665848859947,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0841",
+  "cls": "cat",
+  "p": 0.9986596623963179,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0841",
+  "cls": "chair",
+  "p": 0.9716277694377136,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0842",
+  "cls": "dog",
+  "p": 0.9950794274191211,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0842",
+  "cls": "bed",
+  "p": 0.9967147557208524,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0845",
+  "cls": "scooter",
+  "p": 0.9557916033542184,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0847",
+  "cls": "table",
+  "p": 0.8877376432176023,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0848",
+  "cls": "table",
+  "p": 0.9912467571758442,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0855",
+  "cls": "elephant",
+  "p": 0.9994117288857085,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0856",
+  "cls": "kite",
+  "p": 0.9872184576731456,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0858",
+  "cls": "phone",
+  "p": 0.8882282127411216,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0859",
+  "cls": "bus",
+  "p": 0.6696679264622151,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0860",
+  "cls": "bench",
+  "p": 0.8482775054640825,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0861",
+  "cls": "ball",
+  "p": 0.2057281575704987,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0863",
+  "cls": "airplane",
+  "p": 0.9987915206610888,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0868",
+  "cls": "umbrella",
+  "p": 0.987533747250382,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0869",
+  "cls": "bus",
+  "p": 0.9979603954350842,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0872",
+  "cls": "sheep",
+  "p": 0.4829129486018643,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0873",
+  "cls": "bus",
+  "p": 0.9986397457033142,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0874",
+  "cls": "cow",
+  "p": 0.9856140320744974,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0877",
+  "cls": "snowboard",
+  "p": 0.9918660892107015,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0879",
+  "cls": "frisbee",
+  "p": 0.9923999834257043,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0880",
+  "cls": "dog",
+  "p": 0.997946964789165,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0881",
+  "cls": "bottle",
+  "p": 0.9969726564324816,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0883",
+  "cls": "dog",
+  "p": 0.9652659142330703,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0883",
+  "cls": "sheep",
+  "p": 0.9874420052085384,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0884",
+  "cls": "kite",
+  "p": 0.9862948429126182,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0885",
+  "cls": "motorcycle",
+  "p": 0.9344663604959746,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0886",
+  "cls": "couch",
+  "p": 0.9690159489439505,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0887",
+  "cls": "train",
+  "p": 0.9977288402815181,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0888",
+  "cls": "cow",
+  "p": 0.9982455194075994,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0894",
+  "cls": "bus",
+  "p": 0.9985896873754182,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0895",
+  "cls": "cat",
+  "p": 0.9989967938532127,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0895",
+  "cls": "bench",
+  "p": 0.9976472462284173,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0896",
+  "cls": "bed",
+  "p": 0.9942061245384823,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0897",
+  "cls": "horse",
+  "p": 0.9925241207607356,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0902",
+  "cls": "cat",
+  "p": 0.9987116491890464,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0902",
+  "cls": "bicycle",
+  "p": 0.9855515733604358,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0904",
+  "cls": "bench",
+  "p": 0.9517600051524542,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0904",
+  "cls": "umbrella",
+  "p": 0.9916935682018452,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0905",
+  "cls": "bird",
+  "p": 0.9930905909466784,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0907",
+  "cls": "motorcycle",
+  "p": 0.9316278409372,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0909",
+  "cls": "horse",
+  "p": 0.9983173875344472,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0910",
+  "cls": "couch",
+  "p": 0.9107495239305317,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0910",
+  "cls": "chair",
+  "p": 0.945400741407015,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0911",
+  "cls": "bench",
+  "p": 0.9959763098883743,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0913",
+  "cls": "table",
+  "p": 0.90084734869322,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0914",
+  "cls": "horse",
+  "p": 0.33565613320794274,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0915",
+  "cls": "horse",
+  "p": 0.9954667085008794,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0917",
+  "cls": "table",
+  "p": 0.9789114935969675,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0919",
+  "cls": "bicycle",
+  "p": 0.9155615659919927,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0921",
+  "cls": "table",
+  "p": 0.8582860722106234,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0922",
+  "cls": "car",
+  "p": 0.9956534241779091,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0923",
+  "cls": "sheep",
+  "p": 0.9971233002142156,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0924",
+  "cls": "cat",
+  "p": 0.9731071285804549,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0925",
+  "cls": "bus",
+  "p": 0.9983588568629679,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0926",
+  "cls": "surfboard",
+  "p": 0.9954316797366161,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0928",
+  "cls": "cat",
+  "p": 0.9990399145824629,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0932",
+  "cls": "elephant",
+  "p": 0.9986504461067114,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0933",
+  "cls": "truck",
+  "p": 0.9973998467836135,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0935",
+  "cls": "motorcycle",
+  "p": 0.9939259516881177,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0936",
+  "cls": "phone",
+  "p": 0.9938628743238676,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0937",
+  "cls": "horse",
+  "p": 0.9986082458519995,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0939",
+  "cls": "car",
+  "p": 0.9971778350943529,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0941",
+  "cls": "bird",
+  "p": 0.9862192165647713,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0943",
+  "cls": "surfboard",
+  "p": 0.9665341225525841,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0945",
+  "cls": "skateboard",
+  "p": 0.9775759551357682,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0946",
+  "cls": "horse",
+  "p": 0.999045754580373,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0947",
+  "cls": "cat",
+  "p": 0.9983292033259709,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0947",
+  "cls": "dog",
+  "p": 0.9867357288861758,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0949",
+  "cls": "umbrella",
+  "p": 0.9671993156511419,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0951",
+  "cls": "airplane",
+  "p": 0.9599804373312479,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0956",
+  "cls": "kite",
+  "p": 0.9886868564432012,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0960",
+  "cls": "racket",
+  "p": 0.9784844461910448,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0966",
+  "cls": "bed",
+  "p": 0.9961014905910704,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0967",
+  "cls": "elephant",
+  "p": 0.9980224633346096,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0968",
+  "cls": "cat",
+  "p": 0.9984460128682402,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0969",
+  "cls": "surfboard",
+  "p": 0.9958880267555743,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0971",
+  "cls": "table",
+  "p": 0.8549917906184674,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0974",
+  "cls": "train",
+  "p": 0.9993220597640803,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0977",
+  "cls": "chair",
+  "p": 0.2549399324674417,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0978",
+  "cls": "bus",
+  "p": 0.9980950344245191,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0979",
+  "cls": "kite",
+  "p": 0.990734366778723,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0980",
+  "cls": "phone",
+  "p": 0.9967113135376535,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0981",
+  "cls": "surfboard",
+  "p": 0.9653279734919143,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0983",
+  "cls": "cat",
+  "p": 0.9983080642288631,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0985",
+  "cls": "horse",
+  "p": 0.9934266409834679,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0987",
+  "cls": "train",
+  "p": 0.9993947232724164,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0988",
+  "cls": "skateboard",
+  "p": 0.9965681474457535,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0989",
+  "cls": "bus",
+  "p": 0.2055728382304202,
+  "right": false
+ },
+ {
+  "id": "cocofit2_0991",
+  "cls": "dog",
+  "p": 0.6986459225160829,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0992",
+  "cls": "skateboard",
+  "p": 0.995413546552284,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0995",
+  "cls": "table",
+  "p": 0.9949960472196032,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0997",
+  "cls": "horse",
+  "p": 0.9996640887489232,
+  "right": true
+ },
+ {
+  "id": "cocofit2_0999",
+  "cls": "elephant",
+  "p": 0.9955744303578072,
+  "right": true
+ }
+]

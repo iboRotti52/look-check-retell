@@ -1,0 +1,32 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 17262.76it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights:  89%|████████▉ | 374/418 [00:00<00:00, 3725.08it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 3783.54it/s]
+cocofit0 43 captions with a broken word
+cocofit0 0 / 82
+cocofit0 50 / 82
+cocofit0 1000 drafts, 41 doubted, without a place from Look 0 changed 41
+cocofit1 23 captions with a broken word
+cocofit1 0 / 102
+cocofit1 50 / 102
+cocofit1 100 / 102
+cocofit1 1000 drafts, 51 doubted, without a place from Look 0 changed 50
+cocofit2 28 captions with a broken word
+cocofit2 0 / 82
+cocofit2 50 / 82
+cocofit2 1000 drafts, 41 doubted, without a place from Look 0 changed 41
+cocodev0 29 captions with a broken word
+cocodev0 0 / 76
+cocodev0 50 / 76
+cocodev0 1000 drafts, 38 doubted, without a place from Look 1 changed 37
+cocodev1 23 captions with a broken word
+cocodev1 0 / 98
+cocodev1 50 / 98
+cocodev1 1000 drafts, 49 doubted, without a place from Look 0 changed 49
+cocodev0-git 0 captions with a broken word
+cocodev0-git 0 / 72
+cocodev0-git 50 / 72
+cocodev0-git 1000 drafts, 36 doubted, without a place from Look 0 changed 36
+cocodev1-git 0 captions with a broken word
+cocodev1-git 0 / 82
+cocodev1-git 50 / 82
+cocodev1-git 1000 drafts, 41 doubted, without a place from Look 0 changed 41

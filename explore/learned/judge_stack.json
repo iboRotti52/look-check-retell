@@ -1,0 +1,47 @@
+{
+ "draft": {
+  "absent": 57,
+  "broken": 12,
+  "score": 3.12
+ },
+ "today": {
+  "absent": 50,
+  "broken": 11,
+  "score": 3.26
+ },
+ "stack": {
+  "absent": 32,
+  "broken": 9,
+  "score": 3.53
+ },
+ "today vs draft": {
+  "better": 13,
+  "worse": 3,
+  "tie": 101,
+  "mean": 0.145,
+  "ci95": [
+   0.051,
+   0.248
+  ]
+ },
+ "stack vs draft": {
+  "better": 46,
+  "worse": 17,
+  "tie": 54,
+  "mean": 0.41,
+  "ci95": [
+   0.188,
+   0.624
+  ]
+ },
+ "stack vs today": {
+  "better": 49,
+  "worse": 30,
+  "tie": 38,
+  "mean": 0.265,
+  "ci95": [
+   0.009,
+   0.513
+  ]
+ }
+}

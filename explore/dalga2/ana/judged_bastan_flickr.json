@@ -1,0 +1,291 @@
+{
+ "one_look vs LCR": {
+  "object": {
+   "better": 27,
+   "worse": 20,
+   "tie": 31,
+   "mean": 0.128,
+   "absent": [
+    7,
+    6
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "action": {
+   "better": 36,
+   "worse": 23,
+   "tie": 35,
+   "mean": 0.223,
+   "absent": [
+    13,
+    5
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "word": {
+   "better": 3,
+   "worse": 2,
+   "tie": 2,
+   "mean": 0.714,
+   "absent": [
+    0,
+    0
+   ],
+   "broken": [
+    2,
+    0
+   ]
+  },
+  "GIT": {
+   "better": 46,
+   "worse": 28,
+   "tie": 48,
+   "mean": 0.205,
+   "absent": [
+    11,
+    7
+   ],
+   "broken": [
+    1,
+    0
+   ]
+  },
+  "beam": {
+   "better": 20,
+   "worse": 17,
+   "tie": 20,
+   "mean": 0.193,
+   "absent": [
+    9,
+    4
+   ],
+   "broken": [
+    1,
+    0
+   ]
+  },
+  "all": {
+   "better": 66,
+   "worse": 45,
+   "tie": 68,
+   "mean": 0.201,
+   "absent": [
+    20,
+    11
+   ],
+   "broken": [
+    2,
+    0
+   ],
+   "ci95": [
+    0.034,
+    0.369
+   ]
+  },
+  "weighted_worse_minus_better": -0.117,
+  "weighted_absent": [
+   0.112,
+   0.061
+  ]
+ },
+ "one_look vs B0": {
+  "object": {
+   "better": 63,
+   "worse": 2,
+   "tie": 13,
+   "mean": 1.603,
+   "absent": [
+    65,
+    6
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "action": {
+   "better": 53,
+   "worse": 20,
+   "tie": 21,
+   "mean": 0.617,
+   "absent": [
+    9,
+    5
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "word": {
+   "better": 4,
+   "worse": 0,
+   "tie": 3,
+   "mean": 1.286,
+   "absent": [
+    0,
+    0
+   ],
+   "broken": [
+    2,
+    0
+   ]
+  },
+  "GIT": {
+   "better": 88,
+   "worse": 13,
+   "tie": 21,
+   "mean": 1.254,
+   "absent": [
+    61,
+    7
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "beam": {
+   "better": 32,
+   "worse": 9,
+   "tie": 16,
+   "mean": 0.684,
+   "absent": [
+    13,
+    4
+   ],
+   "broken": [
+    2,
+    0
+   ]
+  },
+  "all": {
+   "better": 120,
+   "worse": 22,
+   "tie": 37,
+   "mean": 1.073,
+   "absent": [
+    74,
+    11
+   ],
+   "broken": [
+    2,
+    0
+   ],
+   "ci95": [
+    0.883,
+    1.268
+   ]
+  },
+  "weighted_worse_minus_better": -0.547,
+  "weighted_absent": [
+   0.413,
+   0.061
+  ]
+ },
+ "LCR vs B0": {
+  "object": {
+   "better": 65,
+   "worse": 1,
+   "tie": 12,
+   "mean": 1.474,
+   "absent": [
+    65,
+    7
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "action": {
+   "better": 37,
+   "worse": 19,
+   "tie": 38,
+   "mean": 0.394,
+   "absent": [
+    9,
+    13
+   ],
+   "broken": [
+    0,
+    0
+   ]
+  },
+  "word": {
+   "better": 2,
+   "worse": 1,
+   "tie": 4,
+   "mean": 0.571,
+   "absent": [
+    0,
+    0
+   ],
+   "broken": [
+    2,
+    2
+   ]
+  },
+  "GIT": {
+   "better": 82,
+   "worse": 15,
+   "tie": 25,
+   "mean": 1.049,
+   "absent": [
+    61,
+    11
+   ],
+   "broken": [
+    0,
+    1
+   ]
+  },
+  "beam": {
+   "better": 22,
+   "worse": 6,
+   "tie": 29,
+   "mean": 0.491,
+   "absent": [
+    13,
+    9
+   ],
+   "broken": [
+    2,
+    1
+   ]
+  },
+  "all": {
+   "better": 104,
+   "worse": 21,
+   "tie": 54,
+   "mean": 0.872,
+   "absent": [
+    74,
+    20
+   ],
+   "broken": [
+    2,
+    2
+   ],
+   "ci95": [
+    0.693,
+    1.05
+   ]
+  },
+  "weighted_worse_minus_better": -0.464,
+  "weighted_absent": [
+   0.413,
+   0.112
+  ]
+ },
+ "condition": {
+  "holds": true,
+  "kinds_that_fail": []
+ }
+}

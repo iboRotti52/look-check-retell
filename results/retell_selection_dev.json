@@ -1,0 +1,694 @@
+{
+ "images": 2000,
+ "choice": "U-full",
+ "not_scored": {},
+ "systems": {
+  "B0": {
+   "U": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "CIDEr": 1.0334792360394878,
+   "cider_change_pct": 0.0,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "eligible": false
+  },
+  "B1": {
+   "U": 0.1,
+   "ci95": [
+    -0.3,
+    0.55
+   ],
+   "CIDEr": 1.0320664162486846,
+   "cider_change_pct": -0.13670519363480071,
+   "changed": 22,
+   "removed": [
+    4,
+    5
+   ],
+   "added": [
+    1,
+    4
+   ],
+   "minus_control": {
+    "control": "LCR-R",
+    "diff": 4.85,
+    "ci95": [
+     3.55,
+     6.25
+    ]
+   },
+   "eligible": false
+  },
+  "LCR-A": {
+   "U": 0.45,
+   "ci95": [
+    -0.15000000000000002,
+    1.1
+   ],
+   "CIDEr": 1.0291417500353626,
+   "cider_change_pct": -0.419697450405232,
+   "changed": 58,
+   "removed": [
+    11,
+    9
+   ],
+   "added": [
+    4,
+    11
+   ],
+   "minus_control": {
+    "control": "LCR-R",
+    "diff": 5.2,
+    "ci95": [
+     3.9,
+     6.6000000000000005
+    ]
+   },
+   "eligible": false
+  },
+  "LCR-Aplus": {
+   "U": -1.15,
+   "ci95": [
+    -2.35,
+    0.050000000000000044
+   ],
+   "CIDEr": 1.0209668223713855,
+   "cider_change_pct": -1.2107077947741351,
+   "changed": 238,
+   "removed": [
+    24,
+    78
+   ],
+   "added": [
+    17,
+    48
+   ],
+   "minus_control": {
+    "control": "LCR-R",
+    "diff": 3.6,
+    "ci95": [
+     1.9999999999999998,
+     5.300000000000001
+    ]
+   },
+   "eligible": false
+  },
+  "LCR-G": {
+   "U": 0.55,
+   "ci95": [
+    -0.2012500000000001,
+    1.4000000000000001
+   ],
+   "CIDEr": 1.0198848920269286,
+   "cider_change_pct": -1.3153959497682388,
+   "changed": 124,
+   "removed": [
+    18,
+    19
+   ],
+   "added": [
+    6,
+    18
+   ],
+   "minus_control": {
+    "control": "LCR-R",
+    "diff": 5.3,
+    "ci95": [
+     3.85,
+     6.85
+    ]
+   },
+   "eligible": false
+  },
+  "LCR-R": {
+   "U": -4.75,
+   "ci95": [
+    -6.000000000000001,
+    -3.5
+   ],
+   "CIDEr": 0.9846487792639396,
+   "cider_change_pct": -4.72486094279716,
+   "changed": 238,
+   "removed": [
+    3,
+    100
+   ],
+   "added": [
+    28,
+    30
+   ],
+   "minus_control": {
+    "control": "LCR-R",
+    "diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "eligible": false
+  },
+  "S-arb+rep": {
+   "U": 0.1,
+   "ci95": [
+    -0.25,
+    0.5499999999999999
+   ],
+   "CIDEr": 1.0334584974383225,
+   "cider_change_pct": -0.0020066780678340557,
+   "changed": 27,
+   "removed": [
+    5,
+    5
+   ],
+   "added": [
+    1,
+    3
+   ],
+   "minus_control": {
+    "control": "S-arb@rand",
+    "diff": 0.35,
+    "ci95": [
+     -0.09999999999999998,
+     0.85
+    ]
+   },
+   "eligible": false
+  },
+  "S-arb": {
+   "U": 0.1,
+   "ci95": [
+    -0.1,
+    0.30000000000000004
+   ],
+   "CIDEr": 1.0342746120903135,
+   "cider_change_pct": 0.07696100928682448,
+   "changed": 19,
+   "removed": [
+    3,
+    1
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "minus_control": {
+    "control": "S-arb@rand",
+    "diff": 0.35,
+    "ci95": [
+     0.1,
+     0.65
+    ]
+   },
+   "eligible": false
+  },
+  "S-arb@rand": {
+   "U": -0.25,
+   "ci95": [
+    -0.45000000000000007,
+    -0.05
+   ],
+   "CIDEr": 1.0330631453302035,
+   "cider_change_pct": -0.040261158112753215,
+   "changed": 19,
+   "removed": [
+    0,
+    5
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "eligible": false
+  },
+  "S-bel": {
+   "U": -0.8,
+   "ci95": [
+    -1.4,
+    -0.24999999999999994
+   ],
+   "CIDEr": 1.041892962934317,
+   "cider_change_pct": 0.8141166848278925,
+   "changed": 166,
+   "removed": [
+    10,
+    26
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "minus_control": {
+    "control": "S-bel@rand",
+    "diff": 0.25,
+    "ci95": [
+     -0.45000000000000007,
+     0.9999999999999999
+    ]
+   },
+   "eligible": false
+  },
+  "S-bel@rand": {
+   "U": -1.05,
+   "ci95": [
+    -1.6,
+    -0.5499999999999999
+   ],
+   "CIDEr": 1.0317895396881192,
+   "cider_change_pct": -0.16349591674854613,
+   "changed": 166,
+   "removed": [
+    4,
+    25
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "eligible": false
+  },
+  "S-s4": {
+   "U": 0.15,
+   "ci95": [
+    -0.1,
+    0.4
+   ],
+   "CIDEr": 1.0351862227642892,
+   "cider_change_pct": 0.16516894246882963,
+   "changed": 33,
+   "removed": [
+    5,
+    2
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "minus_control": {
+    "control": "S-s4@rand",
+    "diff": 0.55,
+    "ci95": [
+     0.2,
+     0.95
+    ]
+   },
+   "eligible": true
+  },
+  "S-s4@rand": {
+   "U": -0.4,
+   "ci95": [
+    -0.7,
+    -0.15000000000000002
+   ],
+   "CIDEr": 1.0326520553004908,
+   "cider_change_pct": -0.08003844781313552,
+   "changed": 33,
+   "removed": [
+    0,
+    8
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "eligible": false
+  },
+  "S-s4bel": {
+   "U": 0.25,
+   "ci95": [
+    0.05,
+    0.5
+   ],
+   "CIDEr": 1.036064437921611,
+   "cider_change_pct": 0.25014550771531585,
+   "changed": 22,
+   "removed": [
+    5,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "minus_control": {
+    "control": "S-s4bel@rand",
+    "diff": 0.5,
+    "ci95": [
+     0.2,
+     0.85
+    ]
+   },
+   "eligible": false
+  },
+  "S-s4bel@rand": {
+   "U": -0.25,
+   "ci95": [
+    -0.5,
+    -0.05
+   ],
+   "CIDEr": 1.032796442876742,
+   "cider_change_pct": -0.06606742921728692,
+   "changed": 22,
+   "removed": [
+    0,
+    5
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "eligible": false
+  },
+  "S-share": {
+   "U": -0.65,
+   "ci95": [
+    -1.15,
+    -0.15
+   ],
+   "CIDEr": 1.04039760328342,
+   "cider_change_pct": 0.6694248904743239,
+   "changed": 133,
+   "removed": [
+    6,
+    19
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "minus_control": {
+    "control": "S-share@rand",
+    "diff": 0.1,
+    "ci95": [
+     -0.55,
+     0.7
+    ]
+   },
+   "eligible": false
+  },
+  "S-share@rand": {
+   "U": -0.75,
+   "ci95": [
+    -1.2,
+    -0.30000000000000004
+   ],
+   "CIDEr": 1.0335856527860994,
+   "cider_change_pct": 0.01029694094478728,
+   "changed": 133,
+   "removed": [
+    3,
+    18
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "eligible": false
+  },
+  "U-cap": {
+   "U": 0.05,
+   "ci95": [
+    -0.15,
+    0.3
+   ],
+   "CIDEr": 1.032663328376271,
+   "cider_change_pct": -0.07894765901088618,
+   "changed": 8,
+   "removed": [
+    2,
+    5
+   ],
+   "added": [
+    2,
+    6
+   ],
+   "minus_control": {
+    "control": "U-cap@rand",
+    "diff": 0.35,
+    "ci95": [
+     -8.673617379883542e-20,
+     0.8
+    ]
+   },
+   "eligible": false
+  },
+  "U-cap@rand": {
+   "U": -0.3,
+   "ci95": [
+    -0.7,
+    0.0
+   ],
+   "CIDEr": 1.0308883057946931,
+   "cider_change_pct": -0.2506997871310479,
+   "changed": 8,
+   "removed": [
+    0,
+    7
+   ],
+   "added": [
+    3,
+    4
+   ],
+   "eligible": false
+  },
+  "U-cut": {
+   "U": 0.1,
+   "ci95": [
+    -0.14999999999999997,
+    0.35
+   ],
+   "CIDEr": 1.035709187580606,
+   "cider_change_pct": 0.21577129596370703,
+   "changed": 23,
+   "removed": [
+    4,
+    2
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "minus_control": {
+    "control": "U-cut@rand",
+    "diff": 0.45,
+    "ci95": [
+     0.10000000000000002,
+     0.85
+    ]
+   },
+   "eligible": true
+  },
+  "U-cut@rand": {
+   "U": -0.35,
+   "ci95": [
+    -0.6000000000000001,
+    -0.1
+   ],
+   "CIDEr": 1.0313202820997647,
+   "cider_change_pct": -0.2089015303293973,
+   "changed": 23,
+   "removed": [
+    0,
+    7
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "eligible": false
+  },
+  "U-det": {
+   "U": 0.2,
+   "ci95": [
+    -0.15000000000000002,
+    0.6000000000000001
+   ],
+   "CIDEr": 1.0341707891282192,
+   "cider_change_pct": 0.06691504431008966,
+   "changed": 21,
+   "removed": [
+    5,
+    3
+   ],
+   "added": [
+    1,
+    3
+   ],
+   "minus_control": {
+    "control": "U-det@rand",
+    "diff": 0.75,
+    "ci95": [
+     0.2,
+     1.4
+    ]
+   },
+   "eligible": false
+  },
+  "U-det@rand": {
+   "U": -0.55,
+   "ci95": [
+    -1.0,
+    -0.2
+   ],
+   "CIDEr": 1.0307795116039273,
+   "cider_change_pct": -0.2612267708354099,
+   "changed": 21,
+   "removed": [
+    1,
+    8
+   ],
+   "added": [
+    4,
+    0
+   ],
+   "eligible": false
+  },
+  "U-full": {
+   "U": 0.25,
+   "ci95": [
+    -0.15124999999999994,
+    0.75
+   ],
+   "CIDEr": 1.0353834490404499,
+   "cider_change_pct": 0.18425266174282307,
+   "changed": 34,
+   "removed": [
+    8,
+    8
+   ],
+   "added": [
+    3,
+    8
+   ],
+   "minus_control": {
+    "control": "U-full@rand",
+    "diff": 1.3,
+    "ci95": [
+     0.5999999999999999,
+     2.1
+    ]
+   },
+   "eligible": true
+  },
+  "U-full@rand": {
+   "U": -1.05,
+   "ci95": [
+    -1.65125,
+    -0.55
+   ],
+   "CIDEr": 1.0284900079851704,
+   "cider_change_pct": -0.4827603574733774,
+   "changed": 34,
+   "removed": [
+    2,
+    15
+   ],
+   "added": [
+    9,
+    1
+   ],
+   "eligible": false
+  },
+  "U-img": {
+   "U": 0.05,
+   "ci95": [
+    -0.45,
+    0.5999999999999999
+   ],
+   "CIDEr": 1.0337713753179072,
+   "cider_change_pct": 0.028267551802874102,
+   "changed": 43,
+   "removed": [
+    8,
+    14
+   ],
+   "added": [
+    5,
+    12
+   ],
+   "minus_control": {
+    "control": "U-img@rand",
+    "diff": 1.2,
+    "ci95": [
+     0.35000000000000014,
+     2.0999999999999996
+    ]
+   },
+   "eligible": false
+  },
+  "U-img@rand": {
+   "U": -1.15,
+   "ci95": [
+    -1.8499999999999999,
+    -0.55
+   ],
+   "CIDEr": 1.0269274169965692,
+   "cider_change_pct": -0.6339574917853752,
+   "changed": 43,
+   "removed": [
+    4,
+    19
+   ],
+   "added": [
+    12,
+    4
+   ],
+   "eligible": false
+  },
+  "b0plus_s4c_lcr4": {
+   "U": 1.05,
+   "ci95": [
+    -0.95,
+    2.95
+   ],
+   "CIDEr": 1.0169947146052791,
+   "cider_change_pct": -1.5950510527314332,
+   "changed": 1438,
+   "removed": [
+    37,
+    154
+   ],
+   "added": [
+    32,
+    170
+   ],
+   "eligible": false
+  },
+  "ours_s4c_lcr4": {
+   "U": 0.3,
+   "ci95": [
+    -1.7,
+    2.3
+   ],
+   "CIDEr": 1.0181613666008156,
+   "cider_change_pct": -1.4821651857635287,
+   "changed": 1473,
+   "removed": [
+    40,
+    164
+   ],
+   "added": [
+    39,
+    169
+   ],
+   "minus_control": {
+    "control": "b0plus_s4c_lcr4",
+    "diff": -0.75,
+    "ci95": [
+     -1.8,
+     0.30000000000000004
+    ]
+   },
+   "eligible": false
+  }
+ }
+}

@@ -1,0 +1,269 @@
+{
+ "both vs LCR, all": {
+  "n": 89,
+  "better": 42,
+  "worse": 16,
+  "tie": 31,
+  "mean": 0.44,
+  "ci95": [
+   0.11,
+   0.75
+  ],
+  "absent": [
+   33,
+   10
+  ],
+  "broken": [
+   1,
+   2
+  ]
+ },
+ "both vs LCR, ours": {
+  "n": 34,
+  "better": 18,
+  "worse": 7,
+  "tie": 9,
+  "mean": 0.35,
+  "ci95": [
+   -0.15,
+   0.79
+  ],
+  "absent": [
+   11,
+   4
+  ],
+  "broken": [
+   1,
+   1
+  ]
+ },
+ "both vs LCR, GIT": {
+  "n": 55,
+  "better": 24,
+  "worse": 9,
+  "tie": 22,
+  "mean": 0.49,
+  "ci95": [
+   0.16,
+   0.82
+  ],
+  "absent": [
+   22,
+   6
+  ],
+  "broken": [
+   0,
+   1
+  ]
+ },
+ "both vs LCR, thing": {
+  "n": 72,
+  "better": 32,
+  "worse": 16,
+  "tie": 24,
+  "mean": 0.36,
+  "ci95": [
+   -0.03,
+   0.74
+  ],
+  "absent": [
+   28,
+   10
+  ],
+  "broken": [
+   1,
+   2
+  ]
+ },
+ "both vs LCR, person": {
+  "n": 17,
+  "better": 10,
+  "worse": 0,
+  "tie": 7,
+  "mean": 0.76,
+  "ci95": [
+   0.41,
+   1.12
+  ],
+  "absent": [
+   5,
+   0
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "both vs B0, all": {
+  "n": 89,
+  "better": 42,
+  "worse": 16,
+  "tie": 31,
+  "mean": 0.47,
+  "ci95": [
+   0.15,
+   0.78
+  ],
+  "absent": [
+   33,
+   10
+  ],
+  "broken": [
+   2,
+   2
+  ]
+ },
+ "both vs B0, ours": {
+  "n": 34,
+  "better": 18,
+  "worse": 7,
+  "tie": 9,
+  "mean": 0.44,
+  "ci95": [
+   -0.03,
+   0.85
+  ],
+  "absent": [
+   11,
+   4
+  ],
+  "broken": [
+   2,
+   1
+  ]
+ },
+ "both vs B0, GIT": {
+  "n": 55,
+  "better": 24,
+  "worse": 9,
+  "tie": 22,
+  "mean": 0.49,
+  "ci95": [
+   0.16,
+   0.82
+  ],
+  "absent": [
+   22,
+   6
+  ],
+  "broken": [
+   0,
+   1
+  ]
+ },
+ "both vs B0, thing": {
+  "n": 72,
+  "better": 32,
+  "worse": 16,
+  "tie": 24,
+  "mean": 0.4,
+  "ci95": [
+   0.01,
+   0.77
+  ],
+  "absent": [
+   28,
+   10
+  ],
+  "broken": [
+   2,
+   2
+  ]
+ },
+ "both vs B0, person": {
+  "n": 17,
+  "better": 10,
+  "worse": 0,
+  "tie": 7,
+  "mean": 0.76,
+  "ci95": [
+   0.41,
+   1.12
+  ],
+  "absent": [
+   5,
+   0
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "LCR vs B0, all": {
+  "n": 4,
+  "better": 2,
+  "worse": 0,
+  "tie": 2,
+  "mean": 0.75,
+  "ci95": [
+   0.0,
+   1.5
+  ],
+  "absent": [
+   2,
+   2
+  ],
+  "broken": [
+   1,
+   0
+  ]
+ },
+ "LCR vs B0, ours": {
+  "n": 3,
+  "better": 2,
+  "worse": 0,
+  "tie": 1,
+  "mean": 1.0,
+  "ci95": [
+   0.0,
+   2.0
+  ],
+  "absent": [
+   1,
+   1
+  ],
+  "broken": [
+   1,
+   0
+  ]
+ },
+ "LCR vs B0, GIT": {
+  "n": 1,
+  "better": 0,
+  "worse": 0,
+  "tie": 1,
+  "mean": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "absent": [
+   1,
+   1
+  ],
+  "broken": [
+   0,
+   0
+  ]
+ },
+ "LCR vs B0, thing": {
+  "n": 4,
+  "better": 2,
+  "worse": 0,
+  "tie": 2,
+  "mean": 0.75,
+  "ci95": [
+   0.0,
+   1.5
+  ],
+  "absent": [
+   2,
+   2
+  ],
+  "broken": [
+   1,
+   0
+  ]
+ },
+ "gate": true
+}

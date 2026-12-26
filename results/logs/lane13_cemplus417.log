@@ -1,0 +1,27 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 16311.53it/s]
+init identical to drafts: True
+/content/job/scripts/06_train_retell.py:285: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  cem_run.append((float(cem), float(gap), len(cf)))
+ep 0 step 100/1110 loss 1.870 2.4 min
+ep 0 step 200/1110 loss 1.941 4.8 min
+ep 0 step 300/1110 loss 1.901 7.3 min
+epoch 1 {'epoch': 1, 'train_loss': 1.903404559315862, 'cem_loss': 0.33735414686537274, 'cem_gap_nats': 0.9516811416974278, 'cem_per_batch': 15.95945945945946, 'cut_ce': 2.0626107441377513, 'cut_per_batch': 6.710027100271002}
+ep 1 step 400/1110 loss 1.925 9.6 min
+ep 1 step 500/1110 loss 1.908 12.0 min
+ep 1 step 600/1110 loss 1.863 14.4 min
+ep 1 step 700/1110 loss 1.871 16.8 min
+epoch 2 {'epoch': 2, 'train_loss': 1.8836701886073963, 'cem_loss': 0.0762292621471617, 'cem_gap_nats': 1.8990294325996089, 'cem_per_batch': 16.056756756756755, 'cut_ce': 1.8990275457098678, 'cut_per_batch': 6.778378378378378}
+ep 2 step 800/1110 loss 1.853 19.1 min
+ep 2 step 900/1110 loss 1.852 21.4 min
+ep 2 step 1000/1110 loss 1.868 23.8 min
+ep 2 step 1100/1110 loss 1.876 26.1 min
+epoch 3 {'epoch': 3, 'train_loss': 1.8634521339390728, 'cem_loss': 0.05032318143411602, 'cem_gap_nats': 2.2036601772179476, 'cem_per_batch': 16.037837837837838, 'cut_ce': 1.8465133167601921, 'cut_per_batch': 6.640540540540541}
+real {'BLEU-4': 34.94132439839014, 'CIDEr': 0.9934874759894871, 'RUOR': 14.154929577464788, 'claims': 1420, 'claims_per_image': 2.236220472440945, 'changed_captions': 74.48818897637796, 'n_contradicted': 50, 'contradicted_claim_retained': 18.0, 'alternative_adopted': 16.0, 'supported_claim_retained': 86.11111111111111, 'ref_supported_retained': 90.77669902912622, 'ref_unsupported_retained': 60.2510460251046}
+masked {'BLEU-4': 34.443934979027404, 'CIDEr': 0.9861245124167939, 'RUOR': 14.180206794682423, 'claims': 1354, 'claims_per_image': 2.132283464566929, 'changed_captions': 70.55118110236221, 'n_contradicted': 50, 'contradicted_claim_retained': 54.0, 'alternative_adopted': 16.0, 'supported_claim_retained': 82.2420634920635, 'ref_supported_retained': 88.83495145631068, 'ref_unsupported_retained': 59.41422594142259}
+false {'BLEU-4': 34.86215141052014, 'CIDEr': 0.9922012913568109, 'RUOR': 14.05367231638418, 'claims': 1416, 'claims_per_image': 2.2299212598425195, 'changed_captions': 74.48818897637796, 'n_contradicted': 50, 'contradicted_claim_retained': 18.0, 'alternative_adopted': 12.0, 'supported_claim_retained': 86.11111111111111, 'ref_supported_retained': 90.6957928802589, 'ref_unsupported_retained': 60.66945606694561}
+reverse {'BLEU-4': 23.429460855604535, 'CIDEr': 0.5391102756544337, 'RUOR': 12.032085561497325, 'claims': 748, 'claims_per_image': 1.1779527559055119, 'changed_captions': 93.54330708661418, 'n_contradicted': 50, 'contradicted_claim_retained': 42.0, 'alternative_adopted': 6.0, 'supported_claim_retained': 25.297619047619047, 'ref_supported_retained': 48.38187702265372, 'ref_unsupported_retained': 21.338912133891213}
+sensitivity {'masked': 58.89763779527559, 'false': 1.574803149606299, 'reverse': 84.72440944881889}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 18604.99it/s]

@@ -1,0 +1,70 @@
+{
+ "B": {
+  "drafts": 3000,
+  "name_a_garment_or_dog": 1653,
+  "any_colour_word": 1618,
+  "drafts_coloured": 1366,
+  "coloured": {
+   "wear": 983,
+   "dog": 626
+  },
+  "with_human_colour": {
+   "wear": 500,
+   "dog": 583
+  },
+  "wrong": {
+   "wear": 36,
+   "dog": 22
+  },
+  "wrong_2votes": {
+   "wear": 10,
+   "dog": 11
+  },
+  "several_people": {
+   "wear": 188,
+   "dog": 18
+  },
+  "several_people_wrong": {
+   "wear": 17,
+   "dog": 1
+  },
+  "wrong_but_colour_on_other_boxed_thing": {
+   "wear": 4,
+   "dog": 0
+  }
+ },
+ "validation": {
+  "drafts": 1000,
+  "name_a_garment_or_dog": 499,
+  "any_colour_word": 527,
+  "drafts_coloured": 419,
+  "coloured": {
+   "wear": 297,
+   "dog": 201
+  },
+  "with_human_colour": {
+   "wear": 153,
+   "dog": 182
+  },
+  "wrong": {
+   "wear": 11,
+   "dog": 7
+  },
+  "wrong_2votes": {
+   "wear": 8,
+   "dog": 3
+  },
+  "several_people": {
+   "wear": 62,
+   "dog": 8
+  },
+  "several_people_wrong": {
+   "wear": 7,
+   "dog": 0
+  },
+  "wrong_but_colour_on_other_boxed_thing": {
+   "wear": 0,
+   "dog": 0
+  }
+ }
+}

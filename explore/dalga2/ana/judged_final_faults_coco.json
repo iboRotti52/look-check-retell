@@ -1,0 +1,55 @@
+{
+ "changed_captions": 200,
+ "any_fault_percent": {
+  "B0": [
+   79.5,
+   74.0,
+   85.0
+  ],
+  "LCR": [
+   28.0,
+   22.0,
+   34.5
+  ],
+  "difference": [
+   -51.5,
+   -59.0,
+   -43.5
+  ]
+ },
+ "repaired": 111,
+ "spoiled": 8,
+ "kinds": {
+  "object": [
+   68,
+   23
+  ],
+  "action": [
+   31,
+   10
+  ],
+  "count": [
+   9,
+   8
+  ],
+  "attribute": [
+   27,
+   13
+  ],
+  "broken": [
+   52,
+   6
+  ]
+ },
+ "share_changed": 0.1135,
+ "all_captions_points": [
+  -5.8,
+  -6.7,
+  -4.9
+ ],
+ "absent_object_points": [
+  -2.6,
+  -3.3,
+  -1.8
+ ]
+}

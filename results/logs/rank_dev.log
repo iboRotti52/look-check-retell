@@ -1,0 +1,11 @@
+W1224 23:07:29.880000 71935 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 56110.69it/s]
+0 / 378
+60 / 378
+120 / 378
+180 / 378
+240 / 378
+300 / 378
+360 / 378
+done 378

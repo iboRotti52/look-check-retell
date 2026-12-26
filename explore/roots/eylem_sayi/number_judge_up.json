@@ -1,0 +1,37 @@
+{
+ "all": {
+  "new": 32,
+  "old": 10,
+  "tie": 4
+ },
+ "n1": {
+  "new": 20,
+  "old": 3,
+  "tie": 4
+ },
+ "3 -> more": {
+  "new": 11,
+  "old": 8,
+  "tie": 3
+ },
+ "person": {
+  "new": 14,
+  "old": 6,
+  "tie": 1
+ },
+ "beam": {
+  "new": 12,
+  "old": 7,
+  "tie": 0
+ },
+ "thing": {
+  "new": 18,
+  "old": 4,
+  "tie": 3
+ },
+ "2 -> more": {
+  "new": 21,
+  "old": 2,
+  "tie": 1
+ }
+}

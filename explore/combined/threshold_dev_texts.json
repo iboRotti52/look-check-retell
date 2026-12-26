@@ -1,0 +1,590 @@
+{
+ "beam|cocodev0_0017": {
+  "draft": "a green car parking sign is in a field of cows",
+  "primary": "a green sign is in front of two cows in a field",
+  "cascade": "a green sign is in front of two cows in a field",
+  "retold": "a green sign is in front of two cows in a field",
+  "right": true
+ },
+ "beam|cocodev0_0157": {
+  "draft": "a kitchen with a table and chairs in it",
+  "primary": "a kitchen with a table and a red stool",
+  "cascade": "a kitchen with a table and a red stool",
+  "retold": "a kitchen with a table and a red stool",
+  "right": true
+ },
+ "beam|cocodev0_0370": {
+  "draft": "two men sit at a table with chairs and umbrellas",
+  "primary": "two men sit at a table with drinks and umbrellas",
+  "cascade": "two men sit at a table with drinks and umbrellas",
+  "retold": "two men sit at a table with drinks and umbrellas",
+  "right": true
+ },
+ "beam|cocodev0_0611": {
+  "draft": "a female tennis player prepares to hit the ball",
+  "primary": "a woman is holding a tennis racket on a court",
+  "cascade": "a woman is holding a tennis racket on a court",
+  "retold": "a woman is holding a tennis racket on a court",
+  "right": true
+ },
+ "beam|cocodev0_0762": {
+  "draft": "a bunch of red tomatoes onions and garlic on a table",
+  "primary": "a bunch of red tomatoes onions and garlic",
+  "cascade": "a bunch of red tomatoes onions and garlic",
+  "retold": "a bunch of red tomatoes onions and garlic",
+  "right": true
+ },
+ "beam|cocodev0_0828": {
+  "draft": "a grey cat is laying on a wooden chair",
+  "primary": "a gray cat is laying on a wooden bench",
+  "cascade": "a gray cat is laying on a wooden bench",
+  "retold": "a gray cat is laying on a wooden bench",
+  "right": true
+ },
+ "beam|cocodev0_0881": {
+  "draft": "a man in a yellow shirt is sleeping on a blue pillow while holding a cellphone",
+  "primary": "a man in a yellow shirt is sleeping on a blue pillow while holding a book",
+  "cascade": "a man in a yellow shirt is sleeping on a blue pillow while holding a book",
+  "retold": "a man in a yellow shirt is sleeping on a blue pillow while holding a book",
+  "right": false
+ },
+ "beam|cocodev1_0072": {
+  "draft": "an old train car is parked on the side of the road",
+  "primary": "an old train cart is parked on the side of a road",
+  "cascade": "an old train cart is parked on the side of a road",
+  "retold": "an old train cart is parked on the side of a road",
+  "right": true
+ },
+ "beam|cocodev1_0138": {
+  "draft": "a blue bird is sitting on the face of a brick building",
+  "primary": "a clock is on the side of a brick building",
+  "cascade": "a clock is on the side of a brick building",
+  "retold": "a clock is on the side of a brick building",
+  "right": false
+ },
+ "beam|cocodev1_0144": {
+  "draft": "a black and white cat is laying on a chair in a living room",
+  "primary": "a black and white dog is sitting on a chair in a living room",
+  "cascade": "a black and white dog is sitting on a chair in a living room",
+  "retold": "a black and white dog is sitting on a chair in a living room",
+  "right": false
+ },
+ "beam|cocodev1_0616": {
+  "draft": "two birds are standing on a bench",
+  "primary": "two birds are standing on a fence",
+  "cascade": "two birds are standing on a fence",
+  "retold": "two birds are standing on a fence",
+  "right": true
+ },
+ "beam|cocodev1_0698": {
+  "draft": "a man is sitting in a chair and holding a cellphone",
+  "primary": "a man is sitting and holding a cellphone",
+  "cascade": "a man is sitting and holding a cellphone",
+  "retold": "a man is sitting and holding a cellphone",
+  "right": true
+ },
+ "beam|cocodev1_0854": {
+  "draft": "a boy is standing in front of a bed and talking on a cellphone",
+  "primary": "a boy is standing in a bedroom",
+  "cascade": "a boy is standing in a bedroom",
+  "retold": "a boy is standing in a bedroom",
+  "right": false
+ },
+ "beam|cocodev1_0886": {
+  "draft": "a man is sitting in a chair with a dog on his lap",
+  "primary": "a man is sitting with a dog on his lap",
+  "cascade": "a man is sitting with a dog on his lap",
+  "retold": "a man is sitting with a dog on his lap",
+  "right": true
+ },
+ "beam|cocodev1_0956": {
+  "draft": "a plate of food on a table with a fork and knife",
+  "primary": "a plate of food with a fork and knife",
+  "cascade": "a plate of food with a fork and knife",
+  "retold": "a plate of food with a fork and knife",
+  "right": true
+ },
+ "git|cocodev0_0017": {
+  "draft": "a green and white sign that says car parking",
+  "primary": "a green sign is in front of two cows in a field",
+  "cascade": "a green sign is in front of two cows in a field",
+  "retold": "a green sign is in front of two cows in a field",
+  "right": true
+ },
+ "git|cocodev0_0163": {
+  "draft": "a bowl of food that is sitting on a table",
+  "primary": "a bowl of black bean and veggie soup with a spoon in it",
+  "cascade": "a bowl of black bean and veggie soup with a spoon in it",
+  "retold": "a bowl of black bean and veggie soup with a spoon in it",
+  "right": false
+ },
+ "git|cocodev0_0402": {
+  "draft": "a street with buildings and a stop sign",
+  "primary": "a street with buildings and a person holding a blue umbrella",
+  "cascade": "a street with buildings and a person holding a blue umbrella",
+  "retold": "a street with buildings and a person holding a blue umbrella",
+  "right": false
+ },
+ "git|cocodev0_0449": {
+  "draft": "a ferret sleeping on a bed",
+  "primary": "a ferret sleeping in a blanket",
+  "cascade": "a ferret sleeping in a blanket",
+  "retold": "a ferret sleeping in a blanket",
+  "right": true
+ },
+ "git|cocodev0_0485": {
+  "draft": "a dog sitting in the grass with a frisbee",
+  "primary": "a dog sitting in the grass with a red toy in its mouth",
+  "cascade": "a dog sitting in the grass with a red toy in its mouth",
+  "retold": "a dog sitting in the grass with a red toy in its mouth",
+  "right": true
+ },
+ "git|cocodev0_0505": {
+  "draft": "a woman sitting in a chair with a plate of food",
+  "primary": "a woman sitting at a table with a plate of food in front of her",
+  "cascade": "a woman sitting at a table with a plate of food in front of her",
+  "retold": "a woman sitting at a table with a plate of food in front of her",
+  "right": true
+ },
+ "git|cocodev0_0534": {
+  "draft": "a pair of scissors sitting on top of a table",
+  "primary": "a pair of scissors sitting on top of a bag of chips",
+  "cascade": "a pair of scissors sitting on top of a bag of chips",
+  "retold": "a pair of scissors sitting on top of a bag of chips",
+  "right": false
+ },
+ "git|cocodev0_0561": {
+  "draft": "two small dogs sitting on a bench in a store window",
+  "primary": "two small dogs sitting on a red couch",
+  "cascade": "two small dogs sitting on a red couch",
+  "retold": "two small dogs sitting on a red couch",
+  "right": false
+ },
+ "git|cocodev0_0569": {
+  "draft": "an old wooden clock sitting on top of a table",
+  "primary": "an old wooden clock sitting on top of a shelf",
+  "cascade": "an old wooden clock sitting on top of a shelf",
+  "retold": "an old wooden clock sitting on top of a shelf",
+  "right": false
+ },
+ "git|cocodev0_0762": {
+  "draft": "a variety of fruits and vegetables on a table",
+  "primary": "a variety of vegetables on display at a farmers market",
+  "cascade": "a variety of vegetables on display at a farmers market",
+  "retold": "a variety of vegetables on display at a farmers market",
+  "right": true
+ },
+ "git|cocodev0_0828": {
+  "draft": "a gray cat laying on a wooden chair",
+  "primary": "a gray cat is laying on a wooden bench",
+  "cascade": "a gray cat is laying on a wooden bench",
+  "retold": "a gray cat is laying on a wooden bench",
+  "right": true
+ },
+ "git|cocodev0_0898": {
+  "draft": "a plate of food that is on a table",
+  "primary": "a plate of food with a pan in the background",
+  "cascade": "a plate of food with a pan in the background",
+  "retold": "a plate of food with a pan in the background",
+  "right": false
+ },
+ "git|cocodev0_0932": {
+  "draft": "a vase filled with flowers sitting on top of a table",
+  "primary": "a vase filled with flowers sitting on top of a window sill",
+  "cascade": "a vase filled with flowers sitting on top of a window sill",
+  "retold": "a vase filled with flowers sitting on top of a window sill",
+  "right": false
+ },
+ "git|cocodev0_0969": {
+  "draft": "a bedroom with a desk chair desk and bookshelf",
+  "primary": "a bedroom with a bed and a desk with a computer on it",
+  "cascade": "a bedroom with a bed and a desk with a computer on it",
+  "retold": "a bedroom with a bed and a desk with a computer on it",
+  "right": true
+ },
+ "git|cocodev1_0072": {
+  "draft": "an old train car sitting on the side of a road",
+  "primary": "an old train cart is parked on the side of a road",
+  "cascade": "an old train cart is parked on the side of a road",
+  "retold": "an old train cart is parked on the side of a road",
+  "right": true
+ },
+ "git|cocodev1_0198": {
+  "draft": "a cat sitting on the floor next to a bottle of water",
+  "primary": "a grey and white cat is standing under a table",
+  "cascade": "a grey and white cat is standing under a table",
+  "retold": "a grey and white cat is standing under a table",
+  "right": false
+ },
+ "git|cocodev1_0278": {
+  "draft": "a close up of a pizza on a table",
+  "primary": "a close up of a pizza with spiny greens on top",
+  "cascade": "a close up of a pizza with spiny greens on top",
+  "retold": "a close up of a pizza with spiny greens on top",
+  "right": true
+ },
+ "git|cocodev1_0355": {
+  "draft": "a man with a backpack and a backpack on a bike",
+  "primary": "a man in a striped shirt is riding a bike",
+  "cascade": "a man in a striped shirt is riding a bike",
+  "retold": "a man in a striped shirt is riding a bike",
+  "right": true
+ },
+ "git|cocodev1_0565": {
+  "draft": "a man taking a selfie with his cell phone",
+  "primary": "a man taking a selfie picture",
+  "cascade": "a man taking a selfie picture",
+  "retold": "a man taking a selfie picture",
+  "right": false
+ },
+ "git|cocodev1_0650": {
+  "draft": "a woman standing on a skateboard in a room",
+  "primary": "a woman standing on a snowboard in a living room",
+  "cascade": "a woman standing on a snowboard in a living room",
+  "retold": "a woman standing on a snowboard in a living room",
+  "right": false
+ },
+ "git|cocodev1_0656": {
+  "draft": "a man kneeling on the grass with an orange frisbee",
+  "primary": "a man kneeling on the grass playing with an orange toy",
+  "cascade": "a man kneeling on the grass playing with an orange toy",
+  "retold": "a man kneeling on the grass playing with an orange toy",
+  "right": true
+ },
+ "git|cocodev1_0675": {
+  "draft": "a pizza sitting in a box on a table",
+  "primary": "a pizza sitting in a box next to a bottle of wine",
+  "cascade": "a pizza sitting in a box next to a bottle of wine",
+  "retold": "a pizza sitting in a box next to a bottle of wine",
+  "right": true
+ },
+ "git|cocodev1_0709": {
+  "draft": "dog in a dog bed",
+  "primary": "dog laying on a tan blanket",
+  "cascade": "dog laying on a tan blanket",
+  "retold": "dog laying on a tan blanket",
+  "right": true
+ },
+ "git|cocodev1_0722": {
+  "draft": "a woman taking a picture of a man holding a cell phone",
+  "primary": "a woman taking a picture of a man with a camera",
+  "cascade": "a woman taking a picture of a man with a camera",
+  "retold": "a woman taking a picture of a man with a camera",
+  "right": true
+ },
+ "git|cocodev1_0742": {
+  "draft": "a laptop computer sitting on top of a wooden table",
+  "primary": "a silver laptop computer with the word iron on the screen",
+  "cascade": "a silver laptop computer with the word iron on the screen",
+  "retold": "a silver laptop computer with the word iron on the screen",
+  "right": true
+ },
+ "git|cocodev1_0788": {
+  "draft": "a white pitcher filled with yellow flowers next to a white cup",
+  "primary": "a white pitcher filled with yellow flowers sits on a table",
+  "cascade": "a white pitcher filled with yellow flowers sits on a table",
+  "retold": "a white pitcher filled with yellow flowers sits on a table",
+  "right": false
+ },
+ "git|cocodev1_0812": {
+  "draft": "a tennis player jumping in the air to hit the ball",
+  "primary": "a man in a white shirt is playing tennis on a green court",
+  "cascade": "a man in a white shirt is playing tennis on a green court",
+  "retold": "a man in a white shirt is playing tennis on a green court",
+  "right": false
+ },
+ "git|cocodev1_0818": {
+  "draft": "a plate of vegetables and fruits on a table",
+  "primary": "a plate of vegetables and fruits covered in aluminum foil",
+  "cascade": "a plate of vegetables and fruits covered in aluminum foil",
+  "retold": "a plate of vegetables and fruits covered in aluminum foil",
+  "right": false
+ },
+ "git|cocodev1_0886": {
+  "draft": "a man sitting in a chair with a dog on his lap",
+  "primary": "a man sitting with a dog on his lap",
+  "cascade": "a man sitting with a dog on his lap",
+  "retold": "a man sitting with a dog on his lap",
+  "right": true
+ },
+ "git|cocodev1_0956": {
+  "draft": "a pizza sitting on top of a plate on a table",
+  "primary": "a pizza sitting on top of a plate with a fork and knife next to it",
+  "cascade": "a pizza sitting on top of a plate with a fork and knife next to it",
+  "retold": "a pizza sitting on top of a plate with a fork and knife next to it",
+  "right": true
+ },
+ "git|cocodev1_0962": {
+  "draft": "a group of tables with chairs and umbrellas",
+  "primary": "a group of tables with umbrellas",
+  "cascade": "a group of tables with umbrellas",
+  "retold": "a group of tables with umbrellas",
+  "right": true
+ },
+ "n1|cocodev0_0017": {
+  "draft": "a green car parking sign with two brown cows",
+  "primary": "a green sign is in front of two cows in a field",
+  "cascade": "a green sign is in front of two cows in a field",
+  "retold": "a green sign is in front of two cows in a field",
+  "right": true
+ },
+ "n1|cocodev0_0477": {
+  "draft": "a boy sits on a brick bench while being handed a piece of chocolate by an adult",
+  "primary": "a boy sits at a table with a plate of food",
+  "cascade": "a boy sits at a table with a plate of food",
+  "retold": "a boy sits at a table with a plate of food",
+  "right": false
+ },
+ "n1|cocodev0_0602": {
+  "draft": "a snowboard that has been blown off on a snowy street",
+  "primary": "a pink stop sign sticking out of the snow",
+  "cascade": "a pink stop sign sticking out of the snow",
+  "retold": "a pink stop sign sticking out of the snow",
+  "right": false
+ },
+ "n1|cocodev0_0828": {
+  "draft": "a grey cat is laying on a chair",
+  "primary": "a gray cat is laying on a wooden bench",
+  "cascade": "a gray cat is laying on a wooden bench",
+  "retold": "a gray cat is laying on a wooden bench",
+  "right": true
+ },
+ "n1|cocodev0_0881": {
+  "draft": "a woman uses a small device while a third man sleeps on the table",
+  "primary": "a woman uses a small device while a third man sleeps behind her",
+  "cascade": "a woman uses a small device while a third man sleeps behind her",
+  "retold": "a woman uses a small device while a third man sleeps behind her",
+  "right": true
+ },
+ "n1|cocodev0_0969": {
+  "draft": "a messy bedroom with a messy bed and a chair",
+  "primary": "a messy bedroom with a messy bed",
+  "cascade": "a messy bedroom with a messy bed",
+  "retold": "a messy bedroom with a messy bed",
+  "right": true
+ },
+ "n1|cocodev1_0138": {
+  "draft": "a bird sitting on a clock face in a brick structure",
+  "primary": "a clock is on the side of a brick building",
+  "cascade": "a clock is on the side of a brick building",
+  "retold": "a clock is on the side of a brick building",
+  "right": false
+ },
+ "n1|cocodev1_0144": {
+  "draft": "a cat and a living room",
+  "primary": "a black and white dog is sitting on a chair in a living room",
+  "cascade": "a black and white dog is sitting on a chair in a living room",
+  "retold": "a black and white dog is sitting on a chair in a living room",
+  "right": false
+ },
+ "n1|cocodev1_0262": {
+  "draft": "a table filled with a chandelier and other items",
+  "primary": "a woman sits on the floor in front of a store display",
+  "cascade": "a woman sits on the floor in front of a store display",
+  "retold": "a woman sits on the floor in front of a store display",
+  "right": false
+ },
+ "n1|cocodev1_0288": {
+  "draft": "a plate of donuts on a table covered with sugar and powder",
+  "primary": "a plate of donuts with powdered sugar on top",
+  "cascade": "a plate of donuts with powdered sugar on top",
+  "retold": "a plate of donuts with powdered sugar on top",
+  "right": true
+ },
+ "n1|cocodev1_0616": {
+  "draft": "two brown birds standing on a metal bench",
+  "primary": "two brown birds standing on a fence",
+  "cascade": "two brown birds standing on a fence",
+  "retold": "two brown birds standing on a fence",
+  "right": true
+ },
+ "n1|cocodev1_0675": {
+  "draft": "a box with a pizza and a wine bottle",
+  "primary": "a box with a pizza",
+  "cascade": "a box with a pizza",
+  "retold": "a box with a pizza",
+  "right": false
+ },
+ "n1|cocodev1_0764": {
+  "draft": "several people are sitting on a sidewalk and waiting for their bus",
+  "primary": "several people are sitting on a sidewalk and waiting for their luggage",
+  "cascade": "several people are sitting on a sidewalk and waiting for their luggage",
+  "retold": "several people are sitting on a sidewalk and waiting for their luggage",
+  "right": false
+ },
+ "n1|cocodev1_0854": {
+  "draft": "a child is talking on a cellphone in his bedroom",
+  "primary": "a boy is standing in a bedroom",
+  "cascade": "a boy is standing in a bedroom",
+  "retold": "a boy is standing in a bedroom",
+  "right": false
+ },
+ "n1|cocodev1_0903": {
+  "draft": "a plate of ice cream and cake on a table with a fork to the side of it",
+  "primary": "a plate of ice cream and cake with a fork to the side of it",
+  "cascade": "a plate of ice cream and cake with a fork to the side of it",
+  "retold": "a plate of ice cream and cake with a fork to the side of it",
+  "right": false
+ },
+ "n1|cocodev1_0956": {
+  "draft": "two pizzas with various toppings are on a white plate next to a cup of coffee",
+  "primary": "a plate of food on a table with a fork and knife",
+  "cascade": "a plate of food on a table with a fork and knife",
+  "retold": "a plate of food on a table with a fork and knife",
+  "right": false
+ },
+ "n2|cocodev0_0048": {
+  "draft": "a gray fridge in the kitchen and a few chairs in the table space in the area on the left",
+  "primary": "a small kitchen with a silver fridge and a black and white tile floor",
+  "cascade": "a small kitchen with a silver fridge and a black and white tile floor",
+  "retold": "a small kitchen with a silver fridge and a black and white tile floor",
+  "right": true
+ },
+ "n2|cocodev0_0112": {
+  "draft": "two people at a booth eat pizza and beer from beer bottles",
+  "primary": "two people at a booth eat pizza and beer",
+  "cascade": "two people at a booth eat pizza and beer",
+  "retold": "two people at a booth eat pizza and beer",
+  "right": false
+ },
+ "n2|cocodev0_0332": {
+  "draft": "a carry all from a book collection packed in black and brown",
+  "primary": "a carry all of the snacks and snacks in a bag",
+  "cascade": "a carry all of the snacks and snacks in a bag",
+  "retold": "a carry all of the snacks and snacks in a bag",
+  "right": true
+ },
+ "n2|cocodev0_0603": {
+  "draft": "a large goat on the green grass",
+  "primary": "a white sheep is standing on a grassy hill",
+  "cascade": "a white sheep is standing on a grassy hill",
+  "retold": "a white sheep is standing on a grassy hill",
+  "right": true
+ },
+ "n2|cocodev0_0762": {
+  "draft": "a display of red white and red ripe bananas on a table surrounded by vegetables and garlic",
+  "primary": "a display of red white and red ripe bananas and other vegetables",
+  "cascade": "a display of red white and red ripe bananas and other vegetables",
+  "retold": "a display of red white and red ripe bananas and other vegetables",
+  "right": true
+ },
+ "n2|cocodev0_0780": {
+  "draft": "a plate of chips and a sandwich on top of a table in front of an office computer",
+  "primary": "a plate of chips and a sandwich in front of an office computer",
+  "cascade": "a plate of chips and a sandwich in front of an office computer",
+  "retold": "a plate of chips and a sandwich in front of an office computer",
+  "right": true
+ },
+ "n2|cocodev0_0828": {
+  "draft": "a light gray cat rests on a chair arm",
+  "primary": "a gray cat is laying on a wooden bench",
+  "cascade": "a gray cat is laying on a wooden bench",
+  "retold": "a gray cat is laying on a wooden bench",
+  "right": true
+ },
+ "n2|cocodev0_0881": {
+  "draft": "man with one eye closed laying down on the desk looking at a cellphone",
+  "primary": "man with one eye closed laying down on the desk looking at a book",
+  "cascade": "man with one eye closed laying down on the desk looking at a book",
+  "retold": "man with one eye closed laying down on the desk looking at a book",
+  "right": false
+ },
+ "n2|cocodev0_0924": {
+  "draft": "one knife and fork have food lying off the table",
+  "primary": "one knife and fork have food lying on a plate",
+  "cascade": "one knife and fork have food lying on a plate",
+  "retold": "one knife and fork have food lying on a plate",
+  "right": true
+ },
+ "n2|cocodev1_0072": {
+  "draft": "a lone covered train car is resting on the side of the road",
+  "primary": "a lone covered wagon is parked on the side of the road",
+  "cascade": "a lone covered wagon is parked on the side of the road",
+  "retold": "a lone covered wagon is parked on the side of the road",
+  "right": true
+ },
+ "n2|cocodev1_0138": {
+  "draft": "a huge gray bird is sitting on the top of a round building",
+  "primary": "a clock is on the side of a brick building",
+  "cascade": "a clock is on the side of a brick building",
+  "retold": "a clock is on the side of a brick building",
+  "right": false
+ },
+ "n2|cocodev1_0198": {
+  "draft": "the small grey and white cat walks underneath the chair",
+  "primary": "the small grey and white cat walks underneath a table",
+  "cascade": "the small grey and white cat walks underneath a table",
+  "retold": "the small grey and white cat walks underneath a table",
+  "right": true
+ },
+ "n2|cocodev1_0213": {
+  "draft": "train cars in the distance on a track near a fenced rail area",
+  "primary": "a black and red train is passing by a building",
+  "cascade": "a black and red train is passing by a building",
+  "retold": "a black and red train is passing by a building",
+  "right": true
+ },
+ "n2|cocodev1_0222": {
+  "draft": "a red table top is resting on top of a fireplace in a green room and a person wearing a gold necklace is sitting in the window while watching video",
+  "primary": "a picture of a tv is on the fireplace in the middle of a living room",
+  "cascade": "a picture of a tv is on the fireplace in the middle of a living room",
+  "retold": "a picture of a tv is on the fireplace in the middle of a living room",
+  "right": false
+ },
+ "n2|cocodev1_0262": {
+  "draft": "a table filled with a chandelier and other items",
+  "primary": "a woman sits on the floor in front of a store display",
+  "cascade": "a woman sits on the floor in front of a store display",
+  "retold": "a woman sits on the floor in front of a store display",
+  "right": false
+ },
+ "n2|cocodev1_0477": {
+  "draft": "a man standing out on a surfboard",
+  "primary": "a man standing out of the water on a blue and white sail",
+  "cascade": "a man standing out of the water on a blue and white sail",
+  "retold": "a man standing out of the water on a blue and white sail",
+  "right": true
+ },
+ "n2|cocodev1_0532": {
+  "draft": "a bacon and cheese burger is covered in butter on a white plate on a wooden table",
+  "primary": "a bacon and cheese burger is covered in butter on a white plate",
+  "cascade": "a bacon and cheese burger is covered in butter on a white plate",
+  "retold": "a bacon and cheese burger is covered in butter on a white plate",
+  "right": true
+ },
+ "n2|cocodev1_0696": {
+  "draft": "a tennis player with a white shirt and white shorts is waiting to return the ball",
+  "primary": "a man in a white shirt is playing tennis",
+  "cascade": "a man in a white shirt is playing tennis",
+  "retold": "a man in a white shirt is playing tennis",
+  "right": false
+ },
+ "n2|cocodev1_0698": {
+  "draft": "a group of people sitting in chairs next to each other",
+  "primary": "a group of people sitting in a row and one holding a cellphone",
+  "cascade": "a group of people sitting in a row and one holding a cellphone",
+  "retold": "a group of people sitting in a row and one holding a cellphone",
+  "right": true
+ },
+ "n2|cocodev1_0709": {
+  "draft": "the tan haired dog is laying on a bed with a soft furry head resting",
+  "primary": "the tan haired dog is laying on a tan blanket",
+  "cascade": "the tan haired dog is laying on a tan blanket",
+  "retold": "the tan haired dog is laying on a tan blanket",
+  "right": true
+ },
+ "n2|cocodev1_0733": {
+  "draft": "a young ball state player swings his bat on the baseball field course course",
+  "primary": "a young boy in a red shirt is playing baseball",
+  "cascade": "a young boy in a red shirt is playing baseball",
+  "retold": "a young boy in a red shirt is playing baseball",
+  "right": true
+ },
+ "n2|cocodev1_0785": {
+  "draft": "two men in the snow with skis and paraglires",
+  "primary": "two men in the snow with a green and yellow parachute",
+  "cascade": "two men in the snow with a green and yellow parachute",
+  "retold": "two men in the snow with a green and yellow parachute",
+  "right": false
+ }
+}

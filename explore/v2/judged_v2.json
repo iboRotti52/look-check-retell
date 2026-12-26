@@ -1,0 +1,98 @@
+{
+ "ours: infill - T": {
+  "n": 50,
+  "better": 15,
+  "worse": 11,
+  "tie": 24,
+  "mean": 0.06,
+  "ci95": [
+   -0.24,
+   0.34
+  ],
+  "absent": [
+   3,
+   3
+  ],
+  "pass": false
+ },
+ "ours: infill+ - T": {
+  "n": 80,
+  "better": 24,
+  "worse": 25,
+  "tie": 31,
+  "mean": 0.0,
+  "ci95": [
+   -0.24,
+   0.24
+  ],
+  "absent": [
+   4,
+   3
+  ],
+  "pass": false
+ },
+ "ours: rewrite - T": {
+  "n": 92,
+  "better": 28,
+  "worse": 36,
+  "tie": 28,
+  "mean": -0.2,
+  "ci95": [
+   -0.42,
+   0.03
+  ],
+  "absent": [
+   5,
+   9
+  ],
+  "pass": false
+ },
+ "both: infill - T": {
+  "n": 50,
+  "better": 15,
+  "worse": 11,
+  "tie": 24,
+  "mean": 0.06,
+  "ci95": [
+   -0.24,
+   0.34
+  ],
+  "absent": [
+   3,
+   3
+  ],
+  "pass": false
+ },
+ "both: infill+ - T": {
+  "n": 80,
+  "better": 24,
+  "worse": 25,
+  "tie": 31,
+  "mean": 0.0,
+  "ci95": [
+   -0.24,
+   0.24
+  ],
+  "absent": [
+   4,
+   3
+  ],
+  "pass": false
+ },
+ "both: rewrite - T": {
+  "n": 92,
+  "better": 28,
+  "worse": 36,
+  "tie": 28,
+  "mean": -0.2,
+  "ci95": [
+   -0.42,
+   0.03
+  ],
+  "absent": [
+   5,
+   9
+  ],
+  "pass": false
+ }
+}

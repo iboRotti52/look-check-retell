@@ -37,3 +37,40 @@ annotation/pilot/annotate.html
 annotation/**/annotate.html
 annotation/**/key.json
 results/lcr4_witness_rewrite_attempt.json
+
+# Colab upload packages (rebuilt by hand, contain cached records)
+output/colab_retell/
+output/demo/
+output/judge/
+explore/combined/out/
+
+# talk: dataset pictures and node modules
+output/slides/
+
+# Everything a script writes: sealed test archives, backups, judge sheets with dataset pictures, model answers. Only the old report PDFs stay.
+output/*
+!output/pdf/
+explore/**/*.npy
+explore/zoom/out/
+results/logs/demo_*.log
+results/logs/retell_records_validation.log
+
+# The final report's example figure and PDF show dataset pictures (regenerate: scripts/63_report_examples.py, make)
+report/final/examples.*
+report/final/*.pdf
+report/final/*.aux
+report/final/*.bbl
+report/final/*.blg
+report/final/*.log
+report/final/*.out
+report/progress1/*.log
+report/progress1/*.aux
+report/progress1/*.out
+report/progress1/*.bbl
+report/progress1/*.blg
+
+# blind keys of the AI judge rounds, stray archives, figures with dataset pictures
+explore/**/*key.json
+explore/**/*.tgz
+report/final/figures/examples.pdf
+report/final/figures/look_check.pdf

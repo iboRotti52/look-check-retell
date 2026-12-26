@@ -88,7 +88,7 @@ class SamBoxes:
     """Lazy SAM; image embedding reused for every claim's peak in that image."""
     def __init__(self, dev=None):
         from transformers import SamModel, SamProcessor
-        self.dev = dev or torch.device('mps' if torch.backends.mps.is_available() else 'cpu')
+        self.dev = dev or config.device()
         self.model = SamModel.from_pretrained('facebook/sam-vit-base', local_files_only=True).to(self.dev).eval()
         self.proc = SamProcessor.from_pretrained('facebook/sam-vit-base', local_files_only=True)
 

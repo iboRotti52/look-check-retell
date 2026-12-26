@@ -1,0 +1,61 @@
+{
+ "own": {
+  "LCR vs B0": {
+   "different": 126,
+   "better": 83,
+   "worse": 18,
+   "tie": 25,
+   "score": [
+    0.81,
+    0.556,
+    1.057
+   ],
+   "absent": [
+    67,
+    12
+   ],
+   "broken": [
+    1,
+    2
+   ]
+  },
+  "rerank vs B0": {
+   "different": 125,
+   "better": 75,
+   "worse": 24,
+   "tie": 26,
+   "score": [
+    0.696,
+    0.446,
+    0.953
+   ],
+   "absent": [
+    66,
+    13
+   ],
+   "broken": [
+    1,
+    1
+   ]
+  },
+  "LCR vs rerank": {
+   "different": 126,
+   "better": 53,
+   "worse": 42,
+   "tie": 31,
+   "score": [
+    0.119,
+    -0.143,
+    0.376
+   ],
+   "absent": [
+    14,
+    12
+   ],
+   "broken": [
+    1,
+    2
+   ]
+  }
+ }
+}

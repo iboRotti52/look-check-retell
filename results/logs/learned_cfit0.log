@@ -1,0 +1,6 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 22012.34it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights:  89%|████████▉ | 372/418 [00:00<00:00, 3705.38it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 3709.39it/s]
+cand_cocofit0 0 / 511 17
+cand_cocofit0 400 / 511 1092
+cand_cocofit0 1371 claims 82 wrong

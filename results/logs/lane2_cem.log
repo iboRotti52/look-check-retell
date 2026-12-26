@@ -1,0 +1,25 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 17467.80it/s]
+init identical to drafts: True
+/content/job/scripts/06_train_retell.py:281: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  cem_run.append((float(cem), float(gap), len(cf)))
+ep 0 step 100/1110 loss 1.912 1.1 min
+ep 0 step 200/1110 loss 1.902 2.5 min
+ep 0 step 300/1110 loss 1.892 3.9 min
+epoch 1 {'epoch': 1, 'train_loss': 1.9039928094760792, 'cem_loss': 0.23053241586847534, 'cem_gap_nats': 1.6229181269676922, 'cem_per_batch': 15.94054054054054}
+ep 1 step 400/1110 loss 1.885 5.4 min
+ep 1 step 500/1110 loss 1.859 7.2 min
+ep 1 step 600/1110 loss 1.855 8.7 min
+ep 1 step 700/1110 loss 1.863 10.5 min
+epoch 2 {'epoch': 2, 'train_loss': 1.8612360815744142, 'cem_loss': 0.024786289000051486, 'cem_gap_nats': 2.5176312324163077, 'cem_per_batch': 15.972972972972974}
+ep 2 step 800/1110 loss 1.822 12.5 min
+ep 2 step 900/1110 loss 1.842 14.5 min
+ep 2 step 1000/1110 loss 1.819 16.6 min
+ep 2 step 1100/1110 loss 1.815 18.0 min
+epoch 3 {'epoch': 3, 'train_loss': 1.8247621210845741, 'cem_loss': 0.017310223106736935, 'cem_gap_nats': 2.566459646740475, 'cem_per_batch': 15.913513513513514}
+real {'BLEU-4': 33.825361759168636, 'CIDEr': 0.984296029570366, 'RUOR': 16.519374575118967, 'claims': 1471, 'claims_per_image': 2.3165354330708663, 'changed_captions': 79.37007874015748, 'n_contradicted': 50, 'contradicted_claim_retained': 34.0, 'alternative_adopted': 12.0, 'supported_claim_retained': 84.72222222222223, 'ref_supported_retained': 90.21035598705501, 'ref_unsupported_retained': 58.99581589958159}
+masked {'BLEU-4': 34.30783211645616, 'CIDEr': 1.003491384777211, 'RUOR': 17.298735861610112, 'claims': 1503, 'claims_per_image': 2.366929133858268, 'changed_captions': 73.38582677165354, 'n_contradicted': 50, 'contradicted_claim_retained': 68.0, 'alternative_adopted': 12.0, 'supported_claim_retained': 85.71428571428571, 'ref_supported_retained': 91.99029126213593, 'ref_unsupported_retained': 64.43514644351464}
+false {'BLEU-4': 33.43429511727681, 'CIDEr': 0.9795114988504499, 'RUOR': 16.461748633879782, 'claims': 1464, 'claims_per_image': 2.305511811023622, 'changed_captions': 79.21259842519684, 'n_contradicted': 50, 'contradicted_claim_retained': 20.0, 'alternative_adopted': 12.0, 'supported_claim_retained': 84.72222222222223, 'ref_supported_retained': 89.80582524271844, 'ref_unsupported_retained': 58.15899581589958}
+reverse {'BLEU-4': 12.668302077224022, 'CIDEr': 0.34781839574821194, 'RUOR': 12.129380053908356, 'claims': 742, 'claims_per_image': 1.168503937007874, 'changed_captions': 95.59055118110236, 'n_contradicted': 50, 'contradicted_claim_retained': 32.0, 'alternative_adopted': 4.0, 'supported_claim_retained': 23.41269841269841, 'ref_supported_retained': 47.41100323624595, 'ref_unsupported_retained': 15.481171548117155}
+sensitivity {'masked': 32.91338582677165, 'false': 3.3070866141732282, 'reverse': 83.14960629921259}

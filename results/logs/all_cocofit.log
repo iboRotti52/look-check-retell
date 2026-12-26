@@ -1,0 +1,39 @@
+19:57:04 +0 min  shard 0: features, records, signals
+name, memory.total [MiB]
+NVIDIA L4, 23034 MiB
+split: fit | shards: 0 | trained pathways: none
+19:57:06 +0 min  prepare
+fit 3000 images; 1289 also in Visual Genome; 685 in LVIS v1 validation; 392 outside VG and in LVIS validation; 31 without instance annotations
+19:57:49 +0 min  features
+20:03:47 +6 min  records
+20:11:45 +14 min  signals
+20:12:48 +15 min  PREP DONE
+20:12:48 +15 min  shard 0: samples
+20:18:29 +21 min  shard 0: VQA witness
+20:20:33 +23 min  shard 0 DONE
+20:20:33 +23 min  shard 1: features, records, signals
+name, memory.total [MiB]
+NVIDIA L4, 23034 MiB
+split: fit | shards: 1 | trained pathways: none
+20:20:35 +0 min  prepare
+fit 3000 images; 1289 also in Visual Genome; 685 in LVIS v1 validation; 392 outside VG and in LVIS validation; 31 without instance annotations
+20:21:18 +0 min  features
+20:27:07 +6 min  records
+20:31:45 +11 min  signals
+20:32:22 +11 min  PREP DONE
+20:32:22 +35 min  shard 1: samples
+20:36:53 +39 min  shard 1: VQA witness
+20:38:42 +41 min  shard 1 DONE
+20:38:42 +41 min  shard 2: features, records, signals
+name, memory.total [MiB]
+NVIDIA L4, 23034 MiB
+split: fit | shards: 2 | trained pathways: none
+20:38:44 +0 min  prepare
+fit 3000 images; 1289 also in Visual Genome; 685 in LVIS v1 validation; 392 outside VG and in LVIS validation; 31 without instance annotations
+20:39:28 +0 min  features
+20:45:17 +6 min  records
+20:52:23 +13 min  signals
+20:53:07 +14 min  PREP DONE
+20:53:07 +56 min  shard 2: samples
+20:58:28 +61 min  shard 2: VQA witness
+20:59:55 +62 min  shard 2 DONE

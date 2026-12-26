@@ -1,0 +1,27 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 13728.22it/s]
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 5494.09it/s]
+cocofit0 959 captions, 35 with a doubted action
+cocofit0 0 / 35
+cocofit0 20 / 35
+cocofit0 done: {'swap': 33, 'tell': 30, 'own': 35}
+cocofit1 949 captions, 26 with a doubted action
+cocofit1 0 / 26
+cocofit1 20 / 26
+cocofit1 done: {'swap': 25, 'tell': 24, 'own': 25}
+cocofit2 959 captions, 33 with a doubted action
+cocofit2 0 / 33
+cocofit2 20 / 33
+cocofit2 done: {'swap': 32, 'tell': 31, 'own': 33}
+cocofit0-n1 923 captions, 64 with a doubted action
+cocofit0-n1 0 / 64
+cocofit0-n1 20 / 64
+cocofit0-n1 40 / 64
+cocofit0-n1 60 / 64
+cocofit0-n1 done: {'swap': 63, 'tell': 57, 'own': 64}
+cocofit0-n2 886 captions, 78 with a doubted action
+cocofit0-n2 0 / 78
+cocofit0-n2 20 / 78
+cocofit0-n2 40 / 78
+cocofit0-n2 60 / 78
+cocofit0-n2 done: {'swap': 76, 'tell': 70, 'own': 78}

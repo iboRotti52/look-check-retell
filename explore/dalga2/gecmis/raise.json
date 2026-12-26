@@ -1,0 +1,36 @@
+{
+ "beam": {
+  "band": 16,
+  "wrong": 9,
+  "changed": 16,
+  "out_wrong": 9,
+  "out_right": 6,
+  "in_wrong": 0,
+  "in_right": 3,
+  "changed_wrong": 9,
+  "U": [
+   0.3,
+   [
+    -0.15,
+    0.75
+   ]
+  ]
+ },
+ "GIT": {
+  "band": 21,
+  "wrong": 12,
+  "changed": 21,
+  "out_wrong": 12,
+  "out_right": 10,
+  "in_wrong": 0,
+  "in_right": 6,
+  "changed_wrong": 12,
+  "U": [
+   0.4,
+   [
+    -0.2,
+    1.0
+   ]
+  ]
+ }
+}

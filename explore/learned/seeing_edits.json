@@ -1,0 +1,391 @@
+{
+ "fit": {
+  "beam|today": {
+   "U": 1.167,
+   "changed": 57,
+   "removed": [
+    42,
+    18
+   ],
+   "added": [
+    6,
+    17
+   ],
+   "CHAIR_i": 3.22,
+   "CIDEr": 1.0215
+  },
+  "beam|eye": {
+   "U": 4.033,
+   "changed": 132,
+   "removed": [
+    113,
+    27
+   ],
+   "added": [
+    3,
+    38
+   ],
+   "CHAIR_i": 1.52,
+   "CIDEr": 1.0287
+  },
+  "beam|loop": {
+   "U": 4.2,
+   "changed": 132,
+   "removed": [
+    115,
+    26
+   ],
+   "added": [
+    2,
+    39
+   ],
+   "CHAIR_i": 1.45,
+   "CIDEr": 1.0291
+  },
+  "beam|trained": {
+   "U": 3.667,
+   "changed": 132,
+   "removed": [
+    115,
+    30
+   ],
+   "added": [
+    2,
+    27
+   ],
+   "CHAIR_i": 1.46,
+   "CIDEr": 1.0267
+  },
+  "beam|loop - trained": [
+   0.533,
+   0.233,
+   0.867
+  ],
+  "n1|today": {
+   "U": 3.067,
+   "changed": 125,
+   "removed": [
+    94,
+    41
+   ],
+   "added": [
+    8,
+    47
+   ],
+   "CHAIR_i": 5.6,
+   "CIDEr": 0.633
+  },
+  "n1|eye": {
+   "U": 8.533,
+   "changed": 244,
+   "removed": [
+    226,
+    49
+   ],
+   "added": [
+    15,
+    94
+   ],
+   "CHAIR_i": 2.65,
+   "CIDEr": 0.6481
+  },
+  "n1|loop": {
+   "U": 9.033,
+   "changed": 244,
+   "removed": [
+    231,
+    49
+   ],
+   "added": [
+    5,
+    94
+   ],
+   "CHAIR_i": 2.3,
+   "CIDEr": 0.6502
+  },
+  "n2|today": {
+   "U": 4.967,
+   "changed": 174,
+   "removed": [
+    141,
+    66
+   ],
+   "added": [
+    8,
+    82
+   ],
+   "CHAIR_i": 6.94,
+   "CIDEr": 0.4199
+  },
+  "n2|eye": {
+   "U": 12.6,
+   "changed": 354,
+   "removed": [
+    324,
+    92
+   ],
+   "added": [
+    15,
+    161
+   ],
+   "CHAIR_i": 2.46,
+   "CIDEr": 0.4489
+  },
+  "n2|loop": {
+   "U": 13.167,
+   "changed": 354,
+   "removed": [
+    333,
+    93
+   ],
+   "added": [
+    6,
+    161
+   ],
+   "CHAIR_i": 2.01,
+   "CIDEr": 0.4517
+  },
+  "differences": {
+   "eye - today": [
+    5.322,
+    4.522,
+    6.156
+   ],
+   "loop - today": [
+    5.733,
+    4.889,
+    6.633
+   ],
+   "loop - eye": [
+    0.411,
+    0.2,
+    0.644
+   ]
+  }
+ },
+ "dev": {
+  "beam|today": {
+   "U": 1.4,
+   "changed": 38,
+   "removed": [
+    30,
+    10
+   ],
+   "added": [
+    3,
+    11
+   ],
+   "CHAIR_i": 3.18,
+   "CIDEr": 1.0373
+  },
+  "beam|eye": {
+   "U": 3.2,
+   "changed": 86,
+   "removed": [
+    69,
+    25
+   ],
+   "added": [
+    6,
+    26
+   ],
+   "CHAIR_i": 1.98,
+   "CIDEr": 1.0385
+  },
+  "beam|loop": {
+   "U": 3.65,
+   "changed": 86,
+   "removed": [
+    70,
+    25
+   ],
+   "added": [
+    1,
+    29
+   ],
+   "CHAIR_i": 1.74,
+   "CIDEr": 1.0392
+  },
+  "beam|trained": {
+   "U": 3.3,
+   "changed": 87,
+   "removed": [
+    71,
+    29
+   ],
+   "added": [
+    0,
+    24
+   ],
+   "CHAIR_i": 1.67,
+   "CIDEr": 1.0356
+  },
+  "beam|loop - trained": [
+   0.35,
+   0.05,
+   0.7
+  ],
+  "git|today": {
+   "U": 1.65,
+   "changed": 72,
+   "removed": [
+    45,
+    31
+   ],
+   "added": [
+    9,
+    28
+   ],
+   "CHAIR_i": 2.3,
+   "CIDEr": 1.2828
+  },
+  "git|eye": {
+   "U": 3.5,
+   "changed": 77,
+   "removed": [
+    63,
+    21
+   ],
+   "added": [
+    5,
+    33
+   ],
+   "CHAIR_i": 1.57,
+   "CIDEr": 1.2894
+  },
+  "git|loop": {
+   "U": 3.75,
+   "changed": 77,
+   "removed": [
+    64,
+    22
+   ],
+   "added": [
+    0,
+    33
+   ],
+   "CHAIR_i": 1.37,
+   "CIDEr": 1.2901
+  },
+  "git|trained": {
+   "U": 3.2,
+   "changed": 77,
+   "removed": [
+    64,
+    22
+   ],
+   "added": [
+    0,
+    22
+   ],
+   "CHAIR_i": 1.38,
+   "CIDEr": 1.2872
+  },
+  "git|loop - trained": [
+   0.55,
+   0.25,
+   0.9
+  ],
+  "n1|today": {
+   "U": 2.85,
+   "changed": 66,
+   "removed": [
+    53,
+    21
+   ],
+   "added": [
+    5,
+    30
+   ],
+   "CHAIR_i": 5.08,
+   "CIDEr": 0.654
+  },
+  "n1|eye": {
+   "U": 6.95,
+   "changed": 150,
+   "removed": [
+    131,
+    43
+   ],
+   "added": [
+    10,
+    61
+   ],
+   "CHAIR_i": 2.58,
+   "CIDEr": 0.6729
+  },
+  "n1|loop": {
+   "U": 7.55,
+   "changed": 150,
+   "removed": [
+    137,
+    41
+   ],
+   "added": [
+    4,
+    59
+   ],
+   "CHAIR_i": 2.13,
+   "CIDEr": 0.6738
+  },
+  "n2|today": {
+   "U": 5.35,
+   "changed": 110,
+   "removed": [
+    96,
+    29
+   ],
+   "added": [
+    7,
+    47
+   ],
+   "CHAIR_i": 7.24,
+   "CIDEr": 0.4281
+  },
+  "n2|eye": {
+   "U": 12.85,
+   "changed": 216,
+   "removed": [
+    208,
+    43
+   ],
+   "added": [
+    10,
+    102
+   ],
+   "CHAIR_i": 3.22,
+   "CIDEr": 0.4548
+  },
+  "n2|loop": {
+   "U": 13.65,
+   "changed": 216,
+   "removed": [
+    217,
+    43
+   ],
+   "added": [
+    3,
+    102
+   ],
+   "CHAIR_i": 2.59,
+   "CIDEr": 0.4586
+  },
+  "differences": {
+   "eye - today": [
+    3.812,
+    3.05,
+    4.575
+   ],
+   "loop - today": [
+    4.338,
+    3.512,
+    5.15
+   ],
+   "loop - eye": [
+    0.525,
+    0.238,
+    0.825
+   ]
+  }
+ }
+}

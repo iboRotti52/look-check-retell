@@ -1,0 +1,882 @@
+{
+ "unsupported_by_four_references": {
+  "note": "share of object words that none of four references names",
+  "human_caption": 13.964474678760393,
+  "our_draft": 17.79049295774648,
+  "captions_flagged": {
+   "human": 26.0,
+   "draft": 35.42
+  },
+  "draft_against_all_five": 15.80105633802817
+ },
+ "flags_vs_claude_absent_changed_captions": {
+  "our model, B0": {
+   "vocabulary": {
+    "n": 59,
+    "wrong": 20,
+    "flagged": 29,
+    "hit": 15,
+    "precision": 51.7,
+    "recall": 75.0
+   },
+   "vocabulary_things": {
+    "n": 59,
+    "wrong": 20,
+    "flagged": 26,
+    "hit": 14,
+    "precision": 53.8,
+    "recall": 70.0
+   },
+   "coco80": {
+    "n": 59,
+    "wrong": 20,
+    "flagged": 20,
+    "hit": 16,
+    "precision": 80.0,
+    "recall": 80.0
+   },
+   "entities_box": {
+    "n": 59,
+    "wrong": 20,
+    "flagged": 33,
+    "hit": 15,
+    "precision": 45.5,
+    "recall": 75.0
+   },
+   "entities_other_name": {
+    "n": 59,
+    "wrong": 20,
+    "flagged": 8,
+    "hit": 5,
+    "precision": 62.5,
+    "recall": 25.0
+   }
+  },
+  "our model, LCR": {
+   "vocabulary": {
+    "n": 59,
+    "wrong": 9,
+    "flagged": 22,
+    "hit": 4,
+    "precision": 18.2,
+    "recall": 44.4
+   },
+   "vocabulary_things": {
+    "n": 59,
+    "wrong": 9,
+    "flagged": 18,
+    "hit": 4,
+    "precision": 22.2,
+    "recall": 44.4
+   },
+   "coco80": {
+    "n": 59,
+    "wrong": 9,
+    "flagged": 5,
+    "hit": 1,
+    "precision": 20.0,
+    "recall": 11.1
+   },
+   "entities_box": {
+    "n": 59,
+    "wrong": 9,
+    "flagged": 26,
+    "hit": 4,
+    "precision": 15.4,
+    "recall": 44.4
+   }
+  },
+  "GIT, B0": {
+   "vocabulary": {
+    "n": 142,
+    "wrong": 84,
+    "flagged": 92,
+    "hit": 75,
+    "precision": 81.5,
+    "recall": 89.3
+   },
+   "vocabulary_things": {
+    "n": 142,
+    "wrong": 84,
+    "flagged": 83,
+    "hit": 71,
+    "precision": 85.5,
+    "recall": 84.5
+   },
+   "coco80": {
+    "n": 142,
+    "wrong": 84,
+    "flagged": 91,
+    "hit": 80,
+    "precision": 87.9,
+    "recall": 95.2
+   },
+   "entities_box": {
+    "n": 142,
+    "wrong": 84,
+    "flagged": 96,
+    "hit": 75,
+    "precision": 78.1,
+    "recall": 89.3
+   }
+  },
+  "GIT, LCR": {
+   "vocabulary": {
+    "n": 142,
+    "wrong": 12,
+    "flagged": 33,
+    "hit": 6,
+    "precision": 18.2,
+    "recall": 50.0
+   },
+   "vocabulary_things": {
+    "n": 142,
+    "wrong": 12,
+    "flagged": 23,
+    "hit": 6,
+    "precision": 26.1,
+    "recall": 50.0
+   },
+   "coco80": {
+    "n": 142,
+    "wrong": 12,
+    "flagged": 2,
+    "hit": 1,
+    "precision": 50.0,
+    "recall": 8.3
+   },
+   "entities_box": {
+    "n": 142,
+    "wrong": 12,
+    "flagged": 42,
+    "hit": 6,
+    "precision": 14.3,
+    "recall": 50.0
+   }
+  }
+ },
+ "flags_vs_astra": {
+  "random drafts": {
+   "object": {
+    "vocabulary": {
+     "n": 144,
+     "wrong": 10,
+     "flagged": 42,
+     "hit": 6,
+     "precision": 14.3,
+     "recall": 60.0
+    },
+    "vocabulary_things": {
+     "n": 144,
+     "wrong": 10,
+     "flagged": 27,
+     "hit": 5,
+     "precision": 18.5,
+     "recall": 50.0
+    },
+    "coco80": {
+     "n": 144,
+     "wrong": 10,
+     "flagged": 3,
+     "hit": 1,
+     "precision": 33.3,
+     "recall": 10.0
+    },
+    "entities_box": {
+     "n": 144,
+     "wrong": 10,
+     "flagged": 56,
+     "hit": 7,
+     "precision": 12.5,
+     "recall": 70.0
+    },
+    "entities_other_name": {
+     "n": 144,
+     "wrong": 10,
+     "flagged": 12,
+     "hit": 2,
+     "precision": 16.7,
+     "recall": 20.0
+    }
+   },
+   "count": {
+    "text": {
+     "n": 144,
+     "wrong": 8,
+     "flagged": 4,
+     "hit": 2,
+     "precision": 50.0,
+     "recall": 25.0
+    },
+    "human_boxes": {
+     "n": 144,
+     "wrong": 8,
+     "flagged": 5,
+     "hit": 3,
+     "precision": 60.0,
+     "recall": 37.5
+    }
+   }
+  },
+  "all 200 drafts": {
+   "object": {
+    "vocabulary": {
+     "n": 200,
+     "wrong": 28,
+     "flagged": 71,
+     "hit": 20,
+     "precision": 28.2,
+     "recall": 71.4
+    },
+    "vocabulary_things": {
+     "n": 200,
+     "wrong": 28,
+     "flagged": 53,
+     "hit": 18,
+     "precision": 34.0,
+     "recall": 64.3
+    },
+    "coco80": {
+     "n": 200,
+     "wrong": 28,
+     "flagged": 23,
+     "hit": 16,
+     "precision": 69.6,
+     "recall": 57.1
+    },
+    "entities_box": {
+     "n": 200,
+     "wrong": 28,
+     "flagged": 89,
+     "hit": 21,
+     "precision": 23.6,
+     "recall": 75.0
+    },
+    "entities_other_name": {
+     "n": 200,
+     "wrong": 28,
+     "flagged": 20,
+     "hit": 7,
+     "precision": 35.0,
+     "recall": 25.0
+    }
+   },
+   "count": {
+    "text": {
+     "n": 200,
+     "wrong": 10,
+     "flagged": 7,
+     "hit": 3,
+     "precision": 42.9,
+     "recall": 30.0
+    },
+    "human_boxes": {
+     "n": 200,
+     "wrong": 10,
+     "flagged": 10,
+     "hit": 3,
+     "precision": 30.0,
+     "recall": 30.0
+    }
+   }
+  }
+ },
+ "accused_but_right": [
+  {
+   "id": "validation_0042",
+   "draft": "two children play with a toy in front of a house",
+   "words": [
+    "house",
+    "toy"
+   ]
+  },
+  {
+   "id": "validation_0703",
+   "draft": "a brown dog is playing with a toy in its mouth",
+   "words": [
+    "toy"
+   ]
+  },
+  {
+   "id": "validation_0098",
+   "draft": "a woman is playing with a dog on the floor",
+   "words": [
+    "floor"
+   ]
+  },
+  {
+   "id": "validation_0200",
+   "draft": "a hockey player in a red jersey is standing in front of the goal",
+   "words": [
+    "shirt"
+   ]
+  },
+  {
+   "id": "validation_0336",
+   "draft": "a woman in a purple shirt and blue shorts is jogging down the road",
+   "words": [
+    "shirt"
+   ]
+  },
+  {
+   "id": "validation_0319",
+   "draft": "three girls look at a view of a city from a pier",
+   "words": [
+    "dock"
+   ]
+  },
+  {
+   "id": "validation_0106",
+   "draft": "a group of people holding up a banner in the middle of a crowded street",
+   "words": [
+    "street"
+   ]
+  },
+  {
+   "id": "validation_0062",
+   "draft": "a man in a black hat is writing on a piece of paper",
+   "words": [
+    "hat"
+   ]
+  },
+  {
+   "id": "validation_0947",
+   "draft": "a man on a bike is doing a trick on a ramp",
+   "words": [
+    "ramp"
+   ]
+  },
+  {
+   "id": "validation_0343",
+   "draft": "a man in an orange jersey is shooting a basketball",
+   "words": [
+    "shirt"
+   ]
+  },
+  {
+   "id": "validation_0834",
+   "draft": "a boy in a blue suit is jumping a bicycle",
+   "words": [
+    "suit"
+   ]
+  },
+  {
+   "id": "validation_0308",
+   "draft": "a boy in a red bathing suit is standing on top of a wooden structure",
+   "words": [
+    "suit"
+   ]
+  },
+  {
+   "id": "validation_0499",
+   "draft": "a little girl in a red shirt is running through the grass",
+   "words": [
+    "grass"
+   ]
+  },
+  {
+   "id": "validation_0534",
+   "draft": "two brown poodles play on the grass",
+   "words": [
+    "grass"
+   ]
+  },
+  {
+   "id": "validation_0632",
+   "draft": "three children running in a field",
+   "words": [
+    "field"
+   ]
+  },
+  {
+   "id": "validation_0853",
+   "draft": "a woman in an orange jacket is playing with a black dog in a field",
+   "words": [
+    "field"
+   ]
+  },
+  {
+   "id": "validation_0569",
+   "draft": "a woman is riding a bike in front of a tall building",
+   "words": [
+    "building"
+   ]
+  },
+  {
+   "id": "validation_0076",
+   "draft": "a boy in a white shirt is playing with a blue and white soccer ball",
+   "words": [
+    "shirt"
+   ]
+  },
+  {
+   "id": "validation_0889",
+   "draft": "a group of people on a boat in the water",
+   "words": [
+    "water"
+   ]
+  },
+  {
+   "id": "validation_0858",
+   "draft": "a blue and white race car is driving on a gravel road",
+   "words": [
+    "street"
+   ]
+  },
+  {
+   "id": "validation_0371",
+   "draft": "a little girl is eating ice cream",
+   "words": [
+    "ice"
+   ]
+  },
+  {
+   "id": "validation_0663",
+   "draft": "a woman in jeans and a brown jacket is walking by the water",
+   "words": [
+    "jacket",
+    "pants"
+   ]
+  },
+  {
+   "id": "validation_0430",
+   "draft": "a man in a white shirt and black shorts is being pulled through the air by a rope",
+   "words": [
+    "rope",
+    "shirt",
+    "shorts"
+   ]
+  },
+  {
+   "id": "validation_0173",
+   "draft": "a white dog is running on a dirt path",
+   "words": [
+    "path"
+   ]
+  },
+  {
+   "id": "validation_0827",
+   "draft": "a little girl in a pink shirt and red and white striped skirt runs on the beach",
+   "words": [
+    "shirt"
+   ]
+  },
+  {
+   "id": "validation_0642",
+   "draft": "a man in a white shirt and a woman in a red shirt sitting on a wooden bench",
+   "words": [
+    "shirt"
+   ]
+  },
+  {
+   "id": "validation_0839",
+   "draft": "a little girl in a red shirt is running on the beach",
+   "words": [
+    "shirt"
+   ]
+  },
+  {
+   "id": "validation_0773",
+   "draft": "a young boy wearing glasses sits on the floor",
+   "words": [
+    "floor"
+   ]
+  },
+  {
+   "id": "validation_0742",
+   "draft": "a brown and black dog is carrying a toy in its mouth",
+   "words": [
+    "toy"
+   ]
+  },
+  {
+   "id": "validation_0350",
+   "draft": "a woman in a white shirt and khaki pants is running on a rocky path",
+   "words": [
+    "pants"
+   ]
+  },
+  {
+   "id": "validation_0769",
+   "draft": "a white dog in a red and white jacket is running on a track",
+   "words": [
+    "track"
+   ]
+  },
+  {
+   "id": "validation_0735",
+   "draft": "two dogs play with a tennis ball in a field",
+   "words": [
+    "field"
+   ]
+  },
+  {
+   "id": "validation_0665",
+   "draft": "two dogs stand in the snow",
+   "words": [
+    "snow"
+   ]
+  },
+  {
+   "id": "validation_0574",
+   "draft": "a man in red pants and a black jacket is skiing down a snowy hill",
+   "words": [
+    "jacket",
+    "mountain"
+   ]
+  },
+  {
+   "id": "validation_0873",
+   "draft": "a man in a black coat is riding a skateboard",
+   "words": [
+    "jacket"
+   ]
+  },
+  {
+   "id": "validation_0395",
+   "draft": "four white dogs jumping over a red fence",
+   "words": [
+    "fence"
+   ]
+  }
+ ],
+ "count_flags_all_drafts": {
+  "B0": {
+   "text": 66,
+   "human_boxes": 95
+  },
+  "LCR": {
+   "text": 66,
+   "human_boxes": 95
+  }
+ },
+ "entities": {
+  "images": 1000,
+  "classes_said": 4101,
+  "classes_with_box": 3500,
+  "boxed_but_not_said": 4,
+  "said_without_box": 605
+ },
+ "metric_direction_vs_judge": {
+  "our model": {
+   "CIDEr": {
+    "decided": 40,
+    "same_direction": 23,
+    "opposite": 16,
+    "no_change": 1,
+    "recall_of_worse": [
+     3,
+     7
+    ]
+   },
+   "BLEU4": {
+    "decided": 40,
+    "same_direction": 22,
+    "opposite": 16,
+    "no_change": 2,
+    "recall_of_worse": [
+     3,
+     7
+    ]
+   },
+   "ROUGE": {
+    "decided": 40,
+    "same_direction": 17,
+    "opposite": 18,
+    "no_change": 5,
+    "recall_of_worse": [
+     3,
+     7
+    ]
+   },
+   "minus_unsupported": {
+    "decided": 40,
+    "same_direction": 12,
+    "opposite": 4,
+    "no_change": 24,
+    "recall_of_worse": [
+     1,
+     7
+    ]
+   }
+  },
+  "GIT": {
+   "CIDEr": {
+    "decided": 121,
+    "same_direction": 105,
+    "opposite": 16,
+    "no_change": 0,
+    "recall_of_worse": [
+     10,
+     15
+    ]
+   },
+   "BLEU4": {
+    "decided": 121,
+    "same_direction": 83,
+    "opposite": 34,
+    "no_change": 4,
+    "recall_of_worse": [
+     6,
+     15
+    ]
+   },
+   "ROUGE": {
+    "decided": 121,
+    "same_direction": 77,
+    "opposite": 36,
+    "no_change": 8,
+    "recall_of_worse": [
+     4,
+     15
+    ]
+   },
+   "minus_unsupported": {
+    "decided": 121,
+    "same_direction": 64,
+    "opposite": 9,
+    "no_change": 48,
+    "recall_of_worse": [
+     2,
+     15
+    ]
+   }
+  },
+  "both": {
+   "CIDEr": {
+    "decided": 161,
+    "same_direction": 128,
+    "opposite": 32,
+    "no_change": 1,
+    "recall_of_worse": [
+     13,
+     22
+    ]
+   },
+   "BLEU4": {
+    "decided": 161,
+    "same_direction": 105,
+    "opposite": 50,
+    "no_change": 6,
+    "recall_of_worse": [
+     9,
+     22
+    ]
+   },
+   "ROUGE": {
+    "decided": 161,
+    "same_direction": 94,
+    "opposite": 54,
+    "no_change": 13,
+    "recall_of_worse": [
+     7,
+     22
+    ]
+   },
+   "minus_unsupported": {
+    "decided": 161,
+    "same_direction": 76,
+    "opposite": 13,
+    "no_change": 72,
+    "recall_of_worse": [
+     3,
+     22
+    ]
+   }
+  }
+ },
+ "quality": {
+  "B0": {
+   "BLEU1": 74.3234446200991,
+   "BLEU4": 32.65180856710099,
+   "ROUGE": 56.47507248667031,
+   "CIDEr": 0.9808057422532312,
+   "CIDEr_minus_draft": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "RUOR": 15.80105633802817,
+   "objects_per_image": 2.272,
+   "COCO80_not_said": 3.753993610223642,
+   "changed": 0,
+   "changed_ids_judged": 0
+  },
+  "LCR": {
+   "BLEU1": 74.58038045504712,
+   "BLEU4": 32.96673503415021,
+   "ROUGE": 56.54854603924153,
+   "CIDEr": 0.9861878249021011,
+   "CIDEr_minus_draft": [
+    0.005382082648869682,
+    -0.001323669697448761,
+    0.012970621109701675
+   ],
+   "RUOR": 15.476190476190476,
+   "objects_per_image": 2.268,
+   "COCO80_not_said": 2.506063055780113,
+   "changed": 59,
+   "changed_ids_judged": 59
+  },
+  "onepool": {
+   "BLEU1": 74.56123973113567,
+   "BLEU4": 33.01123572756044,
+   "ROUGE": 56.51182471854385,
+   "CIDEr": 0.9854428578482681,
+   "CIDEr_minus_draft": [
+    0.004637115595036661,
+    -0.0019897729048379735,
+    0.011955109520155235
+   ],
+   "RUOR": 15.445719329214475,
+   "objects_per_image": 2.266,
+   "COCO80_not_said": 2.506063055780113,
+   "changed": 59,
+   "changed_ids_judged": 59
+  },
+  "elsewhere": {
+   "BLEU1": 74.58939902948165,
+   "BLEU4": 33.012267350515096,
+   "ROUGE": 56.54374796828938,
+   "CIDEr": 0.985688757802342,
+   "CIDEr_minus_draft": [
+    0.004883015549110709,
+    -0.0018958568063424965,
+    0.012428873982080344
+   ],
+   "RUOR": 15.438906043228936,
+   "objects_per_image": 2.267,
+   "COCO80_not_said": 2.506063055780113,
+   "changed": 59,
+   "changed_ids_judged": 59
+  },
+  "no_look": {
+   "BLEU1": 74.56598842635107,
+   "BLEU4": 32.93501829343449,
+   "ROUGE": 56.51419131467039,
+   "CIDEr": 0.9847166860527309,
+   "CIDEr_minus_draft": [
+    0.003910943799499497,
+    -0.0027298250166329593,
+    0.011292855447615942
+   ],
+   "RUOR": 15.445719329214475,
+   "objects_per_image": 2.266,
+   "COCO80_not_said": 2.506063055780113,
+   "changed": 59,
+   "changed_ids_judged": 59
+  },
+  "pool": {
+   "BLEU1": 74.52865409743565,
+   "BLEU4": 32.956173651064006,
+   "ROUGE": 56.501349218006936,
+   "CIDEr": 0.9853843675659193,
+   "CIDEr_minus_draft": [
+    0.00457862531268797,
+    -0.0020178348679974543,
+    0.011934890436657325
+   ],
+   "RUOR": 15.520282186948853,
+   "objects_per_image": 2.268,
+   "COCO80_not_said": 2.506063055780113,
+   "changed": 59,
+   "changed_ids_judged": 59
+  },
+  "cut": {
+   "BLEU1": 74.56900568445862,
+   "BLEU4": 32.96072685105136,
+   "ROUGE": 56.55425853964812,
+   "CIDEr": 0.9854222219030315,
+   "CIDEr_minus_draft": [
+    0.004616479649800261,
+    -0.0016697791922322695,
+    0.011978810650788178
+   ],
+   "RUOR": 15.77092511013216,
+   "objects_per_image": 2.27,
+   "COCO80_not_said": 3.4455128205128207,
+   "changed": 46,
+   "changed_ids_judged": 46
+  },
+  "words": {
+   "BLEU1": 74.49758094528521,
+   "BLEU4": 32.91176781006896,
+   "ROUGE": 56.56595370190362,
+   "CIDEr": 0.9857405538323757,
+   "CIDEr_minus_draft": [
+    0.004934811579144408,
+    -0.0014198302127487199,
+    0.012099793363339072
+   ],
+   "RUOR": 15.919085312225153,
+   "objects_per_image": 2.274,
+   "COCO80_not_said": 3.830806065442937,
+   "changed": 41,
+   "changed_ids_judged": 41
+  },
+  "raw": {
+   "BLEU1": 74.48532836515375,
+   "BLEU4": 32.9248189364067,
+   "ROUGE": 56.53680444491237,
+   "CIDEr": 0.9855180479659513,
+   "CIDEr_minus_draft": [
+    0.004712305712719999,
+    -0.0016162798449788202,
+    0.011933891402899103
+   ],
+   "RUOR": 15.438906043228936,
+   "objects_per_image": 2.267,
+   "COCO80_not_said": 2.506063055780113,
+   "changed": 56,
+   "changed_ids_judged": 56
+  },
+  "rand": {
+   "BLEU1": 74.501583752555,
+   "BLEU4": 32.916514020216994,
+   "ROUGE": 56.528290532467985,
+   "CIDEr": 0.9835509260060026,
+   "CIDEr_minus_draft": [
+    0.0027451837527712655,
+    -0.004149741694787231,
+    0.010407045486563918
+   ],
+   "RUOR": 16.028181417877587,
+   "objects_per_image": 2.271,
+   "COCO80_not_said": 3.852327447833066,
+   "changed": 47,
+   "changed_ids_judged": 41
+  },
+  "no_action": {
+   "BLEU1": 74.50083970889396,
+   "BLEU4": 32.74773142751541,
+   "ROUGE": 56.4694064183374,
+   "CIDEr": 0.9819227902591062,
+   "CIDEr_minus_draft": [
+    0.0011170480058749562,
+    -0.0013267339752095595,
+    0.004101438492101227
+   ],
+   "RUOR": 15.394794883105426,
+   "objects_per_image": 2.267,
+   "COCO80_not_said": 2.4271844660194173,
+   "changed": 21,
+   "changed_ids_judged": 21
+  },
+  "B1": {
+   "BLEU1": 74.30484515948346,
+   "BLEU4": 32.60211075772106,
+   "ROUGE": 56.466134579951365,
+   "CIDEr": 0.9794403913980718,
+   "CIDEr_minus_draft": [
+    -0.0013653508551594888,
+    -0.004604115895702128,
+    0.0014690413499090713
+   ],
+   "RUOR": 15.919085312225153,
+   "objects_per_image": 2.274,
+   "COCO80_not_said": 3.6741214057507987,
+   "changed": 18,
+   "changed_ids_judged": 4
+  }
+ }
+}

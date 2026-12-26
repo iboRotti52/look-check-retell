@@ -1,0 +1,4 @@
+fit 3000 images; 1289 also in Visual Genome; 685 in LVIS v1 validation; 392 outside VG and in LVIS validation; 31 without instance annotations
+3000 images ready in /content/job/data/coco/val2014
+dev 2000 images; 837 also in Visual Genome; 459 in LVIS v1 validation; 277 outside VG and in LVIS validation; 21 without instance annotations
+2000 images ready in /content/job/data/coco/val2014

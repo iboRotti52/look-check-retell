@@ -1,0 +1,385 @@
+{
+ "ridge": 30,
+ "items": [
+  {
+   "n": 1,
+   "key": "validation-git|validation_0742",
+   "gain": -0.096
+  },
+  {
+   "n": 2,
+   "key": "validation-git|validation_0217",
+   "gain": 0.295
+  },
+  {
+   "n": 3,
+   "key": "validation-git|validation_0391",
+   "gain": 0.042
+  },
+  {
+   "n": 4,
+   "key": "validation-git|validation_0979",
+   "gain": -0.177
+  },
+  {
+   "n": 5,
+   "key": "validation-git|validation_0293",
+   "gain": 0.639
+  },
+  {
+   "n": 6,
+   "key": "validation-git|validation_0301",
+   "gain": 0.215
+  },
+  {
+   "n": 7,
+   "key": "validation-git|validation_0346",
+   "gain": 0.359
+  },
+  {
+   "n": 8,
+   "key": "validation-git|validation_0471",
+   "gain": 1.569
+  },
+  {
+   "n": 9,
+   "key": "validation-git|validation_0007",
+   "gain": 0.164
+  },
+  {
+   "n": 10,
+   "key": "validation-git|validation_0520",
+   "gain": 1.385
+  },
+  {
+   "n": 11,
+   "key": "validation-git|validation_0445",
+   "gain": 0.062
+  },
+  {
+   "n": 12,
+   "key": "validation-git|validation_0994",
+   "gain": 0.436
+  },
+  {
+   "n": 13,
+   "key": "validation-git|validation_0425",
+   "gain": 0.117
+  },
+  {
+   "n": 14,
+   "key": "validation-git|validation_0040",
+   "gain": -0.038
+  },
+  {
+   "n": 15,
+   "key": "validation-git|validation_0152",
+   "gain": -0.191
+  },
+  {
+   "n": 16,
+   "key": "validation-git|validation_0241",
+   "gain": 0.22
+  },
+  {
+   "n": 17,
+   "key": "validation|validation_0530",
+   "gain": 0.949
+  },
+  {
+   "n": 18,
+   "key": "validation-git|validation_0769",
+   "gain": 0.685
+  },
+  {
+   "n": 19,
+   "key": "validation-git|validation_0568",
+   "gain": -0.022
+  },
+  {
+   "n": 20,
+   "key": "validation-git|validation_0408",
+   "gain": 1.143
+  },
+  {
+   "n": 21,
+   "key": "validation-git|validation_0375",
+   "gain": 0.333
+  },
+  {
+   "n": 22,
+   "key": "validation-git|validation_0110",
+   "gain": 0.888
+  },
+  {
+   "n": 23,
+   "key": "validation-git|validation_0062",
+   "gain": -0.195
+  },
+  {
+   "n": 24,
+   "key": "validation-git|validation_0070",
+   "gain": 0.507
+  },
+  {
+   "n": 25,
+   "key": "validation-git|validation_0178",
+   "gain": 0.247
+  },
+  {
+   "n": 26,
+   "key": "validation-git|validation_0399",
+   "gain": 0.365
+  },
+  {
+   "n": 27,
+   "key": "validation|validation_0129",
+   "gain": 1.13
+  },
+  {
+   "n": 28,
+   "key": "validation-git|validation_0459",
+   "gain": 0.544
+  },
+  {
+   "n": 29,
+   "key": "validation|validation_0906",
+   "gain": 0.46
+  },
+  {
+   "n": 30,
+   "key": "validation|validation_0780",
+   "gain": 0.7
+  },
+  {
+   "n": 31,
+   "key": "validation-git|validation_0823",
+   "gain": 0.154
+  },
+  {
+   "n": 32,
+   "key": "validation-git|validation_0733",
+   "gain": 0.11
+  },
+  {
+   "n": 33,
+   "key": "validation-git|validation_0268",
+   "gain": 0.638
+  },
+  {
+   "n": 34,
+   "key": "validation-git|validation_0382",
+   "gain": -0.22
+  },
+  {
+   "n": 35,
+   "key": "validation-git|validation_0951",
+   "gain": 0.258
+  },
+  {
+   "n": 36,
+   "key": "validation-git|validation_0619",
+   "gain": 0.856
+  },
+  {
+   "n": 37,
+   "key": "validation-git|validation_0770",
+   "gain": 0.83
+  },
+  {
+   "n": 38,
+   "key": "validation-git|validation_0879",
+   "gain": 1.946
+  },
+  {
+   "n": 39,
+   "key": "validation-git|validation_0028",
+   "gain": 0.963
+  },
+  {
+   "n": 40,
+   "key": "validation-git|validation_0924",
+   "gain": 0.537
+  },
+  {
+   "n": 41,
+   "key": "validation-git|validation_0892",
+   "gain": 0.906
+  },
+  {
+   "n": 42,
+   "key": "validation-git|validation_0134",
+   "gain": -0.477
+  },
+  {
+   "n": 43,
+   "key": "validation-git|validation_0530",
+   "gain": -0.336
+  },
+  {
+   "n": 44,
+   "key": "validation-git|validation_0366",
+   "gain": 0.257
+  },
+  {
+   "n": 45,
+   "key": "validation-git|validation_0906",
+   "gain": -0.184
+  },
+  {
+   "n": 46,
+   "key": "validation-git|validation_0229",
+   "gain": 0.599
+  },
+  {
+   "n": 47,
+   "key": "validation-git|validation_0750",
+   "gain": 0.212
+  },
+  {
+   "n": 48,
+   "key": "validation-git|validation_0523",
+   "gain": 0.282
+  },
+  {
+   "n": 49,
+   "key": "validation-git|validation_0424",
+   "gain": -0.008
+  },
+  {
+   "n": 50,
+   "key": "validation-git|validation_0005",
+   "gain": 0.446
+  },
+  {
+   "n": 51,
+   "key": "validation-git|validation_0114",
+   "gain": 0.467
+  },
+  {
+   "n": 52,
+   "key": "validation-git|validation_0859",
+   "gain": 0.646
+  },
+  {
+   "n": 53,
+   "key": "validation-git|validation_0097",
+   "gain": 0.188
+  },
+  {
+   "n": 54,
+   "key": "validation-git|validation_0278",
+   "gain": 0.1
+  },
+  {
+   "n": 55,
+   "key": "validation-git|validation_0913",
+   "gain": 1.847
+  },
+  {
+   "n": 56,
+   "key": "validation|validation_0725",
+   "gain": 0.879
+  },
+  {
+   "n": 57,
+   "key": "validation-git|validation_0829",
+   "gain": -0.061
+  },
+  {
+   "n": 58,
+   "key": "validation|validation_0948",
+   "gain": -0.561
+  },
+  {
+   "n": 59,
+   "key": "validation-git|validation_0990",
+   "gain": -0.407
+  },
+  {
+   "n": 60,
+   "key": "validation-git|validation_0703",
+   "gain": -0.363
+  },
+  {
+   "n": 61,
+   "key": "validation-git|validation_0088",
+   "gain": 0.387
+  },
+  {
+   "n": 62,
+   "key": "validation-git|validation_0308",
+   "gain": 0.463
+  },
+  {
+   "n": 63,
+   "key": "validation-git|validation_0658",
+   "gain": 0.132
+  },
+  {
+   "n": 64,
+   "key": "validation|validation_0163",
+   "gain": 1.778
+  },
+  {
+   "n": 65,
+   "key": "validation|validation_0829",
+   "gain": 0.222
+  },
+  {
+   "n": 66,
+   "key": "validation-git|validation_0435",
+   "gain": 0.334
+  },
+  {
+   "n": 67,
+   "key": "validation|validation_0217",
+   "gain": 0.336
+  },
+  {
+   "n": 68,
+   "key": "validation-git|validation_0828",
+   "gain": 0.388
+  },
+  {
+   "n": 69,
+   "key": "validation-git|validation_0327",
+   "gain": 0.368
+  },
+  {
+   "n": 70,
+   "key": "validation-git|validation_0337",
+   "gain": -0.271
+  },
+  {
+   "n": 71,
+   "key": "validation-git|validation_0527",
+   "gain": 0.251
+  },
+  {
+   "n": 72,
+   "key": "validation-git|validation_0641",
+   "gain": 0.542
+  },
+  {
+   "n": 73,
+   "key": "validation-git|validation_0126",
+   "gain": -0.001
+  },
+  {
+   "n": 74,
+   "key": "validation-git|validation_0305",
+   "gain": 2.029
+  },
+  {
+   "n": 75,
+   "key": "validation-git|validation_0845",
+   "gain": -0.56
+  },
+  {
+   "n": 76,
+   "key": "validation-git|validation_0341",
+   "gain": 1.208
+  }
+ ]
+}

@@ -7,7 +7,9 @@ Bu dosya her oturumun başında okunur. Kısa tutulur; ayrıntı aşağıdaki do
    `docs/handoff/sohbetler/` (Claude oturum dökümleri). Repo: github.com/iboRotti52/look-check-retell (public);
    büyük veri release `data-v1`, `bash scripts/fetch_data.sh`.
 1. `docs/CALISMA_GUNLUGU.md` — **ne oldu, şu an ne yapıyoruz, sıradaki adım ne.** Her oturumun sonunda güncellenir.
-2. **Güncel tek yöntem: `docs/LCR.md`. Kapsam yalnız Look → Check; Retell kullanıcı kararıyla bekliyor.**
+2. **GÜNCEL (26 Aralık 2026): düz zincir; `README.md` "Son sistem", kararlar `docs/RETELL_S4_PROTOKOL.md`, sıradaki adımlar
+   `docs/BEKLEYEN_ISLER.md`. Aşağıdaki 2–2b ve "Güncel kullanıcı sınırı" tarihseldir. Donan dosyalara (`results/retell_frozen.json`) dokunma.**
+   Tarihsel: `docs/LCR.md`. Kapsam yalnız Look → Check; Retell kullanıcı kararıyla bekliyor.**
    B protokolü `docs/LCR_BIRLESTIRME_PROTOKOL.md`; sonuç `docs/generated/LCR_DEVELOPMENT.md`.
    GPU sınırına devir: `docs/handoff/CLAUDE_LOOK_CHECK_GPU.md`. Ağır modeli kullanıcı Claude'a Colab'da çalıştıracak.
    Look haritası eski v4'ten; küçük kutu filtresi B'de kaldırıldı. Check aynı attention adaylarını aynı donmuş

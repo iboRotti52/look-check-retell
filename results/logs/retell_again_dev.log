@@ -1,0 +1,45 @@
+beam: 2000 images, 29 doubted, 0 without draws
+  A        {'U': 0.85, 'ci95': [0.25, 1.5], 'changed': 26, 'removed': [19, 8], 'added': [0, 6], 'CHAIR_i': 3.51, 'CIDEr': 1.0342, 'words': 10.6}
+  B        {'U': 1.25, 'ci95': [0.55, 2.05], 'changed': 29, 'removed': [21, 10], 'added': [1, 15], 'CHAIR_i': 3.44, 'CIDEr': 1.0342, 'words': 10.6}
+  A+B      {'U': 1.25, 'ci95': [0.55, 2.05], 'changed': 29, 'removed': [21, 10], 'added': [1, 15], 'CHAIR_i': 3.44, 'CIDEr': 1.0342, 'words': 10.6}
+  consistent {'U': 0.8, 'ci95': [0.2, 1.45], 'changed': 29, 'removed': [21, 12], 'added': [0, 7], 'CHAIR_i': 3.42, 'CIDEr': 1.0358, 'words': 10.59}
+  likely   {'U': 0.75, 'ci95': [0.15, 1.4], 'changed': 29, 'removed': [21, 12], 'added': [2, 8], 'CHAIR_i': 3.49, 'CIDEr': 1.036, 'words': 10.59}
+  tlc      {'U': 0.1, 'ci95': [-0.3, 0.5], 'changed': 28, 'removed': [8, 7], 'added': [3, 4], 'CHAIR_i': 4.02, 'CIDEr': 1.0298, 'words': 10.63}
+  random   {'U': 0.35, 'ci95': [-0.3, 1.0], 'changed': 29, 'removed': [13, 14], 'added': [2, 10], 'CHAIR_i': 3.75, 'CIDEr': 1.0327, 'words': 10.61}
+  primary  {'U': 0.75, 'ci95': [0.25, 1.3], 'changed': 14, 'removed': [12, 2], 'added': [0, 5], 'CHAIR_i': 3.74, 'CIDEr': 1.0354, 'words': 10.61}
+  cascade  {'U': 0.95, 'ci95': [0.3, 1.65], 'changed': 29, 'removed': [21, 10], 'added': [0, 8], 'CHAIR_i': 3.41, 'CIDEr': 1.0366, 'words': 10.6}
+git: 2000 images, 53 doubted, 0 without draws
+  A        {'U': 0.0, 'ci95': [0.0, 0.0], 'changed': 0, 'removed': [0, 0], 'added': [0, 0], 'CHAIR_i': 3.45, 'CIDEr': 1.2841, 'words': 9.66}
+  B        {'U': 1.45, 'ci95': [0.5, 2.5], 'changed': 41, 'removed': [28, 19], 'added': [5, 25], 'CHAIR_i': 2.71, 'CIDEr': 1.2826, 'words': 9.68}
+  A+B      {'U': 1.45, 'ci95': [0.5, 2.5], 'changed': 41, 'removed': [28, 19], 'added': [5, 25], 'CHAIR_i': 2.71, 'CIDEr': 1.2826, 'words': 9.68}
+  consistent {'U': 1.4, 'ci95': [0.45, 2.45], 'changed': 53, 'removed': [37, 26], 'added': [3, 20], 'CHAIR_i': 2.36, 'CIDEr': 1.2827, 'words': 9.67}
+  likely   {'U': 1.3, 'ci95': [0.35, 2.35], 'changed': 53, 'removed': [37, 25], 'added': [6, 20], 'CHAIR_i': 2.46, 'CIDEr': 1.2824, 'words': 9.67}
+  tlc      {'U': 0.75, 'ci95': [-0.2, 1.75], 'changed': 53, 'removed': [31, 24], 'added': [11, 19], 'CHAIR_i': 2.81, 'CIDEr': 1.2725, 'words': 9.71}
+  random   {'U': 0.85, 'ci95': [-0.1, 1.8], 'changed': 53, 'removed': [35, 30], 'added': [7, 19], 'CHAIR_i': 2.6, 'CIDEr': 1.274, 'words': 9.69}
+  primary  {'U': 1.65, 'ci95': [0.75, 2.65], 'changed': 43, 'removed': [32, 14], 'added': [4, 19], 'CHAIR_i': 2.55, 'CIDEr': 1.2849, 'words': 9.67}
+  cascade  {'U': 1.7, 'ci95': [0.7, 2.8], 'changed': 53, 'removed': [36, 21], 'added': [4, 23], 'CHAIR_i': 2.42, 'CIDEr': 1.2837, 'words': 9.66}
+n1: 2000 images, 55 doubted, 0 without draws
+  A        {'U': 0.0, 'ci95': [0.0, 0.0], 'changed': 0, 'removed': [0, 0], 'added': [0, 0], 'CHAIR_i': 6.71, 'CIDEr': 0.6441, 'words': 11.13}
+  B        {'U': 2.8, 'ci95': [1.6, 4.05], 'changed': 54, 'removed': [43, 22], 'added': [5, 40], 'CHAIR_i': 5.4, 'CIDEr': 0.6583, 'words': 11.09}
+  A+B      {'U': 2.8, 'ci95': [1.6, 4.05], 'changed': 54, 'removed': [43, 22], 'added': [5, 40], 'CHAIR_i': 5.4, 'CIDEr': 0.6583, 'words': 11.09}
+  consistent {'U': 2.25, 'ci95': [1.2, 3.4], 'changed': 55, 'removed': [42, 24], 'added': [1, 28], 'CHAIR_i': 5.32, 'CIDEr': 0.6587, 'words': 11.08}
+  likely   {'U': 2.15, 'ci95': [1.1, 3.3], 'changed': 55, 'removed': [42, 24], 'added': [2, 27], 'CHAIR_i': 5.36, 'CIDEr': 0.6586, 'words': 11.08}
+  tlc      {'U': 1.85, 'ci95': [0.9, 2.85], 'changed': 55, 'removed': [37, 20], 'added': [7, 27], 'CHAIR_i': 5.71, 'CIDEr': 0.6481, 'words': 11.13}
+  random   {'U': 1.65, 'ci95': [0.6, 2.7], 'changed': 55, 'removed': [41, 21], 'added': [9, 22], 'CHAIR_i': 5.62, 'CIDEr': 0.65, 'words': 11.09}
+  primary  {'U': 2.1, 'ci95': [1.15, 3.15], 'changed': 47, 'removed': [36, 15], 'added': [1, 22], 'CHAIR_i': 5.52, 'CIDEr': 0.6532, 'words': 11.09}
+  cascade  {'U': 2.0, 'ci95': [1.0, 3.05], 'changed': 55, 'removed': [39, 25], 'added': [1, 27], 'CHAIR_i': 5.43, 'CIDEr': 0.654, 'words': 11.08}
+n2: 2000 images, 90 doubted, 0 without draws
+  A        {'U': 0.0, 'ci95': [0.0, 0.0], 'changed': 0, 'removed': [0, 0], 'added': [0, 0], 'CHAIR_i': 10.37, 'CIDEr': 0.4065, 'words': 12.28}
+  B        {'U': 6.3, 'ci95': [4.45, 8.2], 'changed': 79, 'removed': [82, 23], 'added': [10, 77], 'CHAIR_i': 7.71, 'CIDEr': 0.4315, 'words': 12.18}
+  A+B      {'U': 6.3, 'ci95': [4.45, 8.2], 'changed': 79, 'removed': [82, 23], 'added': [10, 77], 'CHAIR_i': 7.71, 'CIDEr': 0.4315, 'words': 12.18}
+  consistent {'U': 5.6, 'ci95': [4.0, 7.35], 'changed': 90, 'removed': [92, 27], 'added': [8, 55], 'CHAIR_i': 7.41, 'CIDEr': 0.4379, 'words': 12.14}
+  likely   {'U': 5.6, 'ci95': [4.0, 7.35], 'changed': 90, 'removed': [92, 27], 'added': [9, 56], 'CHAIR_i': 7.44, 'CIDEr': 0.4383, 'words': 12.14}
+  tlc      {'U': 4.85, 'ci95': [3.35, 6.45], 'changed': 90, 'removed': [75, 22], 'added': [9, 53], 'CHAIR_i': 8.07, 'CIDEr': 0.4239, 'words': 12.22}
+  random   {'U': 4.85, 'ci95': [3.25, 6.5], 'changed': 90, 'removed': [86, 27], 'added': [13, 51], 'CHAIR_i': 7.79, 'CIDEr': 0.4262, 'words': 12.18}
+  primary  {'U': 4.5, 'ci95': [3.1, 6.0], 'changed': 80, 'removed': [75, 18], 'added': [4, 37], 'CHAIR_i': 7.84, 'CIDEr': 0.4222, 'words': 12.18}
+  cascade  {'U': 4.95, 'ci95': [3.4, 6.5], 'changed': 90, 'removed': [82, 21], 'added': [4, 42], 'CHAIR_i': 7.6, 'CIDEr': 0.4249, 'words': 12.15}
+cascade - primary, all drafts: {'U': [0.15, -0.11, 0.46], 'removal': [-0.06, -0.29, 0.15]}
+A+B - primary, all drafts: {'U': [0.7, 0.22, 1.24], 'removal': [-0.07, -0.36, 0.21]}
+consistent - primary, all drafts: {'U': [0.26, -0.11, 0.68], 'removal': [-0.04, -0.3, 0.23]}
+likely - primary, all drafts: {'U': [0.2, -0.17, 0.61], 'removal': [-0.03, -0.29, 0.24]}
+B - primary, all drafts: {'U': [0.7, 0.22, 1.24], 'removal': [-0.07, -0.36, 0.21]}
