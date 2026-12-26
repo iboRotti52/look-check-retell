@@ -2210,3 +2210,22 @@ Tanığa görüntü başına en olası **12** cümle sorulur (24 yerine; L4'te 3
 
 ### 2026-12-26 20:27 — v2 = union, şimdi donduruluyor (mühür kapalı)
 Kullanıcı projeyi şimdi bitirmeye hazır hâle getirmemi istedi. v2 olarak hakemden geçen **union** dondurulur ve testi v1'in tanık adımının hemen ardından koşar. Tanıkla eğitilen altyazıcı artık v2 adayı **değildir**; koşulmayacak (kullanıcı: dur, ikinci sürümü bitir); gelecek çalışma olarak yazılır. Öngörüler (16:2x kaydı) değişmedi. Bundan sonra yöntem aranmaz.
+
+### 2026-12-26 20:44 — Ek deneyler (kullanıcı: "ne planladıysan yap"; mühür kapalı)
+v2'nin testinden sonra, yalnız geliştirme verisinde: tanıkla eğitilen altyazıcı (taslak ve bütün zincir) ve küçük/başka tanıklar. **Dondurulan v1 ve v2 değişmez**, bu deneyler aday değildir; raporda "ek deney, geliştirme verisi" diye geçer. Önceki "koşulmayacak" kaydını düzeltir.
+
+## ÖNERİDEKİ SIRA: Look → Check → Retell, kelime kelime (2026-12-26 21:30; mühür kapalı, sonuçtan önce)
+**Karar kullanıcının** ("proposalda öyleyse öyle olsun"; "her şey için o kutuya düşen attention'a göre … yanlış obje varsa siliyordu … action filan eklemiştik"): ana sistem önerideki sıraya döner. v1 ve v2 donmuş hâlleriyle kalır ("önce bütün cümle" sürümleri).
+**Look:** taslağın her içerik kelimesi (ad, eylem, nitelik, sayı) için altyazıcının dikkatinden kutu. **Check:** aynı donmuş tanık, fotoğraf + o kutunun yakın görüntüsü: "bu kelime burada doğru mu?" (P(No) > P(Yes): şüphe; eşik ayarlanmaz). Kutusu olmayan kelimeden şüphelenilmez (öneri: "belirsiz"). **Retell:** en şüpheli kelimeden, v2'deki iki yol (yalnız kelime / oradan devam) ve kendi cümleleri. **Son okuma:** yeni cümleyi tanık bir bütün olarak okur; inanmazsa kabul edilmez. Tek fark v2'den: şüphe ve kelime nereden geliyor.
+**Ölçüm (geliştirme):** (1) COCO nesne sözlerinde yanlışı ayırma (insan etiketi), aynı soru dört görüşle: yalnız yer; fotoğraf + yer (**sistem**); fotoğraf + başka yer; yalnız fotoğraf. **Look'un katkısı = sistem − başka yer.** (2) cocodev'de U, CHAIR_i, CIDEr; (3) v2'ye karşı yeni kör hakem.
+**Beklentim:** yer, fotoğrafa ek olarak küçük katkı (AUROC +0,00–0,02); kelime kelime sormak daha çok boş şüphe üretir; U v2'den düşük ya da eşit (3–5).
+**Nasıl karar verilir:** ana sistem bu olur; ancak kör hakemde ya da U'da v2'den **belirgin kötüyse** (aralık tamamen sıfırın altında) sayılar kullanıcıya gösterilir ve kararı kendisi verir. Rapor iki sırayı da aynı tabloda verir. Mühür, bu sistem de dondurulup testte koşana kadar kapalı kalır.
+
+### 2026-12-26 21:39 — Kelime kelime zincir DONDURULDU (geliştirme sonucu da, test de görülmeden)
+Ana sistemin bu olmasına kullanıcı karar verdi; ayarlanacak bir parametresi yok. Bu yüzden geliştirme koşusu hatasız biterse testi hemen ardından, sonuçlara bakılmadan koşar (`results/v3_frozen.json`, `colab/run_v3_test.sh`); sonra v2'nin duraklatılan testi. Testte Look'un katkısı COCO nesne sözlerinde ölçülür: **AUROC(fotoğraf + Look'un yeri) − AUROC(fotoğraf + başka yer)**; ayrıca yalnız fotoğraf. Üç sürüm de bitince hepsi birlikte, bir kez açılır.
+**Test için öngörü:** Look − başka yer > 0 (+0,01–0,05); v3'te U > 0; v3 − v2 U farkı −2 ile +1 arasında.
+
+### 2026-12-26 21:50 — "Yalnız nesneler" sürümü (kullanıcı önerisi; hiçbir v3 sonucu görülmeden)
+Önerinin ilk kapsamı ayrı satır olarak: aynı Look yerleri ve aynı tanık cevapları, ama yalnız **nesne** kelimelerinden (projenin sabit nesne sözlüğü + COCO adları; kişi, eylem, sayı ve renk hariç) şüphelenilir. Retell ve son okuma aynı. Parametresi yok, donduruldu (`results/v3_objects_frozen.json`).
+**Soru:** kapsamı genişletmek ne kazandırıyor? v3 − yalnız nesneler: U, CIDEr, kör hakem.
+**Beklentim:** U yakın (COCO yalnız nesne sayar), kör hakemde Flickr8k'da geniş kapsam daha iyi (iyi ≥ 1,3 × kötü).

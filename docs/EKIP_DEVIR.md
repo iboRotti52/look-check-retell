@@ -3,18 +3,20 @@
 **Teslim: 31 Aralık 2026.** Rapor (IEEE, en çok 5 sayfa) + video (en çok 10 dakika, beşimiz de konuşuyoruz, gerçek demo). Hedefimiz 30'unda yüklemek.
 
 ## Bir paragrafta proje
-Altyazı modelimiz (BLIP, Flickr8k) bir cümle yazar. **Check:** hiç eğitmediğimiz dış bir model (Qwen3-VL-8B) fotoğrafa ve cümleye bakar, "her ayrıntı doğru mu?" sorusunu cevaplar ve şüphelendiği kelimeyi gösterir. **Look:** o kelimenin fotoğrafın neresinden geldiğini kendi modelimizin dikkatinden bulur. **Retell:** kendi modelimiz oraya yakından bakıp ya yalnız o kelimeyi değiştirir ya da oradan sonrasını yeniden yazar. Check inanmazsa yeni cümle kabul edilmez.
+Altyazı modelimiz (BLIP, Flickr8k) bir cümle yazar. **Look:** cümledeki her nesne, kişi, eylem, sayı ve renk kelimesinin fotoğrafın neresinden geldiğini modelin kendi dikkatinden bulur. **Check:** hiç eğitmediğimiz dış bir model (Qwen3-VL-8B) o yere bakar: "bu kelime burada doğru mu?" **Retell:** değilse kendi modelimiz kelimeyi çıkarır, doğrusuyla değiştirir ya da cümleyi oradan yeniden yazar. Yeni cümle bir kez daha okunur; Check inanmazsa taslak kalır. Önerimizdeki sıra bu.
+
+Raporda iki de kıyas sürümü var: **yalnız nesneler** (önerideki ilk kapsam; kişi, eylem, sayı ve renk sorulmaz) ve **önce bütün cümle** (Check cümlenin tamamına bakar, Look yalnız şüpheli kelimede çalışır).
 
 ## Durum
 | İş | Durum |
 |---|---|
-| Sistem | Bitti ve donduruldu (`results/retell_frozen.json`, `results/v2_frozen.json`). **Bu dosyaların saydığı kodlara dokunmayın**, yoksa test geçersiz olur |
-| Test | Colab'da koşuyor. Sonuçlar iki sürüm de bitince **birlikte ve bir kez** açılacak. O zamana kadar rapordaki sayılar geliştirme verisinden |
+| Sistem | Bitti ve donduruldu (`results/retell_frozen.json`, `results/v2_frozen.json`, `results/v3_frozen.json`, `results/v3_objects_frozen.json`; ana sistem `v3`). **Bu dosyaların saydığı kodlara dokunmayın**, yoksa test geçersiz olur |
+| Test | Colab'da koşuyor. Sonuçlar bütün sürümler bitince **birlikte ve bir kez** açılacak. O zamana kadar rapordaki sayılar geliştirme verisinden |
 | Rapor | `report/final/main.tex`, 5 sayfa. Kırmızı yerler bekliyor |
 | Slaytlar | 9 slayt, İngilizce konuşma notlu. Fotoğraf içerdiği için repoda yok, ayrıca paylaşılacak |
 | Demo | `scripts/64_demo_chain.py`; 22 GB'lık GPU ister. Gerçek modellerle ilk deneme yapılmadı |
 
-Geliştirme verisindeki sonuç (test değil), 2.000 COCO fotoğrafı: yanlış nesne kelimesi oranı %4,15 → **%1,97**. Flickr8k CIDEr 0,981 → **1,016**. Kör yapay zekâ hakem, son sürümü bir öncekine karşı 58 cümlede daha iyi, 22 cümlede daha kötü, 54 cümlede eşit buldu.
+Ana sistemin sonucu 27 Aralık'ta gelecek. "Önce bütün cümleyi denetle" sürümünün geliştirme sonucu (test değil), 2.000 COCO fotoğrafı: yanlış nesne kelimesi oranı %4,15 → **%1,97**. Flickr8k CIDEr 0,981 → **1,016**. Kör yapay zekâ hakem, o sürümü bir öncekine karşı 58 cümlede daha iyi, 22 cümlede daha kötü, 54 cümlede eşit buldu.
 
 ## Kalan işler
 | # | Ne? | Kim? | Ne zaman? |
@@ -38,8 +40,8 @@ Geliştirme verisindeki sonuç (test değil), 2.000 COCO fotoğrafı: yanlış n
 ## Dürüstçe söylememiz gerekenler
 - Hakem bir yapay zekâ modeli; insan değerlendirmesi 3. maddeyle eklenecek.
 - Check olarak kullandığımız model büyük ve bu fotoğrafları eğitimde görmüş olabilir.
-- Look'un katkısı küçük (geliştirme verisinde 100 fotoğrafta yaklaşık +0,4 net düzeltme).
-- Öneriden farklar: Check artık OWLv2 değil, ana sistemde Retell eğitilmiş katman kullanmıyor. Eğitilmiş hâli de yapıldı ve raporda ayrı satır.
+- Look'un yerinin ne kadar kazandırdığı testte ayrıca ölçülüyor; önceki sürümde katkısı küçüktü (100 fotoğrafta yaklaşık +0,4 net düzeltme).
+- Öneriden farklar: Check artık OWLv2 değil (kutuları hâlâ o öneriyor), ana sistemde Retell eğitilmiş katman kullanmıyor. Eğitilmiş hâli de yapıldı ve raporda ayrı satır.
 
 ## Sonra denenebilecekler
-Altyazıcıyı Check'in inandığı cümlelerle eğitmek (kodu hazır: `explore/v2/teach.py`, hiç koşulmadı), daha küçük bir Check modeli (`explore/v2/small.py`), öneride yazan A/B yarılarını değiştirip tekrarlamak.
+Altyazıcıyı Check'in inandığı cümlelerle eğitmek (`explore/v2/teach.py`) ve daha küçük Check modelleri (`explore/v2/small.py`): ikisi de testten sonra ek deney olarak sırada, öneride yazan A/B yarılarını değiştirip tekrarlamak.

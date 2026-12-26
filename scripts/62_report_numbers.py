@@ -46,6 +46,24 @@ for m, t in dict(VO="final_v2_test_ours", VG="final_v2_test_git", VC="final_v2_t
     for q, k in dict(B="V2 vs B0", T="V2 vs T", L="V2 vs LCR").items():
         r = get(VJ, "rounds", t, k); M[f"{m}{q}"] = NONE if not r else f"{r['better']}/{r['worse']}/{r['tie']}"
 v = get(VJ, "rounds", "all_v2_test_faults", "faulty_percent", "V2"); M["FaultV"], M["FaultVCI"] = NONE if v is None else f"{v[0]:.0f}", NONE if not v else f"[{v[1]:.0f}, {v[2]:.0f}]"
+# the main system, word by word (explore/v3/exam_v3.py)
+Y, YJ = load(R / f"v3_exam{'_rehearsal' if dev else ''}.json"), {} if dev else load(R / "v3_exam_judge.json"); r = get(Y, "coco", "V3")
+M["WbU"], M["WbUCI"] = num(get(r, "U", 0)), ci(r and r["U"][1:]); M["WbCh"], M["WbCi"] = num(get(r, "CHAIR_i", 0)), num(get(r, "CIDEr"), 3); M["WbChanged"] = NONE if not r else f"{100 * r['changed'] / n_coco:.0f}"; M["WbRem"], M["WbAdd"] = pair(get(r, "removed")), pair(get(r, "added")); M["WbFl"], M["WbGi"] = num(get(Y, s, "V3"), 3), num(get(Y, f"{s}-git", "V3"), 3)
+r = get(Y, "coco", "OBJ"); M["ObU"], M["ObUCI"] = num(get(r, "U", 0)), ci(r and r["U"][1:]); M["ObCh"], M["ObCi"] = num(get(r, "CHAIR_i", 0)), num(get(r, "CIDEr"), 3); M["ObChanged"] = NONE if not r else f"{100 * r['changed'] / n_coco:.0f}"; M["ObRem"], M["ObAdd"] = pair(get(r, "removed")), pair(get(r, "added")); M["ObFl"], M["ObGi"] = num(get(Y, s, "OBJ"), 3), num(get(Y, f"{s}-git", "OBJ"), 3)
+for m, k in dict(WbOb="U: V3 - OBJ", WbVv="U: V3 - V2", WbTt="U: V3 - T", WbLc="U: V3 - LCR").items():
+    d = get(Y, k); M[m], M[f"{m}CI"] = num(get(d, 0), 2, True), ci(d and d[1:])
+k = get(Y, "look"); M["LkN"], M["LkWrong"] = NONE if not k else f"{k['words']:,}".replace(",", "{,}"), NONE if not k else str(k["wrong"])
+for m, q in dict(LkBoth="both", LkOther="other", LkPhoto="photo").items():
+    M[m] = num(get(k, "arms", q, "auroc"), 3)
+for m, q in dict(LkDO="both - other", LkDP="both - photo").items():
+    d = get(k, q); M[m], M[f"{m}CI"] = num(get(d, 0), 3, True), ci(d and d[1:], 3)
+for m, t in dict(QO="final_v3_test_ours", QG="final_v3_test_git", QC="final_v3_test_coco", QF="Flickr8k together").items():
+    for q, k in dict(B="V3 vs B0", O="V3 vs OBJ", V="V3 vs V2", L="V3 vs LCR").items():
+        r = get(YJ, "rounds", t, k); M[f"{m}{q}"] = NONE if not r else f"{r['better']}/{r['worse']}/{r['tie']}"
+for m, a in dict(W="V3", V="V2").items():
+    v = get(YJ, "rounds", "all_v3_test_faults", "faulty_percent", a)
+    if v or m == "W":
+        M[f"Fault{m}"], M[f"Fault{m}CI"] = NONE if v is None else f"{v[0]:.0f}", NONE if not v else f"[{v[1]:.0f}, {v[2]:.0f}]"
 # primaries and Look
 for m, k in dict(PTwo="U: T - T@plain", LookNo="U: T - T@no_look", LookElse="U: T - T@elsewhere").items():
     M[m], M[f"{m}CI"], M[f"{m}CIw"] = num(get(W, k, "value"), 2, True), ci(get(W, k, "ci95")), ci(get(W, k, "ci975"))

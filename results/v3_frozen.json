@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-26T21:39:02+03:00",
+ "system": "placed:union",
+ "protocol": "docs/RETELL_S4_PROTOKOL.md",
+ "sha256": {
+  "explore/v3/placed.py": "4611fe8c3e11500684b9ee408b095ae8ffe92d413cfee72cf80e0a5ca46680ac",
+  "explore/v3/freeze.py": "60e1214b5a3fcc46069dcf6d108c0dd5264fdbd2f452fb07b64a8020dce2822d",
+  "colab/run_v3.sh": "b816e294bc227bad57212f0d6add6f6ed9d9c18e83676991efdd24c9bca67213",
+  "colab/run_v3_test.sh": "4d36e921a7e6f6db508beb7a84ee100d7b1b95ba7b9abda62e79541c9037969b",
+  "explore/v2/infill.py": "b42c832f7cbdd5abdfb3469791984514936e4f62b192160512ede29e52658df2",
+  "explore/v2/taught.py": "0f3eabb27bb341d0fe7860116c20e910da99baac9bd23f6cf7c6275837c10351",
+  "explore/learned/witness_system.py": "3d6922604f240653a41f4ebf8dd0b090977f75fa036510ab22a4fad58bbfcf7b"
+ }
+}
