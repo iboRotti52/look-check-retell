@@ -1,0 +1,182 @@
+{
+ "judge": "Claude, one fresh agent per round, blind (an AI judge)",
+ "rounds": {
+  "final_v3_rehearse_ours": {
+   "V3 vs B0": {
+    "different": 77,
+    "better": 44,
+    "worse": 9,
+    "tie": 24,
+    "score": [
+     0.844,
+     0.574,
+     1.112
+    ],
+    "absent": [
+     21,
+     3
+    ],
+    "broken": [
+     2,
+     0
+    ]
+   },
+   "V3 vs V2": {
+    "different": 83,
+    "better": 18,
+    "worse": 30,
+    "tie": 35,
+    "score": [
+     -0.217,
+     -0.418,
+     -0.013
+    ],
+    "absent": [
+     4,
+     4
+    ],
+    "broken": [
+     0,
+     0
+    ]
+   },
+   "V3 vs LCR": {
+    "different": 76,
+    "better": 38,
+    "worse": 12,
+    "tie": 26,
+    "score": [
+     0.658,
+     0.39,
+     0.926
+    ],
+    "absent": [
+     15,
+     3
+    ],
+    "broken": [
+     3,
+     0
+    ]
+   }
+  },
+  "final_v3_rehearse_coco": {
+   "V3 vs B0": {
+    "different": 71,
+    "better": 41,
+    "worse": 3,
+    "tie": 27,
+    "score": [
+     0.915,
+     0.676,
+     1.155
+    ],
+    "absent": [
+     17,
+     0
+    ],
+    "broken": [
+     1,
+     0
+    ]
+   },
+   "V3 vs V2": {
+    "different": 87,
+    "better": 19,
+    "worse": 22,
+    "tie": 46,
+    "score": [
+     -0.057,
+     -0.247,
+     0.138
+    ],
+    "absent": [
+     2,
+     0
+    ],
+    "broken": [
+     0,
+     1
+    ]
+   },
+   "V3 vs LCR": {
+    "different": 71,
+    "better": 34,
+    "worse": 7,
+    "tie": 30,
+    "score": [
+     0.634,
+     0.385,
+     0.873
+    ],
+    "absent": [
+     11,
+     0
+    ],
+    "broken": [
+     1,
+     0
+    ]
+   }
+  },
+  "Flickr8k together": {
+   "V3 vs B0": {
+    "different": 77,
+    "better": 44,
+    "worse": 9,
+    "tie": 24,
+    "score": [
+     0.844,
+     0.574,
+     1.112
+    ],
+    "absent": [
+     21,
+     3
+    ],
+    "broken": [
+     2,
+     0
+    ]
+   },
+   "V3 vs V2": {
+    "different": 83,
+    "better": 18,
+    "worse": 30,
+    "tie": 35,
+    "score": [
+     -0.217,
+     -0.418,
+     -0.013
+    ],
+    "absent": [
+     4,
+     4
+    ],
+    "broken": [
+     0,
+     0
+    ]
+   },
+   "V3 vs LCR": {
+    "different": 76,
+    "better": 38,
+    "worse": 12,
+    "tie": 26,
+    "score": [
+     0.658,
+     0.39,
+     0.926
+    ],
+    "absent": [
+     15,
+     3
+    ],
+    "broken": [
+     3,
+     0
+    ]
+   }
+  }
+ }
+}

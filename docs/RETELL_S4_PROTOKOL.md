@@ -2229,3 +2229,56 @@ Ana sistemin bu olmasına kullanıcı karar verdi; ayarlanacak bir parametresi y
 Önerinin ilk kapsamı ayrı satır olarak: aynı Look yerleri ve aynı tanık cevapları, ama yalnız **nesne** kelimelerinden (projenin sabit nesne sözlüğü + COCO adları; kişi, eylem, sayı ve renk hariç) şüphelenilir. Retell ve son okuma aynı. Parametresi yok, donduruldu (`results/v3_objects_frozen.json`).
 **Soru:** kapsamı genişletmek ne kazandırıyor? v3 − yalnız nesneler: U, CIDEr, kör hakem.
 **Beklentim:** U yakın (COCO yalnız nesne sayar), kör hakemde Flickr8k'da geniş kapsam daha iyi (iyi ≥ 1,3 × kötü).
+
+## v3'ün eşiği (2026-12-26 23:58; geliştirme kelime cevapları görüldü, zincirin hiçbir cümlesi ve hiçbir test sonucu görülmedi) — YENİDEN DONDURMA
+**Görülen (cocodev, insan etiketi, 2.709 nesne sözü, 104 yanlış):** AUROC fotoğraf + Look'un yeri **0,891**, fotoğraf + başka yer 0,818; fark **+0,072 [0,038; 0,108]**. Eşik 0'da nesne sözlerinin %33'ünden, cümlelerin %80'inden şüpheleniyor (893 şüphe, 90'ı yanlış): fazla. Cümle düzeyinde ayırma (103 hatalı / 2.000): en şüpheli kelime 0,825, bütün cümle 0,810.
+**Değişiklik:** "eşik ayarlanmaz" kuralı kalktı. Öneride de eşiklerin küçük, insan etiketli bir kümede konacağı yazıyordu. Kural: cocodev0'da (1.000 görüntü) **bütün cümleyi okuyan sürümle aynı sayıda cümleden** şüphelenen eşik → **τ = 5,0** (kelime log-oranı). Tek sayı, bütün kelime türleri için; etiket kullanmaz, yalnız bütçeyi eşitler. Kontrol, cocodev1: şüphelenilen 403 (bütün cümle 353), yakalanan hatalı cümle 46/56 (46/56); validation 387 (437).
+**Yalnız nesneler** sürümü aynı τ'yu kullanır. İlk dondurma dosyaları output/v3_*_first.json; v3'ün testi daha başlamamıştı.
+
+### 2026-12-27 02:42 — v3 geliştirme sonucu (otomatik) ve Look için DÜZELTME
+2.000 COCO dev: v3 U **3,75** [2,0; 5,55], CHAIR_i 2,12, CIDEr 1,078, çıkan 66/106; v2 U 4,75, CHAIR_i 1,97, CIDEr 1,085; v3 − v2 **−1,0 [−2,7; 0,7]**, v3 − T +0,4 [−1,35; 2,2], v3 − eğitilmiş Check −1,8 [−3,4; −0,25]. Flickr8k CIDEr v3 1,008 / v2 1,016 / taslak 0,981. Kural gereği (aralık sıfırı içeriyor) ana sistem v3 kalır.
+**Look (2.709 nesne sözü, 104 yanlış), AUROC:** yalnız fotoğraf **0,926**; fotoğraf + Look'un yeri 0,891; yalnız Look'un yeri 0,872; fotoğraf + başka yer 0,818. Look − başka yer +0,072 [0,040; 0,107]; **fotoğraf + Look − yalnız fotoğraf −0,035 [−0,060; −0,013]**. Fotoğraf sinyaline eklenince de katkı yok (−0,008 [−0,019; 0,000]). Yani Look **doğru yeri buluyor** (yanlış yer göstermekten açıkça iyi), ama yakın görüntü tanığın nesne kararını fotoğrafa göre **iyileştirmiyor**. Gece 00.00'daki "Look işe yarıyor" cümlesi yalnız ilk yarıyı söylüyordu; raporda ikisi birlikte yazılacak.
+
+### 2026-12-27 02:44 — v3'ün kör hakemi (geliştirme; iki yeni Claude hakemi, 100 Flickr8k + 100 COCO)
+İyi/kötü/eşit. **Taslağa karşı 85/12/51** (+0,88 [0,70; 1,06]), olmayan nesne söyleyen 38 → 3. **v2'ye karşı 37/52/81** (−0,14 [−0,27; 0,00]): Flickr8k 18/30/35 (−0,22 [−0,42; −0,01]), COCO 19/22/46 (−0,06 [−0,25; 0,14]). Eğitilmiş Check'e karşı 72/19/56. Ortalama puan (5 üzerinden) Flickr8k: taslak 3,51, v3 4,16, v2 4,34; COCO 3,63 / 4,28 / 4,33.
+**Kurala göre:** Flickr8k'da aralık tamamen sıfırın altında → sayılar kullanıcıya gösterilir, ana satırın hangisi olacağına **mühür açılmadan** kullanıcı karar verir. İki sürüm de donmuş ve testte koşuyor.
+
+### 2026-12-27 08:34 — Yalnız nesneler, geliştirme (otomatik)
+2.000 COCO dev: yalnız nesneler U **1,45** [0,10; 2,75], CHAIR_i 2,38, CIDEr 1,051, değişen 280; **v3 − yalnız nesneler +2,3 [1,1; 3,55]**. Flickr8k CIDEr 0,993 (v3 1,008). Beklentimin tersine geniş kapsam yalnız nesne sayan U'da da kazandırıyor (nesne dışı kelimeden başlayan onarım, nesneyi de düzeltiyor).
+
+### 2026-12-27 09:34 — Açılıştan önce: ana sistem
+Kullanıcı 26 Aralık gecesi önerideki sırayı istedi, sonradan sorulan seçime cevap gelmedi. Karar test açılmadan: **ana sistem v3 (placed:union)**, sonuç ne çıkarsa çıksın değişmez. v2, yalnız nesneler, v1 ve öğretilmiş Check karşılaştırma satırlarıdır.
+
+## TEST — TEK AÇILIŞ (2026-12-27 09:42)
+Bütün sürümlerin koşusu bittikten sonra, ana sistem (v3) kayda geçtikten sonra bir kez açıldı. Kaynak: results/v3_exam.json, v2_exam.json, lcr_exam_witness.json, lcr_exam_coco.json. 5.000 COCO test görüntüsü (U otomatik, insan nesne etiketiyle) + Flickr8k testi 1.000 (bizim, GIT).
+
+| | U [%95] | CHAIR_i | CIDEr COCO | çıkarılan yanlış/doğru | eklenen yanlış/doğru | Flickr CIDEr | GIT CIDEr |
+|---|---|---|---|---|---|---|---|
+| Taslak | 0 | 3,59 | 1,033 | | | 1,017 | 0,800 |
+| **v3 (ana)** | **3,00 [1,86; 4,16]** | 2,03 | 1,065 | 144/325 | 28/359 | 1,044 | 0,939 |
+| yalnız nesneler | 0,76 [−0,12; 1,64] | 2,20 | 1,045 | 119/208 | 14/141 | 1,031 | 0,874 |
+| v2 | 3,04 [1,90; 4,16] | 2,07 | 1,077 | 148/303 | 35/342 | 1,048 | 0,921 |
+| v1 (T) | 1,82 [0,70; 3,00] | 2,08 | 1,064 | 145/356 | 31/333 | 1,025 | 0,922 |
+| öğretilmiş Check | 6,06 [5,18; 6,96] | 1,35 | 1,065 | 168/63 | 5/203 | 1,036 | 0,860 |
+| tanık yazar | 3,86 [3,08; 4,64] | 2,74 | 1,067 | 75/51 | 15/184 | 1,054 | 0,851 |
+| B0+ | 0,26 [−1,04; 1,56] | 3,59 | 1,007 | | | | |
+| eğitilmiş yol | −2,66 [−3,98; −1,42] | 3,70 | 1,002 | | | | |
+
+**Birinciller:** U(LCR öğretilmiş)−U(@words) = 3,90 [3,10; 4,74] → **tuttu**. U(T)−U(T@plain) = 0,60, %97,5 [−0,57; 1,76] → **TUTMADI** (doğrulama CHAIR_i'yi 3,41 → 2,08 indiriyor ama U'yu belirgin artırmıyor).
+**Öngörüler:** v3: U>0 tuttu; Look − başka yer AUROC +0,099 [0,080; 0,117] (>0 tuttu, büyüklük öngörümden (+0,01–0,05) fazla); v3−v2 −0,04 [−1,12; 1,04] (aralıkta). v3−nesneler +2,24 [1,42; 3,04] (yakın çıkar demiştim: **yanlış**). v2−T +1,22 [0,66; 1,78] (+1,4 demiştim: tuttu).
+**Look:** 6.845 nesne kelimesi, 250 yanlış: ikisi ,893; yalnız foto ,917; başka yer ,794; ikisi−foto −0,024 [−0,037; −0,011]. v1'de Look'un yakın görüntüsüyle yazmak U'ya +0,30 [0,08; 0,54] (yakın görüntüsüz), +0,18 [−0,04; 0,40] (başka yer). Tanık Look'un yerinden yazılan onarıma daha sık inanıyor: yalnız Look 136, yalnız başka yer 73 (p=1,6e-5).
+**v3 − öğretilmiş Check: −3,06 [−4,14; −1,98]**: COCO nesnelerinde öğretilmiş Check belirgin daha iyi. Kör hakem turları (4, taze Claude) başladı.
+
+### 2026-12-27 09:47 — TEST, kör hakem (4 taze Claude hakemi; yapay zekâ, insan değil)
+İyi/kötü/eşit, yalnız iki cümlenin farklı olduğu görüntüler; puan farkı [%95]. Kaynak: results/v3_exam_judge.json.
+
+| v3, şuna karşı | Flickr8k bizim | Flickr8k GIT | COCO | Flickr8k birlikte |
+|---|---|---|---|---|
+| taslak | 43/4/26 | 56/4/16 | 32/7/33 | **99/8/42, +1,13 [0,95; 1,33]** |
+| yalnız nesneler | 26/4/20 | 23/3/11 | 20/6/16 | 49/7/31, +0,89 [0,65; 1,13] |
+| v2 (önce bütün cümle) | 18/27/40 | 14/22/54 | 12/33/44, −0,21 [−0,44; 0,01] | 32/49/94, −0,10 [−0,24; 0,04] |
+| öğretilmiş Check | 37/9/28 | 43/10/24 | 28/8/36 | 80/19/52, +0,70 [0,50; 0,90] |
+
+Rastgele 250 Flickr8k test cümlesinde en az bir hata: taslak %30,0 [24,4; 36,0], öğretilmiş Check %26,8, yalnız nesneler %25,2, **v3 %17,6 [13,2; 22,4]**, v2 %16,0. v3 − taslak −12,4 [−17,2; −8,0]; v3 − v2 +1,6 [−1,6; 4,8].
+Öngörü "v3 yalnız nesnelerden ≥1,3× iyi": tuttu. v2, v3'ten her turda biraz önde ama fark belirgin değil; ana sistem kararı değişmez, rapor bunu açık yazar.
+Not: iki hakem aynı geçici klasöre kırpılmış görsel yazdı (crop.py, a.png üst üste geldi); metin/anahtar içermiyordu, etiketler sayfalardan verildi. v1 ve v2'nin kendi kayıtlı hakem turları (exam_judge/exam_witness/exam_v2 make) KOŞULMADI; v2−T hakem öngörüsü testte sınanmadı.

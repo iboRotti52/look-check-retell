@@ -94,3 +94,9 @@ Yukarıdaki bütün "14.22 / astra_judge.sh" satırları geçersiz; yerlerine Cl
 
 ## v2 (son sistem) — testten sonraki adımlar (26.12 20:40)
 Colab: v1 tanık adımı → `run_night2.sh` → v2 testi. İki arşiv (exam_witness.tgz, v2_test.tgz) yeni sekmelerle iner, mühürlü durur. İkisi de inince: beş arşivi `output/exam_test` içine aç (v2_test.tgz de oraya) → geçerli listedeki 6. adım (v1) → `explore/v2/exam_v2.py score` → `make` → her TAG_view için yeni bir Claude hakemi → `read` → `scripts/62_report_numbers.py` (seçeneksiz) → rapordaki TODO cümleleri → slaytlar (62 → 65 → 66) → `exam_v2.py texts` + `human.py make` (ekip sayfası).
+
+## GEÇERLİ LİSTE (27 Aralık 2026, test açıldıktan sonra)
+1. Ekip: katkı cümleleri, konuşmacı dağılımı, demo fotoğrafları (docs/EKIP_DEVIR.md).
+2. İnsan değerlendirmesi: output/ekip/LCR_degerlendirme_sayfasi.html (100 fotoğraf, kişi başı 40) → CSV'ler → `python explore/v2/human.py read --name people_test --labels *.csv` → rapora bir cümle ve slayt 7.
+3. Demo kaydı: Colab'da yeni makine (colab/run_fresh.sh'nin kurulumu), ekibin fotoğrafları, scripts/64_demo_chain.py.
+4. Video 28–29, teslim 30 Aralık. Yöntem değişmez; test bir daha okunmaz.

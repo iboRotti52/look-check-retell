@@ -1,7 +1,7 @@
 # Final videosu: akış ve konuşma planı (26 Aralık, dondurulan son sisteme göre)
 
 Kurallar: en çok 10 dakika, beş kişinin beşi de konuşur, gerçek demo (girdi → çıktı) gösterilir, dosya ≤ 100 MB.
-Hedef 9:00. Slaytlar İngilizce. `[TEST]` yerleri test bitince `scripts/62_report_numbers.py`'nin sayılarıyla dolar; o zamana kadar sayı yazılmaz.
+Hedef 9:00. Slaytlar İngilizce. Test sayıları slaytlarda; hepsini `scripts/62_report_numbers.py` üretir.
 Konuşmacı dağılımı öneridir, **ekip değiştirebilir**; herkes kendi yaptığı bölümü anlatmalı.
 
 | # | Süre | Slayt | Tek ana fikir | Görsel | Öneri |
@@ -12,8 +12,8 @@ Konuşmacı dağılımı öneridir, **ekip değiştirebilir**; herkes kendi yapt
 | 4 | 1:20 | Check: noticing is the hard part | Hataların çoğunu fark etmiyorduk; hazır bir tanık fark ediyor, insanların işaretlediği hatalarda da | fark edilmeyen hata payı + ayırma gücü | Kemal |
 | 5 | 1:00 | Retell: say it again, then check again | Altyazıcı iki yoldan yazar (yalnız o kelimeyi değiştirir ya da oradan devam eder); tanık yalnız veto eder | taslak / son cümle | Billurcu |
 | 6 | 1:40 | Live demo | Kendi fotoğrafımız: bir düzeltme, bir hata | `scripts/64_demo_chain.py` ekran kaydı (Colab) | Gözlükaya |
-| 7 | 1:20 | Does it mend more than it breaks? | `[TEST]` COCO insan etiketi, Flickr8k, kör yapay zekâ hakem | rapor Tablo I–II'den büyütülmüş üç satır | Deniz |
-| 8 | 0:40 | Does the place matter? | `[TEST]` aynı soru Look'un yeriyle, başka yerle ve yalnız fotoğrafla; kelime kelime ile bütün cümle kıyası | üç çubuk, iki sayı | Aydın |
+| 7 | 1:20 | Does it mend more than it breaks? | COCO insan etiketi, Flickr8k, kör yapay zekâ hakem | rapor Tablo I–II'den büyütülmüş üç satır | Deniz |
+| 8 | 0:40 | The place is right, but the witness hardly needs it | aynı soru Look'un yeriyle, başka yerle ve yalnız fotoğrafla; kelime kelime ile bütün cümle kıyası | üç çubuk, iki sayı | Aydın |
 | 9 | 0:30 | What did not work, and what is next | Eğitilen yol, kendine sorma; sınırlar: büyük tanık, yapay zekâ hakem | üç madde | Billurcu / hepsi |
 
 ## Demo kaydı

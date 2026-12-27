@@ -6,12 +6,13 @@ from pathlib import Path
 import _common  # noqa: F401
 from PIL import Image, ImageDraw
 
-ROOT = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(ROOT / "explore/learned")]
-import witness_system as S  # noqa: E402
+ROOT = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(ROOT / "explore/v3")]
+import placed as P  # noqa: E402
 from lcr import data  # noqa: E402
 
-O, V, R = ROOT / "output/slides/img", S.merged("write"), S.rows("validation"); O.mkdir(parents=True, exist_ok=True); M = {}
-for i in ("validation_0740", "validation_0450", "validation_0408", "validation_0802", "validation_0494"):
+DEV = ROOT / "output/reh_exam2/output/witness"      # the main system on development pictures
+O, V, R = ROOT / "output/slides/img", (S := P.S, setattr(S, "OUT", DEV / "chain_placed"), setattr(P.I, "OUT", DEV / "v2_placed"), S.merged("write"))[-1], dict(draft=S.load(S.OUT / "items.json")["validation"], chain=P.I.rows("validation")["union"]); O.mkdir(parents=True, exist_ok=True); M = {}
+for i in ("validation_0740", "validation_0450", "validation_0286"):
     im = data.load_image(i).convert("RGB"); im = im.resize((im.width * 3, im.height * 3), Image.LANCZOS); im.save(O / f"{i}.jpg", quality=90); d = R["draft"][i]; v = V[f"{i}|{d}"]; b = im.copy()
     if v["box"]:
         x0, y0, x1, y1 = v["box"]; ImageDraw.Draw(b).rectangle([x0 * im.width, y0 * im.height, x1 * im.width, y1 * im.height], outline="#00a0e0", width=12); c = im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height))); c.save(O / f"{i}_crop.jpg", quality=90); M[f"{i}_crop"] = c.size

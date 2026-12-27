@@ -21,14 +21,16 @@ bash scripts/fetch_data.sh                   # data/cache: GitHub release `data-
 
 Proje kodu, deney scriptleri ve progress report kaynağı.
 
-## Son sistem (26 Aralık 2026) — düz zincir
+## Son sistem (27 Aralık 2026) — önerideki sıra, kelime kelime
 
-**Taslak → Check → Look → Retell → Check.** Kod: [`explore/learned/witness_system.py`](explore/learned/witness_system.py).
+**Taslak → Look → Check → Retell → Check.** Kod: [`explore/v3/placed.py`](explore/v3/placed.py).
 
 1. **Taslak:** BLIP-base; metin çözücüsü Flickr8k eğitiminin A yarısıyla (3.000 fotoğraf) eğitildi.
-2. **Check:** hiç ayarlanmamış dış tanık (Qwen3-VL-8B-Instruct, sürümü sabit) cümleyi fotoğrafla okur: "her ayrıntı doğru mu?" P(hayır) > P(evet) ise şüphe; en küçük düzeltmesi hangi kelimeden şüphelendiğini söyler.
-3. **Look:** altyazıcının o kelimedeki dikkatinden, ortak arka plan çıkarılınca kalan yer.
-4. **Retell:** altyazıcı o kelimeden itibaren yere yakından bakarak yeniden yazar; kendi 50 örneğinden en olası 24'ü de adaydır. Tanığın inandığı adaylardan altyazıcının en olası bulduğu alınır, yoksa taslak kalır.
+2. **Look:** her nesne, kişi, eylem, sayı ve renk kelimesi için altyazıcının dikkatinden, ortak arka plan çıkarılınca kalan yer; kutuyu OWLv2 önerir, kelimeyi bilmez.
+3. **Check:** hiç ayarlanmamış dış tanık (Qwen3-VL-8B-Instruct, sürümü sabit) fotoğrafa ve o yerin yakın görüntüsüne bakar: "bu kelime burada doğru mu?" log P(hayır) − log P(evet) > 5 ise şüphe.
+4. **Retell:** en şüpheli kelimede altyazıcı ya yalnız o kelimeyi çıkarır/değiştirir ya da cümleyi oradan yeniden yazar. Tanığın inandığı adaylardan altyazıcının en olası bulduğu alınır, yoksa taslak kalır.
+
+Kıyas sürümleri: **yalnız nesneler** (`explore/v3/objects.py`), **önce bütün cümle** (`explore/v2/`), yalnız devam ederek yazan ilk sürüm (`explore/learned/witness_system.py`). Test sonuçları: [`docs/EKIP_DEVIR.md`](docs/EKIP_DEVIR.md).
 
 Karşılaştırma sistemi (raporda "taught Check"): aynı düşünce, Check COCO/Flickr8k ile **eğitilmiş** gözlerle: [`explore/learned/lcr_rows.py`](explore/learned/lcr_rows.py).
 
@@ -37,6 +39,7 @@ Karşılaştırma sistemi (raporda "taught Check"): aynı düşünce, Check COCO
 | Bütün kararlar, öngörüler ve sonuçlar (tarih sırasıyla) | [`docs/RETELL_S4_PROTOKOL.md`](docs/RETELL_S4_PROTOKOL.md) |
 | Sayıların dizini | [`docs/SONUC_DIZINI.md`](docs/SONUC_DIZINI.md) |
 | Test: dondurma, koşu, puan, kör hakem | `explore/learned/exam.py`, `exam_witness.py`, `exam_judge.py`; `colab/run_exam_setup.sh`, `run_exam.sh` |
+| Ana sistemin testi: dondurma, puan, kör hakem | `explore/v3/freeze.py`, `explore/v3/exam_v3.py` |
 | İkinci sürüm (yalnız yanlış kelimeyi değiştirme, tanıkla eğitim, küçük tanıklar, insan sayfası) | `explore/v2/` |
 | Kendi fotoğrafınla canlı deneme (≥ 22 GB GPU, ör. Colab L4) | `python scripts/64_demo_chain.py foto.jpg` |
 | Rapor | `cd report/final && make` (sayılar `scripts/62_report_numbers.py`, örnekler `63`) |

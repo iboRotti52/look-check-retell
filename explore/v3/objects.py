@@ -24,8 +24,8 @@ def object_words(t):
 def build(a):
     n = int(a.part.split("/")[1]); taught.use("placed"); I0, D, W, B, F = S.load(S.OUT / "items.json"), S.merged("doubt"), S.merged("write"), S.merged("believe"), I.parts("infill"); R, old = {}, {}
     for i, t in S.pairs():
-        k = f"{i}|{t}"; w = {int(j): x for j, x in D[k]["words"].items()}; w = {j: x for j, x in w.items() if j in object_words(t)}; j = max(w, key=w.get) if w else None; ws = t.split(); bad = w and w[j] > 0
-        R[k] = dict(wrong=w[j] if w else -9., repair=" ".join(ws[:j] + ["something"] + ws[j + 1 :]) if bad else t, words=w)
+        k = f"{i}|{t}"; w = {int(j): x for j, x in D[k]["words"].items()}; w = {j: x for j, x in w.items() if j in object_words(t)}; j = max(w, key=w.get) if w else None; ws = t.split(); bad = w and w[j] > P.TAU
+        R[k] = dict(wrong=w[j] - P.TAU if w else -9., repair=" ".join(ws[:j] + ["something"] + ws[j + 1 :]) if bad else t, words=w)
         if bad and R[k]["repair"] == D[k]["repair"] and k in W and k in F:
             old[k] = (W[k], F[k])
     taught.use("objects"); S.save(I0, S.OUT / "items.json"); S.save(R, S.OUT / "doubt.json"); x = (lambda s, q: s / (f"{q}_{0}.json" if n > 1 else f"{q}.json"))

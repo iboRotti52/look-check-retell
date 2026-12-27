@@ -64,6 +64,13 @@ for m, a in dict(W="V3", V="V2").items():
     v = get(YJ, "rounds", "all_v3_test_faults", "faulty_percent", a)
     if v or m == "W":
         M[f"Fault{m}"], M[f"Fault{m}CI"] = NONE if v is None else f"{v[0]:.0f}", NONE if not v else f"[{v[1]:.0f}, {v[2]:.0f}]"
+# what the net repair rate is made of, and the kinds of faults the reader marked
+for m, a in dict(Wb="V3", Ob="OBJ").items():
+    r = get(Y, "coco", a); M[f"{m}Wrong"], M[f"{m}Right"] = (NONE, NONE) if not r else (str(r["removed"][0] - r["added"][0]), num(r["added"][1] - r["removed"][1], 0, True))
+q, l = load(ROOT / "output/judge/all_v3_test_faults/key.json").get("items"), load(ROOT / "output/judge/all_v3_test_faults/labels.json")
+for m, a in dict(B="B0", W="V3").items():
+    for k in ("object", "action", "count", "attribute"):
+        M[f"Kind{m}{k.capitalize()}"] = NONE if dev or not (q and l) else str(sum(l[str(n + 1)][x["letters"][a]][k] > 0 for n, x in enumerate(q)))
 # primaries and Look
 for m, k in dict(PTwo="U: T - T@plain", LookNo="U: T - T@no_look", LookElse="U: T - T@elsewhere").items():
     M[m], M[f"{m}CI"], M[f"{m}CIw"] = num(get(W, k, "value"), 2, True), ci(get(W, k, "ci95")), ci(get(W, k, "ci975"))
@@ -77,6 +84,11 @@ for m, t in dict(JO="final_chain_test_ours", JG="final_chain_test_git", JC="fina
 f = get(J, "all_chain_test_faults"); fp = lambda v: NONE if v is None else f"{v[0]:.0f}"
 for m, a in dict(B="B0", L="LCR", T="T", W="rewrite").items():
     v = get(f, "faulty_percent", a); M[f"Fault{m}"], M[f"Fault{m}CI"] = fp(v), NONE if not v else f"[{v[1]:.0f}, {v[2]:.0f}]"
+g = get(YJ, "rounds", "all_v3_test_faults", "faulty_percent")
+if g:                                                  # one table, one round: every column from the main system's judge
+    for m, a in dict(B="B0", L="LCR", V="V2", O="OBJ", W="V3").items():
+        v = g.get(a); M[f"Fault{m}"], M[f"Fault{m}CI"] = fp(v), NONE if not v else f"[{v[1]:.0f}, {v[2]:.0f}]"
+    v = get(YJ, "rounds", "all_v3_test_faults", "V3_minus_B0"); M["FaultWB"], M["FaultWBCI"] = f"${v[0]:.0f}$", ci(v[1:], 0)
 v = get(f, "T_minus_B0"); M["FaultTB"], M["FaultTBCI"] = NONE if not v else f"${v[0]:.0f}$", ci(v and v[1:], 0)
 # development results that do not change any more
 P, Q, O, G = load(A / "witness_people.json"), load(A / "witness.json"), load(A / "witness_objects.json"), load(A / "judged_chain.json"); H = load(ROOT / "explore/dalga2/literatur/human.json"); E = load(A / "flagged.json"); a3 = lambda x: f"{x:.2f}".lstrip("0")

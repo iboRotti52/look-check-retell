@@ -1,0 +1,95 @@
+{
+ "splits": [
+  "test"
+ ],
+ "counts": {
+  "images": 1000,
+  "broken_words": 4,
+  "objects_judged": 1223,
+  "objects_doubted": 28,
+  "without_place": 0,
+  "actions_doubted": 64
+ },
+ "systems": {
+  "B0": {
+   "BLEU-4": 34.12647019925024,
+   "CIDEr": 1.0163466750357735,
+   "changed": 0
+  },
+  "LCR": {
+   "BLEU-4": 34.71178835976138,
+   "CIDEr": 1.0354041972058998,
+   "changed": 133
+  },
+  "LCR@no_look": {
+   "BLEU-4": 34.71954999006872,
+   "CIDEr": 1.035555695225739,
+   "changed": 133
+  },
+  "LCR@elsewhere": {
+   "BLEU-4": 34.67263974064946,
+   "CIDEr": 1.034778219736192,
+   "changed": 133
+  },
+  "LCR@pool": {
+   "BLEU-4": 34.76749614346816,
+   "CIDEr": 1.0359345076075401,
+   "changed": 133
+  },
+  "LCR@no_object": {
+   "BLEU-4": 34.71068511067362,
+   "CIDEr": 1.0298271999256583,
+   "changed": 96
+  },
+  "LCR@chain": {
+   "BLEU-4": 34.711767591009135,
+   "CIDEr": 1.032334379735268,
+   "changed": 123
+  },
+  "LCR@words": {
+   "BLEU-4": 34.683866887606115,
+   "CIDEr": 1.0305850101194627,
+   "changed": 96
+  },
+  "LCR@rand": {
+   "BLEU-4": 34.34797734528699,
+   "CIDEr": 1.0179880234374263,
+   "changed": 112
+  },
+  "LCR@no_person": {
+   "BLEU-4": 34.46886946705076,
+   "CIDEr": 1.0318817035886303,
+   "changed": 105
+  },
+  "LCR@no_rider": {
+   "BLEU-4": 34.684515059967836,
+   "CIDEr": 1.0344666416512456,
+   "changed": 130
+  },
+  "LCR@no_number": {
+   "BLEU-4": 34.665550525130925,
+   "CIDEr": 1.0328006036205224,
+   "changed": 125
+  },
+  "LCR@one_eye": {
+   "BLEU-4": 34.67368823266428,
+   "CIDEr": 1.0355182540598784,
+   "changed": 123
+  },
+  "LCR@own_data": {
+   "BLEU-4": 34.31548466971885,
+   "CIDEr": 1.0140897652868743,
+   "changed": 88
+  },
+  "B0+": {
+   "BLEU-4": 34.75794962192576,
+   "CIDEr": 1.0166993509622635,
+   "changed": 753
+  },
+  "retell": {
+   "BLEU-4": 34.970146186680346,
+   "CIDEr": 1.000465297352199,
+   "changed": 723
+  }
+ }
+}

@@ -15,7 +15,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[1]; sys.path[:0] = [str(HERE), *(str(ROOT / d) for d in ("explore/v2", "explore/learned", "explore/combined", "explore/zoom", "explore/cem", "scripts", ""))]
 import taught  # noqa: E402
 
-S, I, SMALLEST = taught.S, taught.I, 336; CHAIN = ROOT / "output/witness/chain"
+S, I, SMALLEST = taught.S, taught.I, 336; TAU = 5.      # a word is doubted if log P(No) - log P(Yes) > TAU; set on cocodev0 so that as many captions are doubted as by reading the whole caption (protocol, 27 December)
+CHAIN = ROOT / "output/witness/chain"
 SKIP = set("""a an the of in on at to with and or but is are was were be being been by from for into onto up down over under near next front top back side behind beside besides between around through
 across against along while as his her their its him them it he she they that this these those who which where some other others another each there something someone one ones s t out off away together
 several many few lot very has have had do does doing not no than then so if all both either edge end middle bottom left right inside outside above below past toward towards during after before
@@ -83,9 +84,9 @@ def doubt(a):
     """The most doubtful word becomes "something" in the correction, so that the writing steps start there. A caption without a doubted word is left alone."""
     A, B0, R = S.merged("ask_both"), S.merged("places"), {}
     for i, t in S.pairs():
-        k = f"{i}|{t}"; w = {int(j): A[f"{k}|{j}"] for j in B0[k]}; j = max(w, key=w.get) if w else None; ws = t.split(); bad = w and w[j] > 0
-        R[k] = dict(wrong=w[j] if w else -9., repair=" ".join(ws[:j] + ["something"] + ws[j + 1 :]) if bad else t, words=w)
-    S.save(R, S.OUT / "doubt.json"); print(len(R), "captions,", sum(v["wrong"] > 0 for v in R.values()), "doubted,", sum(x > 0 for v in R.values() for x in v["words"].values()), "of", sum(len(v["words"]) for v in R.values()), "words")
+        k = f"{i}|{t}"; w = {int(j): A[f"{k}|{j}"] for j in B0[k]}; j = max(w, key=w.get) if w else None; ws = t.split(); bad = w and w[j] > TAU
+        R[k] = dict(wrong=w[j] - TAU if w else -9., repair=" ".join(ws[:j] + ["something"] + ws[j + 1 :]) if bad else t, words=w)
+    S.save(R, S.OUT / "doubt.json"); print(len(R), "captions,", sum(v["wrong"] > 0 for v in R.values()), "doubted,", sum(x > TAU for v in R.values() for x in v["words"].values()), "of", sum(len(v["words"]) for v in R.values()), "words")
 
 
 def seed(a):

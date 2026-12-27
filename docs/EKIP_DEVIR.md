@@ -1,4 +1,4 @@
-# Ekip notu: nerede kaldık, kim neye bakabilir (26 Aralık 2026 akşamı)
+# Ekip notu: nerede kaldık, kim neye bakabilir (27 Aralık 2026)
 
 **Teslim: 31 Aralık 2026.** Rapor (IEEE, en çok 5 sayfa) + video (en çok 10 dakika, beşimiz de konuşuyoruz, gerçek demo). Hedefimiz 30'unda yüklemek.
 
@@ -11,19 +11,26 @@ Raporda iki de kıyas sürümü var: **yalnız nesneler** (önerideki ilk kapsam
 | İş | Durum |
 |---|---|
 | Sistem | Bitti ve donduruldu (`results/retell_frozen.json`, `results/v2_frozen.json`, `results/v3_frozen.json`, `results/v3_objects_frozen.json`; ana sistem `v3`). **Bu dosyaların saydığı kodlara dokunmayın**, yoksa test geçersiz olur |
-| Test | Colab'da koşuyor. Sonuçlar bütün sürümler bitince **birlikte ve bir kez** açılacak. O zamana kadar rapordaki sayılar geliştirme verisinden |
-| Rapor | `report/final/main.tex`, 5 sayfa. Kırmızı yerler bekliyor |
+| Test | Bitti; bütün sürümler birlikte ve bir kez açıldı (`results/v3_exam.json`, `results/v3_exam_judge.json`) |
+| Rapor | `report/final/main.tex`, 5 sayfa, test sayılarıyla dolu. Yalnız katkı cümleleri ve yapay zekâ kullanımı cümlesi kırmızı |
 | Slaytlar | 9 slayt, İngilizce konuşma notlu. Fotoğraf içerdiği için repoda yok, ayrıca paylaşılacak |
-| Demo | `scripts/64_demo_chain.py`; 22 GB'lık GPU ister. Gerçek modellerle ilk deneme yapılmadı |
+| Demo | `scripts/64_demo_chain.py` ana sistemin sırasıyla gerçek modellerle çalıştı (A100, 6 fotoğraf 31 saniye). 22 GB'lık GPU ister |
 
-Ana sistemin sonucu 27 Aralık'ta gelecek. "Önce bütün cümleyi denetle" sürümünün geliştirme sonucu (test değil), 2.000 COCO fotoğrafı: yanlış nesne kelimesi oranı %4,15 → **%1,97**. Flickr8k CIDEr 0,981 → **1,016**. Kör yapay zekâ hakem, o sürümü bir öncekine karşı 58 cümlede daha iyi, 22 cümlede daha kötü, 54 cümlede eşit buldu.
+| Test (tek açılış, 27 Aralık) | Taslak | **Ana sistem** | Önce bütün cümle | Yalnız nesneler | Etiketle eğitilen Check |
+|---|---|---|---|---|---|
+| Yanlış nesne kelimesi, 5.000 COCO fotoğrafı (%) | 3,59 | 2,03 | 2,07 | 2,20 | 1,35 |
+| Net düzeltme (100 fotoğrafta) | 0,00 | 3,00 | 3,04 | 0,76 | 6,06 |
+| CIDEr, Flickr8k testi | 1,017 | 1,044 | 1,048 | 1,031 | 1,036 |
+| Hatalı cümle, 250 Flickr8k (%; yapay zekâ hakem) | 30 | 18 | 16 | 25 | 27 |
+
+Kör yapay zekâ hakem, taslağa karşı (Flickr8k): **99 iyi, 8 kötü, 42 eşit**. Look'un yeri: yanlış kelimeyi ayırma gücü 0,893; başka yerle 0,794; yalnız fotoğrafla 0,917. Yani yer doğru, ama güçlü Check yanlış nesneyi onsuz da en az o kadar iyi fark ediyor.
 
 ## Kalan işler
 | # | Ne? | Kim? | Ne zaman? |
 |---|---|---|---|
-| 1 | Test sonuçlarını açmak, tabloları doldurmak, rapordaki kırmızı cümleleri yazmak | İbrahim G. | 27 Aralık |
+| 1 | ~~Test sonuçları, tablolar, rapordaki sonuç cümleleri~~ bitti | İbrahim G. | 27 Aralık |
 | 2 | Katkı cümlenizi kontrol edin ya da yazın (rapor eki). Metin ve İbrahim B. için yazılan taslağın onayı bekleniyor | **Herkes** | 27–28 Aralık |
-| 3 | Kör değerlendirme sayfası: kişi başı 40 fotoğraf, yaklaşık 20 dakika. Sayfa test açılınca gelecek | **Herkes** | 28 Aralık |
+| 3 | Kör değerlendirme sayfası: kişi başı 40 fotoğraf, yaklaşık 20 dakika. Sayfa hazır (ayrıca paylaşılacak): aç, numaranı seç, bitince CSV'yi İbrahim G.'ye gönder | **Herkes** | 28 Aralık |
 | 4 | Demo için kendi çektiğiniz iki üç fotoğraf (insan, hayvan ya da nesne; yüzü görünen kişiden izin alın) | Herkes | 28 Aralık |
 | 5 | Sunumda kim neyi anlatacak? Öneri: `docs/SUNUM_PLANI.md` | **Herkes** | 28 Aralık |
 | 6 | Dersin yapay zekâ kullanımı kuralını öğrenip rapora bir cümle eklemek | İbrahim G. | 28 Aralık |
@@ -40,7 +47,9 @@ Ana sistemin sonucu 27 Aralık'ta gelecek. "Önce bütün cümleyi denetle" sür
 ## Dürüstçe söylememiz gerekenler
 - Hakem bir yapay zekâ modeli; insan değerlendirmesi 3. maddeyle eklenecek.
 - Check olarak kullandığımız model büyük ve bu fotoğrafları eğitimde görmüş olabilir.
-- Look'un yerinin ne kadar kazandırdığı testte ayrıca ölçülüyor; önceki sürümde katkısı küçüktü (100 fotoğrafta yaklaşık +0,4 net düzeltme).
+- Look doğru yeri buluyor, ama Check'in yanlış nesneyi fark etmesini iyileştirmiyor (yukarıdaki sayılar).
+- COCO'nun nesnelerinde, etiketle eğittiğimiz Check ana sistemden daha iyi; eylem, sayı ve kişi hatalarında ana sistem daha iyi.
+- Önceden yazdığımız iki ana sınavdan biri tutmadı: yeni cümleyi yeniden denetlemek yanlış nesneyi azaltıyor, ama net düzeltmeyi belirgin artırmıyor. Raporda yazıyor.
 - Öneriden farklar: Check artık OWLv2 değil (kutuları hâlâ o öneriyor), ana sistemde Retell eğitilmiş katman kullanmıyor. Eğitilmiş hâli de yapıldı ve raporda ayrı satır.
 
 ## Sonra denenebilecekler

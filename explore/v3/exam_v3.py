@@ -17,11 +17,20 @@ PAIRS, MOST = [("V3", "B0"), ("V3", "OBJ"), ("V3", "V2"), ("V3", "LCR")], 100; o
 FLICKR = {False: W.FLICKR[False], True: ["validation"]}                         # the development run has no GIT drafts
 
 
+def version(stems, system):
+    """exam_v2.collect leaves the folder of the other chain behind (its two names are the same module): put it back."""
+    home = W.WS.OUT
+    try:
+        return V.collect(stems, system)
+    finally:
+        W.WS.OUT = home
+
+
 def collect(stems):
-    S = V.collect(stems, "placed:union"); S["V3"] = S.pop("V2")
+    S = version(stems, "placed:union"); S["V3"] = S.pop("V2")
     for name, system in (("OBJ", "objects:union"), ("V2", "union")):
         try:
-            S[name] = V.collect(stems, system)["V2"]
+            S[name] = version(stems, system)["V2"]
         except (KeyError, FileNotFoundError, SystemExit) as e:
             print(name, "is not complete:", str(e)[:80])
     return S
@@ -43,7 +52,7 @@ def score(a):
     S = collect(W.SPLITS[a.rehearse]); R = dict(system="placed:union", coco=W.X.coco_scores(S)); M = {i: coco.row(i) for i in S["B0"]}; metric = chair.Chair.load(coco.ROOT / "chair_synonyms.txt"); ev = W.X.runpy.run_path(str(ROOT / "scripts/55_coco_chair.py"), run_name="coco_chair")["score_captions"]; u = {k: utility(ev(S[k], S["B0"], M, metric)) for k in ("V3", "OBJ", "V2", "T", "LCR") if k in S}; n = len(M); w = np.random.default_rng(415).multinomial(n, np.full(n, 1 / n), 5000) / n
     for k in [k for k in u if k != "V3"]:
         d = u["V3"] - u[k]; R[f"U: V3 - {k}"] = [round(float(d.mean()), 3), *np.quantile(w @ d, [.025, .975]).round(3).tolist()]
-    P.S.OUT = W.WS.OUT.parents[0] / "chain_placed"; P.HERE = P.S.OUT; P.report(argparse.Namespace(names=W.SPLITS[a.rehearse])); R["look"] = cache.load_json(P.S.OUT / "places.json"); D = P.S.merged("doubt"); I0 = P.S.load(P.S.OUT / "items.json"); R["doubt"] = {s: dict(captions=len(c), doubted=sum(D[f"{i}|{t}"]["wrong"] > 0 for i, t in c.items())) for s, c in I0.items()}; P.S.OUT = W.WS.OUT
+    home = W.WS.OUT; P.S.OUT = home.parents[0] / "chain_placed"; P.HERE = P.S.OUT; P.report(argparse.Namespace(names=W.SPLITS[a.rehearse])); R["look"] = cache.load_json(P.S.OUT / "places.json"); D = P.S.merged("doubt"); I0 = P.S.load(P.S.OUT / "items.json"); R["doubt"] = {s: dict(captions=len(c), doubted=sum(D[f"{i}|{t}"]["wrong"] > 0 for i, t in c.items())) for s, c in I0.items()}; P.S.OUT = home
     for s in FLICKR[a.rehearse]:
         S = collect([s]); ref = {i: data.references(i) for i in S["B0"]}; R[s] = {k: round(float(metrics.caption_scores(c, ref)["CIDEr"]), 4) for k, c in S.items()}
     cache.save_json(R, out(a.rehearse)); [print(k, v) for k, v in R.items() if k not in ("coco",)]; [print(k, {q: r[q] for q in ("U", "CHAIR_i", "CIDEr", "changed", "removed", "added")}) for k, r in R["coco"].items() if k in ("B0", "V3", "OBJ", "V2", "T", "LCR")]

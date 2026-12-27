@@ -39,8 +39,8 @@ from the captioner's own attention which place of the image the word came from. 
 never tuned for this task, looks at that place and says whether the word is right there. \emph{Retell} lets the captioner remove or replace the most
 doubtful word, or write on from it, and accepts the new caption only if Check believes it. On \NCoco{} COCO test images the
 share of wrong object words changes from \BzCh\% to \WbCh\%, and CIDEr on Flickr8k test from \BzFl{} to \WbFl{}. A blind
-AI judge finds faults in \FaultB\% of random Flickr8k drafts and in \FaultW\% of the repaired captions. We compare this order with checking the
-whole caption first, and measure what the attended place adds. \todo{one closing sentence after the test}
+AI judge finds faults in \FaultB\% of random Flickr8k drafts and in \FaultW\% of the repaired captions. The attended place matters: with another place Check is much
+worse. A strong witness that sees the whole image, however, notices wrong objects at least as well without it.
 \end{abstract}
 
 \section{Introduction}
@@ -93,14 +93,14 @@ formalised for language models~\cite{reitich2026correction}.
 \node[lab, below=5mm of check] (keep) {every word believed: the draft stays};
 \node[lab, below=5mm of retell] (out) {final caption (or the draft)};
 \draw[->] (img) -- (blip);
-\draw[->] (blip) -- node[lab, above] {draft} node[lab, below] {``a \emph{man} is\\walking \ldots''} (look);
-\draw[->] (look) -- node[lab, above] {word, place} node[lab, below] {\emph{man}} (check);
+\draw[->] (blip) -- node[lab, above] {draft} node[lab, below] {``a \emph{woman} is\\jumping \ldots''} (look);
+\draw[->] (look) -- node[lab, above] {word, place} node[lab, below] {\emph{woman}} (check);
 \draw[->] (check) -- node[lab, above] {doubt} (retell);
 \draw[->] (check) -- (keep); \draw[->] (retell) -- (out);
 \draw[->, dashed] ($(retell.north)$) -- ++(0,4mm) -| node[lab, pos=.25, above] {the new caption is read once more} (check.north);
 \end{tikzpicture}
-\caption{Look--Check--Retell. Blue: the captioner and what is read from it. Grey: the frozen witness. Example: ``a man is walking across a rope bridge'' becomes
-``a woman is walking across a rope bridge''.}
+\caption{Look--Check--Retell. Blue: the captioner and what is read from it. Grey: the frozen witness. Example: ``a woman is jumping on a red couch'' becomes
+``a girl is jumping on a red couch''.}
 \label{fig:pipeline}
 \end{figure*}
 
@@ -127,8 +127,9 @@ asked whether $w_k$ is correct for what is seen at this place. With $\pno,\pyes$
 d(I,b_k,w_k)=\log \pno(I,b_k,w_k)-\log \pyes(I,b_k,w_k).
 \label{eq:doubt}
 \end{equation}
-A word with $d\le 0$ is believed, and so is a word without a box. This threshold is the natural one and was not tuned. If all words are believed, the draft stays;
-otherwise Retell starts at the word with the largest doubt.
+A word with $d\le\tau$ is believed, and so is a word without a box. Asked word by word, the witness objects too often: at $\tau=0$ it doubts a word in 80\% of our development drafts.
+We set the one threshold $\tau=5$ on 1{,}000 development images so that as many drafts are doubted as by reading whole captions (Section~\ref{sec:variants}); no error label is used.
+If all words are believed, the draft stays; otherwise Retell starts at the word with the largest doubt.
 
 \subsection{Retell: Say It Again}
 The captioner sees the whole image and the enlarged view of the doubted word's box, and writes in two ways. (a)~It \emph{replaces or removes only the doubted
@@ -143,6 +144,7 @@ at most three times. With $\mathcal C$ the set of all candidates,
 and $\hat y=y$ if no candidate is believed. The witness can veto, but every word of the final caption is written by the captioner.
 
 \subsection{Two Variants}
+\label{sec:variants}
 \emph{Objects only} is the scope of our proposal: the same places and answers, but only object words can be doubted; people, actions, numbers and colours are left alone.
 In \emph{whole caption first} the witness reads the whole draft first, and Look runs only for the word that it would change. Everything after that is the same.
 An earlier version of it had only way (b) (\emph{write on only}); the controls in Table~\ref{tab:main} exchange one part of that version.
@@ -186,7 +188,7 @@ clean ones with AUROC \DevUnAuc. An AI judge and an AI witness could share mista
 \caption{Test results. $U$: net repair rate \eqref{eq:u}. Removed and added: objects that are wrong/right according to human labels. Changed: share of drafts (\%). GIT: drafts of
 another captioner on Flickr8k. CHAIR$_i$ in \%.}
 \label{tab:main}
-\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\centering\footnotesize\setlength{\tabcolsep}{4.2pt}
 \begin{tabular}{@{}llccccccccc@{}}
 \toprule
  & & \multicolumn{7}{c}{COCO test (human object labels)} & \multicolumn{2}{c}{Flickr8k CIDEr $\uparrow$}\\
@@ -228,30 +230,32 @@ LCR vs.\ taught Check & \QOL & \QGL & \QCL \\
  & Draft & Whole first & \textbf{LCR} \\
 \midrule
 Faulty captions & \FaultB{} \FaultBCI & \FaultV{} \FaultVCI & \FaultW{} \FaultWCI \\
+ & Taught Check & Objects only & \\
+ & \FaultL{} \FaultLCI & \FaultO{} \FaultOCI & \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \subsection{Q2: Does It Mend More Than It Breaks?}
-Table~\ref{tab:main} shows the test. \todo{two or three sentences on LCR, CHAIR, CIDEr, U after the test}
-Table~\ref{tab:judge} gives the blind judge. \todo{one or two sentences}
-The two Checks have different strengths. The taught Check was trained for exactly the objects that COCO labels, and changes few captions. The
-witness also sees wrong actions, numbers and roles, which CHAIR does not count. When the captioner only writes on, it often drops true
+Table~\ref{tab:main} shows the test. LCR gains \WbU{} net corrections per 100 images, lowers CHAIR$_i$ from \BzCh{} to \WbCh{} and raises CIDEr on both data sets. It mostly exchanges right object words for other right ones (\WbRem{} wrong/right removed, \WbAdd{} added). More training alone (B0+) does not help, and the trained pathway hurts.
+The blind judge (Table~\ref{tab:judge}) prefers LCR to the draft in \QFB{} Flickr8k captions that differ (better/worse/equal), and random captions with a fault fall from \FaultB\% to \FaultW\%: wrong objects from \KindBObject{} to \KindWObject{} of 250 captions, actions from \KindBAction{} to \KindWAction, numbers from \KindBCount{} to \KindWCount, attributes from \KindBAttribute{} to \KindWAttribute.
+The two Checks have different strengths. The taught Check was trained for exactly the objects that COCO labels and is clearly better there (LCR minus taught: \WbLc{} \WbLcCI{} in $U$). The
+witness also sees wrong actions, numbers and roles, which $U$ and CHAIR do not count, and the judge prefers LCR on Flickr8k (\QFL). When the captioner only writes on, it often drops true
 objects with the wrong word. Replacing the word as a second way adds \VT{} \VTCI{} to $U$. On development captions a blind AI judge preferred the two ways
 over writing on alone in \DevVJ{} (better/worse/equal) of \DevVJn{} cases.
 
 \subsection{Q3: Which Part Brings the Gain?}
-The controls exchange one part of \emph{write on only}. \textbf{Verification.} ``Repair not checked'' has the same doubts and the same candidates; only the veto is missing. The difference in $U$ is \PTwo{}, 97.5\% interval
-\PTwoCIw{} (second primary test). For the taught Check, doubting objects adds \POne{} \POneCI{} (first primary test).
+The controls exchange one part of \emph{write on only}. \textbf{Verification.} ``Repair not checked'' has the same doubts and the same candidates; only the veto is missing. The veto lowers CHAIR$_i$ from \TpCh{} to \TtCh, but it also costs right objects: the difference in $U$ is \PTwo{}, 97.5\% interval
+\PTwoCIw{}, so our second primary test \emph{fails}. For the taught Check, doubting objects adds \POne{} \POneCI{} (first primary test, holds).
 
 \textbf{Place.} We ask the same question about \LkN{} object words with human labels, \LkWrong{} of them wrong. With Look's place next to the image the witness
 separates wrong from right words with AUROC \LkBoth; with another place \LkOther{} (difference \LkDO{} \LkDOCI); with the image alone \LkPhoto{} (\LkDP{} \LkDPCI).
 In \emph{write on only}, the close view of Look's place adds \LookElse{} \LookElseCI{} to $U$ over a view of another place.
-\todo{one sentence: does the place matter?}
+When rewrites from the two places differ, the witness more often believes only Look's (\PlaceLook{} against \PlaceElse{} images, $p\PlaceP$). So Look finds the right place, and it helps the writer a little; but it does not help this witness to notice a wrong object, probably because the witness already sees the whole image.
 
-\textbf{Order.} Checking word by word instead of the whole caption first changes $U$ by \WbVv{} \WbVvCI. \textbf{Scope.} Doubting all content words instead of only objects changes $U$, which counts only objects, by \WbOb{} \WbObCI; the judge also sees the other words (Table~\ref{tab:judge}). \todo{two sentences}
+\textbf{Order.} Checking word by word instead of the whole caption first changes $U$ by \WbVv{} \WbVvCI. \textbf{Scope.} Doubting all content words instead of only objects changes $U$, which counts only objects, by \WbOb{} \WbObCI; the judge agrees (\QFO). The order makes no clear difference, with the judge leaning to the whole caption first (\QFV{} on Flickr8k, \QCV{} on COCO). The scope does: we had expected the two scopes to be close in $U$. Both take out about as many wrong objects (net \WbWrong{} and \ObWrong), but with all words the captions also gain right objects (net \WbRight{} against \ObRight).
 
-\textbf{Is it only the witness?} In ``witness rewrites'' the witness writes its own small correction. \todo{compare after the test}
+\textbf{Is it only the witness?} In ``witness rewrites'' the witness writes its own small correction. It loses fewer right objects ($U$ \TrU) but leaves more wrong ones (CHAIR$_i$ \TrCh{} against \WbCh).
 Its own captions are far from the wording of the data set (last row), which CIDEr punishes; this does not mean that they are less true.
 
 \subsection{Q4: Another Captioner}
@@ -262,7 +266,7 @@ Flickr8k captioner; the judge therefore matters more here (Table~\ref{tab:judge}
 \centering
 \includegraphics[width=\textwidth]{examples}
 \caption{Validation examples, chosen by hand: three repairs and, on the right, one loss. The box is the place that Look gives for the doubted word. In the last one
-the doubt is about ``girl'', and the new caption loses the noun.}
+the doubt about ``football'' is wrong, and the new caption loses the red uniform.}
 \label{fig:examples}
 \end{figure*}
 
@@ -274,12 +278,12 @@ the doubt is about ``girl'', and the new caption loses the noun.}
 \textbf{Automatic success.} An early rule that cut doubted phrases looked good on reference-based measures; the blind judge showed that it mostly removed true details.
 
 \textbf{Limitations.} The witness is much larger than the captioner and may have seen COCO or Flickr images in training, so it is a strong but not an independent source. The judge is an AI
-model. The word-by-word order is the one of our proposal and was fixed before its results were seen. All drafts come from one training run.
+model. The word-by-word order is the one of our proposal; we chose it as the main system before any test result was seen. All drafts come from one training run.
 
 \section{Conclusion}
 A captioner can repair its own caption if something else tells it which of its words to doubt. Look gives every word a place, a frozen witness checks the word there,
 and the captioner writes the repair itself. On development data the bottleneck was noticing an error, not rewriting it: the frozen witness found errors that detectors, object
-labels and the captioner's own doubt had missed. \todo{two sentences on place and order after the test}
+labels and the captioner's own doubt had missed. On the test the repaired captions have fewer wrong objects, actions, numbers and attributes, and the judge prefers them for a second captioner as well. Attention gives each word a sensible place, which makes a doubt visible and guides the repair, but the gain comes from the outside witness and from doubting more than objects.
 Future work should train the captioner on what the witness believes, so that fewer drafts need a repair, use a smaller witness, and replace the AI judge with human annotators.
 
 \appendix[Member Contributions]

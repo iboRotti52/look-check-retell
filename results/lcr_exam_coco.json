@@ -1,0 +1,639 @@
+{
+ "splits": [
+  "coco0",
+  "coco1",
+  "coco2",
+  "coco3",
+  "coco4"
+ ],
+ "counts": {
+  "images": 5000,
+  "broken_words": 152,
+  "objects_judged": 6938,
+  "objects_doubted": 200,
+  "without_place": 2,
+  "actions_doubted": 118
+ },
+ "primary": {
+  "test": "U(LCR) - U(LCR@words) > 0: 95% bootstrap interval over the 5,000 COCO test images",
+  "difference": [
+   3.9,
+   3.1,
+   4.74
+  ],
+  "holds": true
+ },
+ "secondary": {
+  "test": "U(LCR) - U(B0) > 0",
+  "difference": [
+   6.06,
+   5.18,
+   6.96
+  ],
+  "holds": true
+ },
+ "systems": {
+  "B0": {
+   "U": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "CHAIR_i": [
+    3.5891,
+    3.1606,
+    4.0244
+   ],
+   "CHAIR_s": 5.06,
+   "recall": [
+    42.147,
+    41.3877,
+    42.9102
+   ],
+   "CIDEr": 1.0324,
+   "changed": 0,
+   "removed": [
+    0,
+    0
+   ],
+   "added": [
+    0,
+    0
+   ],
+   "LCR_U_minus_this": [
+    6.06,
+    5.18,
+    6.96
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0321,
+    0.0268,
+    0.0374
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    62.2861,
+    56.5375,
+    68.4534
+   ]
+  },
+  "LCR": {
+   "U": [
+    6.06,
+    5.18,
+    6.96
+   ],
+   "CHAIR_i": [
+    1.3536,
+    1.0992,
+    1.6253
+   ],
+   "CHAIR_s": 1.92,
+   "recall": [
+    43.0347,
+    42.2635,
+    43.8085
+   ],
+   "CIDEr": 1.0645,
+   "changed": 602,
+   "removed": [
+    168,
+    63
+   ],
+   "added": [
+    5,
+    203
+   ],
+   "LCR_U_minus_this": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "LCR@no_look": {
+   "U": [
+    6.02,
+    5.1595,
+    6.92
+   ],
+   "CHAIR_i": [
+    1.3542,
+    1.1001,
+    1.6256
+   ],
+   "CHAIR_s": 1.92,
+   "recall": [
+    43.022,
+    42.2496,
+    43.7843
+   ],
+   "CIDEr": 1.0639,
+   "changed": 602,
+   "removed": [
+    168,
+    65
+   ],
+   "added": [
+    5,
+    203
+   ],
+   "LCR_U_minus_this": [
+    0.04,
+    -0.1,
+    0.2
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0006,
+    -0.0003,
+    0.0016
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    0.0414,
+    -0.0554,
+    0.1538
+   ]
+  },
+  "LCR@elsewhere": {
+   "U": [
+    6.06,
+    5.18,
+    6.9605
+   ],
+   "CHAIR_i": [
+    1.3536,
+    1.099,
+    1.6254
+   ],
+   "CHAIR_s": 1.92,
+   "recall": [
+    43.0347,
+    42.2656,
+    43.798
+   ],
+   "CIDEr": 1.0645,
+   "changed": 602,
+   "removed": [
+    168,
+    63
+   ],
+   "added": [
+    5,
+    203
+   ],
+   "LCR_U_minus_this": [
+    -0.0,
+    -0.16,
+    0.18
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0,
+    -0.0012,
+    0.0012
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    0.0,
+    -0.1115,
+    0.1251
+   ]
+  },
+  "LCR@pool": {
+   "U": [
+    5.38,
+    4.5595,
+    6.22
+   ],
+   "CHAIR_i": [
+    1.3607,
+    1.1038,
+    1.6353
+   ],
+   "CHAIR_s": 1.92,
+   "recall": [
+    42.8191,
+    42.0616,
+    43.5756
+   ],
+   "CIDEr": 1.054,
+   "changed": 602,
+   "removed": [
+    168,
+    69
+   ],
+   "added": [
+    5,
+    175
+   ],
+   "LCR_U_minus_this": [
+    0.68,
+    0.34,
+    1.04
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0105,
+    0.0076,
+    0.0135
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    0.5249,
+    -3.6345,
+    4.458
+   ]
+  },
+  "LCR@no_object": {
+   "U": [
+    2.16,
+    1.7,
+    2.62
+   ],
+   "CHAIR_i": [
+    3.5952,
+    3.1661,
+    4.0368
+   ],
+   "CHAIR_s": 5.12,
+   "recall": [
+    42.8571,
+    42.0992,
+    43.6343
+   ],
+   "CIDEr": 1.0561,
+   "changed": 412,
+   "removed": [
+    2,
+    12
+   ],
+   "added": [
+    6,
+    124
+   ],
+   "LCR_U_minus_this": [
+    3.9,
+    3.12,
+    4.6805
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0084,
+    0.005,
+    0.0118
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    62.3497,
+    56.519,
+    68.3612
+   ]
+  },
+  "LCR@chain": {
+   "U": [
+    5.68,
+    4.86,
+    6.5
+   ],
+   "CHAIR_i": [
+    1.3444,
+    1.088,
+    1.6178
+   ],
+   "CHAIR_s": 1.9,
+   "recall": [
+    42.9079,
+    42.1573,
+    43.6633
+   ],
+   "CIDEr": 1.0611,
+   "changed": 603,
+   "removed": [
+    169,
+    57
+   ],
+   "added": [
+    5,
+    177
+   ],
+   "LCR_U_minus_this": [
+    0.38,
+    -0.0,
+    0.78
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0034,
+    -0.0002,
+    0.0072
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    -0.6821,
+    -4.2718,
+    2.6353
+   ]
+  },
+  "LCR@words": {
+   "U": [
+    2.16,
+    1.72,
+    2.58
+   ],
+   "CHAIR_i": [
+    3.5821,
+    3.1544,
+    4.0164
+   ],
+   "CHAIR_s": 5.1,
+   "recall": [
+    42.8445,
+    42.1,
+    43.6112
+   ],
+   "CIDEr": 1.058,
+   "changed": 412,
+   "removed": [
+    2,
+    10
+   ],
+   "added": [
+    4,
+    120
+   ],
+   "LCR_U_minus_this": [
+    3.9,
+    3.1,
+    4.74
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0065,
+    0.0023,
+    0.0111
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    62.2122,
+    56.4016,
+    68.2973
+   ]
+  },
+  "LCR@rand": {
+   "U": [
+    -0.44,
+    -1.12,
+    0.18
+   ],
+   "CHAIR_i": [
+    3.6479,
+    3.2163,
+    4.0938
+   ],
+   "CHAIR_s": 5.1,
+   "recall": [
+    42.0202,
+    41.2639,
+    42.7728
+   ],
+   "CIDEr": 1.0458,
+   "changed": 534,
+   "removed": [
+    4,
+    154
+   ],
+   "added": [
+    6,
+    134
+   ],
+   "LCR_U_minus_this": [
+    6.5,
+    5.54,
+    7.52
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0187,
+    0.013,
+    0.0246
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    62.8942,
+    57.1566,
+    69.0161
+   ]
+  },
+  "LCR@no_person": {
+   "U": [
+    6.06,
+    5.18,
+    6.96
+   ],
+   "CHAIR_i": [
+    1.3536,
+    1.0992,
+    1.6253
+   ],
+   "CHAIR_s": 1.92,
+   "recall": [
+    43.0347,
+    42.2635,
+    43.8085
+   ],
+   "CIDEr": 1.0632,
+   "changed": 538,
+   "removed": [
+    168,
+    63
+   ],
+   "added": [
+    5,
+    203
+   ],
+   "LCR_U_minus_this": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0013,
+    0.0008,
+    0.0019
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "LCR@no_rider": {
+   "U": [
+    6.06,
+    5.18,
+    6.96
+   ],
+   "CHAIR_i": [
+    1.3536,
+    1.0992,
+    1.6253
+   ],
+   "CHAIR_s": 1.92,
+   "recall": [
+    43.0347,
+    42.2635,
+    43.8085
+   ],
+   "CIDEr": 1.0642,
+   "changed": 596,
+   "removed": [
+    168,
+    63
+   ],
+   "added": [
+    5,
+    203
+   ],
+   "LCR_U_minus_this": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0003,
+    -0.0,
+    0.0008
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "LCR@no_number": {
+   "U": [
+    6.06,
+    5.18,
+    6.96
+   ],
+   "CHAIR_i": [
+    1.3536,
+    1.0992,
+    1.6253
+   ],
+   "CHAIR_s": 1.92,
+   "recall": [
+    43.0347,
+    42.2635,
+    43.8085
+   ],
+   "CIDEr": 1.0637,
+   "changed": 561,
+   "removed": [
+    168,
+    63
+   ],
+   "added": [
+    5,
+    203
+   ],
+   "LCR_U_minus_this": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0008,
+    0.0002,
+    0.0016
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "B0+": {
+   "U": [
+    0.26,
+    -1.0405,
+    1.56
+   ],
+   "CHAIR_i": [
+    3.5856,
+    3.1715,
+    4.0417
+   ],
+   "CHAIR_s": 5.1,
+   "recall": [
+    42.2231,
+    41.428,
+    42.9763
+   ],
+   "CIDEr": 1.0074,
+   "changed": 3584,
+   "removed": [
+    95,
+    399
+   ],
+   "added": [
+    94,
+    411
+   ],
+   "LCR_U_minus_this": [
+    5.8,
+    4.3395,
+    7.2605
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0572,
+    0.0441,
+    0.0692
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    62.2493,
+    54.8994,
+    69.2429
+   ]
+  },
+  "retell": {
+   "U": [
+    -2.66,
+    -3.98,
+    -1.42
+   ],
+   "CHAIR_i": [
+    3.7037,
+    3.2591,
+    4.1516
+   ],
+   "CHAIR_s": 5.12,
+   "recall": [
+    41.2973,
+    40.5268,
+    42.03
+   ],
+   "CIDEr": 1.0023,
+   "changed": 3312,
+   "removed": [
+    103,
+    454
+   ],
+   "added": [
+    102,
+    320
+   ],
+   "LCR_U_minus_this": [
+    8.72,
+    7.3395,
+    10.16
+   ],
+   "LCR_CIDEr_minus_this": [
+    0.0622,
+    0.0498,
+    0.0745
+   ],
+   "LCR_CHAIR_i_drop_percent": [
+    63.453,
+    57.0327,
+    69.9318
+   ]
+  }
+ }
+}

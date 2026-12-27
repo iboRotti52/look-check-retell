@@ -1,0 +1,367 @@
+{
+ "judge": "Claude, one fresh agent per round, blind (an AI judge)",
+ "rounds": {
+  "final_v3_test_ours": {
+   "V3 vs B0": {
+    "different": 73,
+    "better": 43,
+    "worse": 4,
+    "tie": 26,
+    "score": [
+     0.89,
+     0.644,
+     1.133
+    ],
+    "absent": [
+     23,
+     4
+    ],
+    "broken": [
+     1,
+     0
+    ]
+   },
+   "V3 vs OBJ": {
+    "different": 50,
+    "better": 26,
+    "worse": 4,
+    "tie": 20,
+    "score": [
+     0.74,
+     0.444,
+     1.047
+    ],
+    "absent": [
+     11,
+     3
+    ],
+    "broken": [
+     1,
+     0
+    ]
+   },
+   "V3 vs V2": {
+    "different": 85,
+    "better": 18,
+    "worse": 27,
+    "tie": 40,
+    "score": [
+     -0.118,
+     -0.325,
+     0.087
+    ],
+    "absent": [
+     7,
+     6
+    ],
+    "broken": [
+     2,
+     0
+    ]
+   },
+   "V3 vs LCR": {
+    "different": 74,
+    "better": 37,
+    "worse": 9,
+    "tie": 28,
+    "score": [
+     0.635,
+     0.352,
+     0.905
+    ],
+    "absent": [
+     16,
+     5
+    ],
+    "broken": [
+     0,
+     0
+    ]
+   }
+  },
+  "final_v3_test_git": {
+   "V3 vs B0": {
+    "different": 76,
+    "better": 56,
+    "worse": 4,
+    "tie": 16,
+    "score": [
+     1.368,
+     1.099,
+     1.646
+    ],
+    "absent": [
+     39,
+     3
+    ],
+    "broken": [
+     2,
+     1
+    ]
+   },
+   "V3 vs OBJ": {
+    "different": 37,
+    "better": 23,
+    "worse": 3,
+    "tie": 11,
+    "score": [
+     1.081,
+     0.686,
+     1.486
+    ],
+    "absent": [
+     10,
+     0
+    ],
+    "broken": [
+     2,
+     1
+    ]
+   },
+   "V3 vs V2": {
+    "different": 90,
+    "better": 14,
+    "worse": 22,
+    "tie": 54,
+    "score": [
+     -0.089,
+     -0.273,
+     0.106
+    ],
+    "absent": [
+     7,
+     2
+    ],
+    "broken": [
+     0,
+     0
+    ]
+   },
+   "V3 vs LCR": {
+    "different": 77,
+    "better": 43,
+    "worse": 10,
+    "tie": 24,
+    "score": [
+     0.766,
+     0.488,
+     1.049
+    ],
+    "absent": [
+     20,
+     3
+    ],
+    "broken": [
+     0,
+     1
+    ]
+   }
+  },
+  "final_v3_test_coco": {
+   "V3 vs B0": {
+    "different": 72,
+    "better": 32,
+    "worse": 7,
+    "tie": 33,
+    "score": [
+     0.681,
+     0.417,
+     0.953
+    ],
+    "absent": [
+     16,
+     1
+    ],
+    "broken": [
+     5,
+     2
+    ]
+   },
+   "V3 vs OBJ": {
+    "different": 42,
+    "better": 20,
+    "worse": 6,
+    "tie": 16,
+    "score": [
+     0.667,
+     0.302,
+     1.026
+    ],
+    "absent": [
+     7,
+     0
+    ],
+    "broken": [
+     5,
+     2
+    ]
+   },
+   "V3 vs V2": {
+    "different": 89,
+    "better": 12,
+    "worse": 33,
+    "tie": 44,
+    "score": [
+     -0.213,
+     -0.436,
+     0.011
+    ],
+    "absent": [
+     4,
+     4
+    ],
+    "broken": [
+     2,
+     4
+    ]
+   },
+   "V3 vs LCR": {
+    "different": 72,
+    "better": 28,
+    "worse": 8,
+    "tie": 36,
+    "score": [
+     0.486,
+     0.257,
+     0.721
+    ],
+    "absent": [
+     14,
+     1
+    ],
+    "broken": [
+     0,
+     3
+    ]
+   }
+  },
+  "all_v3_test_faults": {
+   "captions": 250,
+   "faulty_percent": {
+    "B0": [
+     30.0,
+     24.4,
+     36.0
+    ],
+    "LCR": [
+     26.8,
+     21.6,
+     32.4
+    ],
+    "V2": [
+     16.0,
+     11.6,
+     20.8
+    ],
+    "OBJ": [
+     25.2,
+     20.0,
+     30.4
+    ],
+    "V3": [
+     17.6,
+     13.2,
+     22.4
+    ]
+   },
+   "V3_minus_B0": [
+    -12.4,
+    -17.2,
+    -8.0
+   ],
+   "V3_minus_LCR": [
+    -9.2,
+    -13.2,
+    -5.2
+   ],
+   "V3_minus_V2": [
+    1.6,
+    -1.6,
+    4.8
+   ],
+   "V3_minus_OBJ": [
+    -7.6,
+    -11.2,
+    -4.0
+   ]
+  },
+  "Flickr8k together": {
+   "V3 vs B0": {
+    "different": 149,
+    "better": 99,
+    "worse": 8,
+    "tie": 42,
+    "score": [
+     1.134,
+     0.946,
+     1.327
+    ],
+    "absent": [
+     62,
+     7
+    ],
+    "broken": [
+     3,
+     1
+    ]
+   },
+   "V3 vs OBJ": {
+    "different": 87,
+    "better": 49,
+    "worse": 7,
+    "tie": 31,
+    "score": [
+     0.885,
+     0.645,
+     1.133
+    ],
+    "absent": [
+     21,
+     3
+    ],
+    "broken": [
+     3,
+     1
+    ]
+   },
+   "V3 vs V2": {
+    "different": 175,
+    "better": 32,
+    "worse": 49,
+    "tie": 94,
+    "score": [
+     -0.103,
+     -0.238,
+     0.036
+    ],
+    "absent": [
+     14,
+     8
+    ],
+    "broken": [
+     2,
+     0
+    ]
+   },
+   "V3 vs LCR": {
+    "different": 151,
+    "better": 80,
+    "worse": 19,
+    "tie": 52,
+    "score": [
+     0.702,
+     0.503,
+     0.904
+    ],
+    "absent": [
+     36,
+     8
+    ],
+    "broken": [
+     0,
+     1
+    ]
+   }
+  }
+ }
+}
