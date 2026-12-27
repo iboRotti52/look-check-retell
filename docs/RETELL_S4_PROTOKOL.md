@@ -2282,3 +2282,6 @@ Bütün sürümlerin koşusu bittikten sonra, ana sistem (v3) kayda geçtikten s
 Rastgele 250 Flickr8k test cümlesinde en az bir hata: taslak %30,0 [24,4; 36,0], öğretilmiş Check %26,8, yalnız nesneler %25,2, **v3 %17,6 [13,2; 22,4]**, v2 %16,0. v3 − taslak −12,4 [−17,2; −8,0]; v3 − v2 +1,6 [−1,6; 4,8].
 Öngörü "v3 yalnız nesnelerden ≥1,3× iyi": tuttu. v2, v3'ten her turda biraz önde ama fark belirgin değil; ana sistem kararı değişmez, rapor bunu açık yazar.
 Not: iki hakem aynı geçici klasöre kırpılmış görsel yazdı (crop.py, a.png üst üste geldi); metin/anahtar içermiyordu, etiketler sayfalardan verildi. v1 ve v2'nin kendi kayıtlı hakem turları (exam_judge/exam_witness/exam_v2 make) KOŞULMADI; v2−T hakem öngörüsü testte sınanmadı.
+
+### 2026-12-27 18:11 — İnsan değerlendirmesi: beş yerine dört kişi (hiçbir insan etiketi görülmeden)
+Kullanıcı kararı. Aynı 100 görüntü, aynı cümleler ve aynı anahtar; ayrılan kişinin 40 görüntüsü diğer dört kişiye eşit dağıtıldı (`human.py without`). Kişi başı 50, görüntü başı iki farklı kişi. Okuma kuralı değişmedi.

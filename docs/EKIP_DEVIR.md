@@ -30,7 +30,7 @@ Kör yapay zekâ hakem, taslağa karşı (Flickr8k): **99 iyi, 8 kötü, 42 eşi
 |---|---|---|---|
 | 1 | ~~Test sonuçları, tablolar, rapordaki sonuç cümleleri~~ bitti | İbrahim G. | 27 Aralık |
 | 2 | Katkı cümlenizi kontrol edin ya da yazın (rapor eki). Metin ve İbrahim B. için yazılan taslağın onayı bekleniyor | **Herkes** | 27–28 Aralık |
-| 3 | Kör değerlendirme sayfası: kişi başı 40 fotoğraf, yaklaşık 20 dakika. Sayfa hazır (ayrıca paylaşılacak): aç, numaranı seç, bitince CSV'yi İbrahim G.'ye gönder | **Herkes** | 28 Aralık |
+| 3 | Kör değerlendirme sayfası: kişi başı 50 fotoğraf, yaklaşık 25 dakika. Sayfa hazır (ayrıca paylaşılacak): bilgisayarda aç, adını seç, bitince "Cevapları kopyala" deyip İbrahim G.'ye özelden gönder | İbrahim G., İbrahim B., Zeynep, Damla | 28 Aralık |
 | 4 | Demo için kendi çektiğiniz iki üç fotoğraf (insan, hayvan ya da nesne; yüzü görünen kişiden izin alın) | Herkes | 28 Aralık |
 | 5 | Sunumda kim neyi anlatacak? Öneri: `docs/SUNUM_PLANI.md` | **Herkes** | 28 Aralık |
 | 6 | Dersin yapay zekâ kullanımı kuralını öğrenip rapora bir cümle eklemek | İbrahim G. | 28 Aralık |

@@ -52,3 +52,11 @@ def test_the_second_question_only_fills_what_the_first_left(tmp_path, monkeypatc
     monkeypatch.setattr(I, "OUT", tmp_path); monkeypatch.setattr(I.S, "OUT", tmp_path); t, u = "a man sits on a red box", "a man sits on a red bench"; put = lambda n, d: (tmp_path / f"{n}.json").write_text(json.dumps(d))
     put("items", dict(x={"p_1": t, "p_2": t, "p_3": t})); put("doubt", {f"p_{k}|{t}": dict(wrong=w, repair=t) for k, w in ((1, 1.), (2, 1.), (3, -1.))}); put("write", {f"p_{k}|{t}": dict(own=[], edits=dict(re_look="", re_else=""), lp={}) for k in (1, 2)}); put("believe", {f"p_{k}|{t}": 1. for k in (1, 2)}); put("infill_0", {f"p_1|{t}": dict(final=u, rounds=[]), f"p_2|{t}": dict(final=None, rounds=[])}); put("again_0", {f"p_2|{t}": dict(final=u, rounds=[], asked="")})
     R = I.rows("x"); assert R["infill"] == {"p_1": u, "p_2": t, "p_3": t} and R["infill+"] == {"p_1": u, "p_2": u, "p_3": t}
+
+
+def test_a_person_who_leaves_is_replaced_evenly_and_pictures_keep_two_people():
+    from itertools import combinations
+
+    import human
+    P = list(combinations(range(1, 6), 2)); items = [dict(item=str(n), people=P[n % 10]) for n in range(100)]; new = human.share(items, 2)
+    assert all(len(set(t["people"])) == 2 and 2 not in t["people"] for t in new) and all(set(a["people"]) - {2} <= set(b["people"]) for a, b in zip(items, new)) and {p: sum(p in t["people"] for t in new) for p in (1, 3, 4, 5)} == {1: 50, 3: 50, 4: 50, 5: 50}

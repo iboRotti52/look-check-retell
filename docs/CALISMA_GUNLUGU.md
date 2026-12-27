@@ -1295,3 +1295,4 @@ VM: Untitled8, A100, sekme 717388485, terminal ~(1240,500), dosya yükleme girdi
 - Rapor (5 sayfa) test sayılarıyla dolu; kırmızı kalanlar: katkı cümleleri, yapay zekâ kullanımı. Slaytlar 8 ve 7 test bulgusuyla. Demo v3 sırasıyla A100'de denendi. output/ekip: rapor, slayt, değerlendirme sayfası.
 - Colab makinesi kapatıldı (hepsi Mac'te). Testler ve dört dondurma denetimi geçti. Commit yok (kullanıcıya soruldu). Yedek: output/backup_2026-12-27.tgz.
 - Sıradaki: docs/BEKLEYEN_ISLER.md "GEÇERLİ LİSTE (27 Aralık 2026)".
+- 2026-12-27 18:11: değerlendirme sayfası dört kişiye göre yenilendi (adla seçim, "Cevapları kopyala"). Tarayıcıda dört kişi için sonuna kadar denendi; okuma sahte cevaplarla çalıştı. Commit yok.
