@@ -3,6 +3,7 @@
     python scripts/64_demo_chain.py photo.jpg [more.jpg ...] [--out output/demo_chain]
 Every step is printed as it happens and drawn into <name>.png. No reference caption, no cached feature. The code of the frozen system is called, not copied."""
 import argparse
+import hashlib
 import json
 import sys
 import textwrap
@@ -52,21 +53,42 @@ def draw(im, r, out):
     line("Final caption", r["final"], GREEN, 18); f.tight_layout(); f.savefig(out, dpi=150); plt.close(f)
 
 
-def main():
-    p = argparse.ArgumentParser(); p.add_argument("photos", nargs="+", type=Path); p.add_argument("--out", type=Path, default=ROOT / "output/demo_chain"); a = p.parse_args(); S.OUT = G.OUT = a.out / "parts"; S.OUT.mkdir(parents=True, exist_ok=True); [f.unlink() for f in S.OUT.glob("*.json")]
-    I = {f"live_{k:04d}": ImageOps.exif_transpose(Image.open(f)).convert("RGB") for k, f in enumerate(a.photos)}; data.load_image = lambda i: I[i]
-    import eye_system as Y
-    say("loading the captioner"); writer = Y.Writer(); cap = writer.cap; Y.Writer = lambda: writer; D = {}
+READY, whole_batches = {}, S.loop
+S.loop = lambda D, f, step, bs: whole_batches(D, f, step, min(bs, 8))      # smaller batches than in the test, so that a 22 GB card is enough
+
+
+def load():
+    """Both models, once per session."""
+    if not READY:
+        import eye_system as Y
+        say("loading the captioner"); writer = Y.Writer(); Y.Writer = lambda: writer; say("loading the witness"); W = S.Witness(); S.Witness = lambda: W; READY["writer"] = writer
+    return READY["writer"]
+
+
+def small(f):
+    """At most 640 pixels a side, like the COCO and Flickr8k pictures of the test; a phone photograph would not fit in memory."""
+    im = ImageOps.exif_transpose(Image.open(f)).convert("RGB"); im.thumbnail((640, 640)); return im
+
+
+def run(photos, out=ROOT / "output/demo_chain"):
+    """The whole chain on these photographs; returns the drawings. The draws are seeded by the content of the file: the same photograph gives the same captions again on the same GPU."""
+    photos, out, writer = [Path(f) for f in photos], Path(out), load(); cap = writer.cap; S.OUT = G.OUT = out / "parts"; S.OUT.mkdir(parents=True, exist_ok=True); [f.unlink() for f in S.OUT.glob("*.json")]; D, made = {}, []
+    I = {f"live_{int(hashlib.sha1(f.read_bytes()).hexdigest(), 16) % 10**9}": small(f) for f in photos}; data.load_image = lambda i: I[i]
     for i in I:
         with torch.no_grad():
             D[i] = norm(cap.decode(cap.generate(writer.image(i)[1]))[0])
-    say("loading the witness"); W = S.Witness(); S.Witness = lambda: W; (S.OUT / "items.json").write_text(json.dumps(dict(demo=D))); t0 = time.time()
+    (S.OUT / "items.json").write_text(json.dumps(dict(demo=D))); t0 = time.time()
     P.places(Step); P.ask(Step); P.doubt(Step); S.write(Step); S.believe(Step); G.run(Step); R, N, Q, V, B, L = G.rows("demo")["union"], G.parts("infill"), S.merged("doubt"), S.merged("write"), S.merged("believe"), S.merged("places")
-    for i, f in zip(I, a.photos):
+    for i, f in zip(I, photos):
         k, ws = f"{i}|{D[i]}", D[i].split(); d, v, n = Q[k], V.get(k), N.get(k) or dict(rounds=[], final=None); words = [dict(word=ws[int(j)], doubt=x, box=L[k][j]["look"]) for j, x in sorted(d["words"].items(), key=lambda x: int(x[0]))]
         seen = {t: B[f"{i}|{t}"] < 0 for t in S.asked(k, v)} if v else {}; seen |= {t: x < 0 for r in n["rounds"] for t, x in r["wrong"].items()}; r = dict(photo=f.name, draft=D[i], words=words, doubted=d["wrong"] > 0, word=max(words, key=lambda w: w["doubt"])["word"] if words else None, close=v and v["edits"]["re_look"], gap=n["final"], asked=len(seen), believed=sum(seen.values()), final=R[i])
-        say(f"\n=== {f.name}\n1 draft    {r['draft']}\n2 look and check: " + ", ".join(f"{w['word']} {w['doubt']:+.1f}" for w in words) + (f"\n3 retell from '{r['word']}'\n   writes on         {r['close']}\n   changes the word  {r['gap']}\n4 check    {r['believed']} of {r['asked']} candidates believed" if r["doubted"] else "\n   every word is believed") + f"\n  FINAL    {r['final']}"); draw(I[i], r, a.out / f"{f.stem}.png"); (a.out / f"{f.stem}.json").write_text(json.dumps(r, indent=1))
-    say(f"\n{len(I)} photographs in {time.time() - t0:.0f} s after loading; pictures in {a.out}")
+        say(f"\n=== {f.name}\n1 draft    {r['draft']}\n2 look and check: " + ", ".join(f"{w['word']} {w['doubt']:+.1f}" for w in words) + (f"\n3 retell from '{r['word']}'\n   writes on         {r['close']}\n   changes the word  {r['gap']}\n4 check    {r['believed']} of {r['asked']} candidates believed" if r["doubted"] else "\n   every word is believed") + f"\n  FINAL    {r['final']}"); draw(I[i], r, out / f"{f.stem}.png"); made.append(out / f"{f.stem}.png"); (out / f"{f.stem}.json").write_text(json.dumps(r, indent=1))
+    say(f"\n{len(I)} photographs in {time.time() - t0:.0f} s after loading; pictures in {out}")
+    return made
+
+
+def main():
+    p = argparse.ArgumentParser(); p.add_argument("photos", nargs="+", type=Path); p.add_argument("--out", type=Path, default=ROOT / "output/demo_chain"); a = p.parse_args(); run(a.photos, a.out)
 
 
 if __name__ == "__main__":

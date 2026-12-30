@@ -14,7 +14,7 @@ Raporda iki de kıyas sürümü var: **yalnız nesneler** (önerideki ilk kapsam
 | Test | Bitti; bütün sürümler birlikte ve bir kez açıldı (`results/v3_exam.json`, `results/v3_exam_judge.json`) |
 | Rapor | `report/final/main.tex`, 5 sayfa, test sayılarıyla dolu. Yalnız katkı cümleleri ve yapay zekâ kullanımı cümlesi kırmızı |
 | Slaytlar | 9 slayt, İngilizce konuşma notlu. Fotoğraf içerdiği için repoda yok, ayrıca paylaşılacak |
-| Demo | `scripts/64_demo_chain.py` ana sistemin sırasıyla gerçek modellerle çalıştı (A100, 6 fotoğraf 31 saniye). 22 GB'lık GPU ister |
+| Demo | `colab/DEMO.ipynb`: aç, hücreleri sırayla çalıştır. 30 Aralık'ta 2026'da çekilmiş 138 serbest lisanslı fotoğrafta denendi (L4'te fotoğraf başına yaklaşık 8 saniye). 22 GB'lık GPU ister (L4 ya da A100) |
 
 | Test (tek açılış, 27 Aralık) | Taslak | **Ana sistem** | Önce bütün cümle | Yalnız nesneler | Etiketle eğitilen Check |
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Kör yapay zekâ hakem, taslağa karşı (Flickr8k): **99 iyi, 8 kötü, 42 eşi
 | 1 | ~~Test sonuçları, tablolar, rapordaki sonuç cümleleri~~ bitti | İbrahim G. | 27 Aralık |
 | 2 | Katkı cümlenizi kontrol edin ya da yazın (rapor eki). Metin ve İbrahim B. için yazılan taslağın onayı bekleniyor | **Herkes** | 27–28 Aralık |
 | 3 | Kör değerlendirme sayfası: kişi başı 50 fotoğraf, yaklaşık 25 dakika. Sayfa hazır (ayrıca paylaşılacak): bilgisayarda aç, adını seç, bitince "Cevapları kopyala" deyip İbrahim G.'ye özelden gönder | İbrahim G., İbrahim B., Zeynep, Damla | 28 Aralık |
-| 4 | Demo için kendi çektiğiniz iki üç fotoğraf (insan, hayvan ya da nesne; yüzü görünen kişiden izin alın) | Herkes | 28 Aralık |
+| 4 | ~~Demo için kendi çektiğiniz fotoğraflar~~ gerek kalmadı (`colab/demo_data/PHOTO_SOURCES.txt`); isteyen ekleyebilir | – | – |
 | 5 | Sunumda kim neyi anlatacak? Öneri: `docs/SUNUM_PLANI.md` | **Herkes** | 28 Aralık |
 | 6 | Dersin yapay zekâ kullanımı kuralını öğrenip rapora bir cümle eklemek | İbrahim G. | 28 Aralık |
 | 7 | Raporu baştan sona okumak: anlamadığınız cümle varsa yazın | **Herkes** | 28–29 Aralık |

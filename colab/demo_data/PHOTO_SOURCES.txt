@@ -1,0 +1,18 @@
+Demo photographs, all taken in 2026, after Qwen3-VL-8B was published (11 October 2025). Chosen for their content, before any caption was seen.
+
+dog_boardwalk.jpg | A Beagle on Klong Phao Beach.jpg | Slyronit | CC BY-SA 4.0 | taken 2026-11-29, uploaded 2026-12-01 | https://commons.wikimedia.org/wiki/File:A_Beagle_on_Klong_Phao_Beach.jpg
+dog_beach.jpg | A Dog and The Beach.jpg | Barkathnisa Ashaqilahi | CC0 | taken 2026-09-04, uploaded 2026-09-21 | https://commons.wikimedia.org/wiki/File:A_Dog_and_The_Beach.jpg
+dog_asleep.jpg | Anjing liar tidur di jalan dekat dengan pantai di bali.jpg | Alqoht | CC BY-SA 4.0 | taken 2026-06-28, uploaded 2026-07-17 | https://commons.wikimedia.org/wiki/File:Anjing_liar_tidur_di_jalan_dekat_dengan_pantai_di_bali.jpg
+boats_and_dog.jpg | Dog relaxing, men working.jpg | Marcomay1901 | CC BY-SA 4.0 | taken 2026-09-08, uploaded 2026-09-12 | https://commons.wikimedia.org/wiki/File:Dog_relaxing,_men_working.jpg
+fishing.jpg | Fishing and view.jpg | VAISHNU | CC0 | taken 2026-11-13, uploaded 2026-11-13 | https://commons.wikimedia.org/wiki/File:Fishing_and_view.jpg
+guitarist.jpg | Eddie Jack, acoustic musician, Toronto Ukrainian Festival 2026.jpg | Chicken4War | CC BY-SA 4.0 | taken 2026-09-19, uploaded 2026-10-04 | https://commons.wikimedia.org/wiki/File:Eddie_Jack,_acoustic_musician,_Toronto_Ukrainian_Festival_2026.jpg
+
+Second set: chosen from 132 photographs of 2026 AFTER the captions were seen (43 captions changed), because the change is easy to see; sheep_fault is a repair that went wrong.
+
+bull_statue.jpg | Farmer Steakhouse in Basedow.jpg | Андрей Романенко | CC BY-SA 4.0 | taken 2026-06-07 10:26:09, uploaded 2026-06-14 | https://commons.wikimedia.org/wiki/File:Farmer_Steakhouse_in_Basedow.jpg
+cattle_field.jpg | A farmer walking with his cattle on a rural path amidst paddy fields, Bangladesh 2026 01.jpg | A S M Jobaer | CC BY-SA 4.0 | taken 2026-05-26 03:43:36, uploaded 2026-06-04 | https://commons.wikimedia.org/wiki/File:A_farmer_walking_with_his_cattle_on_a_rural_path_amidst_paddy_fields,_Bangladesh_2026_01.jpg
+milking_parlour.jpg | 5F9A4124.jpg | Quentin Melson | CC BY-SA 4.0 | taken 2026-11-03, uploaded 2026-11-03 | https://commons.wikimedia.org/wiki/File:5F9A4124.jpg
+rock_road.jpg | El Chorro - Caliza.jpg | OpenStreetMap user Jvaclavik | CC BY-SA 4.0 | taken 2026-12-29 08:26:21, uploaded 2026-12-29 | https://commons.wikimedia.org/wiki/File:El_Chorro_-_Caliza.jpg
+rock_climbers.jpg | Desplomilandia - Como la Vida Misma (4).jpg | OpenStreetMap user Jvaclavik | CC BY-SA 4.0 | taken 2026-12-27 10:53:47, uploaded 2026-12-27 | https://commons.wikimedia.org/wiki/File:Desplomilandia_-_Como_la_Vida_Misma_(4).jpg
+kayak_sign.jpg | 2026-09-05 Kayakomat Steinhude 1470178.JPG | Bärbel Miemietz | CC BY-SA 4.0 | taken 2026-09-05, uploaded 2026-12-13 | https://commons.wikimedia.org/wiki/File:2026-09-05_Kayakomat_Steinhude_1470178.JPG
+sheep_fault.jpg | Berger mouton sardi au maroc-photo Bertrand Soubeyrand.jpg | Bertrand SOUBEYRAND | CC BY-SA 4.0 | taken 27 September 2026, , uploaded 2026-10-08 | https://commons.wikimedia.org/wiki/File:Berger_mouton_sardi_au_maroc-photo_Bertrand_Soubeyrand.jpg
