@@ -1,5 +1,6 @@
 \documentclass[conference]{IEEEtran}
 \IEEEoverridecommandlockouts
+\usepackage[T1]{fontenc}
 \usepackage{cite}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
@@ -13,11 +14,12 @@
 \usepackage[hidelinks]{hyperref}
 \graphicspath{{figures/}{../progress1/figures/}}
 
-% CS415 final report. Build: `make` in this folder. Limit: 5 pages including references and appendix.
+% CS415 final report. Build: `make` in this folder. Limit: 5 pages; the appendix is not counted (course forum, 28 December 2026).
 % Every result is a macro written by scripts/62_report_numbers.py (test, blind judge, settled development results); settings in the text
 % come from explore/learned/witness_system.py, one_repair.py, lcr/config.py and docs/RETELL_S4_PROTOKOL.md.
 \newcommand{\missing}{\textcolor{red}{??}}
-\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+% Red until the person named has confirmed the sentence. When all are confirmed: \newcommand{\confirm}[1]{#1}
+\newcommand{\confirm}[1]{\textcolor{red}{#1}}
 \input{generated/numbers}
 \newcommand{\pno}{P_{\mathrm{no}}}\newcommand{\pyes}{P_{\mathrm{yes}}}
 
@@ -38,7 +40,7 @@ captioner repair its own caption. A BLIP model fine-tuned on Flickr8k writes a d
 from the captioner's own attention which place of the image the word came from. \emph{Check}, a frozen vision-language model that was
 never tuned for this task, looks at that place and says whether the word is right there. \emph{Retell} lets the captioner remove or replace the most
 doubtful word, or write on from it, and accepts the new caption only if Check believes it. On \NCoco{} COCO test images the
-share of wrong object words changes from \BzCh\% to \WbCh\%, and CIDEr on Flickr8k test from \BzFl{} to \WbFl{}. A blind
+share of wrong object words falls from \BzCh\% to \WbCh\%, and CIDEr on Flickr8k test rises from \BzFl{} to \WbFl{}. A blind
 AI judge finds faults in \FaultB\% of random Flickr8k drafts and in \FaultW\% of the repaired captions. The attended place matters: with another place Check is much
 worse. A strong witness that sees the whole image, however, notices wrong objects at least as well without it.
 \end{abstract}
@@ -46,7 +48,8 @@ worse. A strong witness that sees the whole image, however, notices wrong object
 \section{Introduction}
 Modern captioners are fluent, but fluent is not the same as correct. A sheep becomes ``a brown dog'', three cyclists
 become ``two cyclists''. Such errors follow word statistics more than pixels~\cite{rohrbach2018object}, and nothing in the
-sentence tells a reader who cannot see the picture which word to doubt.
+sentence tells a reader who cannot see the picture which word to doubt. This matters most where the caption replaces the picture, as in
+descriptions for blind users or in image search. We ask whether a small captioner can repair its own caption once something tells it which word to doubt.
 
 \textbf{Problem.} Given an image and a draft caption, write a caption with fewer wrong statements that keeps the correct
 ones and still sounds like the captions of the data set.
@@ -106,9 +109,11 @@ formalised for language models~\cite{reitich2026correction}.
 
 \section{Proposed Approach}
 \label{sec:method}
+Fig.~\ref{fig:pipeline} shows the loop. In it only the captioner is trained; the witness and the box detector are used as published.
 \subsection{Drafts}
 We fine-tune the text decoder of BLIP-base~\cite{li2022blip} on one half of the 6{,}000 Flickr8k~\cite{hodosh2013framing} training images and freeze
-it. It writes the draft $y$ with beam search. The other half is used for development, so that drafts there contain realistic errors.
+it (image encoder frozen, AdamW, learning rate $2\times10^{-5}$, batch size 32, three epochs, of which validation CIDEr chose the first).
+It writes the draft $y$ with beam search (three beams). The other half is used for development, so that drafts there contain realistic errors.
 
 \subsection{Look: Where Did the Word Come From?}
 Look runs for every content word $w_k$ of the draft: things, people, actions, numbers and colours. Let $A_k$ be the captioner's cross-attention when it
@@ -118,7 +123,7 @@ and we rank the class-free box proposals $b$ of a detector~\cite{minderer2023sca
 \tilde A_k\propto\bigl[A_k-\bar A\bigr]_+,\qquad r(b)=\frac{\sum_{i\in b}\tilde A_k(i)}{\mathrm{area}(b)^{\alpha}}\,o(b)^{\gamma},
 \label{eq:look}
 \end{equation}
-where $o$ is objectness. Look returns the best box $b_k$. The witness has no part in this.
+where $o$ is objectness and $\alpha=\gamma=0.5$. Look returns the best box $b_k$. The witness has no part in this.
 
 \subsection{Check: Is the Word Right There?}
 The witness is Qwen3-VL-8B-Instruct~\cite{bai2025qwen3vl}, used as published. It sees the image $I$, an enlarged view of $b_k$ and the draft $y$, and is
@@ -133,7 +138,7 @@ If all words are believed, the draft stays; otherwise Retell starts at the word 
 
 \subsection{Retell: Say It Again}
 The captioner sees the whole image and the enlarged view of the doubted word's box, and writes in two ways. (a)~It \emph{replaces or removes only the doubted
-word} and keeps the rest of the draft on both sides. (b)~It \emph{writes on}: it keeps its words before $w_k$ and continues; its own 50 samples for the image, of which the 24 most
+word} and keeps the rest of the draft on both sides. (b)~It \emph{writes on}: it keeps its words before $w_k$ and continues; its own 50 nucleus samples ($p=0.9$) for the image, of which the 24 most
 probable are kept, are further candidates. Way (a) keeps true details, way (b) can fix a sentence whose structure depends on the wrong word.
 Each candidate $c$ is read once by the witness as a whole, with the doubt $d(I,c)$ for ``is every detail of this caption correct?''. If way (a) gives no believed caption, the witness names the next word,
 at most three times. With $\mathcal C$ the set of all candidates,
@@ -175,7 +180,7 @@ images were read, and the test was run once. All versions were frozen before any
 U=\tfrac{100}{N}\bigl[(\mathrm{wrong}-\mathrm{right})_{\mathrm{removed}}-(\mathrm{wrong}-\mathrm{right})_{\mathrm{added}}\bigr],
 \label{eq:u}
 \end{equation}
-counted in objects over $N$ images: a repair that loses a true object pays for it. Intervals are 95\% paired bootstrap intervals over images. A blind judge scored captions of several systems in random order and marked
+counted in objects over $N$ images: a repair that loses a true object pays for it. Intervals are 95\% paired bootstrap intervals over images (1{,}000 to 5{,}000 resamples). A blind judge scored captions of several systems in random order and marked
 faults. \emph{It is an AI model (Claude), not a person.}
 
 \subsection{Q1: Does Check See Real Errors?}
@@ -264,13 +269,17 @@ Flickr8k captioner; the judge therefore matters more here (Table~\ref{tab:judge}
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=\textwidth]{examples}
+\IfFileExists{figures/examples.pdf}{\includegraphics[width=\textwidth]{examples}}{%
+  \setlength{\fboxsep}{0pt}\fbox{\parbox[c][0.326\textwidth][c]{0.98\textwidth}{\centering\textcolor{red}{MISSING FIGURE: put examples.pdf into the folder figures/}}}}
 \caption{Validation examples, chosen by hand: three repairs and, on the right, one loss. The box is the place that Look gives for the doubted word. In the last one
 the doubt about ``football'' is wrong, and the new caption loses the red uniform.}
 \label{fig:examples}
 \end{figure*}
 
-\subsection{What Did Not Work}
+\subsection{Examples and Failures}
+\textbf{Good and bad repairs.} Fig.~\ref{fig:examples} shows three repairs and one loss. In the loss the witness doubts the correct word ``football'', and the new caption, which it believes,
+no longer mentions the red uniform. The veto cannot stop this kind of failure: it asks whether a caption is right, not whether it still says as much.
+On COCO, LCR also adds some \emph{wrong} objects of its own (first number under ``Added'' in Table~\ref{tab:main}).
 \textbf{Reading evidence as numbers.} The trained pathway (Section~\ref{sec:cem}) learned to obey the evidence only with the counterfactual margin, and then wrote more general sentences.
 \textbf{Replacing the word only.} Without the choice between the two ways it raised $U$ on COCO, but the judge saw no clear gain on Flickr8k (\DevIJ).
 \textbf{Asking the captioner again.} Agreement among its samples did not find errors outside the COCO objects.
@@ -283,17 +292,29 @@ model. The word-by-word order is the one of our proposal; we chose it as the mai
 \section{Conclusion}
 A captioner can repair its own caption if something else tells it which of its words to doubt. Look gives every word a place, a frozen witness checks the word there,
 and the captioner writes the repair itself. On development data the bottleneck was noticing an error, not rewriting it: the frozen witness found errors that detectors, object
-labels and the captioner's own doubt had missed. On the test the repaired captions have fewer wrong objects, actions, numbers and attributes, and the judge prefers them for a second captioner as well. Attention gives each word a sensible place, which makes a doubt visible and guides the repair, but the gain comes from the outside witness and from doubting more than objects.
+labels and the captioner's own doubt had missed. On the test the repaired captions name fewer absent objects according to human labels, and the blind AI judge finds fewer wrong objects, actions, numbers and attributes in them; it prefers them for a second captioner as well. Attention gives each word a sensible place, which makes a doubt visible and guides the repair, but the gain comes from the outside witness and from doubting more than objects.
 Future work should train the captioner on what the witness believes, so that fewer drafts need a repair, use a smaller witness, and replace the AI judge with human annotators.
-
-\appendix[Member Contributions]
-\textbf{\.{I}.~G\"{o}zl\"{u}kaya}: captioner fine-tuning, integration, Retell experiments, coordination.
-\textbf{D.~Kemal}: evaluation protocol, annotation tools, wrong-word tests of Look, evidence-box fix.
-\textbf{Z.~B.~Deniz}: human pilot labels, scoring and statistics.
-\textbf{M.~C.~Ayd\i{}n}: \todo{confirm: claim extraction, Look, detector verification}.
-\textbf{\.{I}.~Billurcu}: \todo{confirm: evidence encoder and gated layers}.
-\textbf{All}: \todo{confirm: literature, analysis, writing, demo, video}. \textbf{AI use}: \todo{statement by the team}.
 
 \bibliographystyle{IEEEtran}
 \bibliography{../refs,../refs_new,../refs_2026}
+
+\appendix[Member Contributions]
+% Sources: git history of the repository, docs/EKIP_DEVIR.md, and the responsibilities in our proposal.
+\textbf{\.{I}brahim G\"{o}zl\"{u}kaya:} fine-tuning of the captioner and draft generation; integration of Look, Check and Retell into one system; Retell experiments, including the
+trained pathway; freezing and running the final test; project coordination.
+
+\textbf{Metin Caner Ayd\i{}n:} \confirm{claim extraction, attention localization (Look) and detector verification.}
+
+\textbf{\.{I}brahim Billurcu:} \confirm{evidence encoder and gated layers of the trained pathway.}
+
+\textbf{Zeynep Bahar Deniz:} human labels of the blinded error pilot, its scoring, and statistics.
+
+\textbf{Damla Kemal:} human-evaluation protocol and blinded annotation tools; tests of Look with deliberately wrong words; a procedure for comparing the boxes of the detector, Look and people;
+correction of the evidence box shown by Check; Check's action and substitute as input of the evidence encoder.
+
+\textbf{All members:} \confirm{literature review, analysis, report, demo and video.}
+
+\textbf{Use of AI tools.} A Claude model is the blind judge of our evaluation, as stated in the text. \confirm{We also used AI assistants (Claude and Codex) for writing and reviewing code, for
+running and analysing experiments, and for drafting documents, including parts of this report. The team chose the questions and is responsible for the content.}
+
 \end{document}
