@@ -17,11 +17,11 @@ Konuşmacı dağılımı öneridir, **ekip değiştirebilir**; herkes kendi yapt
 | 9 | 0:30 | What did not work, and what is next | Eğitilen yol, kendine sorma; sınırlar: büyük tanık, yapay zekâ hakem | üç madde | Billurcu / hepsi |
 
 ## Demo kaydı
-1. `colab/DEMO.ipynb` defterini Colab'da aç (L4 ya da A100; T4'e sığmaz), hücreleri sırayla çalıştır. Kurulum ve modeller yaklaşık 2 dakika, bir fotoğraf 3–8 saniye. Kaydı 3. hücreden başlat.
+1. `colab/DEMO.ipynb` defterini Colab'da aç (L4 ya da A100; T4'e sığmaz), hücreleri sırayla çalıştır. GitHub'dan doğrudan açılır: https://colab.research.google.com/github/iboRotti52/look-check-retell/blob/final/submission/colab/DEMO.ipynb. Kurulum ve modeller yaklaşık 3 dakika; bir fotoğraf L4'te 15–25 saniye. Kaydı 3. hücreden başlat.
    - **Düzeltme 1:** `bull_statue.jpg`: "a statue of a **horse**…" → "a statue of a **bull**…" (Look tam heykeli gösteriyor).
-   - **Düzeltme 2:** `cattle_field.jpg`: "a man is **riding a donkey**…" → "a man is **walking his cattle**…".
+   - **Düzeltme 2:** `cattle_field.jpg`: "a man is **riding a donkey**…" → "a man is **walking with two cows**…".
    - **Hata:** `sheep_fault.jpg`: hayvan Sardi koyunu, taslak doğru ("sheep"), sistem "goat" yapıyor.
-   - Rastgele denemeler makineye göre değişebilir: son cümle bir iki kelime farklı çıkabilir. Kayıttan önce bir kez deneyin. Hazır çizimler `output/demo_final` klasöründe (repoda yok).
+   - L4'te iki koşu altı fotoğrafta birebir aynı sonucu verdi. Başka bir kartta son cümle birkaç kelime farklı çıkabilir; kayıttan önce bir kez deneyin. Hazır çizimler `output/demo_final` klasöründe (repoda yok).
    - Fotoğraf kaynakları ve lisansları: `colab/demo_data/PHOTO_SOURCES.txt` (CC BY-SA olanların sahibi videoda bir satırla yazılmalı).
 2. Fotoğraflar 2026'da çekildi, Check modeli Ekim 2025'te yayımlandı: hiçbir modelin eğitiminde olamaz. "Bizim fotoğraflarımız" demeyin, kaynakları Wikimedia Commons. Örnekler 132 fotoğraflık koşudan **sonuç görüldükten sonra** seçildi (43 cümle değişti): videoda "seçilmiş örnekler" deyin, genel başarı için test tablosunu gösterin, hatalı örneği de gösterin.
 3. Model yüklenirken geçen bekleyiş kesilebilir, model çıktısı kesilmez.

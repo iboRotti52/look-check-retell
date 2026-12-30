@@ -14,7 +14,7 @@ Raporda iki de kıyas sürümü var: **yalnız nesneler** (önerideki ilk kapsam
 | Test | Bitti; bütün sürümler birlikte ve bir kez açıldı (`results/v3_exam.json`, `results/v3_exam_judge.json`) |
 | Rapor | `report/final/main.tex`, 5 sayfa, test sayılarıyla dolu. Yalnız katkı cümleleri ve yapay zekâ kullanımı cümlesi kırmızı |
 | Slaytlar | 9 slayt, İngilizce konuşma notlu. Fotoğraf içerdiği için repoda yok, ayrıca paylaşılacak |
-| Demo | `colab/DEMO.ipynb`: aç, hücreleri sırayla çalıştır. 30 Aralık'ta 2026'da çekilmiş 138 serbest lisanslı fotoğrafta denendi (L4'te fotoğraf başına yaklaşık 8 saniye). 22 GB'lık GPU ister (L4 ya da A100) |
+| Demo | `colab/DEMO.ipynb`: aç, hücreleri sırayla çalıştır. 30 Aralık'ta 2026'da çekilmiş 138 serbest lisanslı fotoğrafta denendi (L4'te fotoğraf başına 15–25 saniye). 22 GB'lık GPU ister (L4 ya da A100) |
 
 | Test (tek açılış, 27 Aralık) | Taslak | **Ana sistem** | Önce bütün cümle | Yalnız nesneler | Etiketle eğitilen Check |
 |---|---|---|---|---|---|
