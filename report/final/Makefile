@@ -12,6 +12,7 @@ all: numbers pdf
 numbers:
 	$(PY) ../../scripts/62_report_numbers.py $(ARGS)
 	PYTHONPATH=../../scripts $(PY) ../../scripts/63_report_examples.py
+	$(PY) ../../scripts/67_report_demo_figure.py
 
 pdf:
 	$(TEX) main && bibtex main && $(TEX) main && $(TEX) main

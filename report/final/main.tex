@@ -171,8 +171,8 @@ same training without evidence.
 \textbf{Q1.} Does Check see real errors? \textbf{Q2.} Does the repair mend more than it breaks? \textbf{Q3.} Which part brings
 the gain, and does the attended place matter? \textbf{Q4.} Does it carry over to another captioner?
 
-\textbf{Data.} Flickr8k test (\NFlickr{} images) and the \NCoco{} Karpathy test images of COCO~\cite{karpathy2015deep}, for which people have labelled
-the objects. All choices were made on other images. Files, hypotheses and predictions were frozen before the test
+\textbf{Data.} Flickr8k has 8{,}000 images with five human captions each: 6{,}000 for training, 1{,}000 for validation and 1{,}000 for test. We report on its test images (\NFlickr{}) and on the \NCoco{} Karpathy test images of COCO~\cite{karpathy2015deep}, for which people have labelled
+80 kinds of objects. All choices were made on other images. Files, hypotheses and predictions were frozen before the test
 images were read, and the test was run once. All versions were frozen before any test result was opened.
 
 \textbf{Measures.} CHAIR$_i$ is the share of object words that name an absent object. The \emph{net repair rate} is
@@ -249,8 +249,8 @@ witness also sees wrong actions, numbers and roles, which $U$ and CHAIR do not c
 objects with the wrong word. Replacing the word as a second way adds \VT{} \VTCI{} to $U$. On development captions a blind AI judge preferred the two ways
 over writing on alone in \DevVJ{} (better/worse/equal) of \DevVJn{} cases.
 
-\subsection{Q3: Which Part Brings the Gain?}
-The controls exchange one part of \emph{write on only}. \textbf{Verification.} ``Repair not checked'' has the same doubts and the same candidates; only the veto is missing. The veto lowers CHAIR$_i$ from \TpCh{} to \TtCh, but it also costs right objects: the difference in $U$ is \PTwo{}, 97.5\% interval
+\subsection{Q3, Ablation: Which Part Brings the Gain?}
+In this ablation study the controls exchange one part of \emph{write on only} and leave the rest as it is. \textbf{Verification.} ``Repair not checked'' has the same doubts and the same candidates; only the veto is missing. The veto lowers CHAIR$_i$ from \TpCh{} to \TtCh, but it also costs right objects: the difference in $U$ is \PTwo{}, 97.5\% interval
 \PTwoCIw{}, so our second primary test \emph{fails}. For the taught Check, doubting objects adds \POne{} \POneCI{} (first primary test, holds).
 
 \textbf{Place.} We ask the same question about \LkN{} object words with human labels, \LkWrong{} of them wrong. With Look's place next to the image the witness
@@ -285,6 +285,16 @@ On COCO, LCR also adds some \emph{wrong} objects of its own (first number under 
 \textbf{Asking the captioner again.} Agreement among its samples did not find errors outside the COCO objects.
 \textbf{Asking about one person.} Look often finds the right person among several, but three ways to turn this into a repair made about as many captions worse as better.
 \textbf{Automatic success.} An early rule that cut doubted phrases looked good on reference-based measures; the blind judge showed that it mostly removed true details.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{demo}
+\caption{Demo on photographs taken in 2026, chosen by hand from 132 after the captions were seen: two repairs and, on the right, a wrong one (the animal is a sheep). Photographs from Wikimedia Commons
+by A.~Romanenko, A~S~M~Jobaer and B.~Soubeyrand, CC BY-SA 4.0, boxes added.}
+\label{fig:demo}
+\end{figure}
+\textbf{Demo on new photographs.} We ran the frozen system on photographs taken in 2026, after the witness was published, so no model can have seen them in training (Fig.~\ref{fig:demo}).
+``Horse'' becomes ``bull'', and ``riding a donkey'' becomes ``walking with two cows''. The third case fails: the witness doubts the correct word ``sheep'' and believes ``goat''. These examples have no labels and are not a measurement.
 
 \textbf{Limitations.} The witness is much larger than the captioner and may have seen COCO or Flickr images in training, so it is a strong but not an independent source. The judge is an AI
 model. The word-by-word order is the one of our proposal; we chose it as the main system before any test result was seen. All drafts come from one training run.

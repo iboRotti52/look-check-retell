@@ -1303,3 +1303,4 @@ VM: Untitled8, A100, sekme 717388485, terminal ~(1240,500), dosya yükleme girdi
 - 2026-12-31 13:40: KULLANICI: demo çıktılarını yükle. 30 Aralık L4 koşusunun çıktılı defteri `colab/DEMO_output.ipynb` (6 Commons fotoğrafı, CC BY-SA 4.0), üç örneğin çizimleri `colab/demo_output/`. Yöntem ve sayılar değişmedi.
 - 2026-12-31 15:41: KULLANICI: rapordaki uzun yapay zekâ paragrafı yerine tek cümle; bu hâli yükle. Kırmızı işaret siyah yapıldı (metin aynı); Metin ve İbrahim B.'nin açık onayı kayıtlı değil. 5 sayfa, 242 test geçti.
 - 2026-12-31 15:42: raporda üniversite adı düzeltildi (Sabancı); teslim PDF'i yenilendi.
+- 2026-12-31 15:46: KULLANICI: demo sonuçlarını rapora ekle, rapor duyuruya uysun. Şekil 3 (scripts/67_report_demo_figure.py; üç Commons fotoğrafı, ölçüm değil), veri seti bilgisi, Q3 başlığında "Ablation". 5 sayfa, test sayıları aynı.
