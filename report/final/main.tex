@@ -310,20 +310,22 @@ Future work should train the captioner on what the witness believes, so that few
 
 \appendix[Member Contributions]
 % Sources: git history of the repository, docs/EKIP_DEVIR.md, and the responsibilities in our proposal.
-\textbf{\.{I}brahim G\"{o}zl\"{u}kaya:} fine-tuning of the captioner and draft generation; integration of Look, Check and Retell into one system; Retell experiments, including the
-trained pathway; freezing and running the final test; project coordination.
+\textbf{\.{I}brahim G\"{o}zl\"{u}kaya:} fine-tuning of the captioner and draft generation; integration of Look, Check and Retell into one system; the two ways of Retell and the choice
+among its candidates; training of the evidence pathway; the comparison systems; freezing and running the final test; the demo notebook; project coordination.
 
-\textbf{Metin Caner Ayd\i{}n:} \confirm{claim extraction, attention localization (Look) and detector verification.}
+\textbf{Metin Caner Ayd\i{}n:} \confirm{Look and the first Check: finding the words to be checked, locating them with the captioner's cross-attention, and verifying them with the OWLv2 detector.}
 
-\textbf{\.{I}brahim Billurcu:} \confirm{evidence encoder and gated layers of the trained pathway.}
+\textbf{\.{I}brahim Billurcu:} \confirm{model side of the trained evidence pathway: the evidence encoder, which turns the findings of Check for a word (alternative, scores, image region)
+into vectors, and the gated cross-attention layers through which the frozen BLIP decoder reads them. The gates start closed, so that training starts at the base captioner.}
 
-\textbf{Zeynep Bahar Deniz:} human labels of the blinded error pilot, its scoring, and statistics.
+\textbf{Zeynep Bahar Deniz:} human labels of the blinded error pilot: 348 nouns in 101 captions judged as correct, wrong or uncertain, with the kind of each error, the right name and object boxes;
+scoring of the pilot and its statistics.
 
 \textbf{Damla Kemal:} human-evaluation protocol and blinded annotation tools; tests of Look with deliberately wrong words; a procedure for comparing the boxes of the detector, Look and people;
 correction of the evidence box shown by Check; Check's action and substitute as input of the evidence encoder.
 
 \textbf{All members:} \confirm{literature review, analysis, report, demo and video.}
 
-\textbf{AI tools:} Claude and Codex assisted with code, experiments and writing.
+\textbf{AI tools:} Claude and Codex (code, experiments, writing).
 
 \end{document}

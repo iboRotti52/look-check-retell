@@ -1304,3 +1304,4 @@ VM: Untitled8, A100, sekme 717388485, terminal ~(1240,500), dosya yükleme girdi
 - 2026-12-31 15:41: KULLANICI: rapordaki uzun yapay zekâ paragrafı yerine tek cümle; bu hâli yükle. Kırmızı işaret siyah yapıldı (metin aynı); Metin ve İbrahim B.'nin açık onayı kayıtlı değil. 5 sayfa, 242 test geçti.
 - 2026-12-31 15:42: raporda üniversite adı düzeltildi (Sabancı); teslim PDF'i yenilendi.
 - 2026-12-31 15:46: KULLANICI: demo sonuçlarını rapora ekle, rapor duyuruya uysun. Şekil 3 (scripts/67_report_demo_figure.py; üç Commons fotoğrafı, ölçüm değil), veri seti bilgisi, Q3 başlığında "Ablation". 5 sayfa, test sayıları aynı.
+- 2026-12-31 16:17: KULLANICI: ekteki katkı cümleleri yeniden yazıldı (İbrahim G. ve İbrahim B. uzun, Metin kısa; Zeynep'e pilotun sayıları). Metin ve İbrahim B.'ninki önerideki iş bölümüne dayanıyor, açık onayları kayıtlı değil. Kaynakçada konferans adları kısaltıldı, tekrar eden linkler çıktı. 5 sayfa, test sayıları aynı.
