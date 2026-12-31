@@ -1,0 +1,53 @@
+{
+ "photo": "bull_statue.jpg",
+ "draft": "a statue of a horse is in front of a brick building",
+ "words": [
+  {
+   "word": "statue",
+   "doubt": 9.75,
+   "box": [
+    0.140869140625,
+    0.6943359375,
+    0.4296875,
+    0.92138671875
+   ]
+  },
+  {
+   "word": "horse",
+   "doubt": 16.625,
+   "box": [
+    0.140869140625,
+    0.6943359375,
+    0.4296875,
+    0.92138671875
+   ]
+  },
+  {
+   "word": "brick",
+   "doubt": 5.999999523162842,
+   "box": [
+    0.25244140625,
+    0.05108642578125,
+    0.94580078125,
+    0.83056640625
+   ]
+  },
+  {
+   "word": "building",
+   "doubt": 5.999999523162842,
+   "box": [
+    0.25244140625,
+    0.05108642578125,
+    0.94580078125,
+    0.83056640625
+   ]
+  }
+ ],
+ "doubted": true,
+ "word": "horse",
+ "close": "a statue of a bull is in front of a brick building",
+ "gap": "a statue of a bull is in front of a brick building",
+ "asked": 49,
+ "believed": 3,
+ "final": "a statue of a bull is in front of a brick building"
+}

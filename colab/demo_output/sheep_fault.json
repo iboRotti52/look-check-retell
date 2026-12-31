@@ -1,0 +1,73 @@
+{
+ "photo": "sheep_fault.jpg",
+ "draft": "a man in a blue shirt is petting a white sheep",
+ "words": [
+  {
+   "word": "man",
+   "doubt": -1.0000001192092896,
+   "box": [
+    0.02691650390625,
+    0.008636474609375,
+    0.92333984375,
+    0.9892578125
+   ]
+  },
+  {
+   "word": "blue",
+   "doubt": -6.5,
+   "box": [
+    0.041748046875,
+    0.0021648406982421875,
+    0.361083984375,
+    0.1942138671875
+   ]
+  },
+  {
+   "word": "shirt",
+   "doubt": -2.75,
+   "box": [
+    0.0309600830078125,
+    0.1141357421875,
+    0.58251953125,
+    0.54638671875
+   ]
+  },
+  {
+   "word": "petting",
+   "doubt": 4.25,
+   "box": [
+    0.02691650390625,
+    0.008636474609375,
+    0.92333984375,
+    0.9892578125
+   ]
+  },
+  {
+   "word": "white",
+   "doubt": 2.999999761581421,
+   "box": [
+    0.5478515625,
+    0.423828125,
+    1.0,
+    0.97265625
+   ]
+  },
+  {
+   "word": "sheep",
+   "doubt": 7.25,
+   "box": [
+    0.5478515625,
+    0.423828125,
+    1.0,
+    0.97265625
+   ]
+  }
+ ],
+ "doubted": true,
+ "word": "sheep",
+ "close": "a man in a blue shirt is petting a white goat",
+ "gap": "a man in a blue shirt is petting a white goat",
+ "asked": 48,
+ "believed": 19,
+ "final": "a man in a blue shirt is petting a white goat"
+}
