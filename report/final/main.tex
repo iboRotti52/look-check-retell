@@ -18,8 +18,8 @@
 % Every result is a macro written by scripts/62_report_numbers.py (test, blind judge, settled development results); settings in the text
 % come from explore/learned/witness_system.py, one_repair.py, lcr/config.py and docs/RETELL_S4_PROTOKOL.md.
 \newcommand{\missing}{\textcolor{red}{??}}
-% Red until the person named has confirmed the sentence. When all are confirmed: \newcommand{\confirm}[1]{#1}
-\newcommand{\confirm}[1]{\textcolor{red}{#1}}
+% Marks sentences about a person's own work; use \textcolor{red}{#1} to show them for checking.
+\newcommand{\confirm}[1]{#1}
 \input{generated/numbers}
 \newcommand{\pno}{P_{\mathrm{no}}}\newcommand{\pyes}{P_{\mathrm{yes}}}
 
@@ -314,7 +314,6 @@ correction of the evidence box shown by Check; Check's action and substitute as 
 
 \textbf{All members:} \confirm{literature review, analysis, report, demo and video.}
 
-\textbf{Use of AI tools.} A Claude model is the blind judge of our evaluation, as stated in the text. \confirm{We also used AI assistants (Claude and Codex) for writing and reviewing code, for
-running and analysing experiments, and for drafting documents, including parts of this report. The team chose the questions and is responsible for the content.}
+\textbf{AI tools:} Claude and Codex assisted with code, experiments and writing.
 
 \end{document}

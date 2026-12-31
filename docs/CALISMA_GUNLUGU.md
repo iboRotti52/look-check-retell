@@ -1301,3 +1301,4 @@ VM: Untitled8, A100, sekme 717388485, terminal ~(1240,500), dosya yükleme girdi
 - 2026-12-30 12:59: 03aa83e GitHub'dan temiz L4'te denendi: kurulum 54 sn, modeller ~2 dk, 6 fotoğraf ~2 dk. İki koşunun altı çıktısı birebir aynı. milking_parlour bu tohumla değişmedi (demoda kullanılmıyor). 3. hücrenin dosya seçme penceresi göründü, elle seçim denenmedi.
 - 2026-12-30 13:34: Overleaf'teki rapor (30.12 01:29) report/final/main.tex'e alındı; yalnız kaynakça ve şekil yolları repoya göre. numbers.tex aynı. 5 sayfa, taşma ve tanımsız atıf yok. Yazılan ayarlar (lr, batch, dönem, ışın, alfa/gama, p) kodla karşılaştırıldı.
 - 2026-12-31 13:40: KULLANICI: demo çıktılarını yükle. 30 Aralık L4 koşusunun çıktılı defteri `colab/DEMO_output.ipynb` (6 Commons fotoğrafı, CC BY-SA 4.0), üç örneğin çizimleri `colab/demo_output/`. Yöntem ve sayılar değişmedi.
+- 2026-12-31 15:41: KULLANICI: rapordaki uzun yapay zekâ paragrafı yerine tek cümle; bu hâli yükle. `

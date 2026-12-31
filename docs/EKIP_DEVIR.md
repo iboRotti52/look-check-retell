@@ -12,7 +12,7 @@ Raporda iki de kıyas sürümü var: **yalnız nesneler** (önerideki ilk kapsam
 |---|---|
 | Sistem | Bitti ve donduruldu (`results/retell_frozen.json`, `results/v2_frozen.json`, `results/v3_frozen.json`, `results/v3_objects_frozen.json`; ana sistem `v3`). **Bu dosyaların saydığı kodlara dokunmayın**, yoksa test geçersiz olur |
 | Test | Bitti; bütün sürümler birlikte ve bir kez açıldı (`results/v3_exam.json`, `results/v3_exam_judge.json`) |
-| Rapor | `report/final/main.tex`, ekle birlikte 5 sayfa, test sayılarıyla dolu (30 Aralık: Overleaf sürümü repoya alındı). Kırmızı yazılar onay bekliyor: Metin ve İbrahim B.'nin katkıları, ortak satır, yapay zekâ kullanımı |
+| Rapor | `report/final/main.tex`, ekle birlikte 5 sayfa, test sayılarıyla dolu (30 Aralık: Overleaf sürümü repoya alındı). 31 Aralık: teslim hâli, kırmızı yazı kalmadı; ekteki katkı cümlelerini herkes teslimden önce okusun |
 | Slaytlar | 9 slayt, İngilizce konuşma notlu. Fotoğraf içerdiği için repoda yok, ayrıca paylaşılacak |
 | Demo | `colab/DEMO.ipynb`: aç, hücreleri sırayla çalıştır. 30 Aralık'ta 2026'da çekilmiş 138 serbest lisanslı fotoğrafta denendi (L4'te fotoğraf başına 15–25 saniye). 22 GB'lık GPU ister (L4 ya da A100) |
 
@@ -33,7 +33,7 @@ Kör yapay zekâ hakem, taslağa karşı (Flickr8k): **99 iyi, 8 kötü, 42 eşi
 | 3 | Kör değerlendirme sayfası: kişi başı 50 fotoğraf, yaklaşık 25 dakika. Sayfa hazır (ayrıca paylaşılacak): bilgisayarda aç, adını seç, bitince "Cevapları kopyala" deyip İbrahim G.'ye özelden gönder | İbrahim G., İbrahim B., Zeynep, Damla | 28 Aralık |
 | 4 | ~~Demo için kendi çektiğiniz fotoğraflar~~ gerek kalmadı (`colab/demo_data/PHOTO_SOURCES.txt`); isteyen ekleyebilir | – | – |
 | 5 | Sunumda kim neyi anlatacak? Öneri: `docs/SUNUM_PLANI.md` | **Herkes** | 28 Aralık |
-| 6 | Raporun ekindeki yapay zekâ kullanımı paragrafını okuyup onaylamak (yazıldı, kırmızı) | **Herkes** | 30 Aralık |
+| 6 | ~~Yapay zekâ kullanımı~~ ekte tek cümle | İbrahim G. | 31 Aralık |
 | 7 | Raporu baştan sona okumak: anlamadığınız cümle varsa yazın | **Herkes** | 28–29 Aralık |
 | 8 | Kendi bölümünü kaydetmek | Herkes | 28–29 Aralık |
 | 9 | Kurgu, sıkıştırma (< 100 MB), teslim | İbrahim G. | 29–30 Aralık |
